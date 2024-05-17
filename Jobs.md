@@ -1,5 +1,82 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job.
 
+### May 17, 2024 - 100% Remote - Python Developer (PST Working Hours)
+I am [Kumar Saurabh](https://www.linkedin.com/in/kumartherookie/), recruiter with [Intelliswift](https://www.intelliswift.com/).
+ 
+According to our records, you appear to have substantial expertise as an IT professional, and I understand you may be actively seeking new employment prospects. I'm writing to tell you of an available opportunity for a Python Developer. Your assistance in giving references for individuals who may be interested in this position would be highly appreciated. If you are unable or unwilling to meet this request, I entirely understand and appreciate your decision.
+
+ 
+
+** NO 3rd PARTY or Independent C2C. **  MUST BE W-2 **
+
+Location: 100% Remote
+Type: 12+ Months Contract
+
+ 
+
+Must Have Skills: Python, AWS, SQL, Spark/Hadoop, UI/React/JavaScript
+
+ 
+
+Responsibilities
+
+·         Develop data pipeline to orchestrate the lifecycle of crowd grading tasks, build dashboard to monitoring and reporting the quality of tasks
+
+·         Strong Python Programming
+
+·         Audit a wide variety of data for correctness
+
+ 
+
+Required Skills
+
+·         Programming language - Python
+
+·         Familiarity with Git or similar version control system
+
+·         Good understanding of data processing concepts and data engineering process.
+
+·         Able to frequently collaborate closely with a diverse tight-knit team
+
+·         Experience investigating and/or debugging problems
+
+·         Able to track, analyze, and report issues in a timely manner
+
+·         Attention to detail and a commitment to quality, while delivering work on schedule
+
+·         Highly organized and efficient
+
+·         Flexibility to respond and react to changing priorities quickly and efficiently
+
+·         Excellent oral and written communication in English
+
+ 
+
+Highly Desired Skills
+
+·         Big data processing, e.g. Spark/Hadoop
+
+·         Cloud based services, e.g. AWS
+
+·         Workflow management tools, e.g. Apache Airflow
+
+·         SQL
+
+·         UI design fundamentals
+
+·         Web development technologies, such as React for JS
+
+·         QA/QE
+
+ 
+
+Thrilled about the opportunity, but fear you may lack some requirements. Try it out; we love to see great engineers succeed!
+
+Even if we've recently discussed a different position, if you are qualified, available, interested, planning to make a transition, or know of a friend who is, please contact me as soon as possible. If you answer by email, please provide a daytime phone number so I can reach you. Time is of the essence when reviewing prospects, so please respond as soon as possible. I'm grateful.
+
+Sincerely yours,
+Kumar Saurabh
+Intelliswift, Newark, CA
 ### May 17, 2024 - Sr. Data Scientist :: sunnyvale, CA :: Remote :: Full time
 I am Deepak from Emonics LLC. We have a job opportunity for below mentioned role, please let me know your interest.
 
