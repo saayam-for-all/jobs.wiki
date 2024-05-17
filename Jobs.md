@@ -1,5 +1,52 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job.
 
+### May 17, 2024 - Urgent need of Java Architect with AWS (New Jersey / New York (Hybrid 3 days onsite) FTE
+
+This is Akhilesh from Tekshapers Inc . We have an immediate position for Java Architect with AWS below is the Complete job description, please go through it and let me know your interest at  [Akhilesh@tekshapers.com](mailto:Akhilesh@tekshapers.com) and 2488467372 ,Ext. 110
+
+ 
+
+Position: Java Architect with AWS
+
+Location: New Jersey  / New York (Hybrid 3 days onsite)
+
+Hiring Mode: Fulltime role 
+
+ 
+
+Yes – need is for a Java architect who comes with hands-on development expertise and cloud experience (preferably AWS). Below is a short job description for the Architect requirement in the program.
+
+ 
+
+Job Description
+
+•             Comes with strong experience as a Java  Architect with a track record of designing and implementing complex software solutions.
+
+•             Strong understanding of secure coding practices, cryptographic algorithms, and security protocols.
+
+•             Experience with cloud platforms - AWS and familiarity with cloud security best practices.
+
+•             Hands-on experience with FEDRAMP compliance requirements and familiarity with security frameworks such as NIST SP 800-53 and NIST SP 800-171.
+
+•             Certification like CISSP or CISA are a plus however not mandatory.
+
+ 
+
+Warm Regards
+ 
+Akhilesh Kumar
+Sr. Technical Recuirter
+
+ 
+
+Tekshapers Inc
+850 Stephenson Hwy, Suite 205, Troy, MI 48083
+(W): 2488467372 , Ext:110  (C):4126969221
+
+Email: akhilesh@tekshapers.com | https://www.tekshapers.com/
+MBE Certified | ISO 9001:2008 | 
+
+Tekshapers is an equal opportunity employer and will consider all applications without regards to race, sex, age, color, religion, national origin, veteran status, disability, sexual orientation, gender identity, genetic information or any characteristic protected by law.
 ### May 17, 2024 - Azure Data Lake Principal Architect || Full Time Only
 Azure Data Lake Principal Architect
 
