@@ -1,5 +1,26 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job.
 
+### May 17, 2024 - Full Stack Developer :: 100% Remote :: Contract
+Job Description:
+
+Full Stack Developer
+
+100% REMOTE  
+
+1 YEAR Contract
+
+W2 Only
+
+Full Stack DevOps Software Engineer in Javascript, React, Node.js,  
+
+Preferred Experience: : Full stack with strong UI skills, AWS, Postgres, API Development (REST), Relational Database, Graph QL, GO, and Agile.   
+
+Thanks & regards,
+
+Nikhil Sharma
+Technical Recruiter
+Direct: 732-313-2049
+
 ### May 17, 2024 - Technical Lead/Architect 
 Position: Technical Lead/Architect    
 
