@@ -1,5 +1,42 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job.
 
+### May 17, 2024 - .NET Developer - San Ramon, CA 94582 _ Full time/ Permanent position Only _5 Opening _ Salary + Benefits
+Role: .NET Developer
+Location: - San Ramon, CA 94582
+Type: Full time/ Permanent position Only
+Opening: 5
+ 
+.NET Developer - San Ramon, CA 94582
+ 
+Dot net 4.5 framework development experience required.
+2.            Fundamentally strong in C Sharp and Object Oriented programming concepts  
+3.            Excellent understanding and hands on experience on:
+1.            Dependency injection,
+2.            Design patterns,
+3.            Exception handling,
+4.            Data types, Access modifiers,
+5.            Generics, Collections, LINQ,
+6.            Task Parallel Library (TPL), async/await methods,
+7.            Entity Framework, ADO.Net
+8.            Unit testing.
+4.            SQL database with good understanding of T-SQL programming
+5.            Understanding of Service oriented architecture, basic to intermediate knowledge of WCF services
+6.            Readiness to work in Agile model and onsite offshore collaborative work environment
+Good-to-Have
+1.            Advanced Windows Communication Foundation (WCF).
+2.            Exposure to web applications (preferably React framework)
+3.            Exposure to WebApis, .Net Core
+4.            Exposure to DevOps, Microsoft Cloud Azure.
+ 
+ 
+ 
+Best Regards,
+ 
+Pankaj Bansal
+ 
+ApTask is a global, diversity certified staffing and recruiting company that specializes in IT, finance and accounting, and blockchain developer placements.
+Connect: 551-317-5169 | [pankajb@aptask.com](mailto:pankajb@aptask.com)  
+Address: 120 Wood Ave South, Suite # 300, Iselin, NJ 08830
 ### May 17, 2024 - 100% Remote - Python Developer (PST Working Hours)
 I am [Kumar Saurabh](https://www.linkedin.com/in/kumartherookie/), recruiter with [Intelliswift](https://www.intelliswift.com/).
  
