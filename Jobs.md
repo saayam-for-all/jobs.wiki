@@ -1,5 +1,47 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job.
 
+### May 17, 2024 - Technical Lead/Architect 
+Position: Technical Lead/Architect    
+
+Location:   Los Angeles, CA----------Day one onsite
+
+Duration: C2H/Full time
+
+              
+
+Job Description:
+
+ 
+
+15+ years of hands-on experience in software design and development, database design and development, and system integration
+Hands-on experience with Microsoft technologies, specifically:. NET/ASP.NET MVC, .Net Core, Web API, C#, SQL Server
+Hands-on experience with web technologies including JSON/XML, RESTful and SOAP-based web services, JavaScript, CSS, jQuery
+Strong in Angular.
+Good knowledge on Azure cloud platform (Event hub, Azure functions, Logic Apps, AppInsights, Cosmos DB, Azure SQL, etc.)
+Strong knowledge of Microservice architecture and patterns.
+Strong knowledge of DevOps process using Azure services
+Experience with test-driven development and proper unit testing of code
+Proficient in design patterns and best practices.
+Familiarity with UI/UX design.
+Ability to solve problems in coding, testing, and deployment.
+Good knowledge of different software systems, client/server architectures, and various compatibility requirements.
+Experience in troubleshooting, software development processes, and ability to understand and implement client requirements.
+Healthcare domain knowledge is preferable.
+ 
+
+ 
+
+ 
+
+Thanks & Regards
+
+Surya Maurya
+
+Sr Technical Recruiter
+Email: - [surya.maurya@convextech.com](mailto:surya.maurya@convextech.com) 
+
+Website: [www.convextech.com](http://www.convextech.com/)
+[linkedin.com/in/surya-prakash-maurya-b5575b185](https://www.linkedin.com/in/surya-prakash-maurya-b5575b185)
 ### May 17, 2024 - .NET Developer - San Ramon, CA 94582 _ Full time/ Permanent position Only _5 Opening _ Salary + Benefits
 Role: .NET Developer
 Location: - San Ramon, CA 94582
