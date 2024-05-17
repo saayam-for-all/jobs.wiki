@@ -1,5 +1,70 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job.
 
+### May 17, 2024 - Spark Developer with Scala
+Position             :   Spark Developer with Scala
+Location            :  Remote
+Duration            : Fulltime  
+
+Job Description:
+
+ 
+
+Required Qualifications:
+
+Bachelor’s degree or foreign equivalent required from an accredited institution. Will also consider three years of progressive experience in the specialty in lieu of every year of education
+At least 4 years of experience in Information Technology.
+At least 3 years of hands on experience with Hadoop distributed frameworks while handling large amount of big data using Spark and Hadoop Ecosystems.
+At least 2 years of experience with Spark required.
+At least 2 years of experience with Scala/Python/Java required.
+U.S. citizens and those authorized to work in the U.S. are encouraged to apply. 
+ Preferred Qualifications:
+
+At least 1 years of AWS development experience is preferred. .
+At least 1 year of hands on experience with Scala .
+Ability to work within deadlines and effectively prioritize and execute on tasks.
+Strong communication skills (verbal and written) with ability to communicate across teams, internal and external at all levels. 
+Experience in Drive automations
+DevOps Knowledge is an added advantage.
+Proficient knowledge of SQL with any RDBMS.
+
+
+Narendra PalTeam LeadVeridian Tech Solutions, IncCertified by WOSB, WBENC, HUB |   |   |   | narendra@veridiants.comwww.veridiants.com11931 Wick Chester Lane Suite 150Houston, TX, 77043 |   |   |   |   |   | narendra@veridiants.com |   |   | www.veridiants.com |   |   | 11931 Wick Chester Lane Suite 150Houston, TX, 77043
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+  |   |  
+ 
+  |   | narendra@veridiants.com
+ 
+  |   | www.veridiants.com
+ 
+  |   | 11931 Wick Chester Lane Suite 150Houston, TX, 77043
+ 
+
+Narendra Pal
+
+Team Lead
+
+Veridian Tech Solutions, Inc
+
+Certified by WOSB, WBENC, HUB
+
+ 	 	 	
+
+
+ 
+
+
+[narendra@veridiants.com](mailto:narendra@veridiants.com)
+
+
+
+[www.veridiants.com](https://www.veridiants.com/)
+
+
+
+11931 Wick Chester Lane Suite 150
+
+Houston, TX, 77043
+
 ### May 17, 2024 - AWS Developer
 Role- AWS Developer 
 Location- Hybrid DC area
