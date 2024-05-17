@@ -1,5 +1,29 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job.
 
+### May 17, 2024 - AWS Developer
+Role- AWS Developer 
+Location- Hybrid DC area
+LONG term contract – C2H
+2 round of interviews
+Client-AMTRAK
+Visa-USC  & GC
+10+ years of experience 
+
+Certifications in AWS Certified Data Engineer and AWS Certified Big Data
+ 
+Cloud Computing: AWS (EC2, S3, RDS, Lambda), Azure, Google Cloud Platform, IAM, EC2 Auto Scaling, Amazon Redshift, CloudFormation
+Data Storage: Hadoop, Apache Spark, Apache Kafka, Elasticsearch, Cassandra, DynamoDB, MySQL, PostgreSQL
+Programming: Python (Pandas, NumPy, PySpark), SQL, Java, Scala, Bash Scripting
+DevOps & Monitoring: Docker, Jenkins, Ansible, Terraform, Prometheus, Grafana
+
+Himanshu choudhary | Delivery Executive
+HIREX INC.
+1441 Broadway # 6100, 6th Floor | New York, NY 10018
+[Himanshu@hirexcorp.com|](mailto:Himanshu@hirexcorp.com%7C) [www.hirexcorp.com](http://www.hirexcorp.com/)  
+O: 302-298-0986 Ext: 329 | F: 302-480-9131
+
+[linkedin.com/in/himanshu-chaudhary-57a961231](https://www.linkedin.com/in/himanshu-chaudhary-57a961231)
+
 ### May 17, 2024 - AI/ML Engineer for Long term project in Portland, OR (Hybrid)
 Job Title            : AI/ML Engineer
 
