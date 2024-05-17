@@ -1,5 +1,52 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job.
 
+### May 17, 2024 - AI/ML Engineer for Long term project in Portland, OR (Hybrid)
+Job Title            : AI/ML Engineer
+
+Location           :  Portland, OR (Hybrid)
+
+Duration           :  Long term
+
+ 
+
+Job description:
+
+Bachelor's degree in Computer science or equivalent, with minimum 10+Years of relevant experience.
+You should Collaborate across functional teams (including Consumer Data Sciences, MLOps Core, Platform teams) to deliver ML models in production and enable end to end testing  PySpark, Databricks, Python, Sagemaker, MLOps
+Experience in Refactoring, tuning, optimizing, containerization, and productionalizing ML solutions to recommendations domain to Client platform solutions (such as AWS Sagemaker).
+Experience in Enable ML models testing, validation and automate testing framework.
+Leadership capability to handle multiple squads Excellent written and verbal communication skills when working with other teams, providing feature documentation, and providing product demonstrations to larger audiences
+Demonstrate excellent communication skills including the ability to effectively communicate with internal and external customers.
+Ability to use strong industry knowledge to relate to customer needs and dissolve customer concerns and high level of focus and attention to detail.
+
+
+ 
+With Regards
+
+ 
+
+Sathees kumar,
+
+Lorven Technologies, Inc.
+
+101 Morgan Lane | Suite 209 | Plainsboro | NJ 08536
+
+Tel: -609-799-4202 * 225 | Fax:609-918-4204
+
+Email: [sathees@lorventech.com](mailto:sathees@lorventech.com) |Web:  [www.lorventech.com](http://www.lorventech.com/)
+
+                                          
+
+Inc 5000 Fastest Growing Companies in America
+
+TechServe Alliance Excellence Award
+
+NJ Fast 50 Growing Company
+
+Consulting Magazine Fast 50 Growing Company in America
+
+SBE/MWBE Certified | E-Verified Employer
+
 ### May 17, 2024 - Azure Data Lake Principal Architect || Hybrid Position 1-2x a week onsite in Somerville, Massachusetts || FTE only
 Azure Data Lake Principal Architect.
 
