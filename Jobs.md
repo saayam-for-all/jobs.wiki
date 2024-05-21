@@ -1,5 +1,36 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+### May 21, 2024 - Contract opportunity of Full Stack Developer
+My name is Sonu and reaching you regarding a contract opportunity with one of our clients for below role.
+Kindly share your updated resume if you are interested for the same.
+Full Stack Developer
+
+Winston Salem NC (Day 1 Onsite)
+
+Contract
+
+ 
+Responsibilities:
+Design, develop, and deploy full-stack web applications using java, AWS Lambda, API Gateway, and DynamoDB.
+Collaborate with frontend and backend developers, UI/UX designers, and product managers to translate requirements into technical solutions.
+Implement RESTful APIs using Amazon API Gateway and develop serverless functions with AWS Lambda to handle backend logic.
+Build scalable and reliable data storage solutions using Amazon DynamoDB, ensuring optimal performance and data integrity.
+Configure and manage AWS services such as EC2, S3, IAM, CloudFormation, and CloudWatch to support application deployment and monitoring.
+Ensure code quality, security, and best practices by writing unit tests, performing code reviews, and following AWS Well-Architected Framework principles.
+Troubleshoot and resolve technical issues, optimize application performance, and implement enhancements to meet evolving business requirements.
+Qualifications:
+Bachelor's degree in Computer Science, Engineering, or a related field.
+Proven experience as a Full Stack Developer with expertise in AWS cloud services, java
+Python, and React experience is a plus.
+Hands-on experience developing and deploying serverless applications using AWS Lambda, API Gateway, and DynamoDB.
+Strong understanding of web technologies, including HTML, CSS, JavaScript, and modern frontend frameworks like React.
+Familiarity with DevOps practices, continuous integration/continuous deployment (CI/CD) pipelines, and infrastructure as code (IaC) using tools like AWS CloudFormation or Terraform.
+Excellent problem-solving skills, attention to detail, and ability to work effectively in a fast-paced environment.
+
+Best Regards,
+Sonu Kumar
+sonukumar@ibridgetechsoft.com
+Website: [www.ibridgetechsoft.com](http://www.ibridgetechsoft.com/)
 ### May 21, 2024 - Bangalore, India - [Oracle ERP - SCM-CX-Oracle SCM-Manager](https://careers.ey.com/ey/job/Bengaluru-Oracle-ERP-SCM-CX-Oracle-SCM-Manager-KA-560016/1072068301/?feedId=337401&utm_source=LinkedInJobPostings&utm_campaign=j2w_linkedin)
 
 ### May 21, 2024 - Immediate Hiring :: AWS WAF Specialist :: Remote
