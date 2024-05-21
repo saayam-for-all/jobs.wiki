@@ -125,6 +125,118 @@ ZenOtis Technologies INC
 Staffing||Consulting||Outsourcing
 
 ### May 21, 2024 - Job Big Data Software Engineer
+Primary skillsets to look for in contractor candidate resumes is; (In the order of importance from left to right)
+
+Primary/Relevant Work experience: Software Engineering with Big Data Experience
+
+Primary Languages: Scala, Java, Python
+
+Primary Technologies: Spark, SpringBoot
+
+Primary Ecosystems: AWS, Hadoop
+
+ 
+
+ 
+
+Title: Big Data Software Engineer
+
+Location: Hybrid in Santa Moncia, California (hybrid)
+
+Duration: 12+ months
+
+Interview: Telephone followed by zoom
+
+Visa: USC/GC/GC-EAD/H4-EAD
+
+ 
+
+ 
+
+EXTERNAL JOB DESCRIPTION:
+
+ 
+
+WHAT YOU’LL DO
+
+● Build components of large-scale data platform for real-time and batch processing, and
+
+own features of big data applications to fit evolving business needs
+
+● Build next-gen cloud based big data infrastructure for batch and streaming data
+
+applications, and continuously improve performance, scalability and availability
+
+● Contribute to the best engineering practices, including the use of design patterns, CI/CD,
+
+code review and automated test
+
+● Chip in ground-breaking innovation and apply the state-of-the-art technologies
+
+● As a key member of the team, contribute to all aspects of the software lifecycle: design,
+
+experimentation, implementation and testing.
+
+● Collaborate with program managers, product managers, SDET, and researchers in an
+
+open and innovative environment   
+
+ 
+
+Basic Qualifications 
+
+● 4+ years of professional programming in Java, Scala, Python, and etc.
+
+● 3+ years of big data development experience with technical stacks like Spark, Flink,
+
+Singlestore, Kafka, Nifi and AWS big data technologies
+
+● Knowledge of system, application design and architecture
+
+● Experience of building industry level high available and scalable service
+
+● Passion about technologies, and openness to interdisciplinary work
+
+ 
+
+Preferred Qualifications         NICE-TO-HAVES
+
+● Experience with processing large amount of data at petabyte level
+
+● Demonstrated ability with cloud infrastructure technologies, including Terraform, K8S,
+
+Spinnaker, IAM, ALB, and etc.
+
+● Experience with ClickHouse, Druid, Snowflake, Impala, Presto, Kinesis, etc.
+
+● Experience in widely used Web frameworks (SpringBoot, React.js, Vue.js, Angular, etc.)
+
+ 
+
+Required Education   BS/MS in Computer Science or sim. Field
+
+ 
+
+ 
+
+Best Regards,
+
+
+Nicky Verma | 1 Point System LLC  
+
+Technical Recruiter
+
+Office: +1 7044761278 | Ext: 170
+
+E-Mail: [nicky@1pointsys.com](mailto:nicky@1pointsys.com)
+
+E-Mail: [nickyvrecruiter@gmail.com](mailto:nickyvrecruiter@gmail.com)
+
+Linkedin: https://www.linkedin.com/in/nicky-verma-216a70228/
+
+Website: http://www.1pointsys.com/
+
+115 Stone Village Drive • Suite C • Fort Mill, SC • 29708
 
 ### May 17, 2024 - Azure Data Lake Principal Architect || Hybrid Position || FTE
 Azure Data Lake Principal Architect || Hybrid Position 1-2x a week onsite in Somerville, Massachusetts || FTE only
