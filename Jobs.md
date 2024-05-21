@@ -1,5 +1,101 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+### May 21, 2024 - Kafka Engineers/AWS/Terraform :: 100% Remote
+Hope you are doing well !!!
+
+ 
+
+Job title ::                               Kafka Engineers/AWS/Terraform
+
+Location -                               100% Remote
+
+Duration -                              1 Year+
+
+Visa -                                       H1 B accepted
+
+Interview Process:               Video
+
+ 
+
+HE IS LOOKING FOR HEAVy RECENT EXPERIENCE WITH JAVA, JAVA SPRING FRAMEWORK AND RABBITMQ.
+
+***PLEASE ONLY SND ME SENIOR KAFKA ENGINEERS WITH RECENT JAVA, SPRING AND RABBITMQ.
+
+ 
+
+The candidate doesn't have hands-on experience with Java coding, Java Spring Framework, RabbitMQ, or Confluent components (e.g., Schema Registry, KSQLdb).
+
+ 
+
+**We need two senior (10+ Years) Apache Kafka developers with experience in AWS MSK (Amazon Managed Streaming for Apache Kafka) as well as  Well-versed on MSK Connect and Kafka Connect for integration with RDBMS, using JDBC connectors and  Hands-on experience in Terraform. They must also have experience with AWS services (EC2, ELB, RDS, Route53, S3, VPC, VPN, TGW); 
+
+Candidates Must Have:
+
+ 
+
+Kafka
+AWS/MSK
+Terraform
+AWS services (EC2, ELB, RDS, Route53, S3, VPC, VPN, TGW); 
+Heavy Data experience
+SKILL MATRIX:
+
+Years working with: Kafka
+
+Years working with: AWS/MSK
+
+Years working with: Terraform
+
+Years with: AWS services (EC2, ELB, RDS, Route53, S3, VPC, VPN, TGW)?
+
+Job Description:
+
+ 
+
+Minimum 10 years of IT experience
+Minimum of 7 years of hands-on experience within data engineering organization; 
+• Experience designing and operating solutions with relational Databases (Oracle, Postgres, SQL Server); 
+• Self-motivated and able to work with minimal supervision; 
+• Familiar with the creation of different types of documentation like functional, process, test plan etc; 
+• Experience in AWS MSK (Amazon Managed Streaming for Apache Kafka); 
+• Well-versed on MSK Connect and Kafka Connect for integration with RDBMS, using JDBC connectors; 
+• Hands-on experience in Terraform; 
+• Experience in primary AWS services (EC2, ELB, RDS, Route53, S3, VPC, VPN, TGW); 
+• Strong AWS skills; 
+• Strong track record of implementing AWS services in a variety of distributed computing environments; 
+• Ability to install, maintain and troubleshoot Kafka; 
+• Experience working with Apache Kafka, like designing, developing, and managing data streams, troubleshooting, internals, cluster design, optimization, monitoring, schema registry and schema evolution, REST API, and its many related components; 
+• Extensive experience with messaging and stream processing on Kafka; 
+• In-depth knowledge of all the functionalities surrounding Kafka; 
+• Excellent understanding of SQL and Python for data processing; 
+• Understanding of Data Modeling concepts and RDBMS Database design; 
+• Ability to work with a variety of platforms and application stacks; 
+• Experience working in an Agile/Scrum development process; 
+• Bachelor’s Degree in Computer Science or Software Engineering. 
+ 
+
+Key Must Haves:
+• Experience in primary AWS services (EC2, ELB, RDS, Route53, S3, VPC, VPN, TGW) 
+• Experience designing and operating solutions with relational Databases (Oracle, Postgres, SQL Server) 
+• Strong track record of implementing AWS services in a variety of distributed computing environments
+
+ 
+
+ 
+
+Thanks & Regards,
+
+Rakesh Kumar
+Technical Recruiter
+[Rakesh.kumar@quantumworldit.com](mailto:Rakesh.kumar@quantumworldit.com)
+
+Direct Cell- +1 805 429 8595
+
+Quantum World Technologies Inc.
+4281 Katella Ave, Suite # 102 Los Alamitos, CA , 90720, USA  
+[www.quantumworldit.com](http://www.quantumworldit.coms/)
+
+Linked-In : https://www.linkedin.com/in/rakesh-kumar-305421238/
 ### May 21, 2024 - Contract opportunity of Full Stack Developer
 My name is Sonu and reaching you regarding a contract opportunity with one of our clients for below role.
 Kindly share your updated resume if you are interested for the same.
