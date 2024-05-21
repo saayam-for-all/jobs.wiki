@@ -1,5 +1,131 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+### May 21, 2024 - Bangalore, India - [Oracle ERP - SCM-CX-Oracle SCM-Manager](https://careers.ey.com/ey/job/Bengaluru-Oracle-ERP-SCM-CX-Oracle-SCM-Manager-KA-560016/1072068301/?feedId=337401&utm_source=LinkedInJobPostings&utm_campaign=j2w_linkedin)
+
+### May 21, 2024 - Immediate Hiring :: AWS WAF Specialist :: Remote
+Title – AWS WAF Specialist
+Location- Remote 
+Term – Long Term Contract
+ 
+JOB DESCRIPTION 
+AWS WAF Specialist
+ 
+We are seeking an experienced AWS WAF Specialist to join our team. The ideal candidate will have a strong background in network security and web application protection, with a focus on AWS WAF.
+ 
+Responsibilities:
+Design, implement, and manage AWS WAF policies.
+Monitor web traffic for security threats and incidents.
+Optimize WAF rules for performance and accuracy.A
+Maintain documentation and generate security reports.
+ 
+Qualifications:
+Bachelor’s degree in Computer Science or related field.
+15+ years of security experience.
+Experience in AWS WAF and security services.
+Strong analytical and communication skills.
+Kirti Yadav| Sr. Delivery Executive
+HIREX INC.
+1441 Broadway # 6100, 6th Floor | New York, NY 10018
+[kirti@hirexcorp.com](mailto:kirti@hirexcorp.com) | [www.hirexcorp.com](http://www.hirexcorp.com/)  
+[HireX Inc: Overview](https://www.linkedin.com/company/hirex-inc/)  | Ph : (337) 800-3420 O: 302-298-0986 x 326
+
+### May 21, 2024 - FullTime Only || Solutions Architect || Cary, NC (Onsite from day 1).
+Role: Solutions Architect
+
+Location: Cary, NC (Onsite from day 1)
+
+Visa: Only GC/USC
+
+Job Description:
+
+8 - 14 years of experience
+
+Required Skills: SpringBoot, Microservice Architecture, Spring Cloud, Azure Cloud Architecture, Azure Cloud administration, Azure Functions, Event Driven programing
+
+ 
+
+1.            Must have good hands-on experience on Application development in open systems
+
+2.            Must have Application Architecture experience for 5 years
+
+3.            Must have good experience in application migration on to cloud platform
+
+4.            Extensive experience in Azure cloud
+
+5.            Must have good knowledge of Azure Functions and Event driven programing
+
+6.            Experience working with multiple stakeholders and passing/collecting accurate information
+
+7.            Good communication skills.
+
+ 
+
+Thanks & Regards
+
+Baby Kumari
+
+(Sr.Technical Recruiter)
+
+Crox Consulting Inc
+
+Phone: +16467790005 Ext- 192
+
+[baby.kumari@croxconsulting.com](mailto:baby.kumari@croxconsulting.com%20)
+[www.croxconsulting.com](http://www.croxconsulting.com/)
+
+ 
+
+Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+ 
+Full Name:
+Current Location:
+Fulltime only/W2:
+Work Authorization:
+Earliest Available date to start:
+Date and times available to interview:
+Two Professional References:(Preferably Supervisory references):
+
+### May 21, 2024 - Fulltime Job---Full Stack Engineer--- Burlingame, CA (Hybrid)
+This is Subhabrata  from Zenotis INC is a global staff augmentation firm providing a wide-range of talent on-demand and total workforce solutions. We are constantly on the lookout for professionals to fulfil staffing needs of our clients, and we currently have a job opening that may interest you. Below is a summary of the position.
+
+If you are interested in the opportunity listed below, please forward your updated resume along with current contact information, or perhaps you can recommend someone who would be interested in this position.
+
+Type: Full-time
+
+Role: Full Stack Engineer(Python OR PHP)
+
+Location: Burlingame, CA (3 days in a week go to office)
+
+Job Description:
+
+Required Qualifications
+
+3+ years’ experience programming (Python or PHP) .
+
+2+ years’ experience with HTML, CSS, and JavaScript Frameworks such as ReactJS .
+
+General knowledge of machine learning concepts and real-world applications
+
+Experience working with Hadoop, Hive, MapReduce, Spark, or MySQL preferred.
+
+Ability to independently and creatively solve problems
+
+ 
+
+Best Regards,
+
+Subhabrata Dutta
+
+Sr. Technical Recruiter
+
+Email: [subhabrata.dutta@zenotis.com](mailto:subhabrata.dutta@zenotis.com)
+
+ZenOtis Technologies INC
+
+Staffing||Consulting||Outsourcing
+
+### May 21, 2024 - Job Big Data Software Engineer
+
 ### May 17, 2024 - Azure Data Lake Principal Architect || Hybrid Position || FTE
 Azure Data Lake Principal Architect || Hybrid Position 1-2x a week onsite in Somerville, Massachusetts || FTE only
 
