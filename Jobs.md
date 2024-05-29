@@ -1,5 +1,35 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+### May 29, 2024 Tech Lead
+Those who are interested can share their profiles to Nitesh.gautam@sumerusolutions.com
+
+Sumeru has quite a few open positions for tech lead roles for a big bank. Good to have BFSI experience
+
+Job Title: Tech Lead 
+Positions: 3
+Location: Richmond, VA
+Skills: VueJS, NodeJS, AWS
+
+Job Title: Tech Lead 
+Positions: 1
+Location: Richmond, VA
+Skills: 50/50 frontend vs back end – VueJS, NodeJS, AWS Java/Python, Springboot
+
+Job Title: Tech Lead 
+Positions: 1
+Location: Plano, TX
+Skills: JavaScript, Java, Python, AWS
+
+Job Title: Tech Lead 
+Positions: 1
+Location: Wilmington, Delaware/McLean, VA/Richmond, VA
+Skills: Java coding, AWS Glue, Developing Data pipelines. ETL, Spark
+
+Job Title: Tech Lead 
+Positions: 1
+Location: Wilmington, Delaware/McLean, VA/Richmond, VA
+Skills: Python coding, AWS Glue, Developing Data pipelines. ETL, Spark
+
 ### May 21, 2024 - Kafka Engineers/AWS/Terraform :: 100% Remote
 Hope you are doing well !!!
 
