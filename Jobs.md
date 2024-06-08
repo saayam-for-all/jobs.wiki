@@ -1,5 +1,7 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+### June 7, 2024 - https://jobs.careers.microsoft.com/global/en/job/1726708/Software-Engineer-II
+
 ### May 29, 2024 Tech Lead
 Those who are interested can share their profiles to Nitesh.gautam@sumerusolutions.com
 
