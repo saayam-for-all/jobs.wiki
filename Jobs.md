@@ -1,5 +1,68 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+### June 14, 2024 - MLOPS technical || Fully REMOTE
+Title      :: MLOPS technical Position.
+Rate     :: 60/hr on CTC. Fully REMOTE 
+
+Client   :: TURING
+Visa      :: USC GC
+
+Perspective of the role that customer is looking for
+Lead  and hands on is Must . Customer facing capability 
+1.    Team will be of  few outside and offshore developers.
+2.    They need someone here who voices out strongly , and comes with a strong data background. 
+3.    Who should have an opinion , Just not  opinion but backed with data or experience.
+4.    Someone who was command to be able to lead ,make comments , well sounded in fundamentals.
+5.    Customer facing role.
+6.    Understanding what are the real requirements of the end to end project, figuring out where the bottlenecks could be from a technical perspective.
+7.    Must be hands on , roll up their sleeves to code.
+8.    Best mind map is a Technical Lead rule effectively 
+
+ 
+
+Job description. 
+
+o    Rapidly develop and deploy production-ready ML models, with a focus on scalability and monitoring across a broad range of applications within healthcare
+o    Write efficient, maintainable, and scalable Python code tailored to specific business needs
+o    Build high-performance, multi-tenant deployment architectures, and sophisticated model monitoring systems
+o    Directly engage with internal stakeholders to incorporate feedback and refine the ML-driven products through quick iteration cycles
+o    Uphold stringent security protocols and processes in the deployment and maintenance of machine learning models
+o    Drive the continuous advancement of MLOps practices within the healthcare industry by developing innovative solutions and advocating for best practices
+
+Job Requirements:
+
+o    Bachelor’s/Master’s degree in Engineering, Computer Science (or equivalent experience)
+o    At least 5+ years of relevant experience as an MLOps Engineer
+o    At least 3+ years of experience with transformer-based models and NLP, preferably in a healthcare context
+o    Strong track record of fine-tuning, running large-scale training jobs, and managing model servers like vLLM, TGI, or TorchServe
+o    Proficiency in data science tools such as Pandas, Notebooks, Numpy, and Scipy
+o    Demonstrable experience with both relational and non-relational databases
+o    Extensive experience with TensorFlow or PyTorch, and familiarity with HuggingFace
+o    Knowledge of model analysis and experimentation frameworks such as MLFlow, W&B, and tfma is preferred
+o    Comfortable with a Linux environment and stringent data security practices
+o    Must pass a rigorous vetting process, including extensive background checks to ensure the highest standards of data security and integrity
+o    Fluent in English communication, both written and spoken
+
+ 
+
+ 
+
+ 
+
+Thanks and Regards,
+
+Rahul Prakash Sharma
+
+IT Recruiter
+
+INTELLECTS HUB LLC
+
+E: [rahul@intellects-hub.com](mailto:rahul@intellects-hub.com)
+
+2912 N MacArthur Blvd, Suite 111, Irving, TX 75062
+
+Website: [https://intelectshub.com](http://email.notify.siraconsultinginc.com/c/eJxUyz1PBCEQgOFfA-VmGIaPLSguxu38iMbCcmBZIa5gbjmT-_dGuyvf5H3WYGHW6EnmoJzy2s1GkyzBQzI6R1itBR_Jo0PODleOzAgMsgYEJLCKlNGeaLKg1Oy2bN2cYGMjCFofdbtORz1z6u247KO2j9rSlPqX3EMZ4_sQ-iRwEbjUNvKe0zjKJf4NAhd5Dp-x5FG4CYIrl97_6Qh3Tw_Pp8d3IoO39fZ6_6KUlz8BfwMAAP__0iNA7A)
+
 ### June 14, 2024 - Sr. ServiceNOW Developer || Oakland, CA
 Title ::Sr. ServiceNOW Developer
 
