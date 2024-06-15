@@ -1,5 +1,69 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+### June 14, 2024 - Senior Fullstack Engineer role based out of San Francisco, CA
+Job Title: Senior Fullstack Engineer
+
+Location: San Francisco, CA (Hybrid 2 - days Onsite)
+
+Duration: 6+ months contract to hire
+
+Direct Client: Sephora
+
+ 
+
+Job Description:
+
+·         Seeking a Senior Fullstack Developer with a focus on backend technologies, particularly Java, Spring Boot, Microservices, and Kafka, encompassing approximately 60% of responsibilities.
+
+·         Hands-on experience in backend development, including designing, implementing, and maintaining scalable systems.
+
+·         Proficiency in frontend technologies, with approximately 40% of responsibilities allocated to React development for user interface design and development.
+
+ 
+
+If you are interested to pursue the engagement, please send us your updated resume along with the following details:
+
+ 
+
+Full Name:
+
+Present Location:
+
+Ready to relocate (Y/N):
+
+Work Authorization:
+
+LinkedIn:
+
+Preferred mode of contact / Phone #:
+
+Expected W2 rate (all-inclusive):
+
+Availability to start (date):
+
+Earliest availability for Phone + Online coding Interview (Date/preferred time slots):
+
+Earliest availability for Skype / WebEx + Online coding Interview (Date/preferred time slots):
+
+ 
+
+Should you require further clarification, please feel free to call/email me.
+
+ 
+
+If this project does not match your skills or if you are not available at this point in time, feel free to forward the job to someone you may know, who fits the job role.
+
+ 
+
+Thanks & Regards,
+
+[Amit](https://www.linkedin.com/in/amit75016) |  Talent Acquisition Specialist
+Intelliswift Software Inc 
+
+39600 Balentine Dr., Suite 200 Newark, CA 94560
+
+[www.intelliswift.com](http://www.intelliswift.com/)   |    Phone: 510-370-4448  | Fax: 510-578-7710
+
 ### June 7, 2024 - https://jobs.careers.microsoft.com/global/en/job/1726708/Software-Engineer-II
 
 ### May 29, 2024 Tech Lead
