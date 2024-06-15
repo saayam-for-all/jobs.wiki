@@ -1,5 +1,34 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+### June 14, 2024 - Lead Full stack Engineer - 3-6 months C2H - San Francisco, CA
+Lead Full stack Engineer
+
+3-6 months C2H
+
+San Francisco, CA (Hybrid)
+
+ 
+
+Must – Lead, Java, Microservices, Springboot, React. 60% Backend & 40% Front-end
+
+Seeking a Lead Fullstack Developer with a focus on backend technologies, particularly Java, Spring Boot, Microservices, and Kafka, encompassing approximately 60% of responsibilities.
+Hands-on experience in backend development, including designing, implementing, and maintaining scalable systems.
+Proficiency in frontend technologies, with approximately 40% of responsibilities allocated to React development for user interface design and development.
+Should you require further clarification, please feel free to call/email me.
+
+Thank You,
+
+Sailesh Singh
+
+Lead Technical Recruitments
+
+Intelliswift Software Inc 
+
+510 370 4480
+
+9600 Balentine Dr., Suite 200 Newark, CA 94560
+
+[Sailesh.singh@intelliswift.com](mailto:Sailesh.singh@intelliswift.com)
 ### June 14, 2024 - HYBRID / Full Stack Eng with React / San Francisco, CA
 Client Name Sephora
 
