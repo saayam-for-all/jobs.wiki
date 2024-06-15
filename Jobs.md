@@ -1,5 +1,107 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+### June 14, 2024 - HYBRID / Full Stack Eng with React / San Francisco, CA
+Client Name Sephora
+
+Job Title        Software Engineer
+
+Duration       Full Time with Intelliswift
+
+Location(s)  San Francisco, CA. Hybrid (1 day onsite)
+
+ 
+
+W2 ONLY
+
+Open for Transfers
+
+ 
+
+          
+
+Must Have skills     in Java, Microservices, API, Gateway to Microservices, and React.
+
+ 
+
+Requirements:
+
+Strong Java development skills with experience in microservices architecture and React.
+
+Proficiency in API management platforms.
+
+Familiarity with gateway technologies for microservices.
+
+Excellent problem-solving and communication skills.
+
+Ability to work in a fast-paced environment and meet deadlines.
+
+ 
+
+ 
+
+If you are interested in pursuing the engagement, please send us your updated resume along with the following details:
+
+ 
+
+Why look for a change?
+
+Currently a contractor or full-time?
+
+Why open for contract roles (in case past/recent employment is full-time):
+
+Any other interviews/offers in the pipeline:
+
+Any vacation plans for the next few months:
+
+Ready to share 3 references?
+
+ 
+
+ 
+
+Full Name:
+
+Present Location:
+
+Ready to relocate (Y/N):
+
+Work Authorization:
+
+LinkedIn:
+
+Preferred mode of contact / Phone #:
+
+Expected W2 rate (all-inclusive):
+
+Availability to start (date):
+
+Earliest availability for Phone + Online coding Interview (Date/preferred time slots):
+
+Earliest availability for Skype / WebEx + Online coding Interview (Date/preferred time slots):
+
+ 
+
+ 
+
+ 
+
+Stay safe!
+
+
+Thanks,
+
+Amita Aggarwal
+
+Team Manager Technical Recruitment
+
+510 695 2652
+
+amita@intelliswift.com
+
+39600 Balentine Dr., Suite 200 Newark, CA 94560
+
+www.intelliswift.com
+
 ### June 14, 2024 - Senior Fullstack Engineer role based out of San Francisco, CA
 Job Title: Senior Fullstack Engineer
 
