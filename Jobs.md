@@ -1,5 +1,121 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+### June 14, 2024 - Sr. ServiceNOW Developer || Oakland, CA
+Title ::Sr. ServiceNOW Developer
+
+Please include a summary with the must haves 😊
+
+ 
+
+client  :: UCOP (University of California Office of the President
+
+Location: Oakland, CA (100% Remote, PST candidates only)  
+
+Type: 12 Month Contract  (Can Be Extended)
+
+Visa ::GC or USC
+
+Rate  ::$60 C2C
+
+9+ years
+
+Interview Details
+
+2 Zoom Interviews  
+ 
+
+Must Have:
+
+Advanced skills and experience administering ServiceNow environments, scripting and custom/scoped applications in ServiceNow.
+Advanced skills associated with software design, modification, implementation and deployment, including object-oriented programming concepts.
+In addition to supporting our normal operational requests (i.e., supporting catalog items, implementations, integrations, admin, etc.), the developer will need to have experience and knowledge of SN Asset Management as well as Configuration Management and Discovery (which may be needed to support Asset Management).
+Must Live in California
+LinkedIn with a picture
+Completion of at least one of the following: Certified System Administrator, Certified Implementation
+The University of California, one of the largest and most acclaimed institutions of higher learning in the world, is dedicated to excellence in teaching, research and public service. The University of California Office of the President is the headquarters to the 10 campuses, six academic medical centers and three national laboratories and enrolls premier students from California, the nation and the world. Learn more about the UC Office of the President
+
+ 
+
+NOTES: In addition to supporting our normal operational requests (i.e., supporting catalog items, implementations, integrations, admin, etc.), the developer will need to have experience and knowledge of SN Asset Management as well as Configuration Management and Discovery (which may be needed to support Asset Management).
+
+ 
+
+Position Summary
+
+Serves as a technical leader and primary point of contact for all operational support issues related to our ServiceNow Instance. Applies advanced IT skills as a seasoned, experienced professional with a full understanding of IT service management industry practices, community standards and relevant policies and procedures ranging from medium to large projects with major scope and complexity. Resolves a wide range of highly complex issues. Demonstrates competency in selecting and deploying tools, methods and techniques to obtain results. Independently manages systems and services for all instances of ServiceNow. As an experienced professional, provides architectural guidance and makes recommendations.
+
+ 
+
+Key Responsibilities
+
+30% Provide on-going production and end user support. Provide administration functions such as managing users, workflows, tables, and data. Ensure application tool meets security industry standards or best practices. Identify system deficiencies and recommend solutions. Follow established IT department procedures, such as change control and release management. Understands and applies industry practices, community standards and department policies and procedures relating to work assignments. Negotiates project plans with stakeholders, interacts with senior level and internal personnel. May lead a team of IT or Business professionals. Support of the operation and delivery to agreed service levels
+
+ 
+
+30% Performs data modeling, performance and integration testing and builds interfaces for a variety of internal and external constituents. Monitors and employs source code control techniques and configuration management. Ensure tool configuration is consistent across development, test, QA and production environments. Knowledge and understanding of the relationships and integrations via Active Directory and other identity management systems, APIs, and other tools.
+
+ 
+
+20% Plans, designs, develop, modify, debugs, deploys and evaluates complex software for functional areas. Analyzes the design and use of complex data sources. Applies moderate to complex programming security practices. Negotiates, develops and executes moderate to complex test plans. Develops system implementation plans. Negotiates with stakeholders on the creation of software specifications or requirements
+
+ 
+
+20% Provides and develops user training related to the use of ServiceNow. Demonstrate ability to document complex application configuration and system workflows. Trains users in the implementation of system as needed. Develops both conceptual and detailed data models for projects. Initiates, designs or modifies, processes and procedures where standardized policies or procedures may not exist.
+
+ 
+
+Skills and Abilities
+
+Required Qualifications
+
+Advanced skills and experience administering ServiceNow environments, scripting and custom/scoped applications in ServiceNow.
+Advanced skills associated with software design, modification, implementation and deployment, including object-oriented programming concepts.
+Ability to create software specifications.
+Demonstrated ability to understand functional needs and how systems can support those needs.
+Demonstrated ability to develop conversion and system implementation plans.
+Experience with planning for deployment and creation of feedback mechanisms.
+Thorough experience with the identification and use of code libraries and open-source forums.
+Experience with API integrations (SOAP, REST, and JSON).
+Demonstrated software repository skills.
+Demonstrated testing and test planning skills.
+Experience in incident response and demonstrated broad problem-solving skills, including error examination, analysis and technical recommendations on the ServiceNow platform or related systems.
+Demonstrated ability to contribute technical narrative to proposals.
+Ability to write technical documentation in a clear and concise manner.
+Demonstrated effective communication and interpersonal skills.
+Ability to communicate technical information to technical and non-technical personnel at various levels in the organization.
+Strong customer service and interpersonal skills.
+Self-motivated and works independently and as part of a team.
+Ability to learn effectively and meet deadlines.
+Preferred Qualifications Experience with ServiceNow Service Portal. Experience with ServiceNow Discovery tools. Experience with AWS Cloud applications and integrations with ServiceNow. Experience with Agile methodologies.
+
+ 
+
+Education Required Qualifications Bachelor's degree in a related area and / or equivalent experience/training.
+
+ 
+
+Licenses and Certifications
+
+Required Qualifications Completion of ServiceNow Fundamentals.
+Preferred Qualifications
+Completion of at least one of the following: Certified System Administrator, Certified Implementation
+Specialist, Certified Application Developer.
+ 
+
+Thanks and Regards,
+
+Rahul Prakash Sharma
+
+IT Recruiter
+
+INTELLECTS HUB LLC
+
+E: [rahul@intellects-hub.com](mailto:rahul@intellects-hub.com)
+
+2912 N MacArthur Blvd, Suite 111, Irving, TX 75062
+
+Website: [https://intelectshub.com](http://email.notify.siraconsultinginc.com/c/eJxUyz1PBCEQgOFfA-WGGYaPLSguxu38iMbCcmFZIa5gjjmT-_dGuyvf5H22YNWs0ZPMARx47WcHRpaANvvoDMWoMtAeN0JKDt2qsqbZoqwBFZKyQODRa5iSmY2NiTZKsHsiQap1rvt1GvW8pt7G5eDaPmpLU-pf8giF-XsIfRK4CFxq43zkxKNc4t8gcJHn8BlL5rI2Qeq6lt7_KYe7p4fn0-M7kcHbenu9fwHw8ifgbwAAAP__w1FA0Q)
+
 ### June 14, 2024 - Lead Full stack Engineer - 3-6 months C2H - San Francisco, CA
 Lead Full stack Engineer
 
