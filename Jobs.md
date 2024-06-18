@@ -1,5 +1,35 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+### June 18, 2024 - Full Time || Java Developer/ Backend Java Developer || NYC/Midtown (Hybrid 3 days)
+Job Title: Java Developer/ Backend Java Developer
+Location: - NYC/Midtown (Hybrid 3 days)
+Full Time
+ Our platform sits on top of a micro-services architecture with services built in Scala, Ruby, Node.js and Python. If you are not already familiar with the technologies used at you will have the opportunity to pick up these new tools and technologies while on the job—with support from management and mentors.
+
+Responsibilities
+
+Building cloud native services using Scala using open-source frameworks Akka, ZIO etc.
+Unit and integration test development using Scala Test
+Active participation in stand-up meetings
+Active participation in Peer Code Reviews as part of our standard SDLC and Change Management Process
+ 
+Qualifications
+Degree in Software Engineering
+9+ years of web-based application development
+Experience in Scala, Node.js or Java
+An understanding of how SSO works is a big plus
+Demonstrated understanding of relational or NoSQL database concepts and modeling practices
+Passion for actively learning new technologies
+Ability to work independently or as part of a group effort, as required
+Solid problem-solving abilities
+Excellent communication skills
+Collaborative approach to software development
+
+Krishan Kushwaha | Delivery Lead
+HIREX INC.
+1441 Broadway # 6100, 6th Floor | New York, NY 10018
+[krishan@hirexcorp.com](mailto:krishan@hirexcorp.com) 
+O: 302-298-0986 x 317
 ### June 18, 2024 - Looking for Lead Java Developer - Chicago, IL - (3 days onsite)
 My name is Anvita, recruiting specialist with CYNET SYSTEMS. We are a national recruiting company which partners with many of the leading employers in US and Canada. Find more about us at [www.cynetsystems.com](http://www.cynetsystems.com/)  . You may also visit our career site at [jobs.cynetsystems.com](http://jobs.cynetsystems.com/) .
 
