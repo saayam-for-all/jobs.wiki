@@ -1,5 +1,49 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+### June 18, 2024 - Looking for Lead Java Developer - Chicago, IL - (3 days onsite)
+My name is Anvita, recruiting specialist with CYNET SYSTEMS. We are a national recruiting company which partners with many of the leading employers in US and Canada. Find more about us at [www.cynetsystems.com](http://www.cynetsystems.com/)  . You may also visit our career site at [jobs.cynetsystems.com](http://jobs.cynetsystems.com/) .
+
+We have an opportunity for Lead Java Developer with one of our clients in Chicago, IL. 
+
+Please see the job details below and let me know if you would be interested in this role. 
+
+If interested, please send me a copy of your resume, your contact details, your availability and a good time to connect with you.
+
+Job Title: Lead Java Developer
+Job Location: Chicago, IL (Locals only)
+Job Type: Contract
+
+
+Job Details:
+Must Have (at least 3 years of experience):
+Java/Spring.
+Cloud Native: Docker/Kubernetes/Ansible/ Helm/AWS/OCP (preferably AWS).
+DevOps.
+Team Lead experience.
+Good To Have:
+Event Streaming: Kafka/RabbitMQ.
+Database: SQL (Postgres)/NoSQL(Cassandra).
+Caching: Familiarity with Redis or similar is desirable.
+Cloud migration: CDC / ACLs / Hybrid Deployments.
+Frameworks: Reactive  Programming/Spring.
+Technical Skills:
+Core Java (Solid foundation in latest version of java including how java memory model, jvm performance tuning and concurrency works). Knowing other functional languages is a plus.
+Database: SQL (Postgres)/NoSQL(Cassandra).
+Caching: Familiarity with Redis or similar is desirable.
+Event Streaming: Kafka/RabbitMQ.
+Cloud Native: Docker/Kubernetes/Ansible/ Helm/AWS/OCP.
+Frameworks: Reacitve  Programming/Spring.
+Cloud migration: CDC / ACLs / Hybrid Deployments.
+DevOps: Pipelines/CICD/Git/TDD/ Automated Testing/Chaos Engineering.
+ 
+
+Regards,
+ 
+Anvita Gupta
+Cynet Systems
+D: (571) 385-1451 | E: [anvita.g@cynetsystems.com](mailto:anvita.g@cynetsystems.com)
+[LinkedIn](https://www.linkedin.com/) | [Open Jobs](https://www.cynetsystems.com/jobs/)
+
 ### June 14, 2024 - MLOPS technical || Fully REMOTE
 Title      :: MLOPS technical Position.
 Rate     :: 60/hr on CTC. Fully REMOTE 
