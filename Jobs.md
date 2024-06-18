@@ -1,5 +1,114 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+### June 18, 2024 - Immediate Position - Full Stack Software Engineer -- Sunnyvale, CA (Hybrid) - 3+ Months
+Job Title  - Full Stack Software Engineer (Contractor) - Natural Language Processing / Machine Learning
+
+Location - Sunnyvale, CA
+
+Duration 3+ Months
+
+ 
+
+MUST -
+
+•                     ReactJS for the frontend
+
+•                     NodeJS for the backend
+
+•                     Python for the data processing / machine learning scripts
+
+•                     MongoDB for the database
+
+•                     Git for version control
+
+•                     Kubernetes, Docker for virtualization
+
+ 
+
+Job Summary
+
+We are looking for a motivated, self-starting software engineer to help transform the initial version of our natural language processing-related web application into a more user friendly, and robust application that can be easily used by multiple internal teams across the company.
+
+ 
+
+This will be done via several small but significant enhancements to the front end user interface, and integration with back end scripts, APIs, and database, working in collaboration with other data scientists and user studies researchers. This project also offers an opportunity to delve into improving the performance of topic modeling algorithms, exploring large language models, and developing visualizations for NLP applications, if the candidate is interested.
+
+ 
+
+ 
+
+Preferred Qualifications
+
+It is unlikely a single candidate will have all desired qualifications — we’re looking for someone who is strong in some of these skills, and has keen interest and ability to pickup new skills to solve dynamic problems in a collaborative, supportive, and inclusive environment.
+
+•         3+ years experience building and deploying web applications
+
+•         Familiarity with majority of the following frameworks / technologies used in our technical stack
+
+•                     ReactJS for the frontend
+
+•                     NodeJS for the backend
+
+•                     Python for the data processing / machine learning scripts
+
+•                     MongoDB for the database
+
+•                     Git for version control
+
+•                     Kubernetes, Docker for virtualization
+
+•         Appreciation for clean and well documented code
+
+•         Strong interest in peer collaboration and teamwork and a willingness to solicit input and accept feedback
+
+•         Experience writing code for data analysis, and generating visualizations that enable insights into data is a plus
+
+•         Interest / experience in developing web applications for machine learning / natural language processing applications is a plus
+
+ 
+
+If you are interested to pursue the engagement, please send us your updated resume along with the following details:
+
+ 
+
+Full Name:
+
+Present Location:
+
+Ready to relocate (Y/N):
+
+Work Authorization:
+
+LinkedIn:
+
+Preferred mode of contact / Phone #:
+
+Expected W2 rate (all-inclusive):
+
+Availability to start (date):
+
+Earliest availability for Phone + Online coding Interview (Date/preferred time slots):
+
+Earliest availability for Skype / WebEx + Online coding Interview (Date/preferred time slots):
+
+ 
+
+Thank You,
+
+ 
+
+Sailesh Singh
+
+Lead Technical Recruitments
+
+Intelliswift Software Inc 
+
+510 370 4480
+
+9600 Balentine Dr., Suite 200 Newark, CA 94560
+
+[Sailesh.singh@intelliswift.com](mailto:Sailesh.singh@intelliswift.com)
+
 ### June 18, 2024 - Full Time || Java Developer/ Backend Java Developer || NYC/Midtown (Hybrid 3 days)
 Job Title: Java Developer/ Backend Java Developer
 Location: - NYC/Midtown (Hybrid 3 days)
