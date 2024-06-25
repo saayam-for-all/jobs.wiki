@@ -402,7 +402,7 @@ Riya Sharma
 Sr. Executive-Talent Acquisition
 
 > [Riya.sharma@tekshapers.com](mailto:Riya.sharma@tekshapers.com)
- 
+
 > Tekshapers Inc 850 Stephenson Hwy, Suite 205, Troy, MI 48083 (W): (248 306 8448)
 
 ***
