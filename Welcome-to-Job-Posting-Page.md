@@ -186,3 +186,128 @@ Sandeep Dixit
 > W: [vitsus.com](https://www.vitsus.com/)
 
 > Visionary Innovative Technology Solutions LLC | 276 Mulberry Street, Plantsville CT 06479
+
+** *****
+## Software Engineer III - Cupertino, CA, 95014 (Hybrid)
+`Date posted on this page: June 24, 2024`
+
+Greetings from Intelliswift!
+ 
+For one of our esteemed clients, we are looking to fill a Software Engineer III role based out of Cupertino, CA, 95014 (Hybrid). Duration of the engagement is 3+ months contract with high possibility of extension.
+ 
+Here’s the Job Description & related details for the role.
+ 
+* Job Title: Software Engineer III
+* Location: Cupertino, CA, 95014 (Hybrid)
+* Job Type: 3+ months
+> Note: This is W2 role, we can not do C2C or 1099.
+ 
+* Job Description:
+  * This role involves managing petabytes of data for machine learning applications and designing and implementing new frameworks to build scalable and efficient data processing workflows and machine learning pipelines. The successful candidate will be responsible for ensuring complete data lineage and legal workflow integration while optimizing performance and scalability. You will also be responsible for monitoring the performance of the system, optimizing it for cost and efficiency, and solving any issues that arise. This is an exciting opportunity to work on cutting-edge technology and collaborate with cross-functional teams to deliver high-quality software solutions. The ideal candidate should have a strong background in software development, experience with public cloud platforms, and familiarity with distributed databases.
+ 
+* Must Have skills:
+  * 10+ years of experience in software engineering with deep knowledge in computer science fundamentals.
+  * Strong in data structures and algorithms. Must write good quality code with test cases and review PR's in fast faced environment.
+  * Expert in one or more functional or object-oriented programming languages.
+  * Fluent in Python.
+  * Experience or knowledge in distributed data systems like Hadoop, Spark, Kafka or Flink.
+  * Experience or knowledge in public cloud is a big plus, preferably AWS.
+  * Strong collaboration and communication (verbal and written) skills.
+  * Experience in Datahub OpenSource project is a plus.
+ 
+If you are interested to pursue the engagement, please send us your updated resume along with the following details:
+ 
+  * Full Name:
+  * Present Location:
+  * Ready to relocate (Y/N):
+  * Work Authorization:
+  * LinkedIn:
+  * Preferred mode of contact / Phone #:
+  * Expected W2 rate (all-inclusive):
+  * Availability to start (date):
+  * Earliest availability for Phone + Online coding Interview (Date/preferred time slots):
+  * Earliest availability for Skype / WebEx + Online coding Interview (Date/preferred time slots):
+ 
+Should you require further clarification, please feel free to call/email me.
+ 
+If this project does not match your skills or if you are not available at this point in time, feel free to forward the job to someone you may know, who fits the job role.
+ 
+Thanks and Regards,     
+  
+ 
+
+
+Shishir Shekhar
+> Team Lead Talent Acquisition Group (TAG)
+
+> (510)-370-4457
+
+> shishir.shekhar@intelliswift.com
+
+> 39600 Balentine Dr., Suite 200 Newark, CA 94560 
+
+> www.intelliswift.com 
+** *****
+## ServiceNow Technical Manager - Warren NJ (Hybrid)
+`Date posted on this page: June 24, 2024`
+
+* Position: ServiceNow Technical Manager
+* Location: Warren NJ (Hybrid, Need to go to office 3 days in week)
+* Duration: 12+ months
+
+For more information please reach me at prasad@kutirtech.com 
+
+* Overview:
+  * The ServiceNow Technical Manager will be responsible for leading the design, development, and implementation of ServiceNow solutions. This role requires a blend of strong technical expertise and leadership skills to oversee a team of developers and ensure the successful deployment of ServiceNow applications to meet business objectives.
+
+> For more details go to [this LinkedIn page](https://www.linkedin.com/jobs/view/3958570893/)
+
+> [Kutir Corporation](https://www.linkedin.com/company/kutir-technologies/life)
+
+** *****
+## Principal IOS Mobile Test Engineer - Dallas-Fort Worth Metroplex
+`Date posted on this page: June 24, 2024`
+
+On-siteMatches your job preferences, workplace type is On-site. Contract  Mid-Senior level
+
+* Position: Software Engineer in Test (Principal Mobile)
+* Location: Westlake, TX (local only) Hybrid Scheduled – 2 weeks Onsite/Month
+* Interview: 2 rounds. 30 minutes with the manager. 60 minutes with tech panel.
+
+* Required Skills:
+  * A Bachelor’s or Master’s degree in Computer Science, Software engineering or related field
+  * 6 to 9 years of experience with building, debugging, and supporting Mobile applications.
+  * Hands-on experience with mobile development and testing is a must (XCUITest for iOS)
+  * Demonstrated experience as an authority using Swift, XCode IDE, XCUITest framework in a large, enterprise environment required.
+  * Hands on experience with DevOps tools and test automation frameworks.
+  * Experience in delivering software in the Agile environment.
+  * Experience investigating, isolating, and resolving technical issues across the full technology stack by using automated & manual testing methodologies.
+  * Sophisticated skills in scripting languages for automation (Python and or JavaScript).
+  * Experience testing REST APIs with a strong understanding of RESTful web services.
+  * Experience in a DevOps environment with CI/CD tools; experience with Git, GitHub, and Jenkins desired.
+
+> For more details go to [this LinkedIn page](https://www.linkedin.com/jobs/view/3958567177/)
+
+** ***
+
+## Powerapps Developer - Merrimack County, NH
+`Date posted on this page: June 24, 2024`
+
+On-siteMatches your job preferences, workplace type is On-site. Contract  Mid-Senior level
+* JoB: PowerApps Developer
+* Location: Merrimack, NH or Westlake, TX - 2 weeks onsite
+
+* Top Skills:
+  * Shown understanding of one or more low code platforms like Microsoft Power Platform, Outsystems, Mendix, and others.
+  * Experience in migrating and implementing large scale applications to low code platforms.
+  * Hands-on experience implementing business process workflows and logic.
+  * Implemented systems and data integration using the various Power Platform connectors like Oracle connector, Microsoft 365 connector, Common Data Services connector, and SharePoint connector.
+  * Large scale database design using Common Data Services, PowerApps Data Flows and Data Connectors
+  * Proven skill in developing enterprise-wide applications using Canvas, Model Driven and Portal technologies in Power Platform that is responsive to various devices.
+  * Experience with microservices pattern & SOA methodology
+  * Experience with CI/CD for low-code platform solutions.
+
+
+> For more details go to [this LinkedIn page](https://www.linkedin.com/jobs/view/3958566066/)
+
+> [Compunnel Inc.](https://www.linkedin.com/company/compunnel-software-group/life)
