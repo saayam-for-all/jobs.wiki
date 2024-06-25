@@ -311,3 +311,140 @@ On-siteMatches your job preferences, workplace type is On-site. Contract  Mi
 > For more details go to [this LinkedIn page](https://www.linkedin.com/jobs/view/3958566066/)
 
 > [Compunnel Inc.](https://www.linkedin.com/company/compunnel-software-group/life)
+
+** ***
+## React Native Consultant - Hoboken, NJ || Bentonville, AR || Sunnyvale, CA
+`Date posted on this page: June 25, 2024`
+
+Please review the job description below. Kindly forward your updated resume for immediate consideration if this position is not of your interest. Feel free to forward this job specification to your network who might be a good fit.
+ 
+* Job Title: React Native Consultant
+* Location: Hoboken, NJ || Bentonville, AR || Sunnyvale, CA
+* Duration: 12+ Months Contract
+* Job Type: Long Term W2 Contract
+ 
+> Note: Hybrid
+ 
+* Job Description
+  * Auth Flow Navigation, App Distribution etc.
+  * Coding problem with a lot of hints/help and able to implement the infinite scrolling part due to time constraint.
+  * React Native is an open-source mobile application framework created by Facebook, Inc. It is used to develop applications for Android, iOS, Web and UWP by enabling developers to use React along with native platform capabilities
+ 
+* Skills:
+  * 5 to 7 years of professional experience as hands-on Front-End Engineer on Android/iOS
+  * Expert in Android/iOS Mobile App Development with React Native technologies
+  * 3 years of experience in JavaScript and React Native/Redux
+  * Familiarity with OOP design principles
+  * Experience with third-party libraries and APIs
+  * Superior analytical skills with a good problem-solving attitude.
+  * Ability to perform in a team environment
+  * Strong oral and written communication skills
+  * Ability to interpret and follow technical plans
+  * Understanding of CI/CD, Unit testing and deterministic functional testing, End to End automation
+  * Just to reiterate, I will mention our process below.
+ 
+* If you are Interested, please send me updated resume with few details in below format
+ 
+  * Legal Full Name	
+  * Contact Number:	
+  * Email address:	
+  * SSN Four Digits	
+  * Birth Month & Day:	
+  * Visa with Validity:	
+  * $ W2 Rate:	
+  * Current Location:	
+  * Overall IT Experience	
+  * Education Details	
+  * LinkedIn Profile URL	
+  * Willing to Relocate	
+  * Current Project: (Working/Completed)	
+  * Any 2nd Round Interviews/Pending offers:	
+  * Reason For Change	
+
+Best Regards,
+
+Ankur Bhatnagar
+
+Recruitment Lead
+
+> Direct: 510-456-0911
+
+> ankur.bhatnagar@agamasolutions.com
+
+> www.agamasolutions.com| www.agilocity.ca
+***
+## Java architect
+`Date posted on this page: June 25, 2024`
+
+Kindly find the Job Description below.
+ 
+* Java architect
+* Only fulltime (Remote)
+* Certification:- Please share Java or AWS solution Architect certified candidates                                                                                                   
+ 
+* We need JAVA Architect with Sprint Boot & Micro-Services background.
+* Should be good at basics of architecture and java programming
+* Able to articulate well on modern database choices.
+* Design principles.
+* Person has to be Hands on with coding.
+* Must have experience with green field project i.e. Build project from scratch.
+* Able to articulate well for some of transformation strategies related to session management and microservices.
+* Should have experience on required modern high-performance patterns like NIO and reactive programming.
+* RDBMS and NoSQL related technologies
+* Able to articulate distributed session
+* Should Financial industry level knowledge
+* Candidate should have banking or financial domain experience.
+
+Warm Regards,
+
+Riya Sharma
+
+Sr. Executive-Talent Acquisition
+
+> [Riya.sharma@tekshapers.com](mailto:Riya.sharma@tekshapers.com)
+ 
+> Tekshapers Inc 850 Stephenson Hwy, Suite 205, Troy, MI 48083 (W): (248 306 8448)
+
+***
+
+## Java Tech lead - Hybrid(2 days onsite at the local Deloitte office)
+`Date posted on this page: June 25, 2024`
+
+Exciting opportunity with one of our direct clients. Please find the job description below.
+* Job Title: Java Tech lead
+* Job Location: Hybrid(2 days onsite at the local Deloitte office)
+* Job Duration: 12+ Months(2096 hours)
+* Job Id: DLTJP00036126
+* Only W2 Candidates
+> Candidates need to work as per central time zone
+
+* Tech lead (Java FW3 & FW4 + Peoplesoft):               
+  * Experience level: 10 years
+  * 3 Month CTH position
+  * Contractor required to work in Central time
+  * Billing will start on client onboarding completion
+  * This is a HYBRID position requiring 2 in-office days at candidate’s local Deloitte office per week. Travel costs are not reimbursable. 
+Key skillsets:
+  * At least ten years of technical experience with solid analytical skills in the roles of techno-functional lead
+  * Technical expertise with Java technologies (Java, SpringBoot, Microservices Architecture, SQL, ReactJS, Kafka, Azure)
+  * Good knowledge in peoplesoft technologies
+  * Working knowledge of some of the legacy technologies like JSP, Servlets, Ajax, JavaScript etc.
+  * Solid familiarity with a variety of log tracing tools like Splunk, Dynatrace etc.
+  * In-depth understanding of relational database systems (Oracle, DB2)
+  * Outstanding analytical and problem-solving skills
+ 
+* Responsibilities:
+ 
+  * Lead a team of developers & support testing team members to design, develop, validate and maintain applications
+  * Collaborate with relevant stakeholders & SMEs to understand requirements and translate them into solution that meet the acceptance criteria
+  * Showcase strong analytical skills for reverse engineering existing systems in order to map current state processes
+  * Be a thought leader to bring in a perspective while participating in technical design meetings to offer design & implementation suggestions
+  * Experience with Open System development skills such as Java, JEE (HTML, JavaScript, JSP, Servlets, Struts), Microservices (Spring Boot, Spring JPA, REST, JSON), SpringBatch, JUnit, React, SQL are required.
+  * Strong experience with API development (with knowledge of latest features)
+  * Working knowledge & hands-on experience with Microservices Architecture
+  * Working experience with Project Management tools & techniques
+  * Working knowledge with message streaming infrastructure – Kafka (Nice to have)
+
+Thanks! 
+
+Shivam
