@@ -550,3 +550,47 @@ Shubham Arora
 > [shubham.arora@diverselynx.com](mailto:shubham.arora@diverselynx.com)
 
 > [www.diverselynx.com](http://www.diverselynx.com/)
+
+***
+## AWS DevOps Lead - Sunnyvale, CA
+`Date posted on this page: June 27, 2024`
+
+* Position: AWS DevOps Lead
+* Location: Sunnyvale, CA(Need Local Candidate) (Hybrid – 2-3 days onsite)
+* Duration: Contract
+
+> Second round will be for ~2 hours in-person discussion including deep dive into Jenkins, EKS.
+* Job Description:: 
+
+
+  Must Have:
+
+  * Shell scripting and Python scripting
+  * DevOps (AWS)
+  * Jenkins for monitoring and automate data backup on Cassandra and Mongo clusters.
+  * Design and Automate the process of installation and configuration of secure Apache Cassandra and Mongo clusters using Ansible.
+  * Create instances using Terraform in AWS
+  * AWS EKS cluster knowledge
+  * Prometheus and Grafana monitoring.
+  * Knowledge in AWS to day-day activities
+  * Basic understanding of Kafka/Spark - infra wise
+
+  Good to Have:
+  * Performance testing and benchmark the results.
+
+Thanks and Regards
+
+Sugandhi Gupta
+
+Team Lead Recruitment
+
+> Direct Number :: 6092831904
+
+> Email: sugandhi.g@nityo.com
+
+> www.nityo.com
+
+> Nityo InfoTech Corp.
+666 Plainsboro Road, 
+Suite 1285,
+Plainsboro, NJ 08536
