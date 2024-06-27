@@ -35,7 +35,8 @@ Ashwini Teli
   > E: [ateli@compunnel.com](mailto:ateli@compunnel.com)
 
   > W: [www.compunnel.com](http://www.compunnel.com/)
-** *****
+
+***
 
 ## Sr Software Engineer - Seattle, WA/Los Angeles, CA - Remote
 `Date posted on this page: June 23, 2024`
@@ -86,7 +87,8 @@ Thanks & Regards
 > 510-400-4162 Ext: 217
 
 > 5000 Hopyard RD, Suite 415 Pleasanton, CA 94568
-** *****
+
+***
 
 ## Cloud Native Senior Engineer
 `Date posted on this page: June 23, 2024`
@@ -142,7 +144,8 @@ Tristan Schulz
 > [tschulz@genesis10.com](mailto:tschulz@genesis10.com)
 
 > [LinkedIn Profile](https://www.linkedin.com/in/tristan-schulz)
-** *****
+
+***
 
 ## Cloud Solution Architect - Plano TX/ Reston, VA
 `Date posted on this page: June 23, 2024`
@@ -187,7 +190,8 @@ Sandeep Dixit
 
 > Visionary Innovative Technology Solutions LLC | 276 Mulberry Street, Plantsville CT 06479
 
-** *****
+***
+
 ## Software Engineer III - Cupertino, CA, 95014 (Hybrid)
 `Date posted on this page: June 24, 2024`
 
@@ -247,7 +251,9 @@ Shishir Shekhar
 > 39600 Balentine Dr., Suite 200 Newark, CA 94560 
 
 > www.intelliswift.com 
-** *****
+
+***
+
 ## ServiceNow Technical Manager - Warren NJ (Hybrid)
 `Date posted on this page: June 24, 2024`
 
@@ -264,7 +270,8 @@ For more information please reach me at prasad@kutirtech.com
 
 > [Kutir Corporation](https://www.linkedin.com/company/kutir-technologies/life)
 
-** *****
+***
+
 ## Principal IOS Mobile Test Engineer - Dallas-Fort Worth Metroplex
 `Date posted on this page: June 24, 2024`
 
@@ -288,7 +295,7 @@ On-siteMatches your job preferences, workplace type is On-site. Contract  Mi
 
 > For more details go to [this LinkedIn page](https://www.linkedin.com/jobs/view/3958567177/)
 
-** ***
+***
 
 ## Powerapps Developer - Merrimack County, NH
 `Date posted on this page: June 24, 2024`
@@ -312,7 +319,7 @@ On-siteMatches your job preferences, workplace type is On-site. Contract  Mi
 
 > [Compunnel Inc.](https://www.linkedin.com/company/compunnel-software-group/life)
 
-** ***
+***
 ## React Native Consultant - Hoboken, NJ || Bentonville, AR || Sunnyvale, CA
 `Date posted on this page: June 25, 2024`
 
@@ -448,3 +455,98 @@ Key skillsets:
 Thanks! 
 
 Shivam
+
+***
+
+## Software Engineer III - Cupertino, CA- Hybrid
+`Date posted on this page: June 27, 2024`
+
+Greetings from Intelliswift!
+
+For one of our esteemed clients, we are looking to fill a “Software Engineer III” based out of Cupertino, CA (Hybrid).   Here’s the Job Description & related details for the role. Kindly provide your most recent resume and inform me of your availability today, if interested to apply.
+ 
+* Software Engineer III
+* Job Ref: 33417682
+* 3+ months contract
+* Cupertino, CA- Hybrid
+(Tue, Wed & Thu onsite)
+* No Corp-Corp please
+ 
+* Key Skills
+  * 7+ years’ experience
+  * Data pipelines
+  * Expertise in Python
+  * AWS
+  * S3/EKS
+  * Spark
+  * Airflow
+  * Kafka
+  * Data structures
+  * Algorithms
+  * Nice to have- Experience in Datahub OpenSource project is a plus
+ 
+* This role involves managing petabytes of data for machine learning applications and designing and implementing new frameworks to build scalable and efficient data processing workflows and machine learning pipelines. The successful candidate will be responsible for ensuring complete data lineage and legal workflow integration while optimizing performance and scalability.
+* You will also be responsible for monitoring the performance of the system, optimizing it for cost and efficiency, and solving any issues that arise. This is an exciting opportunity to work on cutting-edge technology and collaborate with cross-functional teams to deliver high-quality software solutions.
+ 
+* The ideal candidate should have a strong background in software development, experience with public cloud platforms, and familiarity with distributed databases.
+ 
+* 7+ years of experience in software engineering with deep knowledge in computer science fundamentals. 
+* Strong in data structures and algorithms. Must write good quality code with test cases and review PR's in fast faced environment. 
+* Expert in one or more functional or object-oriented programming languages 
+* Fluent in Python
+* Experience or knowledge in distributed data systems like Hadoop, Spark, Kafka or Flink. 
+* Experience or knowledge in public cloud is a big plus, preferably AWS. 
+* Strong collaboration and communication (verbal and written) skills
+* Experience in Datahub OpenSource project is a plus
+ 
+
+Thanks
+
+Satya Mishra
+
+> Intelliswift Software Inc
+
+> 510-370-2582
+
+***
+
+## Java Developer - Quincy, MA and Princeton, NJ
+`Date posted on this page: June 27, 2024`
+
+* Position: Java Developer
+* Location: Quincy, MA and Princeton, NJ
+* Duration: Fulltime
+ 
+* Job Description:
+ 
+  * Designing and developing applications using the Java EE platform.
+  * Experience with Java EE components, Spring, Spring Boot Frameworks and Microservices Skills.
+  * Handling Large data in azure and databricks.
+  * Identify opportunities to improve existing Java code.
+  * Experience in developing REST API.
+  * Design, deploy, and manage scalable applications using Kubernetes.
+  * Collaborate with DevOps and development teams to streamline CI/CD pipelines.
+  * Monitor the health of Kubernetes clusters and troubleshoot any issues.
+  * Should have experience working in Agile Methodology.
+  * Good Communication and Stakeholder management skills is must.
+  * Experience in Financial Industry with some risk background.
+ 
+* Diverse Lynx LLC is an Equal Employment Opportunity employer. All qualified applicants will receive due consideration for employment without any discrimination. All applicants will be evaluated solely on the basis of their ability, competence and their proven capability to perform the functions outlined in the corresponding role. We promote and support a diverse workforce across all levels in the company.
+
+Please advise your interest in exploring this opportunity.
+
+Sincerely Yours,
+
+Shubham Arora
+
+> Diverse Lynx, LLC
+
+> 300 Alexander Park Suite # 200
+
+> Princeton, NJ 08540
+
+> Tel: (732) 452-1006 Ext.407
+
+> [shubham.arora@diverselynx.com](mailto:shubham.arora@diverselynx.com)
+
+> [www.diverselynx.com](http://www.diverselynx.com/)
