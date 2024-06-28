@@ -2322,3 +2322,124 @@ Deepika Verma
 > Email Id: [deepika.v@tekishub.com](mailto:deepika.v@tekishub.com)
 
 > LinkedIn: https://www.linkedin.com/in/deepika-verma-0a3341214/
+***
+## Lead AWS Onsite Engineer – Boston, MA
+`Date posted on this page: June 28, 2024`
+
+* Job Title: Lead AWS Onsite Engineer
+* Hybrid – Boston, MA
+* Contract
+ 
+* Experience Required:
+  * Infrastructure Design, DevOps and Security:
+      * Over 5 years in Design and Develop AWS Services including AWS
+Outposts setup, configuration security controls, access policies, and
+encryption mechanisms for on-premises and for AWS services.
+      * Design and Develop AWS data storage and compute resources (such as
+EC2) for workloads running on AWS Outposts.
+      * Experience in the lead in implementing CI/CD (Continuous
+Integration/Continuous Deployment) practices.
+      * Design code onto AWS Outposts and other AWS Services, streamlining
+the development and deployment process.
+ 
+  * Data Integration Experience:
+      * Collaborate with the architecture team to standardize applications for data
+integration to the cloud.
+      * Proven technical expertise on AWS services and assist in the migration
+process.
+ 
+  * Monitoring and SLA Management:
+      * Design and implement robust monitoring tools for continuous tracking of
+Service Level Agreements (SLAs).
+      * Proactively identify performance bottlenecks, troubleshoot issues, and
+optimize AWS resources
+ 
+* Responsibilities:
+  * Team Leadership and Mentorship:
+      * Lead the offshore team members in a collaborative environment for
+financial industry encouraging knowledge sharing and skill development
+within the team.
+      * Ensure compliance with financial industry and best practices related to
+AWS Services and experience in integrating on-prem and cloud resources
+ 
+  * Code Reviews and Best Practices:
+      * Conduct thorough code reviews, emphasizing coding standards, best
+practices, and maintainability.
+      * Collaborate with developers to improve code quality and efficiency.
+ 
+* Qualifications:
+ 
+  * Bachelor’s degree in Computer Science, Information Technology, or related field.
+  * AWS certifications (e.g., AWS Certified Solutions Architect, AWS Certified
+DevOps Engineer) preferred.
+  * Strong experience with AWS services, including Outposts, EC2, S3, Lambda,
+and RDS.
+  * Proficiency in scripting languages (Python, Bash, etc.) and infrastructure as code
+(Terraform, CloudFormation).
+  * Excellent communication skills and the ability to work effectively in a collaborative
+environment.
+
+Thanks & Regards
+
+Razeen Khan
+
+> Talent Acquisition Associate 
+
+> +1-551-270-5009/+1-201-815- 5544
+
+> [m.razeen@keasis.com](mailto:m.razeen@keasis.com)
+
+> [linkedin.com/in/razeen-khan- 702183171](https://www.linkedin.com/in/razeen-khan-702183171)
+***
+## Ruby on Rails Integration Engineer - Chicago, IL (Hybrid)
+`Date posted on this page: June 28, 2024`
+
+Immediate Need – Ruby on Rails Integration Engineer - Chicago, IL – Hybrid - 6 months with possibility of extension
+ 
+* Ruby on Rails Integration Engineer
+* Chicago, IL - Hybrid (2 to 3 days/week in client office per week)
+* 6 months with possibility of extension
+ 
+* Job Description:
+  * 3+ years of experience in leading a team of engineers.
+  * 10+ years of development experience with at least 3+ years’ experience in Ruby and Ruby on Rails.
+  * Proficient in REST API
+  * Experience in system integration and / or backend software development.
+  * Strong interpersonal and client communication skills.
+  * Understanding of clean code and testing principles.
+  * Experience working with a Linux- and AWS-based environment.
+  * Proven resilience to handle challenges and solve complex client problems.
+ 
+* Nice to have:
+  * Experience in system integration roles as part of an enterprise software implementation in a cloud-based environment.
+  * Familiarity with GraphQL API.
+  * Prior experience in workforce management solutions.
+  * Prior experience working with Quick Service Restaurant and/or Retail industries.
+ 
+* Role & Responsibility:
+  * Be an integral part of our team responsible for implementation of the client platform for our large enterprise clients.
+  * Lead, coach and mentor a team of Integration Engineers in US.
+  * Understand client's business processes and technology environment.
+  * Lead technical discovery sessions with the clients to understand system and data integration requirements in collaboration with client's technology and operations teams.
+  * Integration architecture and specifications definition and documentation for the client.
+  * Estimation of integration efforts to support implementation planning process.
+  * Configure / customize platform and integrate with client's systems as per the defined integration approach.
+  * Develop a deep understanding LIFELENZ data model and data integration frameworks.
+  * Develop integrations with client’s systems for movement of data to / from client environments.
+  * Work with other teams to diagnose and improve overall data processing efficiency.
+  * Collaborate with client's internal technology teams and external partners to ensure timely completion of implementation projects.
+  * Serve as primary point of contact for any technical queries from the clients.
+  * Review, scoping and estimation for new integrations / ongoing integration changes.
+  * Develop and deploy ongoing enhancements and defect fixing as part of the implementation and testing process.
+  * Onboard new stores and rollouts to users.
+  * Support production incidents / defects.
+
+Best Regards,
+
+Kevin Pietersen - Resource Development Manager
+
+> Consulting Knights, Inc
+
+> Direct:  609-357-9397 extension 117
+
+> [kevin.pietersen@consultingknights.com](mailto:kevin.pietersen@consultingknights.com)
