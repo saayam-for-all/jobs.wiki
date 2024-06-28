@@ -2179,3 +2179,146 @@ Team Lead Recruitment
 Suite 1285,
 Plainsboro, NJ 08536
 
+***
+## Technical Lead - Hybrid
+`Date posted on this page: June 28, 2024`
+
+we have an excellent job opportunity with one of our clients. Please go through the below job description and if you are interested, please share your updated resume to proceed further. Thank you!!
+ 
+* Title: Technical Lead
+* Duration: 12 months
+* Location: Hybrid
+* Only on W2
+ 
+* Required Skills: 
+  * API Development (Spring Boot, Apollo, Node) Databases (Oracle, Cosmos, Neo4j) Cloud (Azure Cloud, AKS, ACA, Kubernetes..) React.js
+ 
+* Job Description:
+  * Project Overview / Contractor's Role:
+
+    Specializes in full stack development and implementing end-to-end components of custom applications. Involves designing and developing the UI, business logic, data & integration layer along with testing and maintenance of these layers. Creating, querying & manipulating databases, APIs and integration, Front-end code (HTML/CSS, bootstrap, React JS) and web stack back-end technologies (Python, Java, Node, etc.).Uses specific knowledge of a discipline to achieve goals through own work. Has specific knowledge or expertise typically gained through formal education or equivalent experience. Uses expertise to provide guidance to others as a project manager or consultant.
+Requires in-depth conceptual and practical knowledge in own job discipline and basic knowledge of related job disciplines. Solves complex problems.
+    
+    Works independently; receives minimal guidance.
+
+    May lead projects or project steps within a broader project or may have accountability for on-going activities or objectives.
+ 
+    Acts as a resource for colleagues with less experience
+
+    Solves complex problems
+
+    Takes a new perspective on existing solutions
+
+    Exercises judgment based on the analysis of multiple sources of information
+
+    Impacts a range of customer, operational, project or service activities within own team and other related teams
+
+    Works within broad guidelines and policies
+ 
+* Qualifications:
+  * Acts as a resource for colleagues with less experience;
+  * May lead small projects with manageable risks and resource requirements
+  * Requires in-depth conceptual and practical knowledge in own job discipline and basic knowledge of related job disciplines
+  * Applies best practices and how own area integrates with others
+  * Is aware of the competition and the factors that differentiate them in the market
+  * Explains difficult or sensitive information; works to build consensus
+ 
+* Summary:
+  * Would like a strong senior level full stack engineer that understands React and databases. Able to create processes in Azure cloud and understands APIs. Good documentation abilities and great communicator. Hoping for someone that can help lead on major initiatives as well as provide design suggestions.
+ 
+* Priorities -
+  * API Development (Spring Boot, Apollo, Node)
+  * Databases (Oracle, Cosmos, Neo4j)
+  * Cloud (Azure Cloud, AKS, ACA, Kubernetes..)
+  * React.js
+
+Thanks & Regards,
+
+Prasanna
+
+> SAXON GLOBAL INC
+
+> Greenway Dr, Ste 660 Irving TX-75038
+
+> Email: [prasanna.s@saxonglobal.com](mailto:prasanna.s@saxonglobal.com)
+
+> Contact: 972-525-1442 x EXT : | 227
+
+> [www.saxonglobal.com](http://www.saxonglobal.com/)
+
+***
+## AI Security Engineer
+`Date posted on this page: June 28, 2024`
+
+My name is Henna Zainab and I am a Staffing Specialist at Pro IT Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+ 
+Only citizens, GC, GC-EAD Holders with more than 8 years of experience, willing to work on Fulltime basis can apply.
+* Role: AI Security Engineer
+
+* Job Description:
+ 
+  * Helping define the ML/AI security architecture. 
+  * Collaborate across the company and perform security analysis, assessments, threat modeling, or other security-related research for GenAI use cases on cloud platforms. 
+  * Research, Engineer, Evaluate, and Integrate security solutions in AI development life cycle.   
+  * Develop/Integrate security protection mechanisms for AI systems, to protect customer data and detect/prevent from cyber-attacks (e.g., injection attacks, etc.). 
+  * 5+ years of work experience in the Security domain engineering/integrating solutions and consulting with product teams on the security architecture. 
+  * 3+ years of experience and in-depth knowledge of any one major cloud platform (e.g., AWS, Azure, GCP) and containerized deployments  
+  * Proficiency in architecting security controls in Cloud environments (Azure, AWS or GCP) and containerized technologies. 
+  * Hands-on work experience with Machine Learning, Deep Learning, or Artificial Intelligence. 
+ 
+ 
+Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+ 
+* Full Name:
+* Current Location:
+* Yearly rate on W2:
+* Work Authorization:
+* Earliest Available date to start:
+* Date and times available to interview:
+* Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+Henna Zainab
+
+> 6365651092
+
+> [Henna@proit-inc.com](mailto:Henna@proit-inc.com)
+***
+## Java Backend with Strong React - Irvine, CA (Onsite)Local Only
+`Date posted on this page: June 28, 2024`
+
+My name is Deepika and I am a Staffing Specialist at Tekishub Consulting Services. I am reaching out to you on an exciting job opportunity with one of our clients.
+ 
+* Position: Java Backend with Strong React
+* Location: Irvine, CA (Onsite)Local Only
+* Duration : Long Term contract
+* Experience : 10+ Years
+ 
+* Must Have Skill: 
+  * Core Java with backend, React, AWS, CI/CD Pipeline.
+ 
+* Description:
+  * Communicate with the tech lead, to understand the technology thoroughly.
+  * 10+ years of experience in design and development of Microservice using java with Spring-Boot and REST API
+  * experience as backend on microservices , spring boot.
+  * Develop and maintain applications as requested by business by performing code changes using ReactJS following React reusable component,       
+  * React optimization techniques for faster performance.
+  * Implement custom React Hooks for form validation and used React Router for navigation.
+  * Implement React Lazy Loading Feature to improve the application performance by reducing the initial load time.
+  * Optimized components for maximum performance across a vast array of web capable devices and browsers.
+  * Execute CICD pipeline.
+ 
+
+Warm Regards
+
+Deepika Verma
+
+> TekisHub Consulting Services Pvt Ltd
+
+> 1000 N West St, Wilmington, DE 19801
+
+> Desk: 302 352 9461 EXT - 522
+
+> Email Id: [deepika.v@tekishub.com](mailto:deepika.v@tekishub.com)
+
+> LinkedIn: https://www.linkedin.com/in/deepika-verma-0a3341214/
