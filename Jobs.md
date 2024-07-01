@@ -2443,3 +2443,90 @@ Kevin Pietersen - Resource Development Manager
 > Direct:  609-357-9397 extension 117
 
 > [kevin.pietersen@consultingknights.com](mailto:kevin.pietersen@consultingknights.com)
+***
+## JAVA Springboot Developer with GCP - Atlanta,GA (Onsite)
+`Date posted on this page: July 1, 2024`
+
+My name is Baby Kumari and I am a Staffing Specialist at Crox Consulting Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+ 
+* Role: JAVA Springboot Developer with GCP
+* Location: Atlanta,GA(Onsite)
+* Job: Fulltime only
+* Visa: Only USC/GC
+ 
+ 
+* Job Description:
+  * 8+ YEARS
+  * Strategically architect, Design, develop industry-specific solutions in support of core enterprise functions based on client requirement and manage and upgrade existing applications. 
+  * Articulate, Design, develop to re-platform to new Java based API service 
+  * Ability to design the migration design from existing API to new API design 
+  * Ability to translate client’s business requirements into technical solution.  
+  * Strong understanding of software engineering principles, databases and data modeling/design techniques; data interface protocols; caching/performance improvements; software design patterns and integration patterns. 
+  * Provide inputs and direction to senior developers on the team for design and implementation. 
+  * Responsible to run design and development calls with offshore and own the development of new API design with DB, Search engine and third parties. 
+  * Ability to define the integration scenarios in the design. 
+  * Maintenance of code repository and co-ordination for automated build deployments.  
+  * Define implementation processes, quality gates and standards. 
+
+Thanks & Regards
+
+Baby Kumari
+
+> (Sr.Technical Recruiter)
+
+> Crox Consulting Inc
+
+> Phone: +16467790005 Ext- 192
+
+> [baby.kumari@croxconsulting.com](mailto:baby.kumari@croxconsulting.com%20) [www.croxconsulting.com](http://www.croxconsulting.com/)
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+  * Full Name:
+  * Current Location:
+  * Fulltime only /W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+***
+## Azure Data Architect II - Austin, TX (Hybrid)
+`Date posted on this page: July 1, 2024`
+
+Please let me know if you are interested in the below position and share your updated resume and linked ID.
+* Azure Data Architect II W2/C2C Contract II
+* Location: Austin, TX Hybrid
+* Must interview on-site in Austin, TX for the 2nd round interview
+* For Submission Candidate LinkedIn & Two Professional References is must.
+* Over 10 years of IT experience, including at least 5 years as Data Architect, with over 3 years specializing in the Azure public cloud platform. Proven expertise in large-scale implementations and hands-on experience with Azure Data Projects and Azure Databricks. Experience with AI/ML is a valuable plus.
+
+* Description:
+  * We are looking for a hands-on Azure Data Architect who is experienced with Azure data services, Databricks, and has worked with a data scientist team. This is a hybrid role that requires the ability to work with data engineering / Data science projects. The ideal applicant will have demonstrated experience creating and deploying data solutions on Azure data services and Databricks, as well as a good understanding of data architecture principles. 
+
+* Responsibilities:
+  * Design and implement data solutions in Azure, using services such as Microsoft Fabric, Synapse Analytics, Databricks, Databricks MLflow, Azure Event Hub, Azure SQL, Azure Blob Storage, ADLS Gen2, Log Analytics, Purview, Azure Functions, Azure Key Vault.
+  * Use Snowflake cloud technology, Power Automate and other AI/ML services to develop and implement data solutions.
+  * Lead data engineering efforts, including designing, and implementing data pipelines and data transformations.
+  * Work with stakeholders to understand data requirements and implement solutions to meet those needs.
+  * Ensure data solutions are scalable, reliable, and secure.
+  * Work with other team members to integrate data solutions into existing systems and processes. 
+
+* Requirements:
+  * Overall 10+ years of IT experience and minimum 5 years of experience as an Architect on Data & Analytics solutions.   
+  * Minimum 3+ years of experience working in the Azure public cloud platform.   
+  * Proven experience as a Data Architect or similar role in enterprise level data-centric projects.
+  * Experience with Azure data services, including Azure Key Vault, Azure Blob Storage, ADLS Gen2, Synapse Pipeline - Serverless SQL pools, Log Analytics, Purview, Azure Functions, and Azure Search.
+  * Experience with SharePoint Syntex / AI Builder, Snowflake, MLFlow, Forms Recognizer, Power Automate, Databricks, Azure SQL, Cognitive Services, and Azure ML.
+  * Strong understanding of data architecture principles.
+  * Excellent communication and leadership skills.
+  * Ability to work in a cross functional enterprise level team and coordinate with other professionals in Infra/Ops and Information Security departments.
+
+Best Regards
+
+Ayushi Sharma
+
+> Contact Details: 972 850 0539, 972-550-9346 Ext-459
+
+> Email: [ayushi.s@saxonglobal.com](mailto:ayushi.s@saxonglobal.com)
+
+> Address: 1320 Greenway Drive, Suite 460, Irving, TX 75038
