@@ -2530,3 +2530,248 @@ Ayushi Sharma
 > Email: [ayushi.s@saxonglobal.com](mailto:ayushi.s@saxonglobal.com)
 
 > Address: 1320 Greenway Drive, Suite 460, Irving, TX 75038
+***
+## Fullstack Developer- Remote
+`Date posted on this page: July 1, 2024`
+
+100% Remote Fullstack Developer opportunities with KForce | AI/ML, ability to obtain a secret clearance
+Learn about a new opportunity.
+
+My name is John Long with Kforce Tech Staffing, our client is seeking a talented Full Stack Engineer who will have high impact on the design and development of software solutions at the nexus of analytics, simulation, real-time operations, and big data. They will perform technical team leadership and engineering-oriented tasks to support the integration of data and systems within a team that includes engineers, data scientists, analysts, and subject matter experts. Focused on developing enterprise-scale data-intensive systems, the Full Stack Engineer will employ leading edge technologies in modern DevOps, data engineering, stream processing, MLOps, containerization, and distributed architectures. The environment is Agile team-based where the client and support team are all remote, leveraging modern development and collaboration tools and utilizes modern Continuous Integration and Continuous Development (CI/CD) practices in support of a service and microservice-based architecture of cloud and containerized technologies.
+
+* Role: Principle Fullstack Developer
+* Program: Internal
+* Clearance: USC | Ability to obtain a secret clearance
+* Rate: 90hr + W2
+* Duration of the Contract: 6 months contract to perm.
+* Location: 100% Remote
+* Project year/option: Contract to Perm
+
+If you are interested, please share your resume jlong2@kforce.com [mailto:jlong2@kforce.com].
+
+we also have a referral program Welcome to KFORCEconnect (workllama.com) [https://kforce.workllama.com/atsuser/referral/bzKRkG]  if you know anyone who would be interested.
+
+* Minimum Requirements:
+  * Experience with CI/CD automation including DevSecOps tools and processes. Experience with Azure DevOps and artifact management (e.g. Artifactory) preferred.
+  * Experience with container technologies such as Docker, Kubernetes, and Helm;
+  * Experience with messaging and streaming technologies (e.g. Kafka, RabbitMQ) and familiarity with distributed processing concepts.
+
+John Long
+
+> Connecting our established clients with qualified talented IT professionals.
+***
+## Technical Lead - CHICAGO, IL (Hybrid)
+`Date posted on this page: July 1, 2024`
+
+This is Peter with Saxon Global Inc wanted to let you know about the job opportunity for Technical Lead if interested please share your updated resume along with expecting rate.
+ 
+* Title: Technical Lead
+* Duration: 6+ Months
+* Location: Hybrid CHICAGO, IL
+* ONLY W2
+ 
+* Required Skills:
+  * API Development (Spring Boot, Apollo, Node) 
+  * Databases (Oracle, Cosmos, Neo4j) 
+  * Cloud (Azure Cloud, AKS, ACA, Kubernetes..) 
+  * React.js
+ 
+* Project Overview / Contractor's Role:
+  * Specializes in full stack development and implementing end-to-end components of custom applications. Involves designing and developing the UI, business logic, data & integration layer along with testing and maintenance of these layers. Creating, querying & manipulating databases, APIs and integration, Front-end code (HTML/CSS, bootstrap, React JS) and web stack back-end technologies (Python, Java, Node, etc.).Uses specific knowledge of a discipline to achieve goals through own work. Has specific knowledge or expertise typically gained through formal education or equivalent experience. Uses expertise to provide guidance to others as a project manager or consultant.
+ 
+  * Requires in-depth conceptual and practical knowledge in own job discipline and basic knowledge of related job disciplines. Solves complex problems.
+ 
+  * Works independently; receives minimal guidance.
+  * May lead projects or project steps within a broader project or may have accountability for on-going activities or objectives.
+ 
+  * Acts as a resource for colleagues with less experience
+  * Solves complex problems
+  * Takes a new perspective on existing solutions
+  * Exercises judgment based on the analysis of multiple sources of information
+  * Impacts a range of customer, operational, project or service activities within own team and other related teams
+  * Works within broad guidelines and policies
+ 
+* Qualifications:
+  * Acts as a resource for colleagues with less experience;
+  * May lead small projects with manageable risks and resource requirements
+  * Requires in-depth conceptual and practical knowledge in own job discipline and basic knowledge of related job disciplines
+  * Applies best practices and how own area integrates with others
+  * Is aware of the competition and the factors that differentiate them in the market
+  * Explains difficult or sensitive information; works to build consensus
+ 
+* Summary:
+  * Would like a strong senior level full stack engineer that understands React and databases. Able to create processes in Azure cloud and understands APIs. Good documentation abilities and great communicator. Hoping for someone that can help lead on major initiatives as well as provide design suggestions.
+ 
+* Priorities -
+  * API Development (Spring Boot, Apollo, Node)
+  * Databases (Oracle, Cosmos, Neo4j)
+  * Cloud (Azure Cloud, AKS, ACA, Kubernetes..)
+  * React.js
+
+Peter B - IT Technical Recruiter
+
+> E: [peter.b@saxonglobal.com](mailto:peter.b@saxonglobal.com)
+
+> Direct number : 469-828-6213 x (270)
+
+> Saxon Global Inc.
+
+> A: 1320 Greenway Drive, Suite #660, Irving, TX
+
+> w: [www.SaxonGlobal.com](http://www.saxonglobal.com/)  
+
+> https://www.linkedin.com/in/aslam-bin-mohammed-4b08362ba/
+***
+## DevOps Engineer - Sunnyvale, CA
+`Date posted on this page: July 1, 2024`
+
+My name is Aman and I represent TalentBurst, an industry leading workforce management solution company. I came across your resume and wanted to connect with you to see if you are available in the market for new job opportunities? Our mission is to hire amazing people and place them in business cultures where they can grow, develop, innovate, and thrive; that’s why I am letting you know about this opportunity at our direct client in Sunnyvale CA. Based on your credentials you may align or know of someone that would be interested in this DevOps Engineer position.
+ 
+Full details of the job are included below, please take a moment to review the information. If you’re interested, please send an updated resume in an MS Word format along with your contact details and availability. I’m looking forward to speaking with you about the opportunity and answering any questions you may have.
+
+
+* Role: DevOps Engineer
+* No c2c
+* Only w2 contract
+* Duration: ~4 months
+* Location: Sunnyvale, CA, 94086
+* Hybrid (2-3 days onsite)
+
+* Details:
+  * Write automation code for provisioning and operating infrastructure at scale.
+  * Identify and drive opportunities to improve automation for code deployment, management, and visibility of application services.
+  * Develop tools and frameworks to automate operational tasks and deploy machines, services, and applications.
+  * Establish end-to-end monitoring and alerting on all critical components of the application
+  * Audit existing services for problems in infrastructure with security, configuration or other possible issues
+  * Providing support to the infrastructure hosting Critical DevOps tools and Applications.
+  * Support engineering Linux systems.
+  * Ability to keep up with software development trends and innovation
+
+* Skill/Job Requirements:
+  * 4+ Years` Experience in DevOps Engineering, team management, and collaboration.
+  * Experience with IaaS (Terraform) implementing scalable cloud / On-prem based environments and systems; service-oriented architectures and microservices; deploying resilient, scalable, high-throughput systems.
+  * Experience in developing and maintaining CI/CD processes for enterprise SaaS and on-prem applications using tools like GitHub, Jenkins, GitLab, Bitbucket, Confluence, Jira, packer, etc.
+  * 3+ years of administering Linux versions of RHEL, Ubuntu, and CentOS.
+  * Support, to include Linux subsystems, patching, packaging (rpm), performance tuning, networking, user management, and security.
+  * Experience with configuration management tools like Ansible, Chef, Puppet
+  * Good knowledge of programming languages such as Python and Java and writing code and scripts.
+  * Experience working with virtualization Platforms as VMWare, AWS, Nutanix AHV.
+  * Hands-on experience in building and administering VMs using automation tools like terraform
+  * Hands-on experience in building and administering Containers using tools such as Docker / Kubernetes and Helm.
+  * Familiarity with logging and monitoring technologies such as ElasticSerach, Prometheus, Grafana etc.
+  * Ability to install and configure software, gather test-stage data, and perform de-bugging.
+  * Proficiency in documenting processes and monitoring performance metrics.
+  * Advanced knowledge of best practices related to data encryption and cybersecurity.
+  * Exceptional interpersonal and communication skills.
+  * Strong hardware/software troubleshooting skills
+  * Strong networking knowledge and experience is highly desired.
+  * Develop / Maintain Documentation on operational, configuration, or other procedures.
+  * 4-year college degree in Information Technology or Engineering strongly desired
+  * Must have excellent verbal and written communication skills.
+  * Ability to oversee and mentor junior software developers, as well as report to management
+  * Must be able to work independently and self-directed, as well as within a team.
+  * Successful candidates should be flexible and able to complete projects outside normal daily duties as needed.
+
+You can call me directly at (508) 848-0295 or email me at [aman.singh@talentburst.com](mailto:aman.singh@talentburst.com). If you do respond by email, please include a daytime phone number so I can reach you.
+ 
+Again, if you don’t believe this role is an ideal fit for your career goals at this time, however, know someone who might be interested, we invite you to check out our brand-new referral program, TalentRefer+. Earning money and helping others find their dream job has never been this easy! [Sign up now](https://www.talentreferplus.com/)! Our goal here at TalentBurst is to match the best talent to the best businesses quickly. 
+
+Thank you,
+
+Aman Singh
+
+> TalentBurst, Inc.
+
+> Lead Recruiter
+
+> (508) 848-0295
+
+> [aman.singh@talentburst.com](mailto:aman.singh@talentburst.com)
+
+> Natick MA 01760
+***
+## Weblogic Admin - Richardson, TX,75082 /Frisco, TX /Alpharetta, GA
+`Date posted on this page: July 1, 2024`
+
+Greetings from Smart Folks…!!!
+
+My name is Kumar we have a job opportunity for you as Weblogic Admin one of our client based at Richardson,TX,75082 /Frisco, TX /Alpharetta, GA Please find the Job description below, if you are available and interested, please send us your word copy of your resume with following detail to kumar@smartfolksinc.com Or please call me on 469 888 5467 to discuss more about this position.  
+
+* Job Title: Weblogic Admin
+* Location: Richardson, TX,75082 /Frisco, TX /Alpharetta, GA
+* Duration: 12 Months
+* Start Date: ASAP
+
+* Must Have Skills
+  * Weblogic admin
+  * Middleware 
+  * Architect
+ 
+* Detailed Job Description
+  * Responsible for creating and executing on a technology focused plan based on project delivery, sustainment of the production environments, and talent development of the Infrastructure and Application engineering team members. Additionally, you'll lead engineering efforts to enhance availability capabilities and perform hardware and software lifecycle management. Responsible for developing direct relationships with various infrastructure technology and business leaders across the Fiserv Enterprise
+
+* Top 3 responsibilities you would expect the Subcon to shoulder and execute
+  * Weblogic admin
+  * Middleware 
+  * Architect
+ 
+If you are interested in the position, please fill the details:  
+
+* Name (As per passport) 
+* Contact Number 
+* Email Id 
+* Skype Id 
+* DOB (MMDD) 
+* Current location 
+* Visa status 
+* Relocation 
+* Availability for new project  
+* Interview Availability
+* SSN last 4 digits 
+* Highest degree / Completion Year 
+* LinkedIn Id
+* Passport Number
+* Rate 
+
+Shravan Kumar Kataboina
+
+Team Lead – Talent Acquisition
+
+> E-mail: Kumar@smartfolksinc.com
+
+> https://www.linkedin.com/in/shravan-kumar-68452513a/
+
+> A: McKinney, Texas (USA. INDIA. Mexico, UK)
+
+> P:  (+1) 469-888-5467 Ext - 104 F: (940) 461-5979
+***
+## Full-Stack Engineer @ Bitcoin Trading Platform - Remote
+`Date posted on this page: July 1, 2024`
+
+* Full-Stack Engineer @ Bitcoin Trading Platform
+
+Plexus has teamed with a small (5-man) Bitcoin based startup. They are a trading platform for bitcoin native assets, based predominantly in US & APAC time zones.
+
+They have recently closed their pre-seed which has given them over 2-years of runway and are now looking for full stack engineers to join the team and help elevate the platform.
+
+* Requirements:
+
+  * JavaScript (React + Node) - happy for you to be more weighted on either side but preference is 50:50.
+  * Bitcoin experience (anywhere from 6m+ either professional and strong personal)
+  * Based globally, US or APAC is ideal but if based elsewhere a willingness to have some overlap.
+  * B2B set-up
+  * Tapscript experience is a huge bonus!
+
+Salary is a competitive base + Equity
+
+This is a fully remote and permanent role - if you are keen to apply then please send your resume to: Jayden.Lazarus@plexusrs.com  OR  TG: @JaydenLaz_12
+
+Jayden Lazarus
+
+Senior Consultant \| Plexus Resource Solutions
+
+> 1 Great Tower St, London EC3R 5AA
+
+> www.plexusrs.com +44 208 004 3330
+
+> [www.plexusrs.com](https://www.plexusrs.com/)
