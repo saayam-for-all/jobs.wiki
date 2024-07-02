@@ -2,6 +2,85 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Lead Azure DevOps Engineer (Remote)
+`Date posted on this page: July 2, 2024`
+
+* COMPLETE JOB DESCRIPTION IS BELOW FOR YOUR REVIEW:
+* Job ID: 24-13821
+* Job Title: Lead Azure DevOps Engineer (remote work)
+* Job Location: Dallas, TX, United States
+* Job Duration: Full Time Opportunity
+
+* Type of Hire: Direct Placement
+* Mode of Interview: Telephone Interview Followed by Video Interview.
+* No. of Opening: 1
+
+* JOB DETAILS:
+
+  * Role : Lead Clienture DevOps Engineer
+  * Location: Remote
+  * Hire Type: fulltime
+
+  * Cloud Platform: Clienture
+  * Preference : Clienture Certifications
+  * Clienture Services: App Gateway, ADF, Clienture Databricks, Clienture Managed Oracle (VMs),App Service, Container Registry, Clienture Key Vault, Clienture CLI, VMs, Storage, Clienture Managed
+Postgres
+  * 7+ yrs of Expertise with Clienture DevOps, Terraform, Ansible, Containerization, DB deployments, Shell, PowerShell, SOL scripting and Good to have Python scripting Experience in Setup, administrator Terraform infrastructure, perform maintenance and configuration and provide SME level support
+
+If you are qualified, available, interested, planning to make a change, or know of a friend who might have the required qualifications and interest, please call me ASAP at (732) 553-0566 Ext.170, even if we have spoken recently about a different position. If you do respond via e-mail please include a daytime phone number so I can reach you. In considering candidates, time is of the essence, so please respond ASAP.
+
+Thanks & Regards,
+
+Ashok Huria
+
+> Resource Logistics Inc.|| [Open Jobs](https://www1.jobdiva.com/portal/?a=v5jdnwmfiyl9d4oqkeydr0r8u15iv70726pdsax2gvvkhz4hwiev7ten2d0repvy#/)
+
+> Address: 39 Milltown Road, East Brunswick, NJ-08816
+
+> Desk No: (732) 553-0566 Ext.170 ||Fax No: 732-553-0568||
+
+> E-Mail: [Ashok.Huria@resource-logistics.com](mailto:Ashok.Huria@resource-logistics.com)
+
+> Website: [www.resource-logistics.com](http://www.resource-logistics.com/)
+
+***
+
+## Full Stack Engineer Contractor - Remote
+`Date posted on this page: July 2, 2024`
+
+My name is Manish Aswal and I'm working as a Sr. Technical Recruiter at First Tek. We are currently sourcing for a No C2C only W2.
+REMOTE Role-  Software Engineer, Full Stack Engineer Contractor (Future Req# 33431039). Kindly share your resume if comfortable with the following job description.
+* 6 months REMOTE CONTRACT
+* Interview Process: Manager Screen, First Round, Technical Screen
+> Notes: Although this role will be remote, we have a preference for those that are based on the West Coast or Central Time zones.
+* Full Stack Engineer Contractor
+* Responsibilities:
+  * Create simple and intuitive full stack web applications
+  * Design, develop and deploy integrated solutions
+  * Help team implement enhancements to our existing Web application used by our Suppliers and Internal Users.
+  * Ability to collaborate with stakeholders and users in order to understand pain-points and effectively communicate solutions
+  * Collaborate effectively with product managers and engineers.
+  * Excellent communication skills, both written and verbal.
+Requirements:
+  * Experienced building applications in JavaScript/TypeScript
+  * Proficient in HTML 5, CSS, TypeScript and JavaScript frameworks, like React
+  * Java experience using Spring Boot
+  * Knowledge of building restful APIs for internal and external products
+  * Independent, proactive, and able to deliver production-ready code with minimal guidance
+  * Rigor in automated testing, code quality, and engineering best practices
+ 
+* Team: We are part of Enterprise Engineering who helps our finance operations team with their custom tools needs. Candidates will work closely with other engineering teams and stakeholders(Supplier Operations team) apart from internal team members.
+
+Thanks & Regards,
+
+Manish Aswal | Sr. Recruiter | First Tek, Inc. 
+
+> Phone: (609)245-0020 x 610 | Direct: ((732) 746-0045 | Fax: (732) 909-2773
+
+> [www.first-tek.com](http://www.first-tek.com/) | [manish.aswal@first-tek.com](mailto:manish.aswal@first-tek.com)
+
+***
+
 ## JAVA Springboot Developer with GCP - Atlanta,GA (Onsite)
 `Date posted on this page: July 1, 2024`
 
