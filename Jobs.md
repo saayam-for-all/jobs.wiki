@@ -1,6 +1,123 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+## Solutions Architect - Remote
+`Date posted on this page: July 3, 2024`
+
+This is Gurpreet Singh from EHUB Global. Please send me the updated resume with your salary expectation for this potential opportunity.
+ 
+* Position: Solutions Architect
+* Strong Solution Architect + Hands On GCP, python, React etc.
+* Location: REMOTE Type: Fulltime  
+  * Thought leader and advisor to customer on key technology related decisions. 
+  * Product Leader tasked with Rapid Prototyping. 
+  * Emerging Technologies and Performance Optimization across Resources/Tools. 
+  * Risk Management and Quality Assurance 
+  * Cross Functional Leadership (Product development and collaboration) 
+  * Technical Solutions Architect (Ai) 
+  * Full Stack Development Experience(SDLC) 
+  * Expertise deploying solutions on multiple hyper scalars(GCP) with Cost Analysis. 
+  * Proven track record on SLA/SLO's undertaken. 
+  * Healthcare (Provider) Experience. 
+  * Client Relationship Management
+
+Best Regards
+
+Gurpreet Singh
+
+Account Coordinator
+
+> M: 214-751-8342
+
+> gurpreet.s@ehub.global
+
+> Ehub Global
+
+> www.ehub.global
+
+> 17304 Preston Road Suite 800, Dallas, TX, 75252
+
+***
+## MongoDB Admin - Atlanta, GA
+`Date posted on this page: July 3, 2024`
+
+My name is Ankur and I'm a Sr. Recruiter at Diverse Lynx. We provide IT/Non IT/Healthcare Consulting Services to our customers’ immediate and long-term resource needs. 
+
+* Job Title: MongoDB Admin
+* Location: Atlanta, GA
+* Duration: Full-Time
+
+* Desired Skills: Mongo DB
+
+* Job Description :
+  * Strong understanding of MongoDB architecture, including replica sets, sharded clusters, and data distribution.
+  * Proficiency in MongoDB database performance tuning and optimization techniques.
+  * Experience with MongoDB backup and recovery strategies,
+  * including point-in-time recovery and disaster recovery procedures.
+  * Azure DevOps
+
+* Good-to-Have:
+
+  * Maintain MongoDB databases while optimizing the performance, security, the availability of MongoDB clusters.
+  * Responsibility of / Expectations from the Role:
+  * Maintain and configure MongoDB instances.
+  * Keep clear documentation of the database setup and architecture.
+  * Write procedures for backup and disaster recovery.
+  * Ensure that the databases achieve maximum performance and availability.
+  * Design indexing strategies.
+  * Configure, monitor, and deploy replica sets
+
+Diverse Lynx LLC is an Equal Employment Opportunity employer. All qualified applicants will receive due consideration for employment without any discrimination. All applicants will be evaluated solely on the basis of their ability, competence and their proven capability to perform the functions outlined in the corresponding role. We promote and support a diverse workforce across all levels in the company.
+
+Please advise your interest in exploring this opportunity.
+
+Sincerely Yours,
+
+Ankur Yadav
+
+> Diverse Lynx, LLC
+
+> 300 Alexander Park Suite # 200
+
+> Princeton, NJ 08540
+
+> Tel: (732) 452-1006 Ext.617
+
+> [ankur.yadav@diverselynx.com](mailto:ankur.yadav@diverselynx.com)
+
+> [www.diverselynx.com](http://www.diverselynx.com/)
+
+***
+## React.JS Developer - Phoenix, AZ
+`Date posted on this page: July 3, 2024`
+
+I hope you are doing well. Kindly let me know your interest in the below position.
+* Job Title : React.JS Developer          
+* Location ::  Phoenix, AZ (“Onsite”)
+* Rate  - $53/C2C
+
+* Must have skills: 
+  * A well versed Java full stack engineer with Min of 8 yrs of experience required for a financial domain client 
+  * Experience in building web services using various Spring Framework 
+  * Experience in various spring framework modules like Spring Boot, spring AOP, spring security, spring cloud, spring data, spring batch, Spring IOC, spring Transaction management. 
+  * Experienced in developing web UI applications using ReactJS 
+  * Good coding and communication skills
+
+Thanks & Regards
+
+Ankita Pal
+
+> Talent Acquisition – North America
+
+> Email: [Ankita.pal@tekishub.com](mailto:Ankita.pal@tekishub.com)
+
+> Phone : 3023523680 Ext -523
+
+> [www.tekishub.com](http://www.tekishub.com/)
+
+> [linkedin.com/in/ankita-pal-504578181/](http://linkedin.com/in/ankita-pal-504578181/)
+
+***
 
 ## Lead Azure DevOps Engineer (Remote)
 `Date posted on this page: July 2, 2024`
