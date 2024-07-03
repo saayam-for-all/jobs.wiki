@@ -1,6 +1,50 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+
+## AWS Technical Lead - Remote
+`Date posted on this page: July 3, 2024`
+
+This is Love Kumar from United Software Group. Hope you are doing well. Please have a look at the job, you may reply to this e-mail directly with resume.
+
+AWS Technical Lead Remote Fulltime  
+
+* Job Description
+  * Must have skills: 
+    
+    Apache Spark Apache Hadoop Big Data Java/Scala OR Kubernetes
+
+Thanks & Regards
+
+Love Kumar
+
+> Technical Recruiter
+
+> [Lovekumar@usgrpinc.com](mailto:Lovekumar@usgrpinc.com)
+
+> United Software Group Inc. 
+
+> 6000 Venture Dr, Suite C & D, Dublin, Ohio 43017, USA 
+
+***
+
+## Associate Principal - Software Engineering - Irvine, CA
+`Date posted on this page: July 3, 2024`
+
+Opening for Associate Principal - Software Engineering-Irvine, CA(Hybrid role)
+ 
+Regards,
+ 
+Himani Singh
+
+Senior Technical Recruiter
+
+> Phone: 908-941-2267
+
+> Email: himani@clifyX.com [mailto:himani@clifyX.com]
+
+***
+
 ## Solutions Architect - Remote
 `Date posted on this page: July 3, 2024`
 
