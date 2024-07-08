@@ -1,6 +1,97 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+## API Architect - Atlanta, GA
+`Date posted on this page: July 8, 2024`
+
+Greeting,
+
+Please review the job description and let me know if you are interested.
+
+* Role Name: API Architect
+* Location: Atlanta, GA
+* Duration: Contract
+* Role Type: Contract
+
+* JD:
+  * At 8-9 years' experience as a Node.js developer with NestJS Framework
+  * Extensive knowledge of JavaScript, web stacks, libraries, and frameworks.
+  * Extensive knowledge on Azure Cloud, JEST, Swagger, MongoDB and Redis Cache
+  * Developing and maintaining all server-side network components.
+  * Ensuring optimal performance of the central database and responsiveness to front-end requests.
+  * Collaborating with front-end developers on the integration of elements.
+  * Designing customer-facing UI and back-end services for various business processes.
+  * Developing high-performance applications by writing testable, reusable, and efficient code.
+  * Implementing effective security protocols, data protection measures, and storage solutions.
+  * Running diagnostic tests, repairing defects, and providing technical support.
+  * Documenting Node.js processes, including database schemas, as well as preparing reports.
+  * Recommending and implementing improvements to processes and technologies.
+  * Keeping informed of advancements in the field of Node.js development.
+  * Superb interpersonal, communication, and collaboration skills.
+  * Exceptional analytical and problem-solving aptitude.
+  * Great organizational and time management skills.
+
+Thanks and Regards,
+
+Preeti Thakur
+
+Sr. Technical Recruiter
+
+> +19048727636
+
+> iBridge Techsoft Pvt.Ltd
+
+> [preetithakur@ibridgetechsoft.com](mailto:preetithakur@ibridgetechsoft.com)
+
+***
+
+## Coherence SME/Sr. Architect - Whippany, NJ
+`Date posted on this page: July 8, 2024`
+
+* Role: Coherence SME/Sr. Architect
+* Location: Whippany, NJ (Locals only Preferred)
+* Duration: Long Term
+* Client: IBM/Barclays
+
+* Job Description
+  * Essential Skills/Basic Qualifications:
+  * Strong expertise on Coherence caching including messaging in addition to Grid Gain and Redis, coherence expertise is must. 
+  * Should be able to review existing Oracle Coherence cache setup in the organization from producer and consumer perspective, cache patterns, identify opportunities to improve and implement a strategic scalable, reliable, high performing solution to ensure stability of USCB customer channels relying on this cache for every day operations.
+  * Strong Understanding of Messaging concepts and technologies Active MQ/RabbitMQ/IBMMQ etc.
+  * Very Strong understanding of Object Oriented Design using Java or any other Language.
+  * Strong experience in Java 1.8
+  * Hands on experience in JEE frameworks e.g. spring, Spring MVC, Spring Boot, JPA or other ORM frameworks.
+  * Hands on experience on SOAP Webservices, Microservices/REST endpoints. Good understanding Service Discovery, Load Balancing, Resiliency, etc.
+  * Strong DevOps concepts and understanding of Open source cloud technologies. AWS, OpenShift will preferred.
+  * Authentication OAuth, OAuth 2
+  * Experience in Build tools like, Maven/Gradle etc.
+  * Experience with Devops tools, Jenkins Pipelines, etc.
+  * Desirable skills/Preferred Qualifications:
+  * Enterprise Containerization technologies e.g. Docker, Kubernetes/OpenShift etc.
+  * Experience in TDD (Test Driven Development), Junit, Mockito
+  * Experience in Code Scan tools SonarQube, Veracode, Prisma Scan, etc.
+  * Experience with API development and integration with 3rd party vendors.
+  * Stakeholder Management and Leadership
+  * The person should have good leadership skills with excellent Stakeholder Management skills.
+  * The person should have excellent problem-solving and reasoning skills. The decision-making has to be quick and crisp adhering to business expectations
+
+Thanks and Regards
+
+Jeevan siddu
+
+Lead information technology specialist
+
+> M - +1 908-448-0579
+
+> Lorhan Corporation Inc.
+
+> https://www.linkedin.com/in/jeevan-siddu-4b5273224
+
+> 400 South Ave, Suite #9, Middlesex, NJ-08846
+
+> [www.lorhancorp.com](http://www.lorhancorp.com/)
+
+***
 
 ## AWS Technical Lead - Remote
 `Date posted on this page: July 3, 2024`
