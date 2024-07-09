@@ -1,6 +1,389 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+
+## Backend Developer - Woonsocket RI/Dallas, TX, Chicago IL, New Jersey
+`Date posted on this page: July 9, 2024`
+
+My name is Kajal Singh and I am a Staffing Specialist at Veridian Tech. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Role: Backend Developer
+* Location: Woonsocket RI/Dallas, TX, Chicago IL, New Jersey  
+* Job Type: Fulltime
+* Client/End Client: TCS
+
+* Job Description :
+  * Overall 3-7 years of professional experience 
+  * Experience developing microservices and cloud native apps using Java/J2EE, REST APIs, Spring Core, Spring MVC Framework, Spring Boot Framework JPA (Java Persistence API) (Or any other ORM), Spring Security and similar tech stacks (Open source and proprietary) 
+  * Experience working with Unit testing using framework such as Junit, Mockito, JBehave 
+  * Build and deploy services using Gradle, Maven, Jenkins etc. as part of CI/CD process 
+  * Experience working in Google Cloud Platform –  
+  * GCP knowledge is mandatory for offshore 
+  * GCP knowledge is preferred for onshore, but any one cloud knowledge is mandatory 
+  * Experience with any Relational Database (Oracle, PostgreSQL etc.) 
+
+* Soft skills 
+  * Designing, developing, and implementing custom software and database application capabilities with limited oversight 
+  * Excellent communication skills – design-related conversations, ability to build and nurture good relationships and foster an environment for collaboration 
+  * Acting as a member of the team supporting teammates and collaborating with a do what it takes attitude to ensure project and team success 
+  * Strong Customer orientation 
+  * Excellent written and oral communication skills 
+  * Excellent listening and interpersonal skills 
+  * Ability to communicate ideas in both technical and user-friendly language.
+
+Best Regards,
+
+Kajal Singh
+
+> Kajal@veridiants.com
+
+***
+
+## Data Engineer (Data Masking) - Scottsdale AZ
+`Date posted on this page: July 9, 2024`
+
+* Role: Data Engineer (Data Masking)
+* Location: Scottsdale AZ (100% Onsite)
+* Must have: AWS, Python, Scala, Spark, SQL (Aerospike or Solr)
+
+* JD:
+
+  * Should be a having good hands-on working experience in Python and Scala
+  * Should be having good hands-on working knowledge on spark framework, spark SQL, spark streaming and spark performance tuning
+  * Should be having experience in Aerospike or Solr.
+  * Should have deep understanding of big data systems.
+  * Ansible knowledge is good to have.
+
+Thanks, and Best Regards,
+
+Prakash Singh
+
+> Veridian Tech Solutions, Inc
+
+> Certified by WOSB, WBENC, HUB
+
+> +1 8322402880
+
+> K.Prakash@veridiants.com
+
+> www.veridiants.com
+
+> 11931 Wick Chester Lane Suite 150
+Houston, TX, 77043
+
+***
+
+## Palo Alto Network Architect - Wilmington, DE
+`Date posted on this page: July 9, 2024`
+
+This is Arpit Saxena Sr. Technical Recruiter at Crox Consulting. I have an urgent job opening with one of my clients. Please go through with the job description and let me know your interest. In case you are not interest, it will be nice to let your friend and colleagues know of the position who may be a potential fit.
+
+* Job Role: Palo Alto Network Architect 
+* Job Location: Wilmington, DE (Onsite) 
+* Job Type: Full-Time
+
+* Job Description:
+  * Palo Alto firewall , Palo Alto Networks Prisma Access Secure Access Service Edge (SASE)
+  * Experience on Network and Security architecture designing.
+  * Excellent knowledge on Palo Alto firewall, content update, wild fire , URL filtering, NAT .
+  * Hands on experience on Panorama, log collector, management of template, policies.
+  * Hands on Experience on Prisma, Prisma Gateway, security policy, dns security , decryption ,file block and Tunnel Management 
+  * Good Troubleshooting skill on Firewall issue, Global Protect, application slowness issue.
+  * Experience on Firewall VPN/rule/policy Management (Palo Alto), Panorama, Prisma .
+  * Excellent network security administration and troubleshooting skills.
+  * Perform operational activities to maintain to all types of Firewall systems including backup, health check, patching, configuration, BCP testing etc
+  * Good Understanding TCP/IP, SSL , TLS, Certificate management .
+  * Good Knowledge & Hands on experience on Cisco and Juniper Firewalls
+  * Familiarity with network-centric applications such as TACACS, RADIUS, and Syslog would be advantageous, as would experience of 802.1x network authentication.
+
+If interested, please send me a copy of your updated resume along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Contact Number:
+  * Expected annual Salary:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+
+Thanks & Regard
+
+Arpit Saxena
+
+Sr. Technical Recruiter	
+
+> 917-810-4726
+
+> arpit.saxsena@croxconsulting.com
+
+> www.croxconsulting.com
+
+***
+
+## Developer - Hybrid
+`Date posted on this page: July 9, 2024`
+
+Hope all is well with you. I have a hybrid Developer role open that is willing to start interviews ASAP. Send me your resume if interested!
+
+* Pay is dependent on experience but the range is $75-$80/hour
+* Must be a US Citizen or have an active green card
+* *No C2C*.
+* The role is hybrid (1-2 days on site in Seattle, Santa Monica, or San Francisco
+* This role is a 18-month contract role.
+
+* Basic Qualifications
+
+  * 3+ years of meaningful relevant work experience
+  * Strong programming (Scala/Java) and shell scripting skills
+  * Experience with real-time processing technologies like Spark/Storm/Flink
+  * Experience with Hadoop/Hive
+  * Knowledge of cloud big data services and technologies
+  * Knowledge of lambda architecture and data-warehousing concepts
+Preferred Qualifications:
+  * Self-motivated, collaborative, proactive, and capable of committing to results under pressure and ambiguity
+  * Experience in Software Development Lifecycle and its activities
+  * Experience with Couchbase and/or MemSQL
+
+Robert O'Malley
+
+Senior Sourcing & Recruiting Professional
+
+> 845-531-8400
+
+> robert.omalley@roberthalf.com
+
+***
+
+## IT Developer (Senior Cloud Application Developer) - Remote
+`Date posted on this page: July 9, 2024`
+
+I hope this email finds you well. Let me quickly introduce myself. This is Devendra from RighIT Solutions. RighIT is one of the finest niche consulting firms known for being a leader in the ERP space and a top employer to work for. It has been featured in the CIO magazine lately. One of the services it also provides is to recruit top talent for its existing global client base.
+
+I am contacting you for one such opportunity, IT Developer (Senior Cloud Application Developer). Please review the job description and share your updated resume if interested. You may reply to this email or call me at your earliest convenience.
+
+* Title: IT Developer (Senior Cloud Application Developer)
+* Location: Remote
+* Duration: Long-term
+
+* Description:
+
+  * To design, develop, implement and maintain new IT solutions, or changes/enhancements to existing solutions that align with business initiatives and corporate strategies.
+
+* Required:
+  * Established track record with Kafka technology, with hands-on production experience and a deep understanding of the Kafka architecture and internals of how it works
+  * Design, develop, and manage Kafka-based data pipelines
+  * Recent experience with large Event driven financial transactions to external sources (on-prem to cloud)
+  * Advanced experience and programming knowledge in distributed Java and SpringBoot
+
+* Plus:
+  * Experience with both Oracle Cloud Infrastructure and Oracle Integration Cloud
+  * Experience with Azure Cloud, Azure Kubernetes Service, Docker, and Event Hubs
+
+Best Regards,
+
+Devendra Kumar
+
+> Devendra.Kumar@RightIT.com
+
+> 7575160683
+
+> RightIT.com
+
+***
+
+## DevOps Engineer - Austin, TX / Sunnyvale, CA
+`Date posted on this page: July 9, 2024`
+
+Greetings!
+Hope you are doing well .
+
+* Job Title : DevOps Engineer
+* Location: Austin , TX/Sunnyvale , CA
+* Employment type : Long term Contract – W2
+
+* Job Description-                                     
+  * We are seeking a skilled DevOps Engineer who is passionate about operational excellence through automation and engineering processes. As a DevOps Engineer, you will play a crucial role in ensuring the seamless integration of development and operations processes, to deliver best in class and highly available systems.
+
+  * You will work with the application development teams to understand infrastructure requirements, while promoting efficiency, scalability, security, and reliability throughout the software lifecycle. Your expertise in cloud platforms, automation, and infrastructure management will be crucial to the success of our projects. 
+
+* The main responsibilities for this position include:
+
+  * Design and implement engineering processes to maximize the effectiveness of development teams by simplifying the process of building, deploying, and operating software.
+  * Assess current application security to develop threat models and assessments.
+  * Provide guidance to the engineering organization on navigating security and compliance requirements.
+
+* Key Qualifications :
+
+  * 5+ years proven experience as a DevOps Engineer or in a similar role.
+  * Proven experience as a software engineer or architect.
+  * Proficiency with containerization and orchestration technologies such as Docker, Kubernetes or equivalent.
+  * Proficiency with programming and scripting languages such as Ruby, Python, Node or Bash.
+  * Experience with configuration management tools (e.g. Ansible, Terraform).
+  * Proficiency in CI/CD using Jenkins, GitHub Actions or similar systems.
+  * Proficiency with logging and observability technologies such as Prometheus, Grafana, Splunk or similar
+  * Experience with large-scale distributed data systems such as Hadoop, Redshift, Hive, Spark, etc...
+  * Experience integrating security practices into all stages of the software development lifecycle.
+  * Experience with preparing and executing PCI, SOC2, SOX, or other compliance audits
+  * Continuously work with the engineering teams to improve reliability, implementing actionable monitoring framework and be part of production on-call.
+  * Analytical & problem solving skills, ability to communicate ideas clearly.
+  * Excellent communication and collaboration abilities, with a strong focus on teamwork.
+ 
+If comfortable and interested for the role , Please help with an updated resume and suggest a good time we can connect to coordinate to discuss more .
+
+Thanks & Regards
+
+Akash Chaudhary
+
+Talent Acquisition Lead – North America
+
+> Email:akash.chaudhary@tekishub.com
+
+> Phone : 3024016548 Ext -507
+
+> www.tekishub.com
+
+***
+
+## Java Backend Developer - Woonsocket RI or Dallas, TX or Chicago IL or New Jersey
+`Date posted on this page: July 9, 2024`
+
+Hope you are doing well!            
+
+My name is Darshik, and I was wondering if you are available in the Job market these days. I do have a fulltime requirement with my client, please have a look at the Job description and if you are comfortable with the requirement then kindly share your updated resume at darshik@aptask.com or give a call on my no. 551-373-4830.
+
+* Job Title: Java Backend Developer
+* Location: Woonsocket RI or Dallas, TX or Chicago IL or New Jersey (onsite)
+* Job Type: Fulltime
+
+* Job Description: 
+
+  * Java, Springboot, Microservices, GCP
+  * Required Technical Skill Set 
+  * Expertise in Java and Springboot 
+  * Good Exposure to GCP tool stack and hands-on working experience
+
+* Technical Skills:
+  * Overall 3-7 years of professional experience 
+  * Experience developing microservices and cloud native apps using Java/J2EE, REST APIs, Spring Core, Spring MVC Framework, Spring Boot Framework JPA (Java Persistence API) (Or any other ORM), Spring Security and similar tech stacks (Open source and proprietary) 
+  * Experience working with Unit testing using framework such as Junit, Mockito, JBehave 
+  * Build and deploy services using Gradle, Maven, Jenkins etc. as part of CI/CD process 
+  * Experience working in Google Cloud Platform –  
+  * GCP knowledge is mandatory for offshore 
+  * GCP knowledge is preferred for onshore, but any one cloud knowledge is mandatory 
+  * Experience with any Relational Database (Oracle, PostgreSQL etc.) 
+  * Soft skills 
+  * Designing, developing, and implementing custom software and database application capabilities with limited oversight 
+  * Excellent communication skills – design-related conversations, ability to build and nurture good relationships and foster an environment for collaboration 
+  * Acting as a member of the team supporting teammates and collaborating with a do what it takes attitude to ensure project and team success 
+  * Strong Customer orientation 
+  * Excellent written and oral communication skills 
+  * Excellent listening and interpersonal skills 
+  * Ability to communicate ideas in both technical and user-friendly language.
+
+Darshik Rajput
+
+> ApTask | Certified MBE
+
+> 120 Wood Ave South Suite # 300
+Iselin, NJ 08830
+
+> Email: darshik@aptask.com
+
+> Office: 551-373-4830
+
+***
+
+## AWS Cloud Architect - Torrence ,CA(Onsite)
+`Date posted on this page: July 9, 2024`
+
+Hope you are doing great!!!
+My name is Ayushi Agrawal and I am working as Senior Technical Recruiter at TekisHub Consulting Services, is a national recruiting company which partners with many of the leading employers in the Life Sciences, IT, and Financial Services sectors.
+
+One of our Client has a current opening at a competitive rate, for a multiple  DEMAND professional to add to their team. I wanted to reach out to you today about the below position .
+
+Appreciated if you can provide me your Updated Resume in MS-Word format with expected Salary/ Rate and the best time to reach you on phone or you can reply back to this email or call/text me at below mentioned contact details Below are some key highlights of the position, if this is of interest please let me know. I would be happy to arrange a time to discuss the details and /or to further determine which types of opportunities you may be interested in exploring 
+
+* Role: AWS Cloud Architect
+* Location: Torrence ,CA(Onsite)
+* Hiring mode: Full-Time
+
+* Job Description:
+
+  * Responsibilities / Expectations:
+    * Author the overall solution architecture & design (HLD, LLD…) for systems/applications (medium to large) by understanding the customer needs and the requirements.
+    * Good Knowledge on Supply Chain and Consumer Goods domains.
+    * Architect, design and develop applications on Cloud
+    * Understanding bundled/unbundled Packaged products and Architecting related interfaces Product
+    * Evaluation and implementation in Greenfield (and uncertain) environments.
+    * Create technically sound solutions for complex and non-standard vanilla assignments
+    * Provide technical leadership through the implementation.
+    * Conduct code reviews and mentor/direct developers as required
+    * Assist on consulting/advisory services for customers digital transformation journey
+    * Conducting PoC’s / PoT’s and position papers and recommending the right solutions
+    * Contribute to the business development activities by working on the proposal responses and getting involved in the customer presentations
+    * Contribute towards development of IP’s, Assets, solutions and accelerator kits around the service offerings
+    * Self motivated person to learn new technologies and industry models and keep themselves up to date. Leverage Wipro’s internal / extended training platform to stay up to date with the industry changes
+    * Be able to provide thought leadership through sharing technical best practices/insights, publishing articles, whitepapers and through participation in select technology forums either internally or externally
+
+* Skills:
+
+  * Hands on Java/J2EE Full Stack technologies
+  * Working in-depth hands-on technical knowledge in AWS Resources Storage, Networking, Security, Identity, Management and all the related Resources.
+  * Migration legacy applications to AWS
+  * Deep understanding of cloud computing technologies, business drivers, and emerging computing trends
+  * Single Page Architecture (SPA) and the Javascript frameworks like Angular JS
+  * API Management solutions
+  * Microservices and containers
+  * Cloud Native Architectures, Cloud foundry, serverless architectures
+  * CI/CD, DevOps and agile delivery
+  * Decent exposure to IoT, Blockchain
+  * Event processing, cognitive solutions
+  * Excellent Communication skills
+  * Stakeholder management skills
+
+Thanks and Best Regards,
+
+Ayushi Agrawal
+
+> TekisHub Consulting Services
+
+> 1000 N West Street, Suite 1200, Wilmington, DE, 19801
+
+> ayushi.a@tekishub.com | (D) 302-549-3045 Ext :404
+
+> Linkedin: linkedin.com/in/ayushi-agrawal-010399176
+
+> Global : USA | Canada | India | Singapore | UAE
+
+> India : Hyderabad | Bangalore | Noida | Lucknow
+
+> Note: For any escalation or queries please reach out to support@tekishub.com
+
+***
+
+## Backend Engineer - San Francisco
+`Date posted on this page: July 9, 2024`
+
+* The Duckbill Group (aka: Corey Quinn and Mike Julian, they are the ones with the snarky take on AWS and cost management) are hiring for a Backend Engineer (engineer #2) based in San Francisco to join a team building a new SaaS product in the cloud cost management space. We are only a few months in, so you'll be architecting and owning systems, and generally being in charge of 50% of engineering for the initial effort.
+
+* Corey and Mike have been consulting for the specific enterprise cost management space for 5 years--- they’ve got a unique edge on knowledge, experience, and data access. They’re building a very different product from the dime-a-dozen cost optimization SaaS startups that show up on HN every month. They have some unfair advantages when it comes to building a startup in this space😊, from existing enterprise clients, to Corey’s uncanny ability to cut through the noisy marketing space with authenticity.
+
+* Our tech stack includes AWS, Python + Flask, React, PostgreSQL, ClickHouse, Typescript. While experience with AWS billing data (Cost & Usage Report) is a nice-to-have, it's not required.
+
+If you are interested in joining a dynamic and innovative team, and if you meet the requirements outlined above, I would love to discuss this opportunity with you in more detail. Please feel free to reach out to me at your earliest convenience.
+
+Thanks,
+
+Jeff Graves
+
+Lead Talent Acquisition Partner- Skyway
+
+> Jeff@skyway.cloud
+
+> 206-551-5270
+
+***
+
 ## API Architect - Atlanta, GA
 `Date posted on this page: July 8, 2024`
 
