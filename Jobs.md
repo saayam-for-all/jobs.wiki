@@ -1,6 +1,81 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+## Software Engineer: Cloud Orchestration Systems - III - Santa Clara, CA
+`Date posted on this page: July 9, 2024`
+
+My name is Shubham and I'm an IT recruiter at Talent Software Services, Inc. Our records show that you are an experienced IT professional with experience as Software Engineer: Cloud Orchestration Systems - III.  This experience is relevant to one of my current openings that I would like to connect with you about.
+
+* Job Title: Software Engineer: Cloud Orchestration Systems - III
+* Location: Santa Clara, CA (Hybrid Role)
+* Duration: 5+ Months Contract (with possible extension)
+
+* Job Description:
+
+  * Senior Engineer with expertise in MLOps and DevSecOps. The role demands a solid grasp of machine learning operations, DevSecOps practices, and integrating security within the CI/CD pipeline. Should possess a robust software engineering background, automation skills, and a zeal for enhancing system reliability and security.
+
+* MLOps:
+  * Develop scalable, reliableMLinfrastructure.
+  * AutomateMLmodel deployment, monitoring, and management.
+  * Implement data versioning, model training, and experimentation best practices.
+  * StreamlineMLworkflow in collaboration with engineers.
+  * Optimize model reproducibility and performance.
+
+* DevSecOps:
+  * Integrate security into the CI/CD pipeline.
+  * Perform security audits and vulnerability assessments.
+  * Manage tools like static code analysis, SAST, and Trivy.
+  * Enforce security standards with development teams.
+  * Develop dashboards for pipeline health and security metrics monitoring.
+
+* CI/CD:
+  * Design and maintain robust CI/CD pipelines.
+  * Optimize build processes for efficiency.
+  * Implement Continuous Build and Test strategies.
+  * Automate testing, deployment, and monitoring with GitHub Actions.
+  * Analyze and act on pipeline performance metrics.
+
+* Collaboration and Communication:
+  * Engage with cross-functional teams to meet their needs.
+  * Mentor junior engineers.
+  * Participate in architecture reviews focusing on security and performance.
+  * Communicate project status, risks, and metrics effectively.
+
+* Required Skills and Experience:
+  * Bachelor's degree in computer science, Engineering, or related fields.
+  * 5+ years in software engineering with a focus on DevOps, DevSecOps, orMLOps.
+  * Proficient in Python, Java, or Go.
+  * Experienced with CI/CD tools like GitHub Actions, Jenkins, Azure DevOps.
+  * Knowledgeable in Docker, Kubernetes, and Azure.
+  * Familiar with machine learning frameworks and libraries.
+  * Strong problem-solving, attention to detail, communication, and teamwork skills.
+
+* Preferred Qualifications:
+  * Experience with IaC tools like Ansible, BiCep.
+  * Security or cloud certifications.
+  * Experience with monitoring and logging tools.
+  * Knowledge of regulatory requirements and compliance.
+
+* Job Function: Please be informed that this role requires 70% of work on DevSecOps and 30% on MLOps.
+
+If you are qualified, available, interested, planning to make a change, or know of a friend who might have the required qualifications and interest, please call me ASAP at (408) 239-4673, even if we have spoken recently about a different position.  If you do respond via e-mail please include the best phone number for me to reach you at.  In considering candidates, time is of the essence, so please respond ASAP.  Thank you!
+
+Sincerely,
+
+Shubham Kataria
+
+Associate Recruiter
+
+> shubham.kataria@talentemail.com
+
+> (408) 239-4673
+
+> Talent Software Services, Inc.
+
+> 5353 Wayzata Blvd, Suite 200
+St. Louis Park, MN 55416 
+
+***
 
 ## Backend Developer - Woonsocket RI/Dallas, TX, Chicago IL, New Jersey
 `Date posted on this page: July 9, 2024`
