@@ -1,6 +1,59 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+## MERN Application Architect with Program Manager Experience - Seattle, WA
+`Date posted on this page: July 9, 2024`
+
+Greetings,
+Hope you are doing great!!
+ 
+This is Gurpreet Singh from EHUB Global. Please send me the updated resume with your salary expectation for this potential opportunity.
+
+* Position: MERN Application Architect with Program Manager Experience
+* Location: Seattle, WA (100% onsite only from Day 1)
+* Type: Fulltime
+
+* Strong experience building scalable web-based applications using React js, Node js.
+* Strong experience developing cloud-based applications within cloud preferably Azure
+* Client coordination with good communication skills.
+* Proactive coordination with Offshore team.
+* Project Delivery experience following AGILE/SCRUM methodology
+* Excellent communication and collaboration skills, with the knack to win grow business within the account.
+ 
+
+* Required Skills/Experience:
+  * 4+ years of full-stack web application development experience with JavaScript, HTML and CSS.
+
+  * 4+ years of experience in developing web services using Node.js.
+
+  * 4+ years of experience in responsive web design and front-end framework – ReactJS, Redux, NestJS
+
+  * 4+ years of experience in building highly available, scalable Azure Cloud based infrastructure/applications for cloud native systems and enterprise integrations.
+
+  * 8+ years of experience in Project/ program management with excellent stakeholder management and sales skills.
+
+I Will appreciate your reply or please do refer to friends or colleagues. If you are looking for a new opportunity in the market, please share your interest.
+
+Have a Great Day!!
+
+Best Regards,
+
+Gurpreet Singh
+
+Account Coordinator
+
+> gurpreet.s@ehub.global
+
+> www.ehub.global
+
+> Ehub Global
+
+> M: 214-751-8342
+
+> 17304 Preston Road Suite 800, Dallas, TX, 75252
+
+***
+
 ## Software Engineer: Cloud Orchestration Systems - III - Santa Clara, CA
 `Date posted on this page: July 9, 2024`
 
