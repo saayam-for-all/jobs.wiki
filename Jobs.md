@@ -1,6 +1,78 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+## Staff Engineer - Digital Analytics- Remote
+`Date posted on this page: July 10, 2024`
+
+Our  client is conducting a search for a Staff Engineer - Digital Analytics and I thought you might be interested.  I have included my contact information and a brief job description.  If you are interested in pursuing this opportunity please reply to this email with an up-to-date copy of your resume in WORD format. Thanks so much, I hope to hear from you soon!
+
+Staff Engineer - Digital Analytics - 24-08625
+
+* Location: Remote
+* Position Type: Right to Hire
+* Duration: 3 Months, Contract-to-Hire
+* Staff Engineer - Digital Analytics
+> Notes: Only W2
+
+Our Staff Engineer is a lead member of the engineering staff working across the organization to provide a friction-less experience to our customers and maintain the highest standards of protection and availability. Our team thrives and succeeds in delivering high-quality technology products and cost-effective platforms that's future proof in a hyper-growth environment where priorities shift quickly. The ideal candidate has broad and deep technical knowledge, typically ranging from Tag Management (Open-source, Tealium, Adobe Launch and Analytics, Google Analytics etc.), Experimentation (Open-source, Adobe Test and Target etc.), eCommerce architecture, to near real-time event and client side data capture, web/mobile data analytics and metrics. The candidate will lead solution architecture and the build of data capture, data analytics open-source solutions and services that helps GEICO strengthen our first part data collection, validation, experimentation, and better gain customer insights, effective Marketing measurement, and improvement digital experience. 
+
+* Position Responsibilities:  
+  * Focus on end to end digital analytics platform and first party data strategy from collection to validation, to analytics, optimization, and reporting, and provide leadership to the engineering teams
+  * Lead the design and implementation of open-source tag management capabilities and web/mobile integration in an event driven architecture framework to collect customer behavior data near real-time.
+  * Increased focus on quality of the solution. This includes architectural aspects related to performance, scalability, availability, security, and maintainability
+  * Utilize your passion for data exploration to produce high quality, accurate data that can be utilized in reports with visualizations to empower outstanding business decisions
+  * Own complete solution across its entire life cycle
+  * Define patterns and solutions for complex problems.
+  * Define, create, and support reusable application components/patterns from a business and technology perspective
+  * Influence and build vision with product managers, team members, customers, and other engineering teams to solve complex problems for building enterprise class business applications
+  * Accountable for the quality, usability, and performance of the solutions
+  * Lead in design sessions and code reviews to elevate the quality of engineering across the organization
+  * Spearhead new feature use (innovate within existing tooling)
+  * Spearhead new software acquisition and use (innovate with new tooling)
+  * Adopt streamlined testing and effective operation strategies and utilize tools such as Observepoint, debugger, Chrome Developer or Charles proxy.
+  * Familiar with OneTrust, Quantum Metric, Branch in relation to TMS and script execution
+  * Mentor more junior team members professionally to help them realize their full potential
+  * Consistently share best practices and improve processes within and across teams such as data layer specifications, TMS governance, and ways to reduce page complexity and improving performance
+
+* Qualifications:
+  * Fluency and specialization with modern languages such as Java, Golang including object-oriented design
+  * Experience in building products using a micro-services architecture and extensible REST and/or GraphQL APIs
+  * Experience building the architecture and design of new and current systems (architecture, design patterns, reliability, and scaling) 
+  * Experience with continuous delivery and infrastructure as code
+  * Fluency in DevOps Concepts, Cloud Architecture and Azure DevOps Operational Framework 
+  * Experience with application monitoring tools and performance assessments
+  * Strong understanding of cloud infrastructure concepts, platforms, and technologies
+  * Ability to excel in a fast-paced, startup-like environment
+  * Knowledge of developer tooling across the software development life cycle (task management, source code, building, deployment, operations, real-time communication)
+  * Experience in Architecture and Navigation Architecture components , provide architecture assessment and proposals
+  * Strong critical thinking, decision making, and problem-solving skills
+  * Excellent verbal/written communication skills, with the ability to effectively communicate to both senior leadership and highly technical personnel
+  * Understanding of data modeling and AI concepts is desired
+
+* Experience:
+  * 15+ years of professional software development experience within a Java framework (J2EE, web containers and Java)
+  * 5+ years of experience with architecture and design
+  * 5+ years of experience with AWS, GCP, Azure, or another cloud service 
+  * 4+ years of experience in open-source frameworks
+  * 4+ years of experience in tag management and digital data analytics
+
+* Education:
+  * Bachelor's degree in Computer Science, Information Systems, or equivalent education or work experience
+
+Best Regards,
+
+Harsh Jaiswal, Talent Advocate
+
+> Ph: (603) 610-6281 / Fax: 800-775-3135
+
+> hjaiswal@gttit.com / www.gttit.com
+
+> Global Technical Talent, Inc. - All current GTT Openings
+
+> 233 Vaughan St. Suite 102
+Portsmouth, NH 03801
+
+***
 ## Software Engineer - Remote
 `Date posted on this page: July 10, 2024`
 
