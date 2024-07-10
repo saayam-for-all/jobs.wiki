@@ -1,6 +1,177 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+## Sr. Back-end Software Engineer - San Francisco, CA
+`Date posted on this page: July 10, 2024`
+
+We at Cerebra Consulting, Inc. have an exciting job opening with one of our clients. Please go through the job description below and if you are interested, share your update resume with contact details.
+* Position: Sr. Back-end Software Engineer, Omni Promotions Engine
+* Location: San Francisco, CA (2-days a week)
+* Contract: 6-12 months then convert to FTE
+
+* Qualifications:
+  * Java programming language
+  * Experience building microservices (Spring Boot or Similar)
+  * Experience working with any big cloud providers (Azure preferred but AWS or GCP works too)
+  * Deploy apps in the cloud
+  * Working with DevOps Engineers for CI/CD pipelines
+  * Kafka messaging experience
+
+* Position Summary
+  * Technology:
+    * Our technology team works fast and smart. With San Francisco as our home, we take bringing new tech to market seriously, developing the latest in mobile technologies, scalable architecture, and the coolest in-store client experience. We love what we do and we have fun doing it. The Technology group is comprised of motivated self-starters and true team players that are absolutely integral to the growth of Sephora and our future success.
+
+  * Your role at Sephora:
+    * As a Senior Software Engineer you will design, develop, upgrade and support applications that will enhance the overall digital experience of our end users and systems that consume services provided by one of the best considered Omni Promotions Engine in retail industry. Reporting to the Engineering Manager, you will work closely with extremely talented peers, engineers from cross functional teams, leads and architects to understand and brainstorm on omni-channel solutions and design patterns required to solve a specific problem at hand. Come be a part of the team that is chartered to deliver best of the breed solutions in Promotions space.
+
+  * Responsibilities
+    * Technical design, development and delivery of complex features and enhancement of the Omni Promotions Engine APIs
+    * Develop secure and high-quality production code, and actively participate in code review and test solutions to ensure it meets best practice specifications.
+    * Drive conversations with offshore team and able to assign the tasks and review the completeness of those tasks.
+    * Work across entire tech stack from enterprise applications services to data base.
+    * Conduct POCs related to promotions for omni channels.
+    * Contribute to the overall system design, architecture, security, scalability, reliability and performance of the omni promotions engine API’s.
+    * Serves as a subject matter expert on the projects related to Omni Promo Engine domain.
+    * Participate in sprint releases with close to zero tolerance on delivery slippages.
+    * Able to quickly understand the business domain of promotions for dotcom and retail channels.
+    * Proactively monitor, identify, isolate and resolve problems to avoid impact on the business.
+    * Ensure all teams related incident tickets are handled appropriately within the SLA’s.
+We’re excited about you if you have:
+    * 6+ years of hands-on experience in planning, designing, developing and delivering enterprise solutions with excellent debug and troubleshooting skills.
+    * Strong experience with Java/J2EE, Spring, Spring Boot frameworks, JBoss and other web related technologies
+    * First-hand experience in designing, deploying and managing RESTful APIs using JSON message structures
+    * Hands-on experience with designing cloud-based applications using micro services architecture and best practices preferably on MS Azure cloud platform
+    * Highly preferred if you have experience with decomposing monolith application into micro services
+    * Hands-on experience with Istio service mesh, Feign client for third party calls, service discovery, Prometheus and Azure logging
+    * Implemented monitoring and alerts dashboards using Splunk, Nagios and App Dynamics
+    * Hands-on experience with queueing and streaming solutions such as Kafka, JMS, Coherence, etc
+    * Hands-on experience with My SQL, MS SQL and any other No SQL databases
+    * Preferred to have first-hand experience on the Talon.One promo engine tool
+    * Ability to identify performance bottlenecks and use good coding standards and design patterns to avoid them in the first place
+    * Working experience with GitHub, Jenkins and other dev ops related tools & applications
+    * Highly self-motivated, independent, efficient and work under pressure with a solid sense for setting priorities
+    * Ability to work in a fast-paced (startup like) agile development environment
+    * Friendly, articulate, and interested in working in a fun, small team environment
+    * Experience working in the retail industry with a large-scale enterprise organization, ecommerce, marketing and self-serviceable applications will be a plus
+    * BS or MS in Computer Science or equivalent; MS preferred
+
+Thanks and Regards
+
+Seshasai Mindi
+
+Account Coordinator
+
+> Cerebra Consulting Inc, 270 Lancaster Ave, Suite-D2, Malvern, PA 19355
+
+> Phone| 484- 874-0067 x128 Fax| 215- 933-6897 Cell| 4848740067
+
+> Website| www.cerebra-consulting.com
+
+***
+
+## Senior Engineer - MLOpsand DevSecOps - Santa Clara CA
+`Date posted on this page: July 10, 2024`
+
+Hope you are doing well!
+
+My name is Divyanshi, recruiting specialist with CYNET SYSTEMS. We are a national recruiting company which partners with many of the leading employers in US and Canada. Find more about us at www.cynetsystems.com  . You may also visit our career site at jobs.cynetsystems.com .
+
+We have an opportunity for Senior Engineer - MLOpsand DevSecOps with one of our clients in Santa Clara CA.
+
+Please see the job details below and let me know if you would be interested in this role. If interested, please send me a copy of your resume, your contact details, your availability and a good time to connect with you or you may contact me on (480) 885-0742. 
+
+* Title: Senior Engineer - MLOpsand DevSecOps
+* Location: Santa Clara CA
+* Terms: Contract
+
+* Job Description:
+
+  * Responsibilities:
+    * Develop scalable, reliable Client infrastructure.
+    * Automate Client model deployment, monitoring, and management.
+    * Implement data versioning, model training, and experimentation best practices.
+    * StreamlineMLworkflow in collaboration with engineers.
+    * Optimize model reproducibility and performance.
+    * Integrate security into the CI/CD pipeline.
+    * Perform security audits and vulnerability assessments.
+    * Manage tools like static code analysis, SAST, and Trivy.
+    * Enforce security standards with development teams.
+    * Develop dashboards for pipeline health and security metrics monitoring.
+    * Design and maintain robust CI/CD pipelines.
+    * Optimize build processes for efficiency.
+    * Implement Continuous Build and Test strategies.
+    * Automate testing, deployment, and monitoring with GitHub Actions.
+    * Analyze and act on pipeline performance metrics.
+
+  * Collaboration and Communication:
+    * Engage with cross-functional teams to meet their needs.
+    * Mentor junior engineers.
+    * Participate in architecture reviews focusing on security and performance.
+    * Communicate project status, risks, and metrics effectively.
+
+  * Required Skills and Experience:
+    * Bachelor's degree in computer science, Engineering, or related fields.
+    * 5+ years in software engineering with a focus on DevOps, DevSecOps, orMLOps.
+    * Proficient in Python, Java, or Go.
+    * Experienced with CI/CD tools like GitHub Actions, Jenkins, Azure DevOps.
+    * Knowledgeable in Docker, Kubernetes, and Azure.
+    * Familiar with machine learning frameworks and libraries.
+    * Strong problem-solving, attention to detail, communication, and teamwork skills.
+
+  * Preferred Qualifications:
+    * Experience with IaC tools like Ansible, BiCep.
+    * Security or cloud certifications.
+    * Experience with monitoring and logging tools.
+    * Knowledge of regulatory requirements and compliance.
+    * Please be informed that this role requires 70% of work on DevSecOpsand 30% onMLOps.
+
+Regards,
+
+Divyanshi Dwivedi
+
+> Cynet Systems
+
+> A: 21000 Atlantic Blvd, # 700, Sterling VA 20166
+
+> D: (480) 885-0742 | E: divyanshi.d@cynetsystems.com
+
+> Website: www.cynetsystems.com
+
+***
+
+## Oracle Cloud Solutions Architect - Remote
+`Date posted on this page: July 10, 2024`
+
+* Role: Oracle Cloud Solutions Architect
+* Location: Remote
+* Duration: 6+ months
+* Interview:  Video/Skype
+  * Oracle Cloud – OCI Gen2/Gen3, integrations, reporting
+  * Functional system architecture knowledge
+  * Understanding of business processes
+
+* Minimum Skill(s) Requirements:
+  * Oracle Cloud – OCI Gen2/Gen3, integrations, reporting
+  * Functional system architecture knowledge
+  * Understanding of business processes
+  * Ability to identify impacts of changes to the application
+  * Cloud Security
+  * Integration and migration strategies
+  * Technical Documentation
+  * Problem Solving and Troubleshooting
+  * Must complete a hirevue at some point
+
+Adarsh Gupta| Technical Recruiter
+
+> KPG99,INC
+
+> MBE Certified Firm 
+
+> Direct:  609 357 9436 | adarsh@kpgtech.com  | www.kpgtech.com 
+
+> 3240 E State St EXT , Hamilton, NJ 08619
+
+***
 ## Staff Engineer - Digital Analytics- Remote
 `Date posted on this page: July 10, 2024`
 
