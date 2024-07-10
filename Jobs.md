@@ -1,6 +1,118 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+## Software Engineer - Remote
+`Date posted on this page: July 10, 2024`
+
+Hope you are doing great !
+Please find the Job description given below and let me know if you are interested in the position. 
+
+* Job Title: Software Engineer
+* Location: 100% remote, off-site (initial on-site presence required in Annapolis, MD)
+* Duration: 12 months Contract
+* Client: CGC/AOC
+* Visa: USC
+
+Job Summary: Our client is looking for two (2) Remote Software Engineers to design, develop, and maintain key applications undergoing rewriting. This role focuses on event-driven design, Spring Boot, microservices architecture, Kubernetes, React, Elastic search, and either RabbitMQ or Kafka.
+
+* Qualifications:
+  * Bachelor’s degree in computer science or related field.
+  * Need degree certification, which is required for this role.
+  * 10 years of experience in software development preferred.
+ 
+* Responsibilities:
+  * Design and Development:
+    * Collaborate with teams to design and implement software solutions.
+    * Apply event-driven design principles and develop microservices using Spring Boot.
+    * Create responsive UIs with React.
+
+  * Message Brokers:
+    * Utilize RabbitMQ or Kafka for message queuing and event streaming.
+    * Understand architectural differences between RabbitMQ and Kafka.
+    * Implement message producers and consumers.
+
+  * Deployment and Infrastructure:
+    * Deploy microservices to Kubernetes clusters via CI/CD pipelines.
+    * Monitor and troubleshoot production systems.
+    * Optimize application performance and scalability.
+
+  * Quality Assurance:
+    * Write unit tests achieving 85% coverage and participate in code reviews.
+    * Conduct system testing and debugging.
+
+  * Documentation and Communication:
+    * Document technical specifications and design decisions.
+    * Create sequence diagrams for major use cases.
+    * Collaborate with product managers and designers on requirements.
+
+  * Reporting:
+    * Provide weekly project progress reports.
+    * Complete weekly time reporting and additional reports as required.
+
+  * Skills and Experience:
+    * Proficiency in event-driven design, Spring Boot, and microservices.
+    * Experience with RabbitMQ or Kafka, Kubernetes, React, and Elastic search.
+    * Strong problem-solving abilities and communication skills.
+
+  * Place of Performance:
+    * 100% remote, with initial on-site presence required in Annapolis, MD.
+    * Flexible schedule including evenings, weekends, and on-call support as needed.
+
+Thanks and Regards
+
+NITISH KUMAR
+
+Technical Recruiter  
+
+> HireKeyz Inc
+
+> 10451 Mill Run Circle, Suite 710, Owings Mills, MD -21117
+
+> Number: (443) 832 -6082 | Ext: 156
+
+> Email:  Nitish.k@hirekeyz.com
+
+> LinkedIn: https://www.linkedin.com/in/nitish-singh-472524238/
+
+***
+
+## Java Lead Developer with GCP
+`Date posted on this page: July 10, 2024`
+
+* Job Description:
+
+  * Java Lead Developer with GCP experience
+  * Act as a subject matter expert in data engineering and GCP data technologies.
+  * Work with client teams to design and implement modern, scalable data solutions using a range of new and emerging technologies from the Google Cloud Platform.
+  * Work with Agile and DevOps techniques and implementation approaches in the delivery.
+  * Be required to showcase your GCP Data engineering experience when communicating with clients on their requirements, turning these into technical data solutions.
+  * Be required to build and deliver Data solutions using GCP products and offerings.
+
+* Skill:
+  * Hands on and deep experience working with Java, Google Data Products (e.g. BigQuery, Dataflow, Dataproc, AI Building Blocks, Looker, Cloud Data Fusion, Dataprep, etc.).
+  * Experience in Spark (Scala/Python/Java) and Kafka.
+  * Experience in MDM, Metadata Management, Data Quality and Data Lineage tools.
+  * E2E Data Engineering and Lifecycle (including non-functional requirements and operations) management.
+  * Regulatory and Compliance work in Data Management.
+  * E2E Solution Design skills - Prototyping, Usability testing and data visualization literacy.
+  * Experience with SQL and NoSQL modern data stores.
+
+Job Senior Java Lead Developer with GCP is shared with you. To view the details please follow this [Click here](https://candidateportal.ceipal.com/jobs/job_description/QWJrUktaWUpZUEdsdGp4NTZ1NStwZz09).
+
+> Note: For quick response please email team@inherenttech.com
+
+Swati Nishad
+
+Technical Recruiter
+
+> (Managed services/Staff Augmentation)
+
+> (602) 288-8972
+
+> Swati@inherenttech.com
+
+***
+
 ## MERN Application Architect with Program Manager Experience - Seattle, WA
 `Date posted on this page: July 9, 2024`
 
