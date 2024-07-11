@@ -1,6 +1,141 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+
 ***
+
+## Software Engineer - Mountain View, CA
+`Date posted on this page: July 11, 2024`
+
+Greetings,
+
+Hope you are doing great!!
+This is Gurpreet Singh from EHUB Global. Please send me the updated resume with your salary expectation for this potential opportunity.
+
+* Position: Software Engineer
+* Location: Mountain View, CA (100% onsite from Day 1)
+* Type: Fulltime
+
+* C++ and python – hands-on 10/10 experience
+* Angular/React is nice to have (Not Mandatory)
+
+Will appreciate your reply or please do refer to friends or colleagues. If you would be looking for new opportunity in market please share me your interest I will search good job for you.
+
+Have a Great Day!!
+
+Best Regards
+
+Gurpreet Singh
+
+Account Coordinator
+
+> M: 214-751-8342
+
+> gurpreet.s@ehub.global
+
+> [Ehub Global]( www.ehub.global)
+
+> 17304 Preston Road Suite 800, Dallas, TX, 75252
+
+***
+
+## Java Developer/Lead with Cryptography - Dallas, TX; Austin, TX
+`Date posted on this page: July 11, 2024`
+
+* Role name: Java Developer/Lead with Cryptography
+
+* Role Description:
+
+  * 8+ years of experience.2. Must Have skills – Java, Cryptographic concepts, Cryptographic signing and encryption, Unix/Bash, Network Security, SSL.3. Nice to have skills – Networking and Communication Protocols (SFTP/HTTPS/SSL), Encryption / Decryption, Web Application Security and Cryptography, Splunk, Distributed Systems4. Strong ability to debugging java code, go code5. Creating documentation6. Identifying Anomalies and patterns7. Writing Scripts8. Strong Crypto Graphic concepts like PKI
+
+* Competencies: Core Java, Cryptography
+* Experience (Years): 8-10
+
+* Essential Skills:
+
+ * 8+ years of experience.2. Must Have skills – Java, Cryptographic concepts, Cryptographic signing and encryption, Unix/Bash, Network Security, SSL.3. Nice to have skills – Networking and Communication Protocols (SFTP/HTTPS/SSL), Encryption / Decryption, Web Application Security and Cryptography, Splunk, Distributed Systems4. Strong ability to debugging java code, go code5. Creating documentation6. Identifying Anomalies and patterns7. Writing Scripts8. Strong Crypto Graphic concepts like PKI
+
+* Desirable Skills:
+
+  * 8+ years of experience.2. Must Have skills – Java, Cryptographic concepts, Cryptographic signing and encryption, Unix/Bash, Network Security, SSL.3. Nice to have skills – Networking and Communication Protocols (SFTP/HTTPS/SSL), Encryption / Decryption, Web Application Security and Cryptography, Splunk, Distributed Systems4. Strong ability to debugging java code, go code5. Creating documentation6. Identifying Anomalies and patterns7. Writing Scripts8. Strong Crypto Graphic concepts like PKI
+
+* Country: United States
+* Branch | City | Location: Dallas, TX; Austin, TX
+* Status: Open
+
+* Keywords:
+  * Java, Distributed Systems, Cryptography, Web Applicaiton Security, Unix, Bash, Network Security, Advanced Java
+
+
+With Regards,                                       
+
+Arbaz Qureshi
+
+Us It Recruiter
+
+> Phone: +17326391830
+
+> Email: Arbaz.qureshi@scalable-systems.com
+
+> LinkedIn: https://www.linkedin.com/in/arbaz-qureshi-10a600248/
+
+> Scalable Systems Inc
+
+> Corporate Place South Suite 222.
+Piscataway, NJ-08854, United States
+
+> Website: portal.office.com
+
+***
+
+## JAVA DEVELOPER - San Francisco
+`Date posted on this page: July 11, 2024`
+
+Position: JAVA DEVELOPER
+Location: Onsite in SF Bay Area 2x a week.
+
+* Technology:
+
+  * Our technology team works fast and smart. With San Francisco as our home, we take bringing new tech to market seriously, developing the latest in mobile technologies, scalable architecture, and the coolest in-store client experience.
+  * We love what we do and we have fun doing it. The Technology group is comprised of motivated self-starters and true team players that are absolutely integral to the growth of Sephora and our future success. 
+
+* Responsibilities:
+
+  * Technical design, development and delivery of complex features and enhancement of the Omni Promotions Engine APIs
+  * Develop secure and high-quality production code, and actively participate in code review and test solutions to ensure it meets best practice specifications.
+  * Drive conversations with offshore team and able to assign the tasks and review the completeness of those tasks.
+  * Work across entire tech stack from enterprise applications services to data base.
+  * Conduct POCs related to promotions for omni channels.
+  * Contribute to the overall system design, architecture, security, scalability, reliability and performance of the omni promotions engine API’s.
+  * Serves as a subject matter expert on the projects related to Omni Promo Engine domain.
+  * Participate in sprint releases with close to zero tolerance on delivery slippages.
+  * Able to quickly understand the business domain of promotions for dotcom and retail channels.
+  * Proactively monitor, identify, isolate and resolve problems to avoid impact on the business.
+  * Ensure all teams related incident tickets are handled appropriately within the SLA’s.
+
+* We’re excited about you if you have:
+
+  * 6+ years of hands-on experience in planning, designing, developing and delivering enterprise solutions with excellent debug and troubleshooting skills.
+  * Strong experience with Java/J2EE, Spring, Spring Boot frameworks, JBoss and other web related technologies
+  * First-hand experience in designing, deploying and managing RESTful APIs using JSON message structures
+  * Hands-on experience with designing cloud-based applications using micro services architecture and best practices preferably on MS Azure cloud platform
+  * Highly preferred if you have experience with decomposing monolith application into micro services
+  * Hands-on experience with Istio service mesh, Feign client for third party calls, service discovery, Prometheus and Azure logging
+  * Implemented monitoring and alerts dashboards using Splunk, Nagios and App Dynamics
+  * Hands-on experience with queueing and streaming solutions such as Kafka, JMS, Coherence, etc
+  * Hands-on experience with My SQL, MS SQL and any other No SQL databases
+  * Preferred to have first-hand experience on the Talon.One promo engine tool
+  * Ability to identify performance bottlenecks and use good coding standards and design patterns to avoid them in the first place
+  * Working experience with GitHub, Jenkins and other dev ops related tools & applications
+  * Highly self-motivated, independent, efficient and work under pressure with a solid sense for setting priorities
+  * Ability to work in a fast-paced (startup like) agile development environment
+  * Friendly, articulate, and interested in working in a fun, small team environment
+  * Experience working in the retail industry with a large-scale enterprise organization, ecommerce, marketing and self-serviceable applications will be a plus
+  * BS or MS in Computer Science or equivalent; MS preferred
+  
+BANGI.AKHIL@CEREBRA-CONSULTING.COM
+
+***
+
 ## Sr. Back-end Software Engineer - San Francisco, CA
 `Date posted on this page: July 10, 2024`
 
