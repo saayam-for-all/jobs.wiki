@@ -1,5 +1,51 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+***
+
+## Software Engineer (Scala, Java, SQL) - Sunnyvale CA
+`Date posted on this page: July 12, 2024`
+
+This is Aman from Agama
+
+Hope you are doing great!
+I have an urgent requirement as below, let me know your interest ASAP!
+
+* Role: Software Engineer (Scala, Java, SQL)
+* Location: Sunnyvale CA-Hybrid-2x/week
+* Pay: $50 W2/hr
+* Duration: 12 Months Contract
+
+* Job Description:
+
+  * Designing, developing, and testing robust, scalable APIs using REST or GraphQL.
+  * Building and maintaining efficient and reliable code, with a keen eye for detail and problem solving.
+  * Working with SQL and NoSQL databases, ensuring optimal performance and data integrity.
+  * Contributing to all phases of the development lifecycle, from concept and design to testing.
+  * Collaborating with frontend developers to integrate userfacing elements with server side logic.
+  * Implementing security and data protection measures.
+  * Identifying and resolving performance and scalability issues.
+  * Participating in code reviews to maintain highquality code.
+  * Coordinating with different teams for cross functional requirements.
+
+Thanks,
+
+Aman Sharma
+
+Talent Acquisition | Agama Solutions Inc
+
+> [aman@agamasolutions.com](aman@agamasolutions.com) | [www.agamasolutions.com](www.agilocity.ca) | [www.agilocity.ca](www.agilocity.ca)
+
+> Desk: +1(510) 556 0905 | Fax: +1 (510) 796-9303
+
+> Follow on [LinkedIn](https://www.linkedin.com/in/amanchugh9/)
+
+> Agama Solutions Inc. (USA) | Agilocity Staffing and IT Solutions Inc. (Canada)
+
+> USA Headquarters:
+39159 Paseo Padre Pkwy, Suite#215, Fremont, CA 94538,USA
+
+> Canada Office:
+1285 West Broadway, Suite 600,Vancouver BC V6H 3X8, Canada
 
 ***
 
