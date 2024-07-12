@@ -1,6 +1,40 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+## Senior Java Developer - Sunnyvale, CA
+`Date posted on this page: July 12, 2024`
+
+Hope you are doing well.
+One of my clients urgently hiring on below position, please share updated resume so that I can proceed to submit your profile.
+
+* Position: Senior Java Developer
+* Location: Sunnyvale, CA (Day One Onsite)
+* Duration: Full Time
+
+* Job Description:
+
+  * 8+ years of Java, J2EE & Spring Boot development experience Should have 2+ years of experience as a Technical Lead Proficient 
+  * experience with building Java Micro Services using Java 8/11, Spring & Spring boot Experienced in GIT, GitHub or other distributed version control system 
+  * Deep understanding & experience in Java (Collections & Threads), design concepts, patterns and coding standards 
+  * Proficient in Object Oriented programming and design patterns Back End Development including Relational Database Management Systems 
+  * Experience with No SQL database like Mongo Independent thinker that can identify problems and provide creative solutions 
+  * Strong analytical and problem-solving skills 
+  * Good communicator and team player 
+  * Experience and ability to lead the team by providing design and technical guidance and also proactively any remove blockers to help them progress efficiently Embody passion for new technology and open source and a believer in continuous improvement of skills
+
+Thanks & Regards,
+
+Chinu Kashyap     
+
+Sr. Technical Recruiter       
+
+> Synchrony Systems Inc|| 3 Ethel Rd, Suite # 313, Edison NJ 08817
+
+> Desk: 848-888-9571 || Mobile: 737-238-9544
+
+> Email: [chinu.kashyap@synchronycorp.com](mailto:chinu.kashyap@synchronycorp.com)
+
+***
 
 ## Software Engineer (Scala, Java, SQL) - Sunnyvale CA
 `Date posted on this page: July 12, 2024`
