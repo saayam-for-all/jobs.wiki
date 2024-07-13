@@ -1,6 +1,103 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+## Full Stack Developer - Remote
+`Date posted on this page: July 12, 2024`
+
+The direct client is Netflix
+* Title: Full Stack Developer
+* Duration: 12+ Months
+* Location: Remote, United States PST HOURS
+* W2 only (no CTC or H1B Transfer)
+
+  * Needs a FullStack Developer to work in React/Typescript on FE and Java, Spring Boot BE.  They don’t have a UI team, so hence the need for Full Stack, though this will lean a little more backend they still need strong React.  
+  * Also, AWS deployment needs Rest APIs.  
+  * SOAP APIs would be great since the app they are building tools around (Workday) uses SOAP.
+  * The client has a live application that has been there for about 6-7 years
+  * Will work on backlog, and production enhancements – so doesn’t need someone with 25 years’ experience. At least 3-5 years is fine.
+  * Will work with Product Managers – gather requirements from Product Manager and make code changes. 
+  * 2-week sprints so should know Jira and AWS deploy.
+  * Most importantly wants someone who has experience with the new tech stack (React/TypeScript, Java, Spring Boot), web application development, and most importantly enterprise level Internal Facing applications
+
+* 3 interviews – 2 tech rounds and one discussion with HM.  Tech rounds could consist of coding questions on React, Java, and Spring Boot.
+* Have to work PST time zone but can live in any timezone.
+* Full Stack; 3-5 years min; Java, Spring Boot, React, Rest APIs, AWS deployment, Jira, Internal facing web applications, PST
+
+If you are interested in pursuing the engagement, please send us your updated resume along with the following details:
+
+  * Why look for a change?
+  * Currently a contractor or full-time?
+  * Why open for contract roles (in case past/recent employment is full-time):
+  * Any other interviews/offers in the pipeline:
+  * Any vacation plans for the next few months:
+  * Ready to share 3 references?
+  * Full Name:
+  * Present Location:
+  * Ready to relocate (Y/N):
+  * Work Authorization:
+  * LinkedIn:
+  * Preferred mode of contact / Phone #:
+  * Expected W2 rate (all-inclusive):
+  * Availability to start (date):
+  * Earliest availability for Phone + Online coding Interview (Date/preferred time slots):
+  * Earliest availability for Skype / WebEx + Online coding Interview (Date/preferred time slots):
+
+Stay safe!
+
+Thanks,
+
+Amita Aggarwal
+
+Team Manager Technical Recruitment
+
+> 510 695 2652
+
+> [amita@intelliswift.com](mailto:amita@intelliswift.com)
+
+> 39600 Balentine Dr., Suite 200 Newark, CA 94560
+
+> [www.intelliswift.com](http://www.intelliswift.com/)
+
+***
+
+## Kafka Admin - Houston, TX
+`Date posted on this page: July 12, 2024`
+
+We are looking for Kafka Admin – Houston, TX Hybrid (3 Days)-Contract with one of our Clients. If you are available and interested then please reply me with details below the Job Description along with your updated resume in Word format.
+ 
+* Position: Kafka Admin
+* Location: Houston, TX Hybrid (3 Days)
+* Duration: Contract
+ 
+* Job Description
+  * Installation configuration of Confluent Kafka Apache Kafka RMQ on environments like Linux EC2 Windows AIX along with Cloud Kafka Configurations like MSK Confluent Cloud
+  * Experience in using best practices design patterns of confluent Kafka
+  * Experience with Middleware Administration using Web SphereMQ Series 80
+  * Monitor and troubleshoot the issues related to the Kafka
+  * Worked on creating and configuring Local Queue Managers and Remote Queue Managers
+  * Familiar with implementing Distribution Communication and Clustering Communication over different platforms
+  * Experience in configuring and performing DR recovery scenarios
+  * Well versed in the various procedures and processes involved in resolving outages and providing production support for multiple projects
+  * Good experience in using MQSC commands
+  * Creating Kafka topics using control center and command lines and trouble shoot the user reported issue
+  * Has worked on ACL commands in creation providing access to users Onboarding new clients in Kafka environments and other Messaging Technologies
+  * Creating federations as per the client requirement to federate the messages from downstream to upstream
+
+Thanks & Regards,
+
+Manasa.N
+
+Senior Technical Recruiter
+
+> Softcom Systems, Inc.
+
+> Desk: 609-333-9000 EX: 64
+
+> Email: [manasa@softcomsystems.com](manasa@softcomsystems.com)
+
+> Website: [www.softcomsystems.com](www.softcomsystems.com)
+
+***
 ## Senior Java Developer - Sunnyvale, CA
 `Date posted on this page: July 12, 2024`
 
