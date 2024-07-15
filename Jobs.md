@@ -1,6 +1,33 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+## Data Engineer (GCP/SPARK/SCALA) - Bentonville, AR or Sunnyvale, CA
+`Date posted on this page: July 13, 2024`
+
+* Position: Data Engineer (GCP/SPARK/SCALA)
+* Location: Bentonville, AR or Sunnyvale, CA (Remote then Hybrid- willing to relocate after 3-6 Months in  Sunnyvale or Bentonville  converted in Fulltime)
+* Duration: 3-6 Months Contract to Hire C2C
+* Visa: USC and GC Only
+ 
+ 
+* Job Description:
+    * This role is looking for CODING (not scripting) in Python OR scala
+Candidates must be fluent in SQL and Spark for this position.
+    * Strong in real time & batch pipelines in big data technologies
+(i.e. Spark/Kafka/Cassandra/Hadoop/Hive/Elasticsearch)
+Proficient in RESTful Services, Java, Scala, Spring Boot/Play Framework, RDBMS, NoSql, Python
+    * Proficient in development of scalable cloud native microservices
+    * Proficient with Designing and building APIs
+    * Azure and or GCP exposure and experience
+
+Thanks & regards!
+
+Rachendra
+
+> [rachendra.s@xchangesoft.net](mailto:rachendra.s@xchangesoft.net)
+
+***
+
 ## Full Stack Developer - Remote
 `Date posted on this page: July 12, 2024`
 
