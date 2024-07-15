@@ -2,7 +2,7 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 ## Data Engineer (GCP/SPARK/SCALA) - Bentonville, AR or Sunnyvale, CA
-`Date posted on this page: July 13, 2024`
+`Date posted on this page: July 15, 2024`
 
 * Position: Data Engineer (GCP/SPARK/SCALA)
 * Location: Bentonville, AR or Sunnyvale, CA (Remote then Hybrid- willing to relocate after 3-6 Months in  Sunnyvale or Bentonville  converted in Fulltime)
