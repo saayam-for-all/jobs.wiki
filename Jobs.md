@@ -1,6 +1,279 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+## Embedded software developer /C++ Developer - Santa Clara, CA 
+`Date posted on this page: July 17, 2024`
+
+My name is Utkarsh A and I am a Staffing Specialist at Otomashen. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Position: Embedded software developer /C++ Developer
+* Location: Santa Clara, CA (onsite)
+* Key Responsibilities:
+
+  * Design/develop Etch tool S/W (e.g., complex modules, libraries for use across various projects) for semiconductor fabs.
+  * Troubleshoot tool S/W issues (e.g., analyze, design, and implement defect fixes).
+  * Develop tool S/W documentation (e.g., design doc., bug fixes doc etc.).
+  * Work with internal and external customers for requirement analysis, project schedule, troubleshooting S/W etc.
+  * Use C/C++ static analysis tool to improve code base quality.
+  * Design & develop S/W for the next-generation Etch tool.
+
+* Essential Experience
+
+  * Strong C++98/Modern C++ experience/proficiency, preferably in industrial control system automation
+  * Real-time embedded system software multi-threaded software Visual studio Git C#, Python is plus.
+
+Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+* Full Name:
+* Current Location:
+* Hourly rate on C2C/W2:
+* Work Authorization:
+* Earliest Available date to start:
+* Date and times available to interview:
+* Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Utkarsh A
+
+> utkarsh.a@ehub.global
+***
+
+## Java Developer - California
+`Date posted on this page: July 17, 2024`
+
+Greetings of the day!!
+we have an excellent job opportunity with one of our clients. Please go through the below job description and if you are interested, please share your updated resume to proceed further. 
+Thank you!!
+
+* Title: Java Developer
+* Location: Onsite California
+* Contract Length: 12 Months
+
+* Job Description:
+  * Designs, develops and implements web-based Java applications to support business requirements. 
+  * Follows approved life cycle methodologies, creates design documents, and performs program coding and testing. 
+  * Resolves technical issues through debugging, research, and investigation. 
+  * Requires a bachelor's degree in an area of specialty and 1 - 3 years of experience in the field or a related area. 
+  * Familiar with standard concepts, practices, and procedures within a particular field. 
+  * Relies on experience and judgment to plan and accomplish goals. Performs a variety of tasks. 
+  * A degree of creativity and latitude is required. Typically reports to a supervisor or manager.
+
+Thanks & Regards,
+
+Prasanna
+
+> SAXON GLOBAL INC
+
+> Greenway Dr, Ste 660 Irving TX-75038
+
+> Email: prasanna.s@saxonglobal.com
+
+> Contact: 972-525-1442 x EXT : | 227
+
+> www.saxonglobal.com
+
+> Due to heavy call flow, I may miss your call, so email is the best way to reach me.
+
+***
+## Senior DevOps Engineer - Redwood City, CA
+`Date posted on this page: July 17, 2024`
+
+Hope you are doing well,
+
+Please go through the below requirement and let me know your interest ASAP.
+
+* Title: Senior DevOps Engineer 
+* Location: Redwood City, CA
+ 
+* Must Have:
+* AWS
+* Managing large clusters
+* Kubernetes
+* Autoscaling
+* Infrastructure as code
+* Terraform
+* S3
+* Lambda
+ 
+* Nice to have:
+  * Worked at a big tech firm like Amazon, Apple, Google, Netflix, etc
+  * Configuring VPCs
+ 
+Position Overview:
+As a Principal DevOps Software Engineer, you will actively interface with software developers, product managers, test engineers, and administrators on projects to design and develop the build, release, and deploy toolchain for DevOps while providing on-call support. You should be able to identify, troubleshoot and resolve issues quickly and effectively, sometimes under pressure. Responsibilities include capacity planning, high availability engineering, performance tuning, and automation/tools development. You should have strong leadership skills, experience managing infrastructure through multiple product releases, and have a passion for reliability and security. Work with management to set priorities, track operational metrics. Excellent communication skills and teamwork are a must!
+ 
+ 
+* Responsibilities
+  * Design and develop the build, release, and deploy toolchain for DevOps
+  * Setup, manage and maintain parity across development, staging, and production application environments in cloud infrastructure
+  * Provide release cadence across multiple environments
+  * Prototype and develop cloud-native architecture solutions for application needs
+  * Design and implement monitoring infrastructure development
+  * Provide support for production operations
+ 
+* Qualifications
+  * Specific Experience needed to be successful in this role:
+
+    * A Bachelor’s degree in Computer Science or a related field with 10+ years of experience in Software Reliability Engineering/Systems Engineering/DevOps role is required.
+    * Strong ability to architect development toolchains and cloud infrastructure
+    * Strong knowledge of Linux systems and internals.
+    * Strong experience in developing software to automate production systems with one of the following languages: python, ruby, java, golang. Python or golang preferred.
+    * Strong working knowledge of AWS Cloud infrastructure (EC2, RDS, VPC peering, Route53, S3, Autoscaling).
+    * Strong experience with container technology including Kubernetes and Docker
+    * Strong experience with provisioning infrastructure through IAC (preferably Terraform) and cloud automation principles
+    * Good understanding of networking and related protocols; must have a strong understanding of fundamentals (HTTP, DNS, TLS)
+    * Proficiency with source control, CI/CD pipeline (eg: git, Jenkins, Harness)
+    * Demonstrate experience troubleshooting problems and working with a team to resolve web-scale production issues
+    *  Strong experience with configuration management, monitoring, and systems tools (ie: Salt, Ansible, Chef, Nagios, Graphite, Fluentd, vector, etc.). Ansible is preferred.
+    * Good understanding of Mysql, Postgres databases
+    * Experience working with cloud-based technologies (CDN) is highly desirable
+    * Drive to build robust automated logging, monitoring, and alerting systems with tools such as Splunk, NewRelic, CloudWatch etc.
+    * Exposure to messaging pub/sub systems (eg: RabbitMQ, Active-MQ, Kinesis, Kafka etc.)
+    * Troubleshooting critical development systems (Build failures, critical web services)
+    * Experience with Release Management processes and controls
+    * Experience in secrets management solution (KMS/HSMs/Hashicorp Vault)
+    * US Citizenship is required for this position.
+
+  * Preferred Qualifications:
+    * Experience with Linux package management tools eg: rpm, deb & fpm etc.
+    * Exposure to Security technologies related to perimeter security, web application scanning, and firewall systems
+    * Additionally, working knowledge on one of distributed systems technologies (eg: Zookeeper, Consul, etc.)
+    * Familiarity with NoSQL technologies eg: redis, dynamodb
+
+Thanks & Regards,
+
+Vikram Naidu
+
+Senior Talent Acquisition
+
+> +1 978-707-4512
+
+> Vikramng@norwintechnologies.com
+
+> www.norwintechnologies.com  
+
+***
+
+## Java Architect/ Developer/ AWS - Delaware, NJ, Dallas, Tampa, FL
+`Date posted on this page: July 17, 2024`
+
+All positions for Fulltime (Permanent) Only - (ONSITE FROM DAY 1)
+
+This is Rakesh Ummadi from Siri Infosolutions Inc. Java Developer positions, if you are interested please share me your updated resume with contact details ASAP.
+
+> Note: If you are not interested please share it to your friends/Colleagues, Thanks in advance
+
+* Java Architect/Developer  with good knowledge in AWS Cloud
+  * Location : Delaware, NJ, Dallas, Tampa, FL 
+
+* Java Developer                
+  * Location : Atlanta GA
+   
+* Java Full Stack Developer            
+  * Location :Culver City, CA
+            
+* Java Spring Boot Developer        
+  * Location :Mt. Laurel, NJ
+            
+* Java developer with ETL/Spark
+  * Location : Denver, CO
+
+* Java OpenShift lead       
+  * Location : Parsippany, NJ
+
+* Java Integration Architect            
+  * Location : Parsippany, NJ/Atlanta, GA
+
+* Java Developer with GCP & Bigdata (Max 10 Year)            
+  * Location :Woonsocket, RI
+
+* JAVA FullStack Developer   
+  * Location : Woonsocket, RI
+
+* Java Full Stack Developer - Angular + AWS + 10 years of java exp minimum
+  * Location : McLean, Virginia
+
+* Java Developer
+  * Location :Jefferson city MO
+
+* Java Developer
+  * Location :Pittsburgh PA/ Cleavland OH - Market Rate
+
+* Java+Angular Full stack
+  * Location :Kennesaw, GA / New York City, NY / Pennington, NJ
+   
+* Java, J2EE, SpringBoot
+  * Location :Charlotte, NC / Plano, TX / Atlanta, GA / Newark, DE
+  
+* Java Full stack developer
+  * Location: Charlotte, NC. Richmond VA, Kennesaw GA, Chandler AZ, Chicago IL    
+
+Please email me if I miss your call.
+
+Best Regards,
+
+Rakesh Ummadi
+
+> Desk number : 609-385-0230
+
+> Email: rakesh.u@siriinfo.com
+
+> Siri InfoSolutions Inc, 3 Ethel Rd, Suite # 302, Edison NJ 08817
+
+***
+
+## Senior Software Engineer - Denver
+`Date posted on this page: July 17, 2024`
+
+I hope you are having a great day! My name is Lindsey and I am a recruiter at Mondo, a leading digital marketing & analytics, creative, and IT staffing agency. 
+
+From here, this can go two ways:
+
+* If you are interested in learning more about this role, please send me your most up-to-date resume in a Word document and times to give you a call. 
+* If you are not interested in receiving emails from Mondo, please use this link to unsubscribe at the bottom of this email. 
+
+* Job Title: Senior Software Engineer
+* Location-Type: On site-Denver, CO 80202 (relocation assistance provided)
+* Start Date Is: 2 weeks from offer
+* Duration: Direct Hire
+* Compensation Range: 50-200k
+
+* Job Description:
+  * Deeply learn the business to successfully take ownership of features from idea to production.
+  * Rapidly design, build and maintain APIs, services, and systems.
+  * Debug production issues across services and multiple levels of the stack.
+  * Follow best practices to write high-quality, secure, maintainable, scalable, testable, and efficient code.
+  * Collaborate with stakeholders to understand problems, automate, and report on status.
+  * Adhoc meetings as needed .
+  * Consistent problem solving.
+
+* Requirements:
+  * 5+ years of experience.
+  * Programming in Go, Postgres, deployed into Kubernetes and Docker on GCP Google Cloud.
+  * Angular OR Vue Or React experience.
+  * Desire to understand the business context for the solutions you are building.
+  * Hold yourself and others to a high standard when working with production systems.
+
+It’s important to note that at Mondo:  
+* We work under tight timelines (enforced by our clients), which is why you may have had multiple recruiters reaching out to you for this opportunity. We are eager to find the right fit and apologize if there is any confusion.
+* We specialize in sourcing niche roles quickly (placements within 3 to 10 days). This may mean that you may not receive a response from us within 48 hours, please know that your resume will be safely and securely stored for future opportunities.
+If this role is not a fit please CLICK HERE to see our other available opportunities.
+
+Thank you!
+
+Lindsey Hyde
+
+> Phone: (646) 693-8775    
+
+> Email: lindsey.hyde@mondo.com    
+
+> Website: mondo.com
+
+> Address: 102 Madison Ave Floor 7 New York NY 10016
+
+***
+
 ## Data Engineer (GCP/SPARK/SCALA) - Bentonville, AR or Sunnyvale, CA
 `Date posted on this page: July 15, 2024`
 
