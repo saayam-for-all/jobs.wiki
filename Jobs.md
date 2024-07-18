@@ -1,6 +1,111 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+## Java Developer - Dallas, TX OR Salt Lake City
+`Date posted on this page: July 18, 2024`
+
+Our Dallas,TX client is conducting a search for a Java Developer and I thought you might be interested.  I have included my contact information and a brief job description.  If you are interested in pursuing this opportunity please reply to this email with an up-to-date copy of your resume in WORD format. Thanks so much, I hope to hear from you soon!
+
+* Java Developer - 33450521
+* Location: Dallas, TX OR Salt Lake City
+* Position Type: Contract
+* Duration: 7+ Months
+Java Developer
+* Contract Duration 7+ months
+
+* Skills:
+  * Strong programming skills in Java with proficiency in object-oriented design principles
+  * Experience with Java frameworks such as DropWizard, Spring, and Hibernate
+  * Familiarity with web development frameworks (Angular or React)
+  * Familiarity with distributed storage systems like DB2, Oracle, Cassandra, MongoDB
+  * Familiarity with continuous integration and continuous deployment (CI/CD) pipelines especially using Git
+  * Working knowledge of Unix/Linux experience
+
+* Years of Experience:
+  * 5-10 years
+
+> Notes:
+> Duties: 5 days onsite in Salt Lake City or Dallas
+
+* Benefits:
+  * Medical, Vision, and Dental Insurance Plans
+  * 401k Retirement Fund
+
+* About The Company:
+  * Our client is a leading global investment banking, securities, and investment management firm, headquartered in New York, with offices in all major financial centers around the world. With the belief that progress is everyone’s business, they commit their people, capital, and ideas to help their clients, shareholders, and the communities they serve to grow. 
+  * Diversity is essential to our client’s mission as a firm: it lets them remain at the edge of innovation, respond to the needs of their clients, and ensure that their people can work at their maximum potential.
+
+Best Regards,
+
+Soma Venu, Talent Advocate
+
+> Global Technical Talent, Inc.
+
+> 233 Vaughan St. Suite 102
+Portsmouth, NH 03801
+
+> Ph: (603) 516-4421 / Fax: 800-775-3135
+
+> [svenu@gttit.com](mailto:svenu@gttit.com) / [www.gttit.com](http://www.gttit.com/)
+
+***
+
+## Full Stack Software Engineer - Nevada, California
+`Date posted on this page: July 18, 2024`
+
+This is Mohana from S2Ssoft, I hope you are doing good. Kindly let me know if you’re interested in below the position.   
+                                                          
+* Role- Full Stack Software Engineer
+* Location- Nevada, California - Onsite
+* Work location zip code- [CA 94305]
+* Contract
+
+* Professional Summary:
+  * We are looking for a seasoned Full Stack Software Engineer with over 10+  years of comprehensive experience in developing, deploying, and optimizing web applications. Specializes in leveraging Microsoft Azure services, including Azure Cognitive Search and Azure OpenAI, to create sophisticated chat interfaces that allow users to interact with their own data in natural language, expertise in Terraform, Infrastructure as Code, Python, PyTorch, and experience in web applications involving Large Language Models (LLM).
+  * Demonstrates a strong foundation in both front-end and back-end development, with a keen focus on integrating Azure OpenAI's large language models to power ChatGPT-style and Q&A experiences.
+Core Competencies:
+  * Azure Cognitive Services: Proficient in utilizing Azure Cognitive Search for efficient data retrieval, enabling quick and relevant responses to user queries based on their own data
+  * Azure OpenAI Integration: Expert in integrating Azure OpenAI large language models to develop ChatGPT-style applications, allowing for natural language interactions with complex datasets
+  * Data Processing and Indexing: Skilled in uploading, processing, and indexing documents to make data searchable and retrievable through natural language queries
+  * Retrieval-Augmented Generation (RAG): Experienced in implementing the RAG pattern to augment chat responses with information retrieved from Azure Cognitive Search, enhancing the accuracy and relevance of chatbot replies
+  * Semantic Chunking: Knowledgeable in applying semantic chunking techniques to break down documents into manageable pieces for better processing by language models, improving the efficiency and effectiveness of data retrieval.
+  * Web Application Development: Proficient in full stack development, including designing user interfaces, developing server-side logic, and ensuring seamless integration between front-end and back-end technologies.
+  * Customization and Configuration: Adept at customizing chat behavior, prompts, and the overall user experience to meet specific organizational needs and data policies
+  * Security and Compliance: Committed to implementing best practices for data security and compliance, ensuring that chat applications adhere to organizational and regulatory standards.
+  * Expertise in Terraform, Infrastructure as Code, Python, PyTorch, and experience in web applications involving Large Language Models (LLM).
+ 
+* Technical Skills:
+  * Languages: JavaScript, Python, C#, SQL, Terraform
+  * Frameworks/Libraries: .NET, Node.js, React, Angular. PyTorch
+  * Tools & Platforms: Azure OpenAI Service, Azure Cognitive Search, Azure AI Document Intelligence, Azure App Service, GitHub, Vault, Azure Application Insight
+  * Databases: Cosmos DB, Azure SQL Database
+  * DevOps: Azure DevOps, Docker, Kubernetes
+Education:
+  * Master of Science in Computer Science or PHD is preferred
+Certifications:
+ * Microsoft Certified: Azure DevOps Engineer Expert or Azure Developer Associate
+
+Microsoft Certified: Azure AI Fundamentals
+
+Best Regards 
+ 
+Mohana M 
+
+Sr.IT Recruiter
+ 
+> S2S SOFT LLC 
+
+> [Mohanavalli@s2ssoft.com](mailto:Mohanavalli@s2ssoft.com)
+
+> D: +1 (214) 664-9273
+
+> O: +1 (551) -267-7029 
+
+>[www.linkedin.com/in/mohana-mari-3582b4236/](http://www.linkedin.com/in/mohana-mari-3582b4236/)
+
+> Amador Valley Blvd #111, Dublin, CA, 94568
+
+***
 ## Embedded software developer /C++ Developer - Santa Clara, CA 
 `Date posted on this page: July 17, 2024`
 
