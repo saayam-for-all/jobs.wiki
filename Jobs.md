@@ -1,6 +1,53 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+## GCP Architect - Dearborn - MI
+`Date posted on this page: July 18, 2024`
+
+I am Shivani, a recruiter with Pyramid Consulting, Inc. a leading staffing organization. Please review the job description below. If you are interested in this position please forward your updated resume for immediate consideration and preferred time to discuss this opportunity further. 
+  
+* Title: GCP Architect
+* Location: Dearborn - MI (Remote)
+* Duration: Contract/FTE
+* PR Range: 30 - 135K/Annum || 65 - 68/hr on C2C. Employee benefits include, but are not limited to, health insurance (medical, dental, vision), 401(k) plan, and paid sick leave (depending on work location).
+ 
+* Job Description:
+
+  * Cloud Architect with 12+ years of overall experience and 7 years of public cloud experience.
+  * Expertise in architecting and executing Cloud & Container Strategy (GCP (preferable), Azure, AWS, Kubernetes, PCF)
+  * Expertise in Kubernetes stack and adjacent technologies (Container Networking, Service Mesh, Container Security, Day 2 operations)
+  * Execution expertise in leading and delivering Strategic Cloud and Container initiatives at large complex organizations.
+  * Prepare and release Cloud build Infrastructure.
+  * Supporting documentation, automation for Cloud build Infrastructure
+  * Onboard app teams to Cloud build, document feedback and enhancements.
+  * Grafana Dashboards
+  * Experience with recommending and documenting best practices for 
+  * Cloud-native principles
+  * network & CDN setup & configurations
+  * Secrets and configuration management
+  * GCP/cloud migration architecture roadmaps
+
+Thanks and Regards,
+
+Shivani Billa
+
+Recruiter
+
+> Pyramid Consulting, Inc
+
+> 3060 Kimball Bridge Rd. Suite 200
+Alpharetta, GA
+
+> Email: Shivani.Billa@pyramidci.com; Desk: (770) 255-7550
+
+> Web: www.pyramidci.com
+
+> USA | Canada | UK | India | Singapore
+
+> (678)514-3500
+
+***
+
 ## Java Developer - Dallas, TX OR Salt Lake City
 `Date posted on this page: July 18, 2024`
 
