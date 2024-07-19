@@ -3,7 +3,7 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
-## Senior Member of Technical Staff - Seattle, WA, United States
+## Senior Member of Technical Staff - Seattle, WA
 `Date posted on this page: July 18, 2024`
 
 * Job Identification - 250446
@@ -87,7 +87,7 @@ Career Level - IC3
 15. Voluntary benefits including auto, homeowner and pet insurance
 
 ***
-## Senior Member of Technical Staff - Seattle, WA, United States
+## Senior Member of Technical Staff - Seattle, WA
 `Date posted on this page: July 18, 2024`
 
 * Job Identification - 250448
@@ -172,7 +172,7 @@ Oracle US offers a comprehensive benefits package which includes the following:
 
 ***
 
-## Senior Member of Technical Staff - Austin, TX, United States
+## Senior Member of Technical Staff - Austin, TX
 `Date posted on this page: July 18, 2024`
 
 * Job Identification- 250450 Job Category - Product Development Posting Date - 07/17/2024, 11:40 AM Experience - Professional Role - Individual Contributor Job Type - Regular Employee Does this position require a security clearance? - No Years - 3 to 5+ years Applicants are required to read, write, and speak the following languages - English
@@ -246,7 +246,7 @@ Oracle US offers a comprehensive benefits package which includes the following:
 
 ***
 
-## Senior Software Engineer - Nashua, NH, United States
+## Senior Software Engineer - Nashua, NH
 `Date posted on this page: July 18, 2024`
 
 * Job Identification - 247992
@@ -338,7 +338,7 @@ The role will generally accept applications for at least three calendar days fro
   * Software Engineering
 
 ***
-## Consulting Member of Technical Staff - Seattle, WA, United States, Austin, TX, United States
+## Consulting Member of Technical Staff - Seattle, WA; Austin, TX
 `Date posted on this page: July 18, 2024`
 
 * Job Identification - 250442
