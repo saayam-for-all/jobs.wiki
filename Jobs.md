@@ -1,5 +1,61 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+***
+## Gen AI/ML Engineer - Irving, TX
+`Date posted on this page: July 22, 2024`
+
+Hope you are doing great!!
+This is Monu Kumar and I'm a Recruitment manager at Aptask.
+We are currently looking to fill fulltime permanent role as Gen AI/ML Engineer with our client based out in Irving, TX.
+
+Kindly find the JD below and please let me know if you are qualified, available, interested, planning to make a change, or know of a friend who might have the required qualifications and interest. In considering candidates, time is of the essence, so please respond ASAP.
+
+* Title : Gen AI/ML Engineer
+* Location: Irving, TX
+* Job Type: Fulltime only
+
+* Job Description:
+
+  * Strong experience in Python and Python Libraries usage in AI Assisted Engineering Skills via Codility
+  * Hands on with LLMs (In previous projects) and worked on product development using LLMs 
+  * Experience with Chat, IVR, Banking will be plus
+  * Exp with Speech to Text using Whisper/Google TTS etc., 
+  * Handson experience with Vector Database &  Graph DB (Pinecone, Milvus, Neo4j) 
+  * Good understanding and experience using Transformer/Neural Network model
+  * Hands on experience using Open AI APIs, Open Source LLMs (Llama2, Mistral, Mixtral etc.,) 
+  * Solid understanding on framework like Langchain, Haystack and ability to use Agentic Workflows using those frameworks
+  * Handson experience in creating Embedding using MPNET, Ada models.
+  * Ability to use advanced techniques like HyDE, MMR, LLM reranking for effective semantic search
+
+* Roles & Responsibilities:
+
+  * Leads the management, execution, and delivery of large-scale programs (multi-year, large cost and scope, etc.) and/or the oversight and governance of programs to ensure alignment to the line of business strategic imperatives and to monitor program health. 
+  * Works to achieve multi-year program deadlines, scope, and overall program benefits. Defines multiple program strategies based on business demand and return on investment expectations.
+  * Partner with customer leadership on establishing effective change & communication plan, information distribution, and cross-CoSA collaboration
+  * Enforces the agile process workflow and holds individual team members accountable for responsibilities and commitments
+  * Anticipates challenges, identifies risks, and recommends mitigations and solutions. Owns and drives those solutions. Encourages and coach teams to be self-accountable and self-empowered
+  * Leads key Agile meetings such as Scrum workshops to shape discussions and share best-in-class practices. Impeccable communication and time management skills, and expertise in project management and collaboration tools such as JIRA, Confluence etc.
+
+* Please reply with your updated resume and required details:
+
+  * Full Name (as per legal docs):
+  * Contact Number:
+  * Work authorization/Visa Status:
+  * Current Location:
+  * Expected Rate/Salary:
+  * Best time to take call:
+  * Availability to start:
+  * Waiting for your earliest response.
+
+Best Regards,
+
+Mayank Monu
+
+> ApTask is a global, diversity certified staffing and recruiting company that specializes in IT, finance and accounting, and blockchain developer placements. 
+
+> Connect: 551-373-3698 | monuk@aptask.com
+
+> Address: 120 Wood Ave South, Suite # 300, Iselin, NJ 08830
 
 ***
 
