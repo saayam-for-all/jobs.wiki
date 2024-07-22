@@ -1,6 +1,55 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+
+## Middleware Administrator With IBM MQ - McLean, VA
+`Date posted on this page: July 22, 2024`
+
+* Position -Middleware Administrator With IBM MQ
+* Location: McLean, VA- (5 Days onsite & 24x7 Rotational) Local Will be preferred
+* Contract 12 months 
+* Shift:- Rotational (Shift 1 (8 AM – 5 PM), Shift 2 (4 PM – 1 AM), Shift 3 (12 AM – 9 AM)) 
+* Rate :- $52/hr. on pay rate to candidate
+* Required Skill Set- Middleware, IBM MQ, OpenShift, OCP.
+
+  * Middleware Apps SME to define, build and support the architecture and tools used by customer application development teams, to provide architecture support, standards, production control and application server administration area.
+
+* Responsibilities:
+
+  * Responsible for assisting Business Development Managers in defining, positioning, solutioning, designing and presenting a range of Middleware administration solutions around WebSphere, WebLogic, JBoss, etc.
+
+  * Participate in customer facing meetings to determine business and technical requirements that will be used in developing solutions or solution alternatives
+
+  * Developing and maintaining the vendor relationships for the region and regularly engaging the local vendors for assistance, support as necessary.
+
+  * Designing and delivering technical design solutions, along with the services proposal content and pricing for customer projects
+
+* Qualifications
+
+  * Senior level experience in Application Server Administration - WebLogic and WebSphere.
+
+  * In-depth knowledge of UNIX environment from an architecture perspective.
+
+  * Korn shell is required; bash, WLST and Perl scripting a plus.
+
+  * In-depth understanding of the UNIX file system
+
+  * Ability to create and manage UNIX profiles and comfortable maneuvering at a UNIX command line.
+
+  * Leadership skills to work with multiple support and application teams.
+
+Abdul
+
+> Mobile: 945-732-4132
+
+> Email: qabdul@sageitinc.net
+
+> W: www.sageitinc.com
+
+> 3535 Victory Group Way #4 Frisco, TX 75034
+
+***
+
 ## Gen AI/ML Engineer - Irving, TX
 `Date posted on this page: July 22, 2024`
 
