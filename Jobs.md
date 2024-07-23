@@ -1,6 +1,99 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+
 ***
+
+## Sr. AWS Data Engineer - Santa Clara, CA
+`Date posted on this page: July 22, 2024`
+
+This is Gurpreet Singh from EHUB Global. Please send me the updated resume with your salary expectation for this potential opportunity.
+
+* Position: Sr. AWS Data Engineer
+* Location: Santa Clara, CA (100% onsite 5 days a week from Day 1)
+
+* Type: Fulltime
+  * Master’s or bachelor’s degree in computer science or information system, or equivalent experience.
+  * 8+ years of relevant experience including programming knowledge (i.e Python, SQL).
+  * 5+ years of relevant experience in big data technologies and cloud platforms (i.e Spark, AWS).
+  * 5+ years of relevant experience in data lake technologies (i.e Iceberg, Delta, Huidi).
+  * 5+ years of experience in development best practices like CICD, Unit testing, Integration testing
+  * 5+ years of experience grabbing data from source systems like REST APIs, other databases using JDBC, ODBC, SFTP servers.
+
+* Differentiating skill sets:
+  * 2+ years of experience with Kubernetes and docker
+
+* Mandatory Skill Matrix:
+* Data Engr -Skill Matrix:
+  * Python 4/5,
+  * Spark 4/5,
+  * ETL 4/5,
+  * Data pipeline -4/5;
+  * Docker -3/5, 
+  * SQL -3/5
+
+Will appreciate your reply or please do refer to friends or colleagues. If you would be looking for new opportunity in market please share your interest I will search good job for you.
+ 
+Have a Great Day!!
+
+Best Regards
+
+www.ehub.global
+
+Gurpreet Singh
+
+Account Coordinator
+
+> Ehub Global
+
+> M: 214-751-8342
+
+> gurpreet.s@ehub.global
+
+> 17304 Preston Road Suite 800, Dallas, TX, 75252
+
+***
+
+## Lead Java Developer - Bentonville, AR
+`Date posted on this page: July 22, 2024`
+
+My name is Ajit Singh and I am a Staffing Specialist at Infojini Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+ 
+* Title: Lead Java Developer
+* Location: Bentonville, AR Hybrid Onsite
+* Duration: 6-12 month contract to hire
+* Note: W2 Candidates only*
+* Just so you know- relocation candidates are welcome but must be on site from day 1 once the offer is confirmed.
+
+* Position Description:
+  * Must-Haves (Concepts & Tools): 
+    * Java – JDK 8 and 11 * Spring Boot 
+    * Designing of microservices * Spring Batch 
+    * Kafka - needs to have a good understanding of how it works. Hands-on experience with Kafka is needed prior to moving into this role. 
+    * Kubernetes - doesn’t need to have admin expertise, basic knowledge of how it works * Docker – they don’t do custom so need basic knowledge of how it works. 
+    * Jenkins CI/CD – kicks off and deploys to Kubernetes. Need to be aware of the ecosystem. 
+    * Restful APIs * NoSQL experience – CosmosDB is what they use – preferable but any NoSQL database is okay. 
+    * Soft skills: even-keeled person, enjoys leading, and building people up, good flow of communication
+    * Candidates should have solid experience in leading and architecting microservices projects using Spring boot/batch, Kafka, NoSQL databases, Kubernetes…
+    * 10-15 total years, 5 years leading and architecting microservices projects
+
+Thanks & Regards,
+
+Ajit Singh
+
+Sr. Technical Recruiter
+
+> ajit.s@infojiniconsulting.com
+
+> Infojini Inc – Empowering Business through IT
+
+> Donate Red || Save Blue || Spread Green
+
+> http://www.infojiniconsulting.com/
+
+> https://www.linkedin.com/company/infojini-inc/
+
+***
+
 ## Java Lead - Chicago, IL
 `Date posted on this page: July 22, 2024`
 
