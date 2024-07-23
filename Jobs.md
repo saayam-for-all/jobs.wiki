@@ -4,7 +4,7 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 
 ## Sr. AWS Data Engineer - Santa Clara, CA
-`Date posted on this page: July 22, 2024`
+`Date posted on this page: July 23, 2024`
 
 This is Gurpreet Singh from EHUB Global. Please send me the updated resume with your salary expectation for this potential opportunity.
 
@@ -54,7 +54,7 @@ Account Coordinator
 ***
 
 ## Lead Java Developer - Bentonville, AR
-`Date posted on this page: July 22, 2024`
+`Date posted on this page: July 23, 2024`
 
 My name is Ajit Singh and I am a Staffing Specialist at Infojini Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
  
