@@ -1,10 +1,76 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+***
+## Java Lead - Chicago, IL
+`Date posted on this page: July 22, 2024`
+
+Hope you are doing well !! My name is Abhijeet associated with Avanciers, Inc.. Please go through the below job description and revert with your updated resume, if you would be interested.   
+
+* Job Title- Java Lead  
+* Location- Chicago, IL (Hybrid)  
+* Type of Hire- Full Time  
+
+* Requirements and Skills:
+
+  * Java + Spring boot + Azure
+  * 8+ Years exp
+  * Spring boot Reactive Framework is MUST                                            
+  * Azure cloud / REST based API / Good understanding of ReactJs
+  * Kafka and Azure Cloud
+  * Very good communication skill
+ 
+Thanks & Regards
+
+Abhijeet Kumar Pandey 
+
+> abhijeet.kumar@avanciers.com 
+
+> +1 510-736-4741
+
+***
+
+## Java Developer - Remote
+`Date posted on this page: July 22, 2024`
+
+Hope you are doing good!!
+We at Cerebra Consulting, Inc. have an exciting job opening with one of our clients. Please go through the job description below and if you are interested, share your update resume with contact details.
+
+* Position: Java Developer 
+* Location: 100% remote / Sunnyvale, CA
+* Interview Process: 2 rounds via zoom    
+* Skills Required: TOP MUST HAVES
+
+* Top Skills:
+  * Java
+  * Spring boot
+  * Kafka
+  * Microservices
+
+* Site: 1 - US - CA - Sunnyvale (US - Sunnyvale)
+
+* Business Unit: US OMNI TECH AND PLATFORMS TECH
+
+* Job Description: 
+  * Designs, develops, and implements web-based Java applications to support business requirements. Follows approved life cycle methodologies, creates design documents, and performs program coding and testing. Resolves technical issues through debugging, research, and investigation. Requires a bachelor's degree in area of specialty and 1 - 3 years of experience in the field or in a related area. Familiar with standard concepts, practices, and procedures within a particular field. Relies on experience and judgment to plan and accomplish goals. Performs a variety of tasks. A degree of creativity and latitude is required. Typically reports to a supervisor or manager
+
+Thanks, and Regards
+
+Seshasai Mindi
+
+> Account Coordinator
+
+> Cerebra Consulting Inc, 270 Lancaster Ave, Suite-D2, Malvern, PA 19355
+
+> Phone| 484- 874-0067 x128 Fax| 215- 933-6897 Cell| 4848740067
+
+> Website| www.cerebra-consulting.com
+
+> PARTNERS| Oracle | Amazon | Salesforce | Hortonworks | Cloudera | MapR AWARDS| Philadelphia 100 | INC5000 | CIO Top 10 Oracle Providers| MBE
 
 ***
 
 ## Senior Systems Admin - Miramar, FL or Dallas, TX
-
+`Date posted on this page: July 22, 2024`
 
 I hope you are doing well; we have a job opening below with the job description please have a look and if you feel interested, please reply with your updated resume at Krishan@hirexcorp.com
  
