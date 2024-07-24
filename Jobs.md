@@ -1,6 +1,214 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 
+
+***
+## Release/DevOps Manager - Alameda, CA
+`Date posted on this page: July 24, 2024`
+
+For one of our esteemed clients, we are looking to fill a Release/DevOps Manager role based out of Alameda, CA. The duration of the engagement is 12 months, with possibility of extension.
+
+Here’s the Job Description & related details for the role.
+
+* Title: Release/DevOps Manager
+* Duration:   12+ Months
+* Location:   Hybrid at Alameda, CA 94502 (1240 S Loop Rd, Alameda, CA 94502)
+* Job Type:   W2 Only
+
+* Job Description (Details):
+
+  * Looking for a Release/DevOps manager who thoroughly understands the SDLC process, worked with various teams to deliver complex projects to production. Ideal release manager should be able to track the status of the project/initiative and be able to report out every week to the department leaders. Interact with Development, testing, Infrastructure, Security and Project Management teams to make sure that release is moving per the plan and escalate the bottle necks to the Manager.
+
+* Qualification:
+
+  * Experience in hands-on release management in On Prem, Cloud environments with at least 7+ years of Release, troubleshooting and deployment management experience. Need excellent communication skills to bring traction, visibility, developer process improvement (identify gaps, coach) on multitude of projects.
+  * Azure: Expertise in Azure for cloud computing.
+  * CI/CD: Strong experience with Continuous Integration and Continuous Deployment practices.
+  * Build: Proficiency in building and compiling code.
+  * Deployment: Knowledgeable in deploying applications and services.
+  * Jenkins: Hands-on experience with Jenkins for automation.
+  * Git: Proficient in using Git for version control.
+
+If you are interested to pursue the engagement, please send us your updated resume along with the following details:
+
+* Full Name:
+* Present Location: Ready to relocate (Y/N):
+* Work Authorization: 
+* Phone #:
+* Expected Pay Rate:
+* Availability to start (date):
+* Earliest availability for Webex Interview (Date/preferred time slots):
+
+Should you require further clarification, please feel free to call/email me.
+
+If this project does not match your skills or if you are not available at this point, feel free to forward the job to someone you may know, who fits the job role.
+
+Thanks & Regards,
+
+> Amit |  Talent Acquisition Specialist
+
+> ntelliswift Software Inc 
+
+> 39600 Balentine Dr., Suite 200 Newark, CA 94560
+
+> www.intelliswift.com   |    Phone: 510-370-4448  | Fax: 510-578-7710
+
+***
+
+## Software Developer (Python) - Pittsburgh, Pennsylvania
+`Date posted on this page: July 24, 2024`
+
+My name is Vaibhav Singh and I am a Staffing Specialist at GTECH LLC. I am reaching out to you on an exciting job opportunity with one of our clients.
+ 
+* Job Title - Software Developer (Python)
+* Location - Pittsburgh, Pennsylvania
+* Duration - 12 Months
+* Work Mode - Hybrid
+ 
+* Job Description: 
+  * Senior Developer provides application software development services or technical support in situations of moderate complexity.
+  * May also be responsible for requirements gathering and BRD/SRD preparation.
+  * Has thorough knowledge of the Software Development Life Cycle. Conducts reviews of the test Plan and test Data. Writes new programs of moderate complexity and scope, working with basic application system designs and specifications, utilizing BNY Mellon's standard development methodology, procedures and techniques.
+  * Conducts analysis of organizational needs and goals for the development and implementation of application systems.
+  * Proposes innovative, creative technology solutions. Contributes to the achievement of related teams' objectives
+ 
+* Required Software/Technology: 
+  * Python
+  * Spark
+  * CI/CD DevOps
+  * PySpark
+  * Microservice
+ 
+* Interview process:
+* 1st Rd - MS Teams
+* Final - Onsite
+ 
+Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+ 
+* Full Name:
+* Current Location:
+* Hourly rate on C2C/W2:
+* Work Authorization:
+* Earliest Available date to start:
+* Date and times available to interview:
+* Two Professional References:(Preferably Supervisory references):
+
+Thanks and regards,
+
+GTECH LLC
+
+Vaibhav Singh | Senior Technical Recruiter
+
+> Mobile (469) 957-2750 | Fax: (469) 336-1672
+
+> IT and Telecom Staffing | Consulting | Digital Transformation
+
+> Data Analytics and Data Governance | 5G Network Design
+
+***
+
+## AI/Artificial Intelligence Lead - Columbia, SC
+`Date posted on this page: July 24, 2024`
+
+My name is Shivam and I'm an IT recruiter at ETalentNetwork. We are the fastest-growing staffing company in North America and the only firm of its kind that specializes in recruitment services. We are the sole agency that does recruitment for 22nd Century Technologies, Inc.(TSCTI), leveraging our extensive network and resources. TSCTI has a diverse portfolio of various Information Technology & General Staffing Services contracts with the United States Government and Private Sector Agencies. 
+
+* Job title: AI/Artificial Intelligence Lead
+* Client: State of South Carolina
+* Job ID: 11251-1
+* Location: Columbia, SC
+> This is a new role. Department of Administration needs assistance developing guidance for state agencies around artificial intelligence. We are seeking a subject matter expert in AI, that can help educate and implement AI strategies.
+* W2 only
+* Onsite only
+
+Category | Name | Required | Importance | Level | Last Used | Experience
+-- | -- | -- | -- | -- | -- | --
+Cloud | cloud platforms / environments | Yes | 1 | Lead | Currently Using | 6 + Years
+Miscellaneous | Leadership skills | Yes | 1 | Lead | Currently Using | 6 + Years
+Programming Languages | Relevant programming languages and scripting tools. | Yes | 1 | Lead | Currently Using | 6 + Years
+Specialties | AI | Yes | 1 | Lead | Currently Using | 6 + Years
+
+* Scope Of the Project:
+  * As an artificial intelligence (AI) subject matter expert, you will play a pivotal role in the creation of our use of AI. This position will provide oversight and guidance for state agencies and other government entities for their use of ai. You will be responsible for developing, advising leadership, and implementing an AI program that meets the strategic goals of the organization.
+
+* Daily Duties / Responsibilities:
+  * Lead The Development And Implementation Of Ai Strategies That Align With Organiation Goals And Objectives
+  * Establish a robust AI validation and approval process for use cases and vendors, ensuring compliance across the state.
+  * Drive The Adoption Of Standardized Ai Processes
+  * Establish And Lead An Ai Center Of Excellence For The State, Setting Standards, Providing Training, And Promoting Best Practices
+  * Provide Guidance On Ai Direction, Opportunities And Risks
+  * Evaluate Both Closed Source And Open Source Ai Capabilities
+  * Develop and maintain a high level of expertise in ai and big data, positioning Otis as a leader.
+
+* Required Skills (Rank in Order of Importance):
+  * Prior Leadership Role in AI and Big Data Initiatives
+  * Proven Experience with Establishing Proof of Concept Success Criteria and Evaluating AI solutions Against Criteria
+  * Proven Track Record or Cross-Functional Enterprise Level Coordination.
+  * Strong Technical Skills with Hands-on on Experience in AI tools And Platforms
+  * Background In a Variety of Programming Languages and Principals
+  * Hands On Experience with Azure, Aws, And Ai
+  * Familiar With Foundations of More Prevalent Algorithms Nns, Transformers, Classification for Natural Language, Image and Time Series Data
+  * Experience With Data Tools and Techniques for Storing, Retrieving, And Cleaning Data
+  * Advanced Market Knowledge with Proven Methodology to Determine Emerging Trends and Enterprise Response Plans.
+  * Advanced Report Writing Ability
+  * Excellent Communication Skills
+  * Proven Experience with Executive Briefing's, Presentations, And Other Relevant Public Speaking
+
+* Preferred Skills (Rank In Order Of Importance):
+  * Previous Experience With Government Or Large Organization
+
+* Required Education/Certifications:
+  * Advanced Degree In Computer Science, Data Science, Artificial Intelligence Or Related Field
+
+Thanks & Regards
+
+Shivam
+
+> 703-349-2507
+
+> shivamm@etalentnetwork.com
+
+***
+
+## Azure Application Architect - Mahwah, New Jersey
+`Date posted on this page: July 24, 2024`
+
+My name is Sachin Kumar and I am a Staffing Specialist at Prideveterans. I am reaching out to you on an exciting job opportunity with one of our clients.
+ 
+* Azure Application Architect 
+* Onsite 3 days per week in Mahwah, New Jersey 07430
+* Contract- 12 Months
+* Interview mode: Video Interview
+
+* Description:
+
+  * Azure expertise with focus on
+  * Azure Security
+  * Azure RBAC
+  * Azure SQL
+  * Azure Kubernetes
+  * Azure Networking
+  * Terraform
+  * Git/gitops
+  * C#
+  * Power BI
+  * Python/Shell
+
+Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+ 
+* Full Name:
+* Current Location:
+* Hourly rate on C2C/W2:
+* Work Authorization:
+* Earliest Available date to start:
+* Date and times available to interview:
+* Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Sachin Kumar
+
+> sachin@prideveterans.com
+
 ***
 ## AWS DataLead/Architect - Philadelphia, PA or West Chester, PA
 `Date posted on this page: July 23, 2024`
@@ -5734,3 +5942,5 @@ Direct: 9725509346 ,Office: 9725285922 | Ext:334
 
 1320 Greenway Drive, Suite #660, Irving, TX
 
+
+***
