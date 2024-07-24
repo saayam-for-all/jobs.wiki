@@ -2,6 +2,131 @@ The jobs posted in this page are from external sources that we came across. You 
 
 
 ***
+## AWS DataLead/Architect - Philadelphia, PA or West Chester, PA
+`Date posted on this page: July 23, 2024`
+
+My name is Sachin Mishra and I am a Staffing Specialist at Veridian Tech. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Role: AWS DataLead/Architect
+
+* Location: Philadelphia, PA or West Chester, PA
+
+* Job Type: Fulltime Permanent Position
+
+* Key Responsibilities:
+
+  * Minimum 4+ years of hands-on experience on AWS cloud development and migration.
+  * Minimum 6+ years of hands-on experience on advanced Java technologies.
+  * Minimum 3+ years of hands-on experience on pythons is plus.
+  * Good verbal and Written communication skills.
+  * Experience working with multiple disparate systems.
+  * Hands on Experience in Cloud Technologies (AWS / Azure / Google).
+  * AWS is preferred and mandatory.
+  * Proficiency with Python, Java, shell scripting (Bash and Poweshell) &SQL
+  * Experience working with streaming data and data extraction from different databases (Oracle, DB2, MySQL etc)
+  * Experienced with deploying and managing infrastructures based on Docker, Kubernetes, or OpenShift.
+  * Experience with scalable data extraction tools is a plus
+  * Experience working with Kafka, Aurora, AWS Glue, Redshift is a plus
+  * Understanding of data engineering, real time streaming and/or
+  * eventing, and json parsing
+  * Experience with automating application deployment, continuous
+  * delivery, and continuous integration (Jenkins, Ansible etc.)
+  * Experience building micro services and API architecture Debugging & troubleshooting skills
+  * Must be flexible and have a passion to learn and collaborate with colleagues
+  * Must have strong oral and written communication skills 
+  * Business Intelligence/Analytics experience a plus
+  * Embraces diverse people, thinking and styles.
+  * Consistently makes safety and security, of self and others, the priority.
+
+* Experience Required: 
+
+  * Minimum 8 years of Development experience.
+  * Minimum 4+ years of hands-on experience on AWS cloud
+  * development and migration.
+  * Minimum 6+ years of hands-on experience on advanced Java
+  * technologies.
+  * Minimum 3+ years of hands-on experience on pythons is plus.
+
+* Roles and Responsibilities:
+
+  * Develop solid and supportable modular designs for data streaming,
+  * Cloud transformation/migration, and API product development in support of critical applications
+  * Develop amazingly efficient and effective software using Java, C#, Python, .Net, Spring Boot, Microservices, APIs
+  * Enhance and maintain on prem and internal PAAS applications, and actively rework these to AWS along project timelines
+  * Help to design and implement serverless patterns from containerized applications
+  * Build industry standard APIs and help with establishing, consuming & routing calls, connectivity protocols and policy
+
+Sachin Mishra
+
+Veridian Tech Solutions, Inc
+
+> Certified by WOSB, WBENC, HUB
+
+> +1 832 568 4840
+
+> sachin.m@veridiants.com
+
+> www.veridiants.com
+
+> 11931 Wick Chester Lane Suite 150
+Houston, TX, 77043
+
+***
+
+## Technical Program Manager - Santa Clara, CA 
+`Date posted on this page: July 23, 2024`
+
+Greetings,
+
+Hope you are doing great!!
+
+This is Gurpreet Singh from EHUB Global. Please send me the updated resume with your salary expectation for this potential opportunity.
+
+* Position: Technical Program Manager
+* Location: Santa Clara, CA (100% onsite from Day1, 5 days a week)
+* Type: Fulltime
+
+* Design, develop, build, and implement the new Operations Data Platform
+* Organize and drive planning, requirements, scheduling, and standup/retrospective discussions
+* Support the engineering teams in estimating and prioritizing tasks to maintain a realistic schedule
+* Lead multiple data onboarding projects and reporting initiatives concurrently
+* Identify project scope, define success criteria, manage initiative risks, and outline resource requirements with business owners
+* Own the requirements & development of business use cases for the new platform
+* Set expectations with partners, steering committee, and team members regularly, provide project updates, and communicate key decisions on project scope
+* Interact and collaborate with multi-functional teams and different org levels as part of keeping the project on track
+* Provide regular communications to leadership team and Ops stakeholders to set and manage expectations
+* Participate in data governance activities and framework development to ensure best data practices are met
+
+* Mandatory skills:
+
+  * Bachelor’s or Master’s degree in Computer Science, Computer Engineering, or equivalent experience
+  * 8+ years of relevant experience
+  * Ability to work on multiple projects effectively with a team of engineers and other teammates in a dynamic and constantly evolving environment
+  * Strong organizational, planning, risk management, and communication skills
+  * Familiarity with JIRA, Confluence, Sharepoint, and Lucidchart
+  * Nice to have previous experience in data governance model development
+
+Will appreciate your reply or please do refer to friends or colleagues. If you would be looking for new opportunity in market please share me your interest I will search good job for you.
+
+Have a Great Day!!
+
+Best Regards
+
+Gurpreet Singh
+
+www.ehub.global
+
+> Account Coordinator
+
+> Ehub Global
+
+> M: 214-751-8342
+
+> gurpreet.s@ehub.global
+
+> 17304 Preston Road Suite 800, Dallas, TX, 75252
+
+***
 
 ## Sr. AWS Data Engineer - Santa Clara, CA
 `Date posted on this page: July 23, 2024`
