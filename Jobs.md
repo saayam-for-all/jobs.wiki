@@ -1,8 +1,138 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+***
+
+## Lead Software Engineer - O'Fallon, Missouri
+`Date posted on this page: July 25, 2024`
+
+* Title: Lead Software Engineer 
+* Location: O'Fallon, Missouri (Hybrid) 
+* Duration: 6+ Month                
+* GLIDER Required: Lead Software Development Engineer (Java 11, SQL, Spring Boot, Spring Batch, ReactJS/Angular)
+ 
+*12-15 years overall experience + 6-7 years at a Lead role.
+
+* Job Description:   
+  * Ensures Code Design and its Quality for Enterprise Application 
+  * Designs highly complex applications, interfaces and integration with a modest number of systems 
+  * Responsible for performance engineering of the enterprise software architecture, and providing functional guidance, advice, and/or training to other application developers 
+  * Responsible for Modest advanced code development, code review and day-to-day support duties 
+  * Researching and evaluating tools to support domain-specific needs 
+  * Develop technical work products and own solution design. 
+  * Technically lead project through all stages of the project life cycle, including requirements understanding & analysis, estimation, design, development and acceptance testing 
+  * Chart out development strategy / approach with correct gating criteria (Definition of done) for moving code from one environment to next, until production. 
+  * Review production monitoring tool and practices to ensure issues are addressed proactively. 
+  * Setup and keep enhancing coding guidelines/practices. Ensure its adherence through regular reviews with team. 
+  * Technically coach team members to ensure optimal quality, performance and security parameters. 
+  * Assist with production support issues by acting as a subject matter expert in resolving incidents and problem tickets.   
+
+* All About You:  
+  * Considerate, polite, fun-loving, collaborative (cf. “Bob Sutton, 2007”). 
+  * Deep knowledge of software development processes including agile processes 
+  * Hands on experience in UI development using Angular JS 
+  * Experience with the design and development of complex, multi-tier software solutions 
+  * Database experience including Oracle and advanced SQL scripting 
+  * Experience integrating vendor and open source products into an overall system 
+  * Ability to coordinate, interact with, and lead cross departmental teams. 
+  * Experience in planning work and leading a small group of developers 
+  * Ability to make decisions without all information. 
+  * Ability to white-board solutions during discussions, and develop decision trees, flow charts and simple wireframes to prove a concept (Visio, PPT, DOC) 
+  * Preferably professional experience in financial services, cards, payments or another related field 
+  * Able to mentor peers and guide less experienced Team members
 
 
 ***
+
+## Big Data Developer (Spark/PySpark/Python) - Pittsburgh, PA
+`Date posted on this page: July 25, 2024`
+
+Hope you are doing well!!
+We at Cerebra Consulting, Inc. have an exciting job opening with one of our clients. Please go through the job description below and if you are interested, share your updated resume with contact details
+ 
+* Title: Big Data Developer (Spark/PySpark/Python)
+* Location: Pittsburgh, PA (1-2 days’ on-site required)
+* Duration: 6 months (should be extended)
+* Interview Process: Video Interview followed by mandatory on-site interview (On-site interview is required - relocation candidates are acceptable but they need to be able to travel to Pittsburgh, PA for on-site interview (no expenses will be reimbursed)
+ 
+* Day to Day Responsibilities:
+  * Lead Developer provides application software development services or technical support in situations of moderate complexity.
+  * May also be responsible for requirements gathering and BRD/SRD preparation.
+  * Has thorough knowledge of the Software Development Life Cycle. Conducts reviews of the test Plan and test Data.
+  * Writes new programs of moderate complexity and scope, working with basic application system designs and specifications, utilizing BNY Mellon's standard development methodology, procedures and techniques.
+  * Designs and codes programs, and creates test transactions and runs tests to find errors and revise programs.
+  * Prepares the final and detailed versions of system modification requirements, ensures turnovers are done on time and correctly.
+  * Interfaces with architects to design, code, test and implement application programs.
+  * Conducts analysis of organizational needs and goals for the development and implementation of application systems.
+  * Proposes innovative, creative technology solutions.
+  * Contributes to the achievement of related teams' objectives.
+  * Candidate must be proficient on Spark and Python language.
+
+* Requirements:
+  * Bachelor's degree in computer science engineering or a related discipline and minimum of 7-10+ years of advanced software development/big data development experience.
+  * Minimum of 5+ years of experience in Python development.
+  * Minimum of 5+ years of Apache Spark and its components (Spark SQL, Streaming, MLlib, GraphX) using PySpark.
+  * 2-3+ years of previous Hadoop Big Data (does not have to be recent).
+  * 2+ years of experience with Kafka and/or Impala.
+  * Experience with GitLab for CI/CD pipelines/deployment.
+  * Understanding of Microservice Architecture.
+  * Demonstrated ability to write efficient, complex queries against large data sets.
+  * Knowledge of data warehousing principles and data modeling concepts.
+  * Proficient understanding of distributed computing principles. 
+ 
+Thanks 
+
+Dinesh Reddy Gujju  
+
+Technical Recruiter  
+
+> Cerebra Consulting Inc, 270 Lancaster Ave, Suite-D2, Malvern, PA 19355  
+
+> Email – dinesh.gujju@cerebra-consulting.com 
+
+> Phone| 8148312410 *172
+
+> Website| www.cerebra-consulting.com 
+
+> PARTNERS| Oracle | Amazon | Salesforce | Hortonworks | Cloudera | MapR  
+
+> AWARDS| Philadelphia 100 | INC5000 | CIO Top 10 Oracle Providers 2018 
+
+***
+
+## Java Developer - PALO ALTO, CA
+`Date posted on this page: July 25, 2024`
+
+Hope you are doing good!!
+
+We at Cerebra Consulting, Inc. have an exciting job opening with one of our clients. Please go through the job description below and if you are interested, share your update resume with contact details.
+* Position:  Java Developer
+* Location: Hybrid 1-2x a week on site in PALO ALTO, CA  
+* Interview Process: LPS screening + 2 rounds with Client 
+  
+* Skills Required: 
+  * Java
+  * Spring boot
+  * AWS
+  * NoSQL DB- Mongo DB / DocumentDB
+
+Thanks and Regards
+
+Seshasai Mindi
+
+Account Coordinator
+
+> Cerebra Consulting Inc, 270 Lancaster Ave, Suite-D2, Malvern, PA 19355
+
+> Phone | 484- 874-0067 x128 Fax| 215- 933-6897 Cell| 4848740067
+
+> Website | www.cerebra-consulting.com
+
+> PARTNERS | Oracle | Amazon | Salesforce | Hortonworks | Cloudera | MapR
+
+> AWARDS | Philadelphia 100 | INC5000 | CIO Top 10 Oracle Providers| MBE
+
+***
+
 ## Release/DevOps Manager - Alameda, CA
 `Date posted on this page: July 24, 2024`
 
