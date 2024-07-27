@@ -2,6 +2,137 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Sr. FE Principal Architect - Remote
+`Date posted on this page: July 26, 2024`
+
+* We have an URGENT need in Sr. FE Principal Architect
+* Fully Remote 2-month project  
+
+* Project Description: 
+  * Component Issue resolution and Component refactoring (involve Product Team interactions and dependency) 
+* Success Criteria: 
+  * Optimized components based on issue reports from product teams Increased quality of the system (Hardening) Reduced number of issues in the code repo Normalized parameters and method/variable/construction 
+* Responsibilities: 
+  * Work on components optimization. Reduce number of issues. Mandatory Skills Description: JavaScript React GitHub CI/CD
+
+Thanks & Regards,
+
+Manyam Sumeeth
+
+Recruiting Manager
+
+> 973-446-0625
+
+> msumeeth@futransolutions.com
+
+> 1235 US Highway 1 STE 2100,
+Edison, NJ 08837, United States
+
+***
+
+## Java Backend with Strong react - Irvine, CA
+`Date posted on this page: July 26, 2024`
+
+My name is Deepika and I am a Staffing Specialist at Tekishub Consulting Services. I am reaching out to you on an exciting job opportunity with one of our clients.
+ 
+* Position: Java Backend with Strong react
+* Location: Irvine, CA (Onsite)
+* Duration : Long Term contract
+* Experience : 10+ Years
+ 
+* Must Have Skill: Core Java with backend, React, AWS, CI/CD Pipeline.
+ 
+* Description:
+  * Communicate with the tech lead, to understand the technology thoroughly.
+  * 10+ years of experience in design and development of Microservice using java with Spring-Boot and REST API
+  * experience as backend on microservices , spring boot.
+  * Develop and maintain applications as requested by business by performing code changes using ReactJS following React reusable component, React optimization techniques for faster performance.
+  * Implement custom React Hooks for form validation and used React Router for navigation.
+  * Implement React Lazy Loading Feature to improve the application performance by reducing the initial load time.
+  * Optimized components for maximum performance across a vast array of web capable devices and browsers.
+  * Execute CICD pipeline.
+
+Warm Regards
+
+Deepika Verma
+
+TekisHub Consulting Services Pvt Ltd
+
+> 1000 N West St, Wilmington, DE 19801
+
+> Desk: 302 352 9461 EXT - 522
+
+> Email Id: deepika.v@tekishub.com
+
+> LinkedIn: https://www.linkedin.com/in/deepika-verma-0a3341214/
+
+***
+
+## Back End Developer (Python/Java) - Remote
+`Date posted on this page: July 26, 2024`
+
+Hope you are doing great; I saw your profile on Job Board and wanted to let you know about this great job opportunity Back End Developer Remote role a Contract Basis. If this position interests, you then please forward updated resume with the expected hourly rate enabling me to call you for the next step in the process.
+ 
+* Job Title: Back End Developer (Python/Java)
+* Location: Remote 
+* 6+ Months Contract 
+* Immediate Interview
+* ASAP
+* Urgent Requirement (Immediate Interview)
+* W2
+ 
+ 
+* Job Description:
+  * Java Developer (More Back-end Focused).  Looking to build a team of Devs who can take ownership and deliver a personalized Chatbot. Guidance will be provided and is always available, but these resources must be proactive with communicating impediments and a strong willingness to learn. 
+
+* REQUIRED TECHNICAL SKILLS:
+
+  * Python
+  * Open AI – Specifically LLM experience
+  * Java 17
+  * Microservices
+  * SQL / NoSQL
+  * Distributed Environment Experience
+  * AWS / Cloud Environment
+
+* CORE RESPONSIBILITIES:
+ 
+  * Implementing New Features and New Feature Development
+  * End to End Testing
+  * Integration Efforts
+  * Maintenance and Enhancements
+
+OTHER BENEFICIAL TECHNICAL KNOWLEDGE:
+
+  * Other Development Languages: (Java8, .JSP JS, Angular, Python, R, XML)
+  * Databases: (SQL, DB2, Oracle, MySQL, Vertica, JCL, CICS)
+  * Testing: (Test Driven Dev, Unit, Integration, Functional testing)
+  * API Development 
+  * Custom Development: (Spring, Hibernate) 
+  * Continuous Integration
+  * Agile Experience
+  * Web Services & Solutions: (Apache, AWS, UI/UX, API’s)
+  * Configuration Management
+  * Data replication Experience
+
+Thankyou & Regards
+
+Sumesh
+
+> Saxon Global Inc.
+
+> 1320 Greenway Drive, Suite 660 Irving, TX-75038
+
+> Email: sumesh.p@saxonglobal.com
+
+> Phone: 9723383467
+
+> Website: www.saxonglobal.com
+
+***
+
+***
+
 ## Lead Software Engineer - O'Fallon, Missouri
 `Date posted on this page: July 25, 2024`
 
