@@ -2,6 +2,118 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Full-Stack Engineer - San Francisco, CA
+`Date posted on this page: August 1, 2024`
+
+Greetings of the day ! Please find detailed Job Description with additional details for the role. Kindly have a look and let me know if interested. Thank you!
+ 
+* Job Description
+* Position : Full-Stack Engineer
+* Location : San Francisco, CA (1-2 Days Onsite A Week)
+* Duration -3 months Contract to Hire
+ 
+* Must Have skills :-
+  * Java
+  * Spring Boot
+  * Microservices
+  * React
+  * Kafka
+ 
+“Supplemental” Skills, Plusses           
+  * E-Commerce will be a huge plus.
+  * Databricks Event Processing, CMS, and Contentful
+ 
+* Other Information:-
+  * Full Stack (Java, Springboot, Microservices, React) Database, NoSQL or any RDBMS. They are also using Databricks Event Processing such as Kafka CMS experience (they use Contentful)
+ 
+* If you are interested to pursue the engagement, please send us your updated resume along with the following details:
+  * Full Name:
+  * Present Location:
+  * Ready to relocate (Y/N):
+  * Work Authorization:
+  * LinkedIn:
+  * Preferred mode of contact / Phone #:
+  * Expected W2 rate (all-inclusive):
+  * Availability to start (date):
+  * Planned Vacation :
+  * Why looking for a change :
+  * Current project end date :
+  * Anything In Pipeline :
+ 
+Anumita C. Zadoo
+
+Team Lead- Technical Recruitment
+
+> 510 370 4598
+
+> Intelliswift Software Inc
+
+> 39600 Balentine Dr, Ste 200Newark CA 94560
+
+> [www.intelliswift.com](http://www.intelliswift.com/)
+
+> [anumita.zadoo@intelliswift.com](mailto:anumita.zadoo@intelliswift.com)
+
+> https://www.linkedin.com/in/anumita-c-zadoo-8550a624/
+
+***
+## Java Fullstack Engineer - San Francisco, CA
+`Date posted on this page: August 1, 2024`
+
+Greetings from Intelliswift!
+
+For one of our esteemed clients, we are looking to fill a Java Fullstack Engineer role based out of San Francisco, CA (Hybrid 2-days Onsite). Duration of the engagement is 3+ months contract to hire.
+
+Here’s the Job Description & related details for the role.
+
+* Job Title: Java Fullstack Engineer
+* Location: San Francisco, CA (Hybrid 2-days Onsite)
+* Duration: 3+ months contract to hire
+* Direct Client: Sephora
+> Note: This is W2 role, we can’t do C2C or 1099.
+
+* Must Have Skills:
+
+  * Java
+  * Spring Boot
+  * Microservices
+  * React
+  * Kafka.
+
+* Detailed Job Description:
+
+  * Full Stack (Java, Springboot, Microservices, React) Database, NoSQL or any RDBMS.
+  * They are also using Databricks Event Processing such as Kafka CMS experience (they use Contentful).
+
+* If you are interested to pursue the engagement, please send us your updated resume along with the following details:
+
+  * Full Name:
+  * Present Location:
+  * Ready to relocate (Y/N):
+  * Work Authorization:
+  * LinkedIn:
+  * Preferred mode of contact / Phone #:
+  * Expected W2 rate (all-inclusive):
+  * Availability to start (date):
+  * Earliest availability for Phone + Online coding Interview (Date/preferred time slots):
+  * Earliest availability for Skype / WebEx + Online coding Interview (Date/preferred time slots):
+
+Should you require further clarification, please feel free to call/email me.
+
+If this project does not match your skills or if you are not available at this point in time, feel free to forward the job to someone you may know, who fits the job role.
+
+Thanks and Regards,     
+
+Shishir Shekhar 
+
+> Team Lead Talent Acquisition Group (TAG) 
+
+> (510)-370-4457 
+
+> shishir.shekhar@intelliswift.com
+
+***
+
 ## Sr. FE Principal Architect - Remote
 `Date posted on this page: July 26, 2024`
 
