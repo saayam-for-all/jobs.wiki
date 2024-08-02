@@ -1,5 +1,33 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+
+***
+## AI/ML Platform Engineer - Hybrid
+`Date posted on this page: August 2, 2024`
+
+I am looking for a Senior AI/ML Platform Engineer for a long term contract (12 month minimum) 
+
+* Hybrid (3 days onsite)
+* W2 only (GC or USC)
+
+* Required:
+  * Proven experience as an AI/ML engineer with a focus on platform engineering and GCP. 
+  * Experience with machine learning frameworks and libraries such as TensorFlow, PyTorch, or Scikit-learn. 
+  * Experience in Terraform and Helm will be an advantage. 
+  * Experience in implementing inferencing, benchmarking and fine-tuning of Generative AI models using GCP services. 
+
+If this is not a good fit for you, please take advantage of our referral bonus and refer someone who is a better fit.
+
+Please send your resume and work authorization.
+
+Best wishes,
+
+Houston Bailey
+
+Associate Recruiter at Eliassen Group
+
+> 916-759-8665
+
 ***
 
 ## Full-Stack Engineer - San Francisco, CA
