@@ -1,7 +1,64 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+***
+
+## Lead Full stack Engineer - San Francisco, CA
+`Date posted on this page: August 5, 2024`
+
+Please email amita@intelliswift.com if interested in taking this forward.
+ 
+* Client Name: Sephora
+* Job Title: Lead Full stack Engineer
+* Duration: 3-6 months C2H
+* Location(s): San Francisco, CA (2 days onsite)
+          
+ 
+* NO H1B Transfer or CTC 
+* Must Have skills in Java, Spring Boot, Microservices, React, and Kafka.
+* Skills, Plusses: E-commerce will be a huge plus.
+* Databricks Event Processing, CMS, and Contentful
+ 
+* Detailed Job Description:
+
+  * Full Stack (Java, Spring boot, Microservices, React) Database, NoSQL or any RDBMS. They are also using Databricks Event Processing such as Kafka CMS experience (they use Contentful)
+  * Proficiency in frontend technologies, with approximately 40% of responsibilities allocated to React development for user interface design and development.
+ 
+ 
+* If you are interested in pursuing the engagement, please send us your updated resume along with the following details:
+ 
+  * Why look for a change?:
+  * Currently a contractor or full-time?
+  * Why open for contract roles (in case past/recent employment is full-time):
+  * Any other interviews/offers in the pipeline:
+  * Any vacation plans for the next few months:
+ 
+  * Full Name:
+  * Present Location:
+  * Ready to relocate (Y/N):
+  * Work Authorization:
+  * LinkedIn:
+  * Preferred mode of contact / Phone #:
+  * Expected W2 rate (all-inclusive):
+  * Availability to start (date):
+  * Earliest availability for Phone + Online coding Interview (Date/preferred time slots):
+  * Earliest availability for Skype / WebEx + Online coding Interview (Date/preferred time slots):
+
+Thanks,
+
+Amita Aggarwal
+
+Team Manager Technical Recruitment
+
+> 510 695 2652
+
+> amita@intelliswift.com
+
+> 39600 Balentine Dr., Suite 200 Newark, CA 94560
+
+> www.intelliswift.com
 
 ***
+
 ## AI/ML Platform Engineer - Hybrid
 `Date posted on this page: August 2, 2024`
 
