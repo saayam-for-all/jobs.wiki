@@ -2,6 +2,52 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Lead .NET Developer - Deerfield Beach, Florida
+`Date posted on this page: August 6, 2024`
+
+* Job Position: Lead .NET Developer
+* Location: Deerfield Beach, Florida- Hybrid
+* Duration: 12 Month Contract * JM Family
+* Reference: Need 2 Managerial References with LinkedIn
+ 
+* Job Description:
+ 
+  * Top Skills' Details:
+    * 2+ years working as a Technical Development Lead or Architect- leading team of developers guiding on technical direction, resolving issues in production, work on POC's 7+ years of hands-on-experience delivering solutions related to enterprise integration, APIs, service-oriented architecture in .NET/C# environment 1+ years in Azure PaaS development environment - EventHub, ServiceBus, Function Apps, Logic Apps etc Experience in both SQL and noSQL databases - mongo or Cosmso 1+ yr AWS environment is a plus
+Secondary Skills - Nice to Haves
+ 
+* Job Description:
+  * he/she will work with team to resolve production tasks, work through lifecycle upgrades of .NET apps, Mongo, RabbitMQ, etc., jump on calls with BA, development team, and understand issues and pull in right people to resolve, communicate back to business and leadership team to resolve issues. 
+  * Identify if there is a way to solution how to prevent issue in future or come up with plan to resolve quicker. 
+  * They will build prototypes and POCs, and work hands on about 20-25% of the time. 
+  * This is both a AWS/Azure environment. Team is made up of BA, Architect, developers, QA. 
+  * The type of work is back end data integration from application to application that are internal and external, lot of moving data from one to another.  
+  * Technical Lead will be responsible for providing technical leadership in the analysis, documentation, definition and implementation of technology solutions that meet the business needs of the organization.  
+  * As a Technology Lead, you will support/lead the implementation of projects or part of a product team. This can cover many technologies with future efforts focused on Microsoft Azure / D365. The Lead should be a creative and self-driven individual with excellent communication, organization, and technical skills to support the implementation of efforts and the continuous improvement of the processes that support our Dealer and Sales functions. 
+ * Hands on experience with AWS / AWS certification a plus  
+
+* Technologies: 
+  * Microsoft: ASP.NET Core, Azure, C#/Web API 
+  * Experience with Azure (EventHub/ServiceBus, Function Apps, Logic Apps etc), .NET Core, RESTful services, AWS, Power Apps 
+  * Web: Azure Web Apps, HTML, HTML5, Javascript, CSS3 , BootStrap 
+  * Frameworks: .NET Core 2.1+ (required), Azure PaaS, Jquery, ReactJS, Blazor 
+  * Databases: NoSQL db (Azure Cosmos, MongoDB), SQL Server, Azure SQL, Azure Tables, Stored Procedure Development, Performance Tuning 
+  * Working with CI/CD Pipelines in Azure DevOps 
+  * Experience with MS D365, D365 F&O, X++ are a plus 
+  * XUnit/Moq are a plus
+
+Thanks & Regards
+
+Surya Maurya
+
+Sr Technical Recruiter
+
+> Email: - surya.maurya@convextech.com 
+
+> Website: www.convextech.com linkedin.com/in/surya-prakash-maurya-b5575b185
+
+***
+
 ## Lead Full stack Engineer - San Francisco, CA
 `Date posted on this page: August 5, 2024`
 
