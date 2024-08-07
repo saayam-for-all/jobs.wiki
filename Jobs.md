@@ -2,6 +2,198 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## DevOps Engineer - San Francisco, CA
+`Date posted on this page: August 7, 2024`
+
+This is Niraj Pandit from Bitsoft. Our client is hiring “DevOps Engineer - DLTJP00036241”. It's a long-term contract role. Please let me know if you are interested and available.
+ 
+* Position: DevOps Engineer - DLTJP00036241
+* Duration: 07/08/2024 to 01/25/2025
+* Location: San Francisco, CA (Onsite, 3 days a week)
+* Expenses Permitted: Yes
+* Industry: Life Sciences & Health Care; LSHC - Health Care
+ 
+* Description:
+  * This is client location specific requirement for Bay Area CA.
+  * Candidate need to attend office 3 days a week.
+  * Candidate need to be local to the Bay Area, CA and available for an in-person introduction with project lead if selected.
+  * Please submit profile local to Bay Area CA or have completed relocation prior to start date.
+ 
+* Responsibilities:
+  * Design and implement build, deployment, and configuration management systems using Git, GitHub Actions, and GitHub CLI.
+  * Work on automation and improvement of development and release processes.
+  * Build and set up new development tools and infrastructure using Python and Groovy.
+  * Ensure that systems are safe and secure against Cybersecurity threats.
+  * Develop and maintain scalable, efficient cloud infrastructure using AKS and Azure ARM templates.
+  * Monitor metrics and develop ways to improve infrastructure and application development.
+  * Manage code deployments, fixes, updates, and related processes.
+  * Work closely with IT, development, and operational teams to ensure system consistency and improve deployment efficiency.
+  * Document development phases, infrastructure changes, and monitor systems performance.
+  * Conduct systems tests for security, performance, and availability.
+ 
+* Qualifications:
+  * Bachelor’s degree in Computer Science, Engineering, or relevant field.
+  * Proven experience as a DevOps Engineer or similar software engineering role.
+  * Strong experience with Python and Groovy scripting languages.
+  * Proficiency with Git, GitHub CLI, and GitHub Actions.
+  * Experience with Azure Kubernetes Service (AKS) and managing containerized applications.
+  * Expertise in using Azure Resource Manager (ARM) for Infrastructure as Code (IaC) to manage cloud resources.
+  * Knowledge of integration and automation processes.
+  * Strong problem-solving and teamwork skills.
+  * Excellent verbal and written communication skills.
+
+* If interested please provide me the following details with updated resume in word format:
+  * First Name:
+  * Middle Initial if any:
+  * Last Name:
+  * Current Location(City, State, Zip code):
+  * Candidate Email:
+  * Candidate Contact No:
+  * Visa Status:
+  * Visa Expiry: MM/DD/YYYY:
+  * Country of Citizenship(Not applicable for US Citizen):
+  * MMDD of Birth:
+  * Currently Working (Yes/No)?
+  * Available from (Start Date):
+  * No. Of years of US Experience:
+  * References: Min 2 References: (Mandatory)
+  * Education Details with Degree, University Name, Location and Year:
+  * Certification Details with the year:
+  * Portfolio Link, Github Link, Work Samples Links:      
+
+Thanks & Regards,
+
+Niraj Pandit
+
+> Phone: 630-866-7883 
+
+> Fax No: 630 596 9069
+
+> Email: niraj@bitsoft.com
+
+> Website: www.bitsoft.com
+
+***
+
+## Oracle Database Developer - Plano TX/Chicago IL
+`Date posted on this page: August 7, 2024`
+
+My name is Baby Kumari and I am a Staffing Specialist at Crox Consulting Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Role: Oracle Database Developer
+* Location: Plano TX/Chicago IL (Hybrid 3 days office)
+* Job: Fulltime only
+* Visa: Only USC/GC
+
+* Job Description:
+
+  * We are seeking a skilled and motivated Oracle Database Developer to join our team. 
+  * The candidate will be responsible for maintenance and support of the existing interface processes including investigation of issues and production troubleshooting. 
+  * Candidate will be responsible for maintaining the data lineage to facilitate the end-to-end traceability as and when changes to the ETL.
+  * In addition candidate will be responsible for Liquidity report-specific derivations.
+ 
+* Responsibility:
+  * 7-10 years’ experience in Oracle Exadata, SQL, PL/SQL
+  * Implement ETL solutions for large volume of data by applying various data warehouse modeling techniques like Star Schema, Data partitioning, Data compression, Direct path loads etc. and that maximizes re-usable components and services that incorporate versioning, reconciliation and exception handling
+  * 2-3 years’ experience in SQL Performance tuning. Perform application tuning using various tools like EXPLAIN PLAN, SQL*TRACE, TKPROF, AUTOTRACE and AWR Reports. Should have a clear understanding of Oracle Server Process Architecture and memory structures PGA (Program Global Areas) SGA (System Global Areas) to optimize memory usage.
+
+* Requirements:
+
+  * Knowledge about Oracle VPD
+  * Knowledge of Python is a desirable and a plus
+  * Strong coding, debugging, and analytical skills
+  * Knowledge about Oracle architecture and process
+  * Knowledge of computer science data structures and algorithms
+  * Experience with Analytic reporting tools like Tableau
+  * Analytical skills to perform technical and functional analysis with strong communication skills
+  * Experience working in regulatory projects is strongly desirable
+  * Experience working in Containers
+  * Knowledge about Python and Apache Airflow
+  * Maintain high standard and follow best practices by re-factoring existing code to enhance readability, performance and general structure
+  * Experience in CICD, Jenkins, Git
+  * Experience working in Agile teams
+ 
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+  * Full Name:
+  * Current Location:
+  * Fulltime only /W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Thanks & Regards
+
+Baby Kumari
+
+> Sr.Technical Recruiter
+
+> Crox Consulting Inc
+
+> Phone: +16467790005 Ext- 192
+
+> baby.kumari@croxconsulting.com www.croxconsulting.com
+
+***
+
+## Sr. Frontend Engineer - San Francisco, CA
+`Date posted on this page: August 7, 2024`
+
+Hope you are doing well!
+My name is Priyanka from AgreeYa Solutions and I have found your profile from one of the Job portals and I believe you are a potential fit for one of our exciting career opportunities with AgreeYa. AgreeYa is a 25-year young CA headquartered, systems integrator with 2,000+
+professionals working across 30+ states. If you are available in the market or open for a change, and want to discuss further, please give me a call at your earliest convenience. I look forward to hearing from you.
+
+* Position: Sr. Frontend Engineer
+* Location: San Francisco, CA
+* Only W2 candidates
+
+* Description:
+  * We are seeking an experienced and skilled senior engineer to join our team. 
+  * As a senior member of our engineering department, you will be responsible for leading and guiding junior engineers while contributing to the design, development, and maintenance of our software applications.
+  * Our technology stack consists of JavaScript & TypeScript for the front end and back end, PostgreSQL for our database, and we are completely cloud based.
+
+* What you'll be doing:
+  * Design and build multi-part solutions to story tasks, taking into account risk mitigation and advanced testing processes, including building tests using React Testing Library and Playwright.
+  * Collaborate with cross-functional teams, including product management, quality assurance, and technical support to deliver high-quality software products.
+  * Lead and mentor junior engineers in the design, development, and testing of software applications.
+  * Participate in code reviews and provide constructive feedback to ensure adherence to coding standards and best practices.
+  * Stay up-to-date with industry trends and emerging technologies, applying this knowledge to improve our software development processes and products.
+
+* What we're looking for:
+  * At least 5 years of experience as a software engineer, with a strong focus on programming languages such JavaScript & TypeScript.
+  * At least 5 years of experience working with React.
+  * Experience writing unit and E2E tests.
+  * Proven track record of delivering high-quality software products on time and within budget.
+  * Excellent communication and leadership skills, with the ability to effectively collaborate with colleagues and guide junior engineers.
+  * Strong analytical and problem-solving skills, with the ability to debug complex issues and develop creative solutions.
+  * Bachelor's or Master's degree in Computer Science, Software Engineering, or a related field is a plus but not required.
+
+* Bonus if you have:
+  * Experience with developing a component library.
+  * Experience with Agile development methodologies and version control systems such as Git.
+  * Knowledge of cloud-based technologies such as GCP.
+  * Familiarity with DevOps practices and tools such as Jenkins or Docker.
+  * Prior experience working in FinTech.
+  * Experience migrating Ruby on Rails application to React.
+
+For more information, visit www.agreeya.com
+
+Sincerely yours,
+
+Priyanka Jath                            
+
+> (916) 358-7129  
+                                                                                                                               
+> priyanka.jath@agreeya.com
+
+> AgreeYa Solutions
+
+> 605, Coolidge Drive, Foslom, CA 95630
+
+> www.agreeya.com
+
+***
+
 ## AI-ML Engineer - San Francisco, CA
 `Date posted on this page: August 6, 2024`
 
