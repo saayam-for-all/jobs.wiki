@@ -1,7 +1,278 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+***
+
+## Senior Java Developer - NYC / NJC
+`Date posted on this page: August 9, 2024`
+
+* Position: Senior Java Developer-Hybrid in NYC/NJC(3 DAYS onsite and 2 days WFH)
+* Visa Status: USC, GC 
+* Duration: Long-term contract with a major Financial client.
+ 
+* Job Description: 
+  * As a Java Developer participating in a large-scale migration off of IBM WebSphere Application Server, you will play a key role in transforming our existing WAS Java applications to a new platform. 
+  * Your primary responsibility will be to analyze, refactor, and optimize our Java codebase to ensure seamless integration with the new Java platform.
+  
+* Key Responsibilities:
+  * Analyze existing Java applications deployed on IBM WebSphere.
+  * Collaborate with stakeholders to choose an appropriate new Java platform.
+  * Refactor and optimize Java code to ensure compatibility with the new platform.
+  * Document the migration process and provide knowledge transfer to the internal team.
+  * Provide technical support and troubleshooting during and after the migration.
+ 
+* Qualifications:
+  * Bachelor's degree in Computer Science, Information Technology, or a related field.
+  * Full stack developer with Java and React or similar UI framework.
+  * Experience in Java EJBs and messaging.
+  * Experience in any Enterprise service Bus.
+  * Experience in API gateway like Apigee, Kong or similar.
+  * Experience in AWS services like ECS, EKS, RDS, ALB, etc.
+  * Proven experience as a Java Developer with a focus on enterprise applications.
+  * Strong expertise in Java and related technologies (Spring, Hibernate, etc.).
+  * Extensive experience with IBM WebSphere and other Java EE application servers.
+  * Experience in migrating Java applications from WebSphere to other platforms (e.g., Apache Tomcat, JBoss, WildFly).
+  * Proficiency in modernizing and refactoring legacy Java code.
+  * Solid understanding of microservices architecture and cloud-native development.
+  * Familiarity with DevOps practices and tools (e.g., Docker, Kubernetes, Jenkins).
+  * Strong problem-solving skills and attention to detail.
+  * Excellent communication and teamwork abilities.
+
+Sakshi Chamoli 
+
+Resource  Manager 
+
+> Desk - 732.369.4140 
+
+> sakshi.c@xchangesoft.net
 
 ***
+
+## AI/ML Engineer - Charlotte NC / Concord CA
+`Date posted on this page: August 9, 2024`
+
+My name is Abhinav and I am a Staffing Specialist at Pro IT Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+This role is “100% ONSITE”.
+
+Client: K-Force
+ 
+* Job: AI/ML Engineer
+* Location: Charlotte NC (Primary), Concord CA (secondary)
+* Duration: Permanent and Long-Term Contract Both
+* Alignment: W2, 1099 and FTE
+ 
+* Visa: USC/GC– Only
+* MOI: Video
+ 
+* REQUIRED SKILLS:
+  * Key Responsibilities:
+    * Participate in developing Generative AI & Traditional AI Platform Capabilities on enterprise on-prem and cloud platforms.
+    * Responsible for AI model delivery to on-prem infrastructure and cloud platforms (GCP-Vertex AI, Azure ML).
+    * Collaborating with Data scientists to optimize the scoring pipeline.
+    * Building automation capabilities to deploy ML Models and LLM Models on the enterprise on-prem platform and cloud platform.
+    * Build and Deploy capabilities for automating model scoring/Inferencing of ML models and LLMs.
+    * Build and Deploy capabilities for data pipeline deployment standardization and model consumption by multiple LOBs.
+    * Collaborate with product owners, DevOps team, data scientists, and support teams to define and drive end-to-end model scoring pipelines.
+    * Participate in day-to-day standups for platform capability build.
+    * Provide SME guidance for data science teams on software engineering principles, model deployments, and platform capabilities.
+    * Drive AI use case delivery end to end collaborating with Data Scientists, Data Engineers, and LOB Technology using standardized platform processes and capabilities.
+    * Support Production Issues by partnering with production support.  
+
+  * Key Requirements:
+    * 5+ years of Python experience.
+    * 5+ years of big data experience needed (Big Query, Hadoop).
+    * 3 years of experience in the AIML area (MLOps).
+    * 2+ years of experience in developing APIs using Python/FastAPI..
+    * 1+ year of Document AI, Agent Builder/GCP search/conversation / Dialogflow – Nice to have.
+    * It is Good to have 1+ years of experience in LLM and generative AI (developing capabilities or dev/ops).
+    * Good to have Experience in developing API on GCP/Azure/API Gateways.
+    * Good to have 1+ years of experience in Vector Database, Model Development would be an added benefit.
+ 
+ 
+With Regards, 
+
+Abhinav Pratap
+
+Talent Acquisition Specialist
+
+> E-Mail: abhinav@proit-inc.com  
+
+> PRO IT, Inc. 
+  
+> www.proit-inc.com
+
+> 16305 Swingley Ridge Rd Ste 460 Chesterfield MO - 63017
+
+> To ensure seamless communication in case I am unavailable or there is a delayed response on my end.
+
+> Feel free to reach out to my manager, Abhimanyu Chaturvedi.
+You can reach Abhimanyu via email at abhimanyu@proit-inc.com or by 
+phone at 636-369-5093 or 218-212-2286
+
+***
+
+## Java Developer - Charlotte , NC
+`Date posted on this page: August 9, 2024`
+
+I hope you are doing well, we have a job opening below with the job description please have a look and if you feel interested please reply back with your updated resume at Krishan@hirexcorp.com   
+
+* Job Title: Java Developer 
+* Location: Charlotte , NC Hybrid * Contract (W2) *   
+
+* Responsibilities: 
+  * Consult on complex initiatives with broad impact and large-scale planning for Software Engineering 
+  * Review and analyze complex multi-faceted, larger scale or longer-term Software Engineering challenges that require in-depth evaluation of multiple factors including intangibles or unprecedented factors 
+  * Contribute to the resolution of complex and multi-faceted situations requiring solid understanding of the function, policies, procedures, and compliance requirements that meet deliverables 
+  * Strategically collaborate and consult with client personnel  
+
+* Requirements: 
+  * 5+ years of Software Engineering experience, or equivalent demonstrated through one or a combination of the following:
+    * work or consulting experience, training, military experience, education 
+  * 3+ years' experience Java software development • 1+ years of demonstrated understanding of testing principals  
+
+* Desired skills: 
+  * Excellent verbal, written, and interpersonal skills 
+  * Experience building and supporting large batch systems 
+  * 1+ years Spring Boot and/or Spring Batch 
+  * Experience with large Oracle databases 
+  * Experience with Unix scripting languages 
+  * Understanding of Domain Driven Design principals 
+  * Knowledge of Cloud-based applications and microservices • Experience remediating security findings/vulnerabilities  
+
+Krishan Kushwaha | Delivery Lead
+
+> HIREX INC.
+
+> 1441 Broadway # 6100, 6th Floor | New York, NY 10018
+
+> krishan@hirexcorp.com 
+
+> O: 302-298-0986 x 317
+
+***
+
+## Java Springboot Developer - Minneapolis, MN
+`Date posted on this page: August 9, 2024`
+
+My name is Anjali Kushwaha and I am working as Team Lead at TekisHub Consulting Services, is a national recruiting company which partners with many of the leading employers in the Life Sciences, IT, and Financial Services sectors.
+One of our Client has a current opening at a competitive rate, for a multiple DEMAND professional to add to their team.
+
+* Job Title : Java Springboot Developer
+* Location : Minneapolis, MN (Onsite)
+* Job Type : Fulltime
+* Interview Mode : Video WebEx / Microsoft Team
+
+* Job Description :      
+  * Must Have skills – Java, Springboot, Spring framework, Junit framework   
+  * Good to have skills – Docker, Jenkins, CI / CD pipeline, Kubernetes, Cucumber  
+
+* Responsibilities:   
+  * Able to understand business requirements and convert into technical solution.
+  * Expert on microservice, springboot annotations 
+  * Fair understanding on logging, exception handling frameworks with spring 
+  * Architectural understanding, able to participate in meetings for HLD and DLD. 
+  * Automation and Junit test cases best industry standards. 
+  * Well versed with java collections, optimizations, memory management modules
+ 
+Thanks & Regards
+ 
+Anjali Kushwaha
+
+Team Lead
+
+> Tekishub Consulting Service
+
+> E-Mail : anjali.k@tekishub.com
+ 
+> TekisHub Consulting Services
+
+> 1000 N West Street, Suite 1200, Wilmington, DE, 19801
+
+***
+
+## Gen AI/ML Data Scientist - Peoria, IL/Chicago, IL/Dallas, TX/Nashville, TN area
+`Date posted on this page: August 9, 2024`
+
+Hope you are safe and doing well today. 
+
+This is Shivam from HireX. 
+Please have a look and do let me know if you are interested  
+
+* Position: Gen AI/ML Data Scientist 
+* Location: Peoria, IL/Chicago, IL/Dallas, TX/Nashville, TN area(3 DAY ONSITE 2 DAY REMOTE) 
+* duration: 12 MONTHS CONTRACT 
+* MUST HAVE-Master's degree or PhD in Computer Science/Statistics/ Mathematics/Data Science  
+
+* Skills/Experience needed: 
+  * 10+ years of experience with Master's degree or PhD in Computer Science/Statistics/ Mathematics/Data Science 
+  * Any AI/ML certifications in AWS / AZURE / GenAI is a huge plus 
+  * 7+ years of recent experience with Production grade AI/ML Enterprise solutions. 
+  * 7+ years of recent experience in designing and developing complex ML applications in Python 
+  * Experience with ML architectural patterns to deploy in Cloud ( AWS/ Azure / Snowflake) 
+  * Experience in ML Ops / Inference Optimization / ML in Container deployment. 
+  * Experienced in design, development, delivery of GenAI solutions with all necessary underlying components and integration. 
+  * Strong experience in machine learning (ML) frameworks, libraries, methodologies such as GPT, GANs, TensorFlow, PyTorch etc. 
+  * Experience with deep learning architectures and techniques 
+  * In-depth understanding of DevOps and MLOps 
+  * Understanding of AI and GenAI domains, GenAI embeddings, and theoretical aspects 
+  * Work with RAG, vector stores, and semantic search 
+  * Experience with multimodal models 
+  * Strong understanding to building validation/Quality frameworks in GenAI Inference 
+  * LLM Model fine tuning and deployment 
+  * Optimization of GPU’s 
+  * Demonstrated leadership on medium to large-scale projects impacting strategic priorities. 
+  * Ability to cope with shifting priorities, demands and timelines through analytical and problem-solving skills. 
+  * Ability to effectively prioritize, delegate responsibilities and execute tasks in a high-pressure environment. 
+  * Ability to work under pressure and within time constraints 
+  * Passion for technology and an eagerness to contribute to a team-oriented environment
+
+Shivam Kumar Singh  | Sr. Delivery Executive
+
+> Shivam@hirexcorp.com
+
+> D: 302-298-0986 Ext: 323 |F: 302-480-9131
+
+> HQ: 1441 Broadway # 6100, 6th Floor | New York, NY 10018
+
+***
+
+## JavaScript Engineer - Remote
+`Date posted on this page: August 9, 2024`
+
+I hope you are doing good!
+
+Please let me know if you are comfortable with the below job description and share with me your updated resume.
+
+* Position : JavaScript Engineer (29301-1)
+* Location: Remote
+* Duration: 12 month contract to hire
+* Other: Banking / financial services experience 
+ 
+* Required Skills : -
+  * Java
+  * Spring framework
+  * RESTful API services
+  * API security/endpoint protection
+  * Docker/Kubernetes
+  * Oracle, MongoDB
+  * Apache Kafka
+  * Agile experience
+
+* Added bonus if you have:
+  * Experience using Atlassian tools (Jira, Bit-Bucket)
+  * Experience working with cloud-based technologies
+  * Knowledge of the banking industry
+  * Working knowledge of multiple IDEs and debug utilities
+  * Working knowledge of test-driven development
+
+Thanks and Regards,
+
+Vipin Nishad| Sr. Technical Recruiter | KPG99,INC | MBE Certified Firm | vipin@kpgtech.com  | www.kpgtech.com 
+
+> 3240 E State St EXT , Hamilton, NJ 08619
+
+***
+
 ## AI-ML Engineer - Charlotte NC/ Concord CA
 `Date posted on this page: August 8, 2024`
 
