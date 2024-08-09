@@ -2,7 +2,7 @@ The jobs posted in this page are from external sources that we came across. You 
 
 
 ***
-## AI-ML Engineer - Charlotte NC /Concord CA
+## AI-ML Engineer - Charlotte NC/ Concord CA
 `Date posted on this page: August 8, 2024`
 
 Hope you are doing great.
