@@ -1,5 +1,106 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+
+***
+## AI-ML Engineer - Charlotte NC /Concord CA
+`Date posted on this page: August 8, 2024`
+
+Hope you are doing great.
+
+This side Bhanu  from  iBridge Tech Soft  I have some urgent requirements with one of my clients. If you are interested, share with me your resume.
+
+* Job Title: AI-ML Engineer
+* Location: Charlotte NC /Concord CA - Onsite
+* Contract  W2
+
+* Key Responsibilities:
+  * Participate in developing Generative AI & Traditional AI Platform Capabilities on enterprise on-prem and cloud platforms.
+  * Responsible for AI model delivery to on-prem infrastructure and cloud platforms (GCP-Vertex AI, Azure ML)
+  * Collaborating with Data scientist to optimize the scoring pipeline.
+  * Building automation capabilities to deploy ML Models and LLM Models on the enterprise on-prem platform and cloud platform.
+  * Build and Deploy capabilities for automating model scoring/Inferencing of ML models and LLMs.
+  * Build and Deploy capabilities for data pipeline deployment standardization and model consumption by multiple LOBs.
+  * Collaborate with product owners, devOps team, data scientists, support teams to define and drive end to end model scoring pipelines.
+  * Participate in day-to-day standups for platform capability build.
+  * Provide SME guidance for data science teams on software engineering principles, model deployments, platform capabilities.
+  * Drive AI use case delivery end to end collaborating with Data scientists, Data Engineers, LOB Technology using standardized platform processes and capabilities.
+  * Support Production Issues partnering with production support.
+
+* Key Requirements:
+  * 5+ years of Python experience
+  * 5+ years of big data experience needed (Big Query, Hadoop)
+  * 3 years of experience in AIML area (MLOps)
+  * 2+ years of experience in developing APIs using Python/FastAPI.
+  * 1+ year of Document AI, Agent Builder/GCP search/conversation / Dialogflow – Nice to have
+  * Good to have 1+year of experience in LLM, Generative AI (developing capabilities or dev/ops)
+  * Good to have Experience in developing of API on GCP/Azure/API Gateways
+  * Good to have 1+year of experience in Vector Database, Model Development would be added benefit.
+
+* What will make people successful in the team:  
+  * Hands on coding with minimal supervision
+  * On the feet thinking
+  * Great communication skills
+  * 30 day full ramp up time 
+
+Thanks and regards,
+
+BhanuPriya Singh
+
+Sr.Technical Recruiter
+
+> iBridge Techsoft Pvt.Ltd
+
+> +1904-675-6531
+
+> [bhanupriya@ibridgetechsoft.com](mailto:bhanupriya@ibridgetechsoft.com)
+
+***
+## Java Spring Boot Tech Lead - Las Vegas NV
+`Date posted on this page: August 8, 2024`
+
+This is Priyank from United Software Group. Hope you’re doing good.
+
+I was trying to reach you for the roles of Java Spring Boot Tech Lead at Las Vegas NV (Onsite Role From Day 1)-5 Days Onsite Per week for Fulltime
+
+Please have a look at the job, you may reply to this e-mail or call me directly to get in touch with me.  
+
+* Job Title:  Java Spring Boot Tech Lead
+* Location : Las Vegas NV (Onsite Role From Day 1)-5 Days Onsite Per week
+* Duration : Fulltime
+* Teams Meeting Video Call
+
+* Job Description:
+
+  * Primary Skill: Spring boot with Azure Containerization
+  * 10+ years of experience with software design and development skills in Java.
+  * Experience with Spring and core Spring components (Spring Boot, Spring Security, Spring Data and Spring Data REST).
+  * Experience with data modelling in SQL.
+  * Experience with Azure Cloud.
+  * Experience in Opera Cloud Migration will be added advantage.
+  * Experience with Web Services (REST).
+  * Design and write new APIs and data processing code in Java.
+  * Hands-on experience in CI/CD & GitHub.
+  * Write technical requirements and design documents.
+  * Work closely with a cross-functional team on the development.
+  * Embraces emerging technology opportunities and contributes to the best practices.
+
+We are seeking a seasoned Application Architect who will play a critical role in driving the strategy, architecture, design and implementation of a client's Opera Cloud Migration initiative.
+
+Thanks & Regards,
+
+Priynk Srivastav | Team Lead
+
+> Office : 614-495-9222 EXT 435
+
+> Text Now No.-3157871998
+
+> USG Inc.
+
+> HQ: 6000 Venture Dr,
+Ste C-D, Dublin, Ohio 43017
+
+> www.usgrpinc.com
+
 ***
 
 ## DevOps Engineer - San Francisco, CA
