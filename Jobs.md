@@ -2,6 +2,274 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Solution Architect - Sunnyvale, CA
+`Date posted on this page: August 13, 2024`
+
+My name is Shoeb (https://www.linkedin.com/in/shoeb-khan-2a386822/) and I’m a recruiter at the Judge Group (www.judge.com).
+Our E-Commerce client is looking for the below Solution Architect. Would you be interested in applying?
+
+* Position: Solution Architect
+* Location: Sunnyvale, CA (2 days hybrid)
+* Duration: 6 months contract, potential extensions
+ 
+* Top 3 Skills Needed or Required              
+  * Design and implement highly available, scalable BE solutions.
+  * REST API, micro-services, big data streaming.
+ 
+* What are the day-to-day responsibilities?        
+  * Coding & Design
+  * Technical Decision Making
+  * Reviewing Code
+  * Testing & Troubleshooting
+  * Documentation
+ 
+* Description:
+  * Responsible for initial design and development of new software or extensive software revisions; products may be for use internally or for resale.
+  * Define product requirements and create high-level architectural specifications, ensuring feasibility, functionality, and integration with existing systems/platforms.
+  * Require a bachelor's degree and may be expected to have an advanced degree in an area of specialty and at least 7 years of experience.
+
+Thank you,
+
+Shoeb Khan,
+
+Recruiting Lead, The Judge Group
+
+> 151 South Warner Road, Suite 100, Wayne, PA 19087
+
+> Email: skhan@judge.com
+
+> phone (610) 268-6413
+
+> www.judge.com
+
+***
+
+## Application security IT Developer - Remote
+`Date posted on this page: August 13, 2024`
+
+I am conducting a search for an Application security IT Developer for a Jacksonville-based client.  
+
+* W2 Contract Only - 100% REMOTE!
+* Reference # 16747-1
+ 
+Candidates must have permanent work authorization and work for any employer without sponsorship now or in the future. Third party candidates are not eligible for this role. Not open to C2C/Not open to 1099
+ 
+* Candidates must have the following:
+  * Strong skills with React, and Node (especially dependency management or large upgrades)
+  * Experience with web application security
+  * Experience with Java and Gradle
+ 
+* Job Description:
+  * This developer will be responsible for writing and helping to maintain applications written in Javascript (Node/React), Java (Springboot), and Python.
+  * They will also be responsible for helping teams ensure their applications and dependencies are up-to-date as well as helping decrease vulnerabilities found in SAST/DAST scans.
+  * They will participate in design meetings and consult with clients to refine, test and debug programs to meet business needs and interact and sometimes direct third party partners in the achievement of business and technology initiatives.
+  * Developers are responsible for documenting detailed system specifications and will participate in evaluating, conducting performance testing, and all planned and unplanned maintenance for both internally developed applications and purchased products.
+  * Developers are responsible for including IT Controls to protect the confidentiality, integrity, as well as availability of the application and data processed or output by the application.
+
+
+* GENERAL REQUIREMENTS:
+  * Proficiency using MERN stack
+  * Proficiency with keeping applications up-to-date and resolving dependency conflicts
+  * Experience with Java / Springboot web applications
+  * Proficiency programming in more than one object-oriented programming language; React.Js, Node.JS, JavaScript, and HTML
+  * Experience with scripting languages: Python, PowerShell, BASH, etc.
+  * Solid knowledge of DOM manipulation and client-side validation
+  * Knowledge of databases, which may include SQL and noSQL
+  * Experience with web/UI development tools and techniques, which may include: Node, React, Springboot, CI/CD Pipelines, Jenkins
+  * Proficiency with HTML, CSS, SASS, JavaScript/jQuery, local storage, and cross-browser compatibility are required
+  * Proficiency using standard desktop applications such as MS Suite and flowcharting tools such as Visio
+  * High critical thinking skills to evaluate alternatives and present solutions that are consistent with business objectives and strategy
+  * Experience with responsive grid systems
+  * Solid knowledge of React principles and build out
+  * Experience with unit testing, release procedures, coding design and documentation protocol as well as change management procedures
+  * Demonstrated organizational, analytical and interpersonal skills
+  * Flexible team player
+  * Ability to manage tasks independently and take ownership of responsibilities
+  * Ability to learn from mistakes and apply constructive feedback to improve performance
+  * Must demonstrate initiative and effective independent decision-making skills
+  * Ability to communicate technical information clearly and articulately
+  * Ability to adapt to a rapidly changing environment
+  * In-depth understanding of the systems development life cycle
+
+* PREFERRED QUALIFICATIONS:
+  * The preferred qualifications listed below reflect desired knowledge, skill, and/or experience.
+  * Additional Preferred Qualifications:
+  * Experience with web application security
+  * Experience with Java and Gradle
+  * Understanding of common web application vulnerabilities and vulnerability frameworks
+  * Familiarity with Risk Rating (CVSS, Qualitative analysis, Quantitative Analysis)
+  * Various Domain experience; Health Care, Financial, etc.
+  * Experience using Agile, Waterfall, or hybrid methodology
+
+* Required Work Experience:
+  * 3+ years related work experience, Professional experience with technical design and coding in the IT industry
+
+* Required Education:
+  * HS Diploma or GED
+
+Even if you do not know of anyone for this role, I appreciate your time in reading this and wish you continued success.
+
+Regards,
+
+Suresh Gaddala
+
+Recruiter
+
+> ARC Group
+
+> 2200 N Commerce Parkway Suite 200
+
+> Weston, FL 33326
+
+> Suresh@arcgonline.com
+
+***
+
+## Networking with Javascript/Fullstack Developers
+`Date posted on this page: August 13, 2024`
+
+Position: Networking with Javascript/Fullstack Developers
+
+I have recently moved into a new area of blockchain hiring, focusing on Javascript/Fullstack Space. 
+
+If you are open to a move or actively looking for a new role, please feel free to drop me your CV and a number best to call you on as I am keen to expand my network with Developers in the space focused on blockchain. 
+
+Looking forward to chatting! 
+
+Regards 
+
+Henry Warren
+
+Consultant | Plexus Resource Solutions
+
+> 1 Great Tower St, London EC3R 5AA
+
+> www.plexusrs.com +44 208 004 3330
+
+***
+
+## Java AWS Developer - Remote
+`Date posted on this page: August 13, 2024`
+
+My name is Shikha Singh and I am a Staffing Specialist at ConvexTech Inc. 
+ 
+* Role: Java AWS Developer
+* Location: Santa Monica, CA, USA | New York, NY, USA (Remote)
+* Type: Contract
+ 
+* Skill: Java, Scala, AWS
+ 
+* Job Description:
+  * Basic Qualifications/ Key Responsibilities:
+    * Code complex programs, analyze code changes and suggest improvements in java-based application
+    * Maintain complex programs, analyze code and suggest improvements in scala based application
+    * Suggest technical improvement, able to explain the value of the improvement to client.
+    * Lead and guide the offshore development team.
+    * Possess AWS managed service solution design and implementation experience
+    * Reason logically and creatively, identifying problems, drawing valid conclusions from the data available, and develop effective solutions while applying creative thinking in the design and development of high performing web applications
+    * Do code reviews and provide direction to junior engineers
+    * Deliver multiple projects utilizing an Agile methodology
+    * Take a high ownership, self-sufficient, hands-on position on the team to drive quality and maintain application stability
+    * Investigate and resolve any production issues from end user (UI) to persistence layer and work to prevent them
+    * Work with leads, product managers and managers to ensure that all project deliverables are on time and high quality
+    * Work collaboratively with other service teams
+ 
+* Preferred Qualifications:
+  * Hold a bachelor’s degree in computer science, Computer Information Systems, Engineering, or another technical field
+  * Have 10+ years of experience in web application development or software engineering in a large enterprise environment using Java, including familiarity with modern frameworks and platforms (e.g., Spring, Docker, Kubernetes, Kafka)
+  * Be able to demonstrate significant experience working with relational databases, SQL and newer NoSQL data stores
+  * Have a strong interest in open source technology
+  * Possess good communication skills
+  * Care about your craft and have opinions about the “right” way to do things with technology
+PREFERRED EXPERIENCE/EDUCATION/SKILLS
+  * Master's degree in Computer Science, Software Engineering or related technical discipline is highly desirable
+  * Knowledge of performance testing and application profiling (Gatling, JProfiler)
+  * Knowledge of best practices on how to build highly scalable, resilient, secured global systems
+ 
+Thanks & Regards
+
+Shikha Singh
+
+Sr Technical Recruiter
+
+> Email: - Shikha@convextech.com
+ 
+> https://convextech.com
+
+***
+
+## Golang Engineer - Phoenix, AZ
+`Date posted on this page: August 13, 2024`
+
+* Role: Golang Engineer  
+* Location: Phoenix, AZ (Onsite Hybrid)
+* Job Type: Contract
+* Primary Skills: Golang, ReactJS, Kafka
+
+* We're looking for an enthusiastic diligent Golang Software Engineer to work on the global Loyalty and Benefits platform in American Express 'R42' 
+* The candidate should have excellent soft skills strong technical ability with an extensive passion to learn R42 is a modern microservice based Loyalty and Benefits platform  designed to be able to handle all aspects of the Loyalty and Benefits customer
+* Experience globally  Built using modern tools such as Golang  Kafka and Docker  there is ample opportunity to drive innovation and grow knowledge and skills as an Engineer  As a Software Engineer on an R42 Scrum team  you will be building and enhancing features in the Account domain  You will also coordinate and work with other Engineers across the platform to share knowledge and principals .
+* Required Demonstrable experience in at least one back end type safe programming language Golang Preferred but other experience can be considered  Comfortable experienced with back end micro service architecture and communication  specifically REST and asynchronous messaging services  e g   Kafka  RabbitMQ etc  
+* Comfortable experience within a Scrum framework working with as part of a team to deliver business functions and customer journeys that are tested and automated throughout the CICD pipeline to production
+ 
+* Desired:
+  * Bachelor’s degree in computer science computer engineering or other technical discipline or equivalent work experience.  
+  * Experience in professional software development Solid understanding of test-driven development including unit component functional system integration and regression tests 
+  * Knowledge of software engineering methodology Agile incl Scrum Kanban SAFe 
+  * Test Driven Development TDD Behavior Driven Development BDD and Waterfall 
+  * Knowledge of any or all of the following technologies is desired Kafka Postgres Golang Git gRPC Docker GraphQL Experienced in continuous integration CI continuous deployment CD and continuous testing CT including tools such as Jenkins Rally and or JIRA and version control such as GIT or SVN
+  * Golang Front end engineer
+
+Thanks & Regards,
+
+Harish Aitha
+
+Talent Acquisition Specialist
+
+> Softcom Systems Inc. II 104 Tamarack Circle, Skillman, NJ 08558
+
+> Desk: 609-333-9000 Ext: 96 ll Email: aitha@softcomsystems.com
+
+***
+
+## SRE (Go, Java, Kotlin) - Phoenix, AZ
+`Date posted on this page: August 13, 2024`
+
+* Role: SRE (Go, Java, Kotlin)
+* Location: Phoenix, AZ (Onsite Hybrid)
+* Job Type : Contract
+* Primary Skills: Go JavaScript React React JS Git Java Kotlin
+ 
+* Job Description:
+  * Looking for Engineers to extend out an Internal Docusaurus site that is made for Internal Operations SREs and App Support Engineers to leverage day to day
+  * Aspects of this role
+  * Develop a Consultation Portal to facilitate engagement with key programs
+  * Enhance SDK Libraries for SREUtils Code Libraries to be leveraged for SRE Resiliency and Code Patterns
+  * Create an SRE Blueprint for Application Onboarding With Code Examples of Design Patterns
+  * Establish SRE Functions Framework Functions that are HowTo step by step guides on leveraging existing platforms and services to bring increased reliability and availability to our services
+  * Offer Guidance and Feedback on MRs opened by Internal AMEX Engineers that are adding content to The SRE Way
+ 
+* Day to Day:
+  * Building out Documentation for The SRE Way
+  * Offering Feedback and Guidance on Open MRs and Engineering team
+  * Reaching out to teams to help get their Content into The SRE Way
+  * Writing Code in Java Kotlin or Go
+  * Designing and Implementing the Engagement Form
+
+Thanks & Regards,
+
+Harish Aitha
+
+Talent Acquisition Specialist
+
+> Softcom Systems Inc. II 104 Tamarack Circle, Skillman, NJ 08558
+
+> Desk: 609-333-9000 Ext: 96
+
+> Email: aitha@softcomsystems.com
+
+***
+
 ## Senior Java Developer - NYC / NJC
 `Date posted on this page: August 9, 2024`
 
