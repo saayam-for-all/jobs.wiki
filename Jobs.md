@@ -2,6 +2,50 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Cloud engineer / GenAI engineer - Remote
+`Date posted on this page: August 13, 2024`
+
+Hope You are doing well.
+I have a job opportunity Please check and let me know If you are interest in this position.
+ 
+* Position: Cloud engineer/GenAI engineer
+* Location: Remote
+* Duration: Long Term
+* Interview Type: Video
+* Visa: No H1B
+ 
+* They expect the AI tool to automate the note taking and search capabilities for campaigns.
+* They must have experience developing and deploying into production a GenAI model.
+ 
+* Overview:
+  * We are seeking an experienced AWS Developer/Administrator to join our team. 
+  * The ideal candidate will have a strong background in AWS services, S3 buckets, spool servers, and permissions management.
+  * Additionally, experience with automating deployments using scripts.
+  * In addition, candidate must have demonstrated developing and deploying GenAI models into production.
+  * Familiarity with tools such as ChatGPT Enterprise, Salesforce Einstein, and Snowflake Cortex is a plus.
+ 
+* Responsibilities:
+  * Collaborate with internal team to develop and deploy GenAI models into production.
+  * Manage and administer AWS services, including S3 buckets, EC2 instances, and IAM roles.
+  * Set up and configure spool servers for efficient data processing.
+  * Define and enforce permissions and access controls for AWS resources.
+  * Write scripts for automated deployment of applications and services.
+  * Troubleshoot and resolve issues related to AWS infrastructure and services.
+
+Thanks & Regards
+
+Mohit Chauhan | Technical Recruiter | KPG99,INC  
+
+> Direct: 609-427-8744
+
+> mchauhan@kpgtech.com 
+
+> www.kpgtech.com
+
+> 3240 E State St EXT , Hamilton, NJ 08619
+
+***
+
 ## Solution Architect - Sunnyvale, CA
 `Date posted on this page: August 13, 2024`
 
