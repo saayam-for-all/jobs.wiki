@@ -1,5 +1,66 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+
+
+***
+
+## Senior Software Engineer - Seattle, Orlando, Bristol, Los Angeles, New York
+`Date posted on this page: August 14, 2024`
+
+I hope you are doing well, we have a job opening below with the job description please have a look and if you feel interested please reply back with your updated resume at Krishan@hirexcorp.com
+
+* Job Title: Senior Software Engineer
+* Location: Hybrid Seattle, Orlando, Bristol, Los Angeles, New York
+* Contract    
+
+Ad Serving Engineering organization within Disney Entertainment and ESPN organization is fully responsible for building, enhancing and maintaining the high-performance, distributed, microservice-based Digital Advertising Platform.
+
+We also work on integrations with critical services responsible for the correct pacing, targeting, and selection of ads. 
+
+As a member of our team, you will apply your knowledge and skills to help us deliver scalable, performant, maintainable, and testable software.
+
+* On a daily basis you should bring:
+  * A willingness and desire to effectively communicate and collaborate a cross teams and systems.
+  * Demonstrated ownership for the projects delivered by your team and department
+  * Knowledge of system design and implementation best practices to guide and mentor
+  * A passion for mentoring, learning, and adapting to a very dynamic and fast paced environment
+  * A proven ability to work with product teams to translate requirements into well-defined technical implementations, as well as the ability to define technical and operational metrics to measure system health
+  * Akeen eye for potential optimizations and enhancements to our services • Kindness and pragmatic optimism.
+  * Your unique view and experience 
+
+* Responsibilities:
+  * Writing and reviewing a lot of code and tests
+  * Available for a weekly-rotating On-Call support schedule
+  * Reading requirements documentation from Product and translating into implementation tickets, and leading the team through execution
+  * Defining, reviewing, and documenting software and system designs in a high throughput, low latency microservices environment.
+
+* Basic Qualifications:
+  * 7+years of software engineering experience
+  * Advanced proficiency with Java, such as understanding heap, multi-threading, profiling
+
+* Comprehensive experience with:
+  * SpringBoot and related Spring projects
+  * Non-relational database technologies (e.g. DynamoDB)
+  * Redis and/or MemCache
+  * Apache Kafka and/or Kinesis
+  * AWS or other cloud platform
+  * Terraform, Docker and Kubernetes
+
+* Ad Tech Industry Preferred
+* Must have a 4 year stem degree or BS/BA unrelated +13 yrs experience
+
+Krishan Kushwaha | Delivery Lead
+
+> HIREX INC.
+
+> 1441 Broadway # 6100, 6th Floor | New York, NY 10018
+
+> krishan@hirexcorp.com | www.hirexcorp.com  
+
+> HireX Inc: Overview | linkedin.com/in/krishanatHireX
+
+> O: 302-298-0986 x 317
+
 ***
 
 ## Cloud engineer / GenAI engineer - Remote
