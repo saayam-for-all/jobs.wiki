@@ -1,6 +1,42 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
+***
+## Full-stack Software Engineer IV - Remote
+`Date posted on this page: August 15, 2024`
 
+Greetings from Intelliswift!
+ 
+For one of our esteemed clients, we are looking to fill a Full-stack Software Engineer IV role based out of Cupertino CA (Remote). This is a 6-month contract.
+
+* Job Title: Full-stack Software Engineer IV
+* Location: Cupertino CA (Remote)
+* Duration: 6-month contract
+
+Looking for W2 Contracts only
+ 
+* Preferred Qualifications:
+  * It is unlikely a single candidate will have all desired qualifications — we’re looking for someone who is strong in some of these skills, and has keen interest and ability to pickup new skills to solve dynamic problems in a collaborative, supportive, and inclusive environment.
+  * 5+ years experience building and deploying web applications
+  * Familiarity with majority of the following frameworks / technologies used in our technical stack
+  * ReactJS for the frontend
+  * NodeJS for the backend
+  * Python for the data processing / machine learning scripts
+  *  MongoDB for the database
+  * Git for version control
+  * Kubernetes, Docker for virtualization
+  * Appreciation for clean and well documented code
+  * Strong interest in peer collaboration and teamwork and a willingness to solicit input and accept feedback
+  * Experience writing code for data analysis, and generating visualizations that enable insights into data is a plus
+
+Regards
+
+Aditya Pawar
+
+> Intelliswift Software Inc 
+
+> 39600 Balentine Dr., Suite 200 Newark, CA 94560
+
+> www.intelliswift.com   |    Phone: 510-370-4566  | Fax: 510 373 2486
 
 ***
 
