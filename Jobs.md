@@ -1,6 +1,61 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+## Solution Architect GCP - Remote or Dearborn, MI
+`Date posted on this page: August 20, 2024`
+
+Hello, Hope You are Doing Good.
+
+* Role: Solution Architect GCP
+* Location: 100% Remote or Dearborn, MI
+* Duration: 12 Months 
+* Interview: Phone/Video
+* Rate: W2 
+* Client: FORD MOTORs 
+* Visa: All
+
+* Job Description:
+  * Solution Architect will help GDIA teams with the architecture of new and existing applications using Cloud architecture patterns and processes.
+  * Works with product teams to define, assemble, and integrate components based on Ford standards and business requirements (examples: hardware, software, availability, scalability, and reliability).
+  * Supports the product team in the development of technical design and documentation. Participate in proof of concepts and support the product solution evaluation processes.
+  * Provides architecture guidance and technical design leadership. Demonstrated ability to work on multiple projects simultaneously.   
+
+* Skills Required:
+  * Experience with Google Cloud Platform (GCP) data architectures
+  * Hands on experience with Cloud Run, Data Flow, Cloud SQL, Big Query and related GCP services
+  * Hands on experience with Large Language Models, RAG and Chatbot build and deployment
+  * Experience with designing high-availability, high-volume, low-latency technologies
+  * In-depth expertise with modern analytics tools and techniques, including data discovery, streaming analytics and related technologies   
+
+* Skills Preferred:
+  * Understands infrastructure architecture, including servers, SAN, networking, firewalls, database and middleware.
+  * Experience with Micro services and SPA application architecture
+  * Self-starter, ability to work independently but still can work within a group to deliver top notch solutions.   
+
+* Experience Required:
+  * Google Cloud Platform Architecture   
+* Experience Preferred:
+  * IBM MDM or similar master data management solutions   
+
+* Education Required:
+  * BS in Computer Science or Engineering
+* Education Preferred:
+  * GCP Certification  
+
+Himanshu Choudhary | Delivery Executive
+
+> HIREX INC.
+
+> 1441 Broadway # 6100, 6th Floor | New York, NY 10018
+
+> Himanshu@hirexcorp.com| www.hirexcorp.com  
+
+> O: 302-298-0986 Ext: 329 | F: 302-480-9131
+
+> linkedin.com/in/himanshu-chaudhary-57a961231
+
+***
+
 ## Full-stack Software Engineer IV - Remote
 `Date posted on this page: August 15, 2024`
 
