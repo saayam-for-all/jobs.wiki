@@ -1,6 +1,89 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+
+## DevOps Engineer - SFO, CA
+`Date posted on this page: August 20, 2024`
+
+Hi,
+Hope you are doing well today,
+ 
+My name is Shashank Singh, I am working as a Senior Recruiter at Vaspire Technologies. I am sharing the job description.
+
+* Please reply with below detail :
+  * Full name :-
+  * Current location :-
+  * Work Authorization :
+  * LinkedIn :-
+  * Interview Availability :
+  * Two Profession references :
+ 
+* Position: DevOps Engineer
+* Location: SFO CA (Hybrid Support -3 days from Office)
+
+* JD:
+  * 6 Years plus experience in leading cloud migration projects with strong knowledge of DevOps and Site Reliability Engineering in Fintech domain
+  * Experience automating infrastructure utilizing Terraform and Python
+  * Experience in CI/CD pipelines
+  * Significant experience in architecting and implementing solutions in public cloud (Azure, AWS)
+
+Thanks & Regards Shashank Singh (Sr Technical Recruiter) shashank@vaspiretech.com
+
+***
+
+## Lead Java Backend Developer - San Jose, CA
+`Date posted on this page: August 20, 2024`
+
+Hello Rao,
+
+I am  Mohammad, a recruiter with Pyramid Consulting, Inc. a leading staffing organization. Please review the job description below. If you are interested in this position please forward your updated resume.
+  
+* Position: Lead Java Backend Developer
+* Location: San Jose, CA (Hybrid 3 days a week)
+* Visa Requirement: ANY
+* PR Range: 60-70/hr
+* Employee benefits include, but are not limited to, health insurance (medical, dental, vision), 401(k) plan, and paid sick leave (depending on work location).
+* Interview Process: 2 Rounds of Interview
+ 
+* Description:
+ 
+  * Core Java BE resource 10-15 years’ experience with3 days hybrid in office in San Jose.
+  * Spring Boots, Micro Services, API. Someone who is a very hands on candidate and can crack the interview.
+ 
+* Job Requirements: (10-15 Yrs of Experience is must)
+
+  * Design and implement highly available and scalable backend software components in Java
+  * Develop automated tests and deliver high quality code to production within a short development cycle in the Continuous Integration and delivery environment.
+  * Conduct design and code reviews, fix bugs, and resolve production issues
+  * Solid foundational knowledge of computer engineering and intellectual curiosity to understand the business.
+  * Strong OOP skills, ability to analyze requirements and prepare design.
+  * Passion for developing robust, scalable software systems.
+  * At least 5 years solid server-side development with Java.
+  * Solid knowledge of basic algorithms.
+  * Experience working with relational databases.
+  * Highly motivated, goal driven, can-do attitude and an affinity to embrace challenges
+  * Innovative, entrepreneurial, team player, ability to multi-task.
+  * Experience with REST API’s, Web Services, Unit and functional testing
+  * Work effectively with globally distributed teams in multiple time zones.
+
+Thanks and Regards,
+Mohammad Danish
+
+> Recruiter
+
+> Pyramid Consulting, Inc
+
+> 3060 Kimball Bridge Rd. Suite 200
+Alpharetta, GA
+
+> Email: Mohammad.Danish@pyramidci.com; Desk: (770) 255-3113 
+
+> Web: www.pyramidci.com
+
+> USA | Canada | UK | India | Singapore
+
+***
+
 ## Solution Architect GCP - Remote or Dearborn, MI
 `Date posted on this page: August 20, 2024`
 
