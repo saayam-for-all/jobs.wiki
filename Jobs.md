@@ -2,6 +2,57 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java Developer - Sunnyvale CA
+`Date posted on this page: August 21, 2024`
+
+Hi,
+I hope you are doing well today,
+ 
+My name is Shashank Singh, I am working as a Senior Recruiter at Vaspire Technologies.
+ 
+* Please reply with below detail :
+  * Full name :-
+  * Current location :-
+  * Work Authorization :
+  * LinkedIn :-
+  * Interview Availability :
+  * Two Profession references :
+ 
+* Title: Java Developer
+* Location:  Sunnyvale CA - Onsite
+ 
+* Must Have:
+  * Java 
+  * Spring Boot
+  * Microservices
+  * Oracle
+  * REST API
+  * JPA
+  * Hibernate
+
+* Nice to Have:
+  * AWS  
+
+* Detailed Job Description Key Qualifications: 
+  * Minimum 7 years of experience in enterprise Java development
+  * Strong foundation in Computer Science fundamentals such as data structures and algorithms
+  * Experienced in delivering advanced solutions for a multi-tier, distributed web application
+  * Experienced in crafting and implementing REST API Proven strong problem solving and debugging skills
+  * Experienced in developing applications that utilize relational databases (e.g. Oracle) and other less structured data stores (NoSQL)
+  * Ability to articulate the benefits of Test Driven
+  * Development, Continuous Integration.
+  * Knowledge of data modelling es using Oracle and Cassandra databases.
+  * Equally valuable is experience in building low latency service APIs, and data aggregation pipelines. 
+  * AWS experience.
+
+Thanks & Regards
+
+Shashank Singh (Sr Technical Recruiter)
+
+> [shashank@vaspiretech.com](mailto:shashank@vaspiretech.com)
+
+***
+
 ## DevOps Engineer - SFO, CA
 `Date posted on this page: August 20, 2024`
 
@@ -27,7 +78,11 @@ My name is Shashank Singh, I am working as a Senior Recruiter at Vaspire Techn
   * Experience in CI/CD pipelines
   * Significant experience in architecting and implementing solutions in public cloud (Azure, AWS)
 
-Thanks & Regards Shashank Singh (Sr Technical Recruiter) shashank@vaspiretech.com
+Thanks & Regards
+
+Shashank Singh (Sr Technical Recruiter)
+
+> shashank@vaspiretech.com
 
 ***
 
