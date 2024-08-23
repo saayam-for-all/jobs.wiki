@@ -8,3 +8,6 @@ Following are some of the tips that might help you to get into your dream job. T
 * If you have prior experience, you need to mention the Mon,Year for your experience.
 * In general NEVER reveal any info, unless explicitly asked, in your resume, that work against you. 
 * Never lie on your application or any where. You should be able to defend all the items/experiences you are mentioning on your resume.
+* Never ever give your legal documents like passport to anybody. 
+* DO NOT sign any illegal contracts desperately with small consulting companies. 
+* Your first goal is to find a company that processes your visa status. You need to get this confirmed before you accept the offer letter. They need to start the process after a reasonable period. If they keep on postponing by giving some silly excuses, you better leave that company to another who does your visa processing quickly.
