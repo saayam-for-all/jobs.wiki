@@ -2,6 +2,133 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Full Stack Developer - Pleasanton, CA
+`Date posted on this page: August 23, 2024`
+
+Hi,
+I hope you doing well. I am reaching out to you on an exciting job opportunity with one of our clients.
+ 
+* Position: Full Stack Developer
+* Location – Pleasanton, CA (Local to Onsite)
+ 
+* Job description:
+  * Skills: 
+    * Java, Javascript, Angular, React, HTML, Spring, Node.js, MySQL, MongoDB, GitHub, Docker, Identify & Access Management (IAM)
+ 
+* Description:
+  * 10+ years building modern web applications/sites in a professional environment
+  * 10+ years experiences in designing, developing, integrating and deploying web services (with REST/SOAP/JSON/XML) using micro services architecture
+  * Experience with Java and web services testing tools (Junit, SOAPUI, Postman, JMeter, etc.)
+  * Familiarity with server-side programming (e.g. Node.js, SpringBoot)
+Strong experience working across multiple products in Adobe Experience Cloud – primarily Adobe Experience Manager and Adobe Analytics
+  * Minimum of 7years with JavaScript and proficient in at least one modern JavaScript framework (Angular preferred) - including the ability to work with remote APIs and third-party web services, loading data asynchronously, understanding state management, using JavaScript templates and dynamic views
+  * Experience leading large sized teams and technology engagements, including client and consulting staff
+  * Experience conceptualizing, designing, building, and deploying Enterprise Content Management solutions
+  * Strong understanding of SDLC methodologies (Agile, SCRUM, RUP, other)
+  * Strong ability to navigate ambiguity and manage competing priorities.
+  * Excellent written, oral and presentation abilities-must be able to communicate complex ideas in both technical and business-friendly language
+  * Ability to foster collaborative relationships with other cross-functional teams
+  * Strong DevOps experience including and not limited to GitHub, bamboo, SonarQube
+  * Have a superior attention to detail and a strong ability to Q/A one's own work
+
+Thanks and regards,
+
+Ritansh rana | Technical Recruiter
+
+> Email: Ritansh@zenotis.com
+
+> Phone: +1(209)-866-8375
+
+> ZenOtis Group (Web | LinkedIn)
+
+> Staffing|Consulting|Outsourcing
+
+***
+
+## Java Tech Lead - Bentonville, AR
+`Date posted on this page: August 23, 2024`
+
+* Job Title:  Java Tech Lead
+* Visa:  USC/GC
+* Location: Hybrid Bentonville, AR
+* Duration: 6+ months
+* Experience: 10+ years
+* Client: Walmart
+* Work Status: GC or Citizen (If on H1B or OPT EAD they need to sit in Bentonville)
+* Location: Seattle, WA or Sunnyvale, CA or Bentonville, AR
+
+> Note – Try to find Ex Walmart , or need local 
+
+* Description:
+ 
+  * 2 Java Tech Lead Eng (8-10 yrs)
+  * Lead teams (9 people) (this is an individual contributor role so they need to be hands on also)
+  * Language: Java is a MUST HAVE
+  * Familiarity with Data Pipelines, data processing, Machine Learning (ML) is preferred  - Kafka
+  * Any public cloud exp (AWS, Azure, GCP, etc)
+  * SpringBoot
+  * Microservices is the main focus
+  * This person will be working with the Data Science team
+  * Distributed Systems exp is a MUST HAVE
+  * Soft skills: 
+    * Self-starter with little to no monitoring.
+ 
+Thanks & Regards
+
+Yogesh Chauhan | Technical Recruiter
+
+> Mob: - +1(972)-736-8304
+
+> E-Mail: y.chauhan@sibitalent.com
+
+> Website: www.sibitalent.com
+
+> Office: 101 E. Park Blvd., Suite 600, Plano, TX -75074
+
+***
+
+## Java Backend developer - Palo Alto, CA
+`Date posted on this page: August 23, 2024`
+
+* Job Title: Java Backend developer
+* Location:  Palo Alto, CA(Hybrid)
+* Duration: Long Term Contract
+* Job type: W2 only
+
+
+* Description:
+
+  * Atleast 8 + years hands-on experience on Java stack
+  * Need someone who has built really good scalable applications
+  * Knowledge of front end optimization and performance techniques
+  * Knowledge and practiced application of industry best practices in rich web
+  * Knowledge of user behavior and interaction design patterns
+  * Good on algorithms, data structure, web technologies, protocols, and cross-browser compatibility issues
+  * Candidates with experience in Web Application for a consumer facing site would have an advantage
+  * Ability to thrive in a fast-paced, dynamic team environment
+  * Ability to demonstrate strong programming knowledge
+  * Ability to accurately communicate complex technical abstractions
+  * Ability to influence peers and/or management and a champion of best practices that will encourage and drive adoption
+
+* Must have the following skills listed below:
+  * Java 1.8 or above
+  * Databases/Data Grid: MongoDB/ Or any NOSQL
+  * Redis
+  * Open Source: Spring, Springboot
+  * Development and deployment experience on Cloud, preferably AWS.
+  * comfortable with CI/CD
+  * Maven, and Junit
+  * Methodologies: Scrum /Agile
+  * Customer Facing web Applications experience
+
+Thanks
+
+Piyush
+
+> piyush@inasolution.com
+
+***
+
 ## Java Developer - Sunnyvale CA
 `Date posted on this page: August 21, 2024`
 
