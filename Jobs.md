@@ -2,6 +2,51 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Golang Engineer - Phoenix, AZ
+`Date posted on this page: August 25, 2024`
+
+Hope you are doing well.  We are looking for a Golang Engineer in Phoenix, AZ (Hybrid) - Contract with one of our Clients. If you are available and interested then please reply to me with details below the Job Description along with your updated resume in Word format.
+
+Please give me a call back at Desk: 609-333-9000 Ext: 63 or you can E-Mail me at sravan.kumar@softcomsystems.com
+
+* Position: Golang Engineer
+* Locations: Phoenix, AZ (Hybrid)
+* Duration: Contract         
+                         
+> Note: Need 10+ Years consultants only & Who can go onsite for 2-3 days in a week.
+
+* Job Description:
+
+  * Primary Skills: 
+    * Golang, ReactJS, Kafka
+  * We're looking for an enthusiastic  diligent Golang Software Engineer to work on the global Loyalty and Benefits platform in American Express 'R42' 
+  * The candidate should have excellent soft skills  strong technical ability with an extensive passion to learn  R42 is a modern microservice based Loyalty and Benefits platform  designed to be able to handle all aspects of the Loyalty and Benefits customer
+  * Experience  globally  Built using modern tools such as Golang  Kafka and Docker  there is ample opportunity to drive innovation and grow knowledge and skills as an Engineer  As a Software Engineer on an R42 Scrum team  you will be building and enhancing features in the Account domain  You will also coordinate and work with other Engineers across the platform to share knowledge and principals .
+  * Required Demonstrable experience in at least one back end type safe programming language  Golang Preferred but other experience can be considered  Comfortable experienced with back end micro service architecture and communication  specifically REST and asynchronous messaging services  e g   Kafka  RabbitMQ etc  
+  * Comfortable experience within a Scrum framework working with as part of a team to deliver business functions and customer journeys that are tested and automated throughout the CICD pipeline to production
+Desired:
+  * Bachelors Degree in computer science  computer engineering  or other technical discipline  or equivalent work experience.  
+  * Experience in professional software development  Solid understanding of test driven development  including unit  component  functional  system integration and regression tests 
+  * Knowledge of software engineering methodology  Agile  incl Scrum  Kanban  SAFe 
+  * Test Driven Development  TDD   Behavior Driven Development  BDD  and Waterfall 
+  * Knowledge of any or all of the following technologies is desired  Kafka  Postgres  Golang  Git  gRPC  Docker  GraphQL Experienced in continuous integration  CI   continuous deployment  CD  and continuous testing  CT   including tools such as Jenkins  Rally and or JIRA and version control such as GIT or SVN
+  * Golang Front end engineer
+  * Primary Skill   Go with ReactJs Preferred 
+
+Thanks & Regards,
+
+Sravan Kumar | Technical Recruiter
+
+> Softcom Systems, Inc. |104 Tamarack Circle, Skillman NJ 08558
+
+> Desk: 609-333-9000 Ext: 63 | Email: sravan.kumar@softcomsystems.com
+
+> [www.softcomsystems.com](https://softcomsystems.com/)
+
+> [LinkedIn](https://www.linkedin.com/in/sravan-kumar-72675b1a6/)
+
+***
+
 ## Full Stack Developer - Pleasanton, CA
 `Date posted on this page: August 23, 2024`
 
