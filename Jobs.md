@@ -58,9 +58,9 @@ Neural Strategic Solutions, Inc.: 5900 Fort Drive Suite 302• Centreville VA 20
 
 > Email: [Tulsi@neuralssinc.com](Tulsi@neuralssinc.com)
 
-> Desk: |: 561-403-0171
+> Desk: 561-403-0171
 
-> LinkedIn id: [https://www.linkedin.com/in/tulsi-das-b0081a230/](https://www.linkedin.com/in/tulsi-das-b0081a230/)
+> [LinkedIn](https://www.linkedin.com/in/tulsi-das-b0081a230/)
 
 ***
 
