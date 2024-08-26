@@ -2,6 +2,106 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Sr. .NET Developer - Alexandria, Virginia
+`Date posted on this page: August 26, 2024`
+
+* Client: NDI – supporting DOJ (Will take 1 more candidate)
+* Job Title: Sr. .NET Developer * Job Location: Onsite – Alexandria, Virginia (5 days a week)
+* Length: CTH
+* Pay Rate: 57/Hour
+* Salary: Up to 150,000/Year (depending on experience)
+* Background: Yes * Citizen Status: US Citizen – must be able to pass a high-level public trust
+
+* Top Skills:
+
+  * 8+ years of experience with .NET, HTML, CSS, Angular. Has experience with APIs, and a completed bachelor’s degree.
+  * The Senior .NET Developer's responsibilities include participating in the entire software development life cycle, debugging applications, and configuring existing systems.
+  * This will be a hands-on technical development position supporting sustainment (O&M) and modernization of infrastructure services as well as implementation of process improvements for .NET SDLC, especially around test automation and implementation of CI/CD pipelines.
+  * The Sr. Developer will be expected to lead by example in best practices for secure and maintainable development, documentation, and testing, as well as providing input and review of design and test artifacts on a team of 5-10 other developer.
+
+* Qualifications and Experience:
+  * Bachelor of Science in Computer Science or Related Field
+  * At minimum 10 years' related work experience developing with .net framework.
+  * Self-starter, able to work well in a team environment.
+
+* Technical Skills:
+  * Mid to advanced skill and expertise in .net software development languages.
+  * Experience working with enterprise applications.
+  * Experience developing and managing APIs.
+  * Experience writing design documents.
+  * Experience writing and deploying unit tests.
+  * Works well in a challenging environment
+  * Strong time and resource management skills.
+  * Works well within AGILE project management methodology
+  * Familiarity with HTML/CSS markup and dynamic markup (jsp, asp, php)
+  * Excellent communication skills, both written and verbal.
+ 
+* Desired Skills:
+  * Experience working with Azure Dev Ops
+ 
+* Responsibilities:
+  * The Developer performs software development maintenance tasks assigned under the guidance of the Scrum Master and Team Lead.
+  * Develop applications using .net framework and other development systems to create or modify new application programing interfaces (APIs) or back-end functionality.
+  * Assess existing source code and adapt to meet current requirements.
+  * Support production environment with resolving application errors.
+  * Assist on team activities to analyze and improve system performance.
+  * Use version control system to manage software code.
+  * Update design documentation, if needed, as part of correcting production issues. Adhere to the agile methodologies Software Development Life Cycle.
+  * Identify and provide recommendations for system process improvements.
+  * Prepares periodic and ad hoc status reports for each assignment for department manager and project manager.
+
+Thanks & Regards,
+
+Tulsi Das | SR. Technical Recruiter
+ 
+Neural Strategic Solutions, Inc.: 5900 Fort Drive Suite 302• Centreville VA 20121
+
+> Email: [Tulsi@neuralssinc.com](Tulsi@neuralssinc.com)
+
+> Desk: |: 561-403-0171
+
+> LinkedIn id: [https://www.linkedin.com/in/tulsi-das-b0081a230/](https://www.linkedin.com/in/tulsi-das-b0081a230/)
+
+***
+
+## Data Integration Developer - Remote
+`Date posted on this page: August 26, 2024`
+
+Hope you are doing well!!!
+Please find below the job description and have me your interest on this role.
+ 
+* Job Position: Data Integration Developer
+* Work location: Permanent remote
+* Mandatory Skillset in Order:
+  * NIFI
+  * React
+  * Azure
+
+* Overview:
+
+  * We are seeking a skilled and motivated Data Integration Developer (Apache Nifi) to join our team. The successful candidate will play a crucial role in building and enhancing our Synthetics Tool, which tracks and tests countermeasures for various Data Loss Prevention (DLP) modules.
+* Qualifications:
+  * Bachelor’s degree in Computer Science, Engineering, or related field.
+  * Proficiency in React, NIFI flow, and Azure SQL Server.
+  * Familiarity with Data Loss Prevention (DLP) concepts and tools.
+  * Strong problem-solving skills and attention to detail.
+  * Excellent communication and teamwork abilities.
+  * Experience working in an Agile development environment is a plus.
+Responsibilities:
+  * Collaborate with cross-functional teams to design, develop, and maintain the Synthetics Tool.
+  * Implement features for tracking test cases, logging incoming/outgoing requests, and identifying sensitive information passing through DLP measures.
+  * Ensure compliance with business standards, industry regulations, and organizational security requirements.
+  * Work with synthetic data (system-generated test/mockup data) to rigorously test security controls.
+  * Optimize performance and scalability of the tool.
+
+Thanks,
+
+Akash
+
+> Email: [akash.n@usgrpinc.com](akash.n@usgrpinc.com)
+
+***
+
 ## Golang Engineer - Phoenix, AZ
 `Date posted on this page: August 25, 2024`
 
