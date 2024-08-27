@@ -1,6 +1,57 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+## DevOps + Production support engagement with Java & Angular skills - Remote Canada
+`Date posted on this page: August 26, 2024`
+
+Hope you are doing well!!!
+ 
+Below mentioned role as “ DevOps + Production support engagement with Java & Angular skills“ with one of our client in “Remote Canada“.
+Please find below the job description and have me your interest on this role.
+Looking forward to your response.
+ 
+ 
+* DevOps + Production support engagement with Java & Angular skills
+* Hands-On end to end, design level knowledge – migrating from Weblogic to Microservices, only developer for this application and a tester provided
+* On call support – weekdays 3 hours / day and every 6th weekend – calls are approximately once in a month
+
+* Position General Duties And Tasks :
+
+  * Day to Day Responsibilities:
+    * This is a DevOps based project. Resource will play the hands-on lead role on DevOps + Production support engagement.
+    * Lead and perform hands-on end-to-end DevOps design for an application
+    * Oversee production support, taking ownership of issues and process improvement
+    * Work directly with customer on support & development engagement
+    * Work on user stories and provide on-call support on rotation basis
+    * Deploy CICD pipeline
+    * Take ownership of issues and process improvement
+    * Contribute to architectural / design level initiatives
+    * Proactive in problem solving and taking up ownership.
+    * Resource should have atleast 7 years of Hand-on experience
+    * Lead DevOps team, Deploy CICD pipeline.
+    * Take ownership of issues and process improvement
+    * 7+ Years Hands on DevOps end to end design and deployment of CICD pipeline.
+    * 7+ Years Java, Sprint boot and other technologies
+    * 3+ Years Angular or react JS or other Java front end technologies
+    * 7+ Years Microservices coding, development, deployment
+    * 7+ Years understanding of CICD pipeline
+    * 1+ Year experience either in OpenShift or Kubernetes
+    * Contribute to architectural / design level initiatives.
+    * Bachelor’s in computer science or related field
+
+  * Other Skills:
+    * Resource should be proactive in problem solving and taking up ownership.
+    * On call production support
+
+> Work an EST Time Zone schedule
+
+Thanks,
+
+Akash Nimrani 
+
+> akash.n@usgrpinc.com
+
+***
 
 ## Sr. .NET Developer - Alexandria, Virginia
 `Date posted on this page: August 26, 2024`
