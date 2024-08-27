@@ -1,6 +1,240 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ***
+
+## Continuous Integration Engineer - Cloudbees, EKS- CI/CD - Hybrid/Remote - Hartford CT or St. Paul, MN
+`Date posted on this page: August 27, 2024`
+
+Hey,
+Please read the below requirements and share your resume and also please let me know your current location and visa location if you are interested.  
+
+* Job Position: Continuous Integration Engineer - Cloudbees, EKS- CI/CD 
+* Visa: USC/GC/GC-EAD 
+* Location: Hybrid/Remote - Hartford CT or St. Paul, MN
+ 
+* 5 yr. level Support Engineer role with strong focus on Cloudbee CI/ CD (Jenkins, Kubernetes, AWS, EKS, Java/ Groovy  and GITHUB ALL REQUIRED)
+
+* Job description:
+
+  * The Engineering Enablement Circle is seeking a Senior Technology Engineer with an everything-as-code mindset that is passionate about CI/CD, Kubernetes, and automation.
+  * In this position, you will support the enterprise Continuous Integration service, powered by CloudBees CI, to enable engineers to quickly build applications for deployment to targets from on-prem to Cloud.
+  * As an engineer supporting the CloudBees CI service, you will also design, develop, and support fast, frictionless, self-service patterns and solutions that continuously improve the enterprise Continuous Integration service and engineer experience.
+  * In general, Sr. Tech Engineers work under general supervision, demonstrating a thorough understanding of the activities performed related to engineering support, installation and/or operations of infrastructure technologies.
+  * Plan at an operational level designing and developing technology solutions interfacing with appropriate customers, management and technical resources.
+  * Facilitate and/or participates in the design, development, and implementation of large complex technology solutions supporting one or more business and/or technology areas.
+  * Develop and implement appropriate solutions that may involve multiple platforms, databases, software/hardware technologies and tools.
+  * Strong ability to multi-task in an environment of changing priorities.
+
+* What Will You Do:
+
+  * Evaluates systems specifications regarding customer requirements, transforming specifications into cost-effective, technically correct solutions.
+  * Prioritizes work and manages projects within established budget objectives and customer priorities.
+  * Responsible for establishing and managing established quality control and security protocols.
+  * Provides the division, department and business area management with timely and accurate information regarding the status and performance of the assigned project(s).
+  * Leverages technology to develop, redesign and/or implement optimal technology solutions.
+  * Builds, leverages, and maintains effective alliances across technical and business communities.
+  * Interacts with customers to achieve efficient, effective results.
+  * Multi-tasks, prioritizes according to business priorities and production availability requirements.
+  * Other duties as assigned.
+ 
+* What Will Our Ideal Candidate Have:
+
+  * Five years of experience in Technology preferred.
+  * Strong experience with Jenkins or CloudBees CI, Kubernetes, Linux, AWS and EKS, Java and Groovy scripting, and GitHub required.
+  * Knowledge of GitHub Actions, Argo CD, UCD, and security scanning tools preferred.
+  * Experience providing technical direction to project teams preferred.
+  * Working knowledge of infrastructure technologies such as Network, Database, Server, Storage etc. preferred.
+
+* Advanced knowledge of one or more of the following technical skills:
+
+  * Foundational IT Infrastructure.
+  * Operating Systems & Software.
+  * Knowledge of process discipline and IDLC methodology.
+
+Thanks,
+
+Priya
+
+> Email: priya.c@kpgtech.com
+
+***
+
+## Front End Lead - Pleasanton, CA
+`Date posted on this page: August 27, 2024`
+
+Hi,
+I hope you doing well.
+
+* Position: Front End Lead
+* Location – Pleasanton, CA (Hybrid)
+ 
+* Job description:
+  * Work with Front-end, building modern web applications/sites, Skills include JavaScript, Angular, React, HTML, Node.js HTML5 and CSS3, jQuery, and AJAX.
+  * Experience leading large sized teams and technology engagements, including client and consulting staff
+  * Experience conceptualizing, designing, building, and deploying Enterprise Content Management solutions
+  * Strong understanding of SDLC methodologies (Agile, SCRUM, RUP, other)
+  * Strong ability to navigate ambiguity and manage competing priorities.
+  * Excellent written, oral and presentation abilities-must be able to communicate complex ideas in both technical and business-friendly language
+  * Ability to foster collaborative relationships with other cross-functional teams
+
+Thanks and Regards,
+
+Ritansh rana | Technical Recruiter
+
+> Email: Ritansh@zenotis.com
+
+> Phone: +1(209)-866-8375
+
+> https://www.linkedin.com/in/ritansh-rana-83082b2a1/
+
+***
+
+## Software Architect - Remote
+`Date posted on this page: August 27, 2024`
+
+Hi,
+I Am Aryan Singh, a Senior IT recruiter with Agama Solution. Hope you are doing great! I have an urgent requirement, Mentioned below. If you find yourself comfortable with the requirement. Please reply with your updated resume and I will get back to you asap.
+
+* Role: Software Architect
+* Location: Remote 
+* Max Pay: 80/hr on W2
+
+* Job Description:
+
+  * Programming Expertise: Utilize your proficiency in C#, and Python to develop and review high-quality code, ensuring that the codebase is clean, efficient, and maintainable.
+  * Cloud Technologies: Leverage your experience with cloud platforms (e.g., Microsoft Azure, AWS) to design and implement scalable and secure cloud-based solutions.
+  * UI/UX Integration: Collaborate with UI/UX designers to ensure seamless integration of design elements into the software architecture, creating user-friendly and visually appealing applications.
+  * Agile Methodologies: Implement and champion Agile and Scrum methodologies, including sprint planning, daily stand-ups, and retrospectives, to drive project success and efficiency.
+  * Team Collaboration: Work closely with cross-functional teams, including developers, QA engineers, product managers, and stakeholders, to define project requirements and ensure successful project delivery.
+  * Technical Mentorship: Mentor and guide junior developers, fostering a culture of continuous learning and improvement within the development team.
+  * Problem Solving: Identify and resolve technical challenges and issues that may arise 
+
+Thanks & Regards
+
+Aryan Singh | Senior Technical Recruiter
+
+> aryan.singh@agamasolutions.com
+
+> www.agamasolutions.com
+
+> www.agilocity.ca
+
+> US: +1 (510)-980-9894, Ext - 0922
+
+> Agama Solutions Inc. (USA)
+
+***
+
+## Data Integration Developer (Apache Nifi) - Remote
+`Date posted on this page: August 27, 2024`
+
+Hello,
+This is Priyank from United Software Group. Hope you’re doing good. 
+Please have a look at the job, you may reply to this e-mail or call me.
+
+* Job Title: Data Integration Developer (Apache Nifi)
+* Location: Louisville, KY (100% Remote Role)
+* Duration: 12+ Months Contract * Teams Meeting Video Call
+ 
+* Overview:
+  * We are seeking a skilled and motivated Data Integration Developer (Apache Nifi) to join our team. The successful candidate will play a crucial role in building and enhancing our Synthetics Tool, which tracks and tests countermeasures for various Data Loss Prevention (DLP) modules.
+
+* Qualifications:
+ 
+  * Bachelor’s degree in Computer Science, Engineering, or related field.
+  * Proficiency in React, NIFI flow, and Azure SQL Server.
+  * Familiarity with Data Loss Prevention (DLP) concepts and tools.
+  * Strong problem-solving skills and attention to detail.
+  * Excellent communication and teamwork abilities.
+  * Experience working in an Agile development environment is a plus.  
+
+* Responsibilities:
+ 
+  * Collaborate with cross-functional teams to design, develop, and maintain the Synthetics Tool.
+  * Implement features for tracking test cases, logging incoming/outgoing requests, and identifying sensitive information passing through DLP measures.
+  * Ensure compliance with business standards, industry regulations, and organizational security requirements.
+  * Work with synthetic data (system-generated test/mockup data) to rigorously test security controls.
+  * Optimize performance and scalability of the tool.  
+
+* Mandatory Skillset in Order:
+  * NIFI
+  * React
+  * Azure
+
+Thanks & Regards,
+
+Priynk Srivastav | Team Lead
+
+> Office : 614-495-9222 EXT 435
+
+> Text Now No.-3157871998
+
+> USG Inc.
+HQ: 6000 Venture Dr,
+Ste C-D, Dublin, Ohio 43017
+
+> www.usgrpinc.com
+
+***
+
+## Security Engineers – with primary focus on Cloud Security with Kubernetes combination - Frisco, TX
+`Date posted on this page: August 27, 2024`
+
+Hi,
+Hope you are doing Good!!
+
+This is Nandhini from S2SSoft LLC , we are looking for Security Engineers Find the below mentioned job description. Kindly forward me your resume, Rate, and contact details for further process.
+
+* Title: Security Engineers – with primary focus on Cloud Security with Kubernetes combination
+* Location: Frisco, TX – Onsite  
+* Type: Contract
+                                
+* Job Description:
+
+  * Responsible for planning, designing, testing, and implementing computer and network security infrastructure design and implementation for project including Cloud-Native container as a service.
+
+* Required skills: 
+
+  * Deep understanding of cloud computing principles, including virtualization, containerization, microservices, and serverless computing; Risk Management, RHCOS security, container security, Kubernetes security, IAM security, network security, auditing, encryption, secrets management and data protection, securing CI/CD 
+  * Analyze environments to identify both technical and operational challenges while making recommendations and developing solutions for improvement
+  * Lead complex or high severity troubleshooting and incident/problem resolutions with other security or cloud teams
+  * Maintain knowledge of current developments in cloud, CaaS and cybersecurity, maintaining of threats to It environments
+  * Bachelor’s degree in IT, Cybersecurity or related field or equivalent experience
+  * 5+ years of experience in Information security with 4+ years of experience in cloud security
+  * 3+ years of experience of cloud container security experience.
+  * Experience with cloud infrastructure as code tools such as Terraform, CloudFormation, and Azure Resource Manager.
+  * Observability: Tracing/Metrics/Logs and Dashboards for Platform and Application workloads (Promethius, Grafana, Vector Openshift logging)
+  * Experience working in DevSecOps, including knowledge and experience enforcing a secure software development lifecycle.(Github, Gitea, Gitguardian, )
+  * Experience with static container scanning  Trivy, Snyk. sBOM (Bill of Material): Syft/Grype
+  * Experience with runtime container security, Falco, Red Hat ACS
+  * Experience with Red Hat OpenShift and Openstack cloud platforms, Advanced cluster security, Advanced cluster management
+  * Experience with Policy/Regulation compliance: OPA, Red Hat ACS, Kyverno
+  * Strong knowledge of hybrid cloud, AWS, GCP, Azure and Kurbenetes
+  * Service Mesh isolation
+  * Vulnerability and threat management
+  * Application pen testing
+  * Hands on experience with HashiCorp Vault, Cyberark or similar (PAM, secrets, certificate management platform)
+  * Experience working in DevSecOps, including knowledge and experience enforcing a secure software development lifecycle.
+  * Static Container Scanning: Trivy, Snyk. sBOM (Bill of Material): Syft/Grype
+  * Reporting/Observability: Grafana, Prometheus, Red Hat Advanced Cluster Security
+  * Professional certifications CISSP, CEH, CDP (Certified DevSecOps Professional)
+
+Regards, 
+
+Nandhini. M | Sr. Technical Recruiter
+
+> S2S SOFT LLC
+
+> nandhini@s2ssoft.com 
+
+> One Team One Goal… 
+
+> 7567 Amador Valley Blvd #111, Dublin, CA, 94568 
+
+> linkedin.com/in/nandhini-murugan-878258242
+
+***
+
 ## DevOps + Production support engagement with Java & Angular skills - Remote Canada
 `Date posted on this page: August 26, 2024`
 
