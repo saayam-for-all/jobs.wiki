@@ -36,7 +36,7 @@ Hello Dear hope you Are Doing Great I am Sonal from KPG99 I have an excellent op
   * Yrs. of exp. working for banks and/or financial institutions (REQUIRED)?
   * Do you possess exceptional communication skills (verbal/written/presentation)?
 
-* Please send candidates with/ ALL of the required skills, including Shaw (they must be able to speak of their exp. w Shaw, & other required skills below in green).
+* Please send candidates with/ ALL of the required skills, including Shaw (they must be able to speak of their exp. w Shaw, & other required skills).
  
   * Please make sure any candidate submitted possesses EXCEPTIONAL communication skills (must be able to speak & articulate clearly)
   * Candidate MUST possess ALL of the required experience mentioned in the JD
