@@ -2,6 +2,64 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## SW Engineer II (MF/Cobol Designer/Programmer) - Remote
+`Date posted on this page: August 28, 2024`
+
+Hello Dear hope you Are Doing Great I am Sonal from KPG99 I have an excellent opportunity with remote role if you Are looking for better opportunity please send me your updated resume.
+
+* Job Title: SW Engineer II (MF/Cobol Designer/Programmer)
+* Location: Remote (EST or CST open to working EST only)
+* Duration: 12+ Month Contract
+
+> Note: No visa sponsorship/transfer - must be USC, Perm Resident GC Holder, GC EAD, H4 EAD (must be valid for the next 2+ yrs.)
+ 
+* NOTES FROM MANAGER / REQUIRED SKILLS:
+  * Senior level hands-on lead MF/Cobol designer/programmer to support a Loan Servicing Platform (Shaw Vendor).
+  * Shaw exp. required.
+  * DevOps exp. highly preferred.
+  * Must have proven ability to technically lead complex design and build within the traditional IBM Mainframe environment.
+  * Should include experience with modern IBM z development platform including: IDz, zDIH, ADDI, DBB and z/OS Connect.
+  * Strong preference to also include working knowledge of Gitlab, Sonar and automated testing.
+  * Should have demonstrated experience in Agile environments, work seamlessly with remote teams, and have proficient writing skills.
+
+* Please ask the candidate to provide responses for ALL of the questions below to confirm they have ALL of the required skills/experience, & send w/ the initial submittal (please reply ASAP as submittals to our client are time sensitive):
+
+  * LinkedIn profile link?
+  * Yrs. of IT exp. overall?
+  * Yrs. of exp. as a Senior level hands-on lead MF/Cobol designer/programmer (REQUIRED)?
+  * Yrs. of exp. w/ proven ability to technically lead complex design and build within the traditional IBM Mainframe environment (REQUIRED)?
+  * Yrs. of exp. w/ modern IBM z development platform including: IDz, zDIH, ADDI, DBB and z/OS Connect (REQUIRED - PLEASE PROVIDE YRS. OF EXP. FOR EACH SKILL LISTED)?
+  * Yrs. of exp. w/ working knowledge of Gitlab, Sonar, and automated testing  (REQUIRED - PLEASE PROVIDE YRS. OF EXP. FOR EACH SKILL LISTED)?
+  * Yrs. of demonstrated exp. in Agile environments, working seamlessly with remote teams, and proficient writing skills  (REQUIRED - PLEASE PROVIDE YRS. OF EXP. FOR EACH SKILL LISTED)?
+  * Yrs. of exp. w/ Shaw (REQUIRED)?
+  * Yrs. of exp. w/ DevOps (DESIRED)?
+  * Yrs. of exp. working for banks and/or financial institutions (REQUIRED)?
+  * Do you possess exceptional communication skills (verbal/written/presentation)?
+
+* Please send candidates with/ ALL of the required skills, including Shaw (they must be able to speak of their exp. w Shaw, & other required skills below in green).
+ 
+  * Please make sure any candidate submitted possesses EXCEPTIONAL communication skills (must be able to speak & articulate clearly)
+  * Candidate MUST possess ALL of the required experience mentioned in the JD
+  * Please send only those candidates who meet ALL of the required skills - W2 only - No visa sponsorship or transfer offered
+  * Only looking for candidates in EST or CST open to working in EST
+  * Prior experience in Banking and/or Financial domains REQUIRED!
+
+Thanks and Regards,
+
+Sonal Shristy | IT Recruiter | MBE Certified
+
+> Firm Direct:   201-474-0319
+
+> [Sonal@kpgtech.com](mailto:Sonal@kpgtech.com)
+
+> [www.kpgtech.com](http://www.kpgtech.com/)
+
+> 3240 E State St EXT, Hamilton, NJ 08619
+
+> Linkedin Url- https://www.linkedin.com/in/sonal-shristy-88434626a
+
+***
+
 ## Continuous Integration Engineer - Cloudbees, EKS- CI/CD - Hybrid/Remote - Hartford CT or St. Paul, MN
 `Date posted on this page: August 27, 2024`
 
