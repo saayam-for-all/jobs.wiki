@@ -2,6 +2,71 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Software Dev Engineer I - Sunnyvale, CA
+`Date posted on this page: August 29, 2024`
+
+Hello,
+
+Greetings from Ampcus Inc.
+Ampcus is a leading global provider of Staff Augmentation, IT and Business Consulting services, specializing in Human Capital Management, Intelligent Automation, Infrastructure Management & Modernization, Cybersecurity & Risk Management, and Testing & IVV services. Ampcus helps organizations improve their performance by applying technology in smarter, more innovative ways and by providing the right talent.
+
+* Title: Software Dev Engineer I
+* Location: Sunnyvale, CA 94089(Onsite)
+* Duration: 03 months
+
+* Top 3 skills:
+
+  * Required Technical Stack Skills for Candidate to be Familiar with: Python, Spark, Java, Database Basics, Typescript, AWS (Lambda, SNS, SQS)
+  * Ownership – be able to drive initiatives
+  * Back-End Infrastructure Experience if possible
+
+* Job Description:
+
+  * The *** Music Subscriptions Payments and Fraud Mitigation team is responsible for being innovative and building mechanisms to counter various types of fraud to reduce financial impact to *** Music.
+  * This is an exciting and challenging opportunity to build full stack solutions including; designing, implementation and testing. If you're passionate about launching end to end features which directly impact growth of business and working on Native AWS and various full stack technologies this job would be a perfect fit for you.
+
+* Primary responsibilities include:
+
+  * Developing monitoring solutions
+  * Troubleshooting/debugging and implementing the fix for internally developed code (Perl, C/C++, JAVA)
+  * Performing SQL queries
+  * Improving our systems that gather metrics on our features
+  * Updating, tracking and resolving technical challenges
+
+* Degrees / Certs and/or Experience Required:
+
+  * Required Technical Stack Skills for Candidate to be Familiar with: Python, Spark, Java, Database Basics, Typescript, AWS (Lambda, SNS, SQS)
+  * No Specific Degree Required – Strong in Tech Stack Skills above is most desired.
+
+* Performance Indicators:
+
+  * Maybe join the “On Call” rotation after the initial months of assignment
+  * Attend daily Stand-Up Meetings / Ops review every Thurs
+  * Review CR’s
+  * Expected to improve the coding on existing services / propose simplification on redundant current setup.
+
+Best Regards,
+
+Sajid Shaikh | Sr. Specialist Talent Acquisition
+
+> Ampcus Inc.
+
+> 14900 Conference Center Dr, Suite 500,
+
+> Chantilly, VA 20151
+
+> 703-940-5167 Direct
+
+> 703-637-7299 Ext 358 (V)
+
+> 703-956-6996 (Fax)
+
+> Email ID:  sajid.shaikh@ampcus.com
+
+> www.ampcus.com
+
+***
+
 ## Data Scientist - Sunnyvale, CA
 `Date posted on this page: August 28, 2024`
 
