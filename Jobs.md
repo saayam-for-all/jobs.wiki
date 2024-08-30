@@ -2,6 +2,39 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Gen AI with Python SME - Remote
+`Date posted on this page: August 29, 2024`
+
+A hiring request: One of my clients is hiring for Gen AI with Python SME at  Johnston - Rhode Island (remote)
+
+Please find the below job description and share your resume if interested.
+
+* Role: Gen AI with Python SME
+* Location: Johnston - Rhode Island  (remote is also fine)
+* postion: fulltime hire
+
+* Required Skills:
+  * Proven experience as a Gen AI with Python SME/Full Stack Developer or similar role
+  * Proficient in multiple programming languages such as Python/Node.js
+  * Knowledge of multiple front-end languages and libraries (e.g. HTML/ CSS, JavaScript - ,React, Node.js, XML, jQuery)
+  * Must have Worked on LLM and RAG Pattern and Understand concepts LLM Evaluation, LLM Caching, LLM Streaming, etc.
+  * Strong understanding of databases NoSQL.
+  * Familiarity with RESTful API design and development.
+  * Develop & deploy applications on AWS Serverless services (Lambda, Step Functions, API Gateway)
+  * Knowledge of code versioning tools such as Git.
+  * Working Experience with cloud services (AWS).
+  * Deployment experience in OpenShift
+
+Regards,
+
+Ravi Garg | Senior Manager - Sales & Leadership Recruitment
+
+> Cell: +1 (631)-250-2030
+
+> ravi.garg@okayainc.com
+
+***
+
 ## Software Dev Engineer I - Sunnyvale, CA
 `Date posted on this page: August 29, 2024`
 
