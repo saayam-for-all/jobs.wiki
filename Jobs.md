@@ -2,6 +2,165 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Sr. Java Developer - Denver, CO
+`Date posted on this page: September 3, 2024`
+
+Hello,
+Hope you are doing well!
+My name is Priyanka from AgreeYa Solutions. AgreeYa is a 25-year young CA headquartered, systems integrator with 2,000+ professionals working across 30+ states. If you are available in the market or open for a change, and want to discuss further, please give me a call at your earliest convenience. I look forward to hearing from you.
+
+* Job Position: Sr. Java Developer
+* Location: Denver, CO(Onsite)
+* Job Type: Contract W2 only
+
+* Job Description:
+  * Ideal candidate will have 10 years of experience. Client not interested in 15 or 24 years of experience as these candidates are not hands-on.
+  * Must have hands-on project experience using below skillset:
+  * Core Java, SpringBoot, Microservices / REST APIs, Spring JPA
+  * GCP / Storage managed services such as Spanner, Cloud SQL, NoSQL databases OR on-prem databases such as Oracle
+  * Experience troubleshooting application in the production environment that is deployed on the GCP platform or on-prem environment.
+  * Knowledge with respect to the GCP native architecture & design
+  * Containerization of Java SpringBoot application including packaging, deployment and configuration using Docker and Kubernetes
+  * Knowledge and experience implementing/utilizing CI/CD pipelines.
+  * Knowledge and experience implementing/utilizing popular design patterns for both Java as well as Microservices / REST APIs.
+  * Good to have GraphQL knowledge. Implementation experience is a plus.
+
+> AgreeYa is an equal opportunity employer. We evaluate qualified applicants without regard to race, color, religion, gender identity, sexual orientation, national origin, disability, veteran status or other protected characteristics. Visit our website to learn about our Career & Culture. 
+
+For more information, visit www.agreeya.com
+
+Sincerely yours,
+
+Priyanka Jath                            
+
+> (916) 358-7129                                                                                                                            
+
+> priyanka.jath@agreeya.com
+
+> AgreeYa Solutions
+
+> 605, Coolidge Drive, Foslom, CA 95630
+
+> www.agreeya.com
+
+***
+
+## Sr. Manager/Manager - Client Engineering - SFO, CA
+`Date posted on this page: September 3, 2024`
+
+Please email amita@intelliswift.com if you are interested in taking this forward.
+
+* Job Title: Sr. Manager/Manager - Client Engineering  
+* Duration: 12+ months
+* Location(s): SFO, CA. Hybrid – 1 day onsite
+* W2 ONLY
+* Open for Transfers
+ 
+Hands-on Manager - must currently be hands-on and a manager
+
+* Windows Systems Engineering background:
+  * Microsoft 365 platform - all office apps
+  * MS Exchange
+  * Familiar with unified collaboration tools, SaaS platforms - like Smartsheets, Lucid chart, etc. and these types of integrations (don't have to be these exact tools, but similar ones in enterprise environments)
+  * Understand how to communicate with the above via API
+  * Strong scripting skills are paramount.  Must have been doing scripting pre-2023 - does not want to see any AI scripting.   They will test on this too - either Powershell or Python
+  * Need to know MAC OS
+  * This team is responsible for all MDM - so should know Android, iOS, Mac
+
+* Management:
+  * Minimum 3 years experience currently as a Manager  (won't consider Lead or a Sr. Engineer)
+  * Need to come from a company with a large footprint of 15K or more devices, and servers (they have 30K+)
+  * Role will be 70% management, 30% hands-on
+  * Team is onshore, offshore, and distributed (10+on this team)
+  * Ok if they have managed smaller teams of 7-8 people but they need to be Sr. Engineers
+ 
+* If you are interested in pursuing the engagement, please send us your updated resume along with the following details:
+
+  * Why look for a change?
+  * Currently a contractor or full-time?
+  * Why open for contract roles (in case past/recent employment is full-time):
+  * Any other interviews/offers in the pipeline:
+  * Any vacation plans for the next few months:
+  * Ready to share 3 references?
+
+* Full Name:
+* Present Location:
+* Ready to relocate (Y/N):
+* Work Authorization:
+* LinkedIn:
+* Preferred mode of contact / Phone #:
+* Expected W2 rate (all-inclusive):
+* Availability to start (date):
+* Earliest availability for Phone + Online coding Interview (Date/preferred time slots):
+* Earliest availability for Skype / WebEx + Online coding Interview (Date/preferred time slots):
+
+Stay safe! 
+
+Thanks,
+
+Amita Aggarwal
+
+> Team Manager Technical Recruitment
+
+> 510 695 2652
+
+> amita@intelliswift.com
+
+> 39600 Balentine Dr., Suite 200 Newark, CA 94560
+
+> www.intelliswift.com
+
+***
+
+## Mobile Application Lead/Architect with strong React Native - Boston/ Burlington, MA; Dallas, TX
+`Date posted on this page: September 3, 2024`
+
+* Job Title: Mobile Application Lead/Architect with strong React Native.
+* Location: Boston/ Burlington, MA (1st preference); Dallas, TX (2nd preference) [Initial remote ok]
+* Client: HCL
+
+> Note: We need strong React Native Lead/Architect resource who can do solution and designing of Mobile App. We are looking for React Native Developer/Lead and not React JS. This position is purely for Mobile development, design and solutioning for iOS and Android.
+Urgently need Lead/Architect profiles with strong React Native experience. Candidates interviewed so far were not good in React Native or Lead/Architect level experience.
+Rate is flexible for strong candidate.
+ 
+* Job Description:
+  * Must have skills and experience:
+  * 2+ years as Technical Lead of a mobile app development group.
+  * 3+ years of React Native hands-on development experience.
+  * 2+ years of either native Android or native iOS hands-on development experience.
+  * 3+ years of mobile app architecture.
+  * Deep understanding of React Native, including core components, MVVM, APIs, Redux, best practices.
+  * Strong proficiency with JavaScript and TypeScript languages.
+  * Experience with setup and development of mobile app push notifications and deep linking features.
+  * Experience with CI/CD pipelines, GIT repository, Jira, Confluence, Agile, Scrum.
+  * Ability to work with Architect and answer technical questions for developers.
+  * Ability to collaborate with Architect and contribute to architecture needs.
+  * Demonstrated ability with full system thinking, not focused only on tasks and requirements, but ability to see implications of requested changes across the code base.
+  * Ability to work a majority of hours at the same time as the offshore developers so that guidance, Q&A and reviews can be performed in a timely manner.
+ 
+* Nice to Have:
+  * Experience with mentoring engineers and reviewing designs and code.
+  * Experience with implementing mobile apps according to UX/UI best practices.
+  * Experience working with UX design team and Figma.
+  * Experience working with product management to understand requirements and provide understanding to developers.
+  * Experience with mobile app security, compliancy standards and best practices.
+  * Experience with App Store and Google Play release processes.
+  * Experience with working with QA to resolve defects in a timely manner.
+
+Thanks and Regards,
+
+Ranjith | Sr. IT Recruiter
+
+> TechEra Global Inc
+
+> Email: Ranjithg@techeraglobal.com
+
+> Contact: +1 469 310 4890
+
+> www.techeraglobal.com
+
+***
+
 ## Gen AI with Python SME - Remote
 `Date posted on this page: August 29, 2024`
 
