@@ -2,6 +2,146 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java full stack Lead - New York City, NY
+`Date posted on this page: September 6, 2024`
+
+Greetings!
+Hope you are doing well.
+I am open to the below role, kindly go through the Job description and let me know if interested.
+ 
+* Job Title: Java full stack Lead
+* Location: New York City, NY (3 Days onsite/week), prefer local or who are ready to relocate. (Quick Joiners)
+* Employment type: Full Time
+ 
+* Job Description:
+
+  * Skills:
+    * JAVA-SPRINGBOOT-KAFKA, Microservices, ORM, JPA, MySQL, PostgreSQL, Mongo/Oracle, oAuth, JWT, Spring Security, RabbitMQ and Banking.
+
+* Detailed Description:
+  * 10+ years of proven experience in Java full stack Lead
+  * Proficiency in Java programming language.
+  * Expertise in Java EE or Java Spring Framework Microservices for backend development Java 8 and above.
+  * Experience with ORM frame Such as hibernate or JPA.
+  * Experience with database management system like MySQL PostgreSQL mongo or Oracle.
+  * Experience with Spring security oAuth JWT SSLTLS.
+  * Must have Integrations with RabbitMQ WSO2 Spring Security.
+
+Thanks & Regards
+
+Akash Chaudhary | Talent Acquisition Lead – North America
+
+> Email:akash.chaudhary@tekishub.com
+
+> Phone : 3024016548 Ext -507
+
+> www.tekishub.com
+
+> linkedin.com/in/akash-chaudhary-26496915a
+
+***
+
+## Hadoop / YARN Developer - Sunnyvale, CA
+`Date posted on this page: September 6, 2024`
+
+Hi
+Hope you are doing well, please go through the job description and let me know your interest.
+
+* Job Title: Hadoop / YARN Developer  
+* Location: Sunnyvale, CA (Onsite)
+* Job type: Contract
+ 
+* Job Description:
+  * Technical Expertise:
+    * Strong understanding of YARN, Hadoop, and related big data technologies.
+    * Experience with Spark, Hive, and other data processing engines running on YARN.
+    * Proficient in resource management practices and familiarity with managing large-scale computing clusters.
+  
+  * Programming Language:
+    * Python  Communication Skills:
+    * Excellent written and verbal communication skills.
+    * Ability to simplify complex technical concepts and convey them to varied audiences.  
+    * Community Focus: - Experience in building and sustaining developer communities.
+    * Passion for helping developers succeed and a customer-focused mindset.
+    * Collaborative Spirit: - Proven ability to work cross-functionally with engineering, product, and marketing teams.
+    * Strong organizational skills and the ability to manage multiple projects simultaneously.
+    * Preferred Qualifications: - Prior experience in a Developer Advocate role or similar capacity.
+    * Experience with containerization technologies and running applications in containerized environments.
+    * Knowledge of Uber’s internal tools and processes, particularly those related to big data.
+
+Thanks & Regards,
+
+Madhuri Singh | Sr. Technical  Recruiter
+
+> Contact No: 332 455 1234
+
+> madhuri.singh@croxconsulting.com
+
+> www.thecroxgroup.com
+
+***
+
+## Java Integration Engineer - Remote
+`Date posted on this page: September 6, 2024`
+
+***SHARE WORD RESUME, RATE, IF INTERESTED***
+
+
+* Pay Rate: Open on w2
+* Role: Java Integration Engineer
+* Company: Entertainment (Direct Client)
+* Position: Contract
+* Positions: 1
+* Duration:  6+ months
+* Work: Remote
+* Interview: Video
+* Client Location: Los Gatos, CA
+
+* Senior Software Integration Engineer (Remote)
+  * 10+ years exp in:
+    * Strong Java backend development
+    * Springboot
+    * Integrations
+    * 3rd party tools
+    * Erp, crm etc..
+    * integrating with Rights & Royalties tools is a plus.
+
+* Position Overview:
+
+  * The Contingent Compensation team forecasts, calculates, pays, and issues disclosures related to royalty, revenue share, participation, buyout/bonuses, and other backend obligations.
+  * The team's goal is to reduce manual processes in favor of tooling support in this space to drive operational efficiency at scale, improve the accuracy of calculations, improve the security of data (role management, client management), improve client experience, and ultimately mitigate the risk of financial misstatements/payments to participants. In order to do that, the team has decided to integrate with a third-party party Rights & Royalties tool.
+  * The Content Controllership engineering team that provides technology support to the Contingent Compensation team is looking for a backend software engineer with extensive experience building third-party integrations to help us design, implement, test, and release the integration with the Rights & Royalties tool.
+  * They will have to collaborate with other engineers to understand the ecosystem and data, with Product Managers and stakeholders to understand the requirements and scope of the integrations and complete the project in a 6-month timeframe.
+
+* Responsibilities:
+
+  * Building end-to-end integration with a 3rd party Rights & Royalties tool including the design, implementation, testing, and release of the tool to internal users.
+  * Identifying what data is needed in and out of the system, identifying where that data lives, and determining what transformations need to be made to onboard that data into the third-party tool.
+  * Collaborate with engineers to design data in-out workflows and data transfer methods between internal systems and the 3rd party tool
+  * Collaborate with stakeholders to ensure the integration serves their needs and that all features required in the third-party tool are enabled.
+
+* Requirements:
+
+  * B.S. Computer Science or equivalent along with 7+ years of relevant industry experience in backend development.
+  * 4+ years of experience in building integrations with 3rd party tools including ERPs, CRMs, etc. Any experience on integrating with Rights & Royalties tools is a plus.
+  * Experience working with Java and SBN.
+  * Experience with multiple methods of data transfer.
+  * Good communication skills to collaborate with other engineers and communicate with stakeholders.
+
+Thanks
+
+Sunil Deevi
+
+> First Tek, Inc. 
+
+> Phone: (732) 474-1002| Fax: (732) 909-2773 | Mobile: (732) 309-8644
+
+> www.first-tek.com | sunil.deevi@first-tek.com
+
+> 371 Hoes Lane, Suite 201, Piscataway NJ 08854
+
+***
+
 ## Sr. Java Developer - Denver, CO
 `Date posted on this page: September 3, 2024`
 
