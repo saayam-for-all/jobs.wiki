@@ -2,6 +2,120 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## GenAI Engineer - Sunnyvale, CA
+`Date posted on this page: September 9, 2024`
+
+My name is Niket Gupta and I am a Staffing Specialist at Agama Solutions.
+
+* Job Title: GenAI Engineer on W2
+* Locations: Sunnyvale, CA(Hybrid)
+* Duration: Long Term
+ 
+* Experience professional with expertise in training custom models, proficiency in handling embedding and vector data, and strong skills in python programming. The ideal candidate will have a deep understanding of machine learning techniques and a proven track record of developing and deploying custom models.
+ 
+* Responsibilities:
+  * Develop and train custom machine learning models.
+  * working with embedding and vector data to enhance model performance.
+  * Utilize python to implement and optimize learning machine learning algorithm.
+ 
+* Requirements:
+
+  * Expertise in custom model training.
+  * familiarity with embedding and vector data.
+  * proficiency in python Programming.
+  * Strong problem-solving skills and a collaborative mindset.
+
+* Kindly fill below detail and revert with VISA Copy and official references as well.
+  
+  * Full Name:
+  * Email id:
+  * Contact no:
+  * Visa:
+  * Current Location:
+  * Willing to relocate:
+  * Rate:
+  * LinkedIn (Must):
+  * DOB (mm/dd):
+  * SSN (last 4 digits):
+  * Notice period:
+
+Thanks & Regards,
+
+Niket Gupta | Sr. Technical Recruiter
+
+Agama Solutions Inc
+
+> 39159 Paseo Padre Pkwy, Suite#311, Fremont, CA 94538,USA
+
+> Desk: (510)-698-5471Ext- 0939
+
+> Email: niket.gupta@agamasolutions.com |www.agamasolutions.com| www.agilocity.ca
+
+***
+
+## Sr. Java developer - SFO, CA / Dallas, TX / Reston, VA
+`Date posted on this page: September 9, 2024`
+
+Hope you doing well
+Let me know how much you feel comfortable on requirement below:
+
+* Role: Sr. Java developer
+* Location: SFO, CA/Dallas, TX/Reston, VA – Onsite from Day 1/ No Remote  
+* Duration: Long Term
+ 
+* Job Description: 
+  * Primary skills - DB/SQL skills, Java, Spring Boot, AWS (SNS, SQS, Lambda, ECS), Spring Integration , Sprint batch, Hibernate, Angular
+  * Strong lead full stack engineer with 10+ years of exp (this is not a mid-level position) who will be independent contributor. Need to hit the ground running with minimal to no support. Excellent Analysis, problem solving skills. Pick up new skills on their own quickly.
+  * Critical to have the expertise to independently be able to navigate and understand complex existing code/batch processes to add new functionality along with issues resolution.
+  * Resource will be working on high data volume transaction/batch process system. It is critical resource has good experience work on large complex systems handling huge data volumes with strict SLAs.
+  * Must have expertise with excellent DB/SQL skills, Java, Spring Boot, AWS, Spring Integration , Sprint batch, Hibernate, Angular and Autosys (or similar scheduling tool) along with test automation.
+
+Regards
+
+Kapil Bansal
+
+> Diverse Lynx LLC | 300 Alexander Park| Suite #200| Princeton , NJ 08540
+
+> Office: +732-452-1006 Ext 327
+
+> Email: Kapil.bansal@diverselynx.com | URL: http://www.diverselynx.com 
+
+***
+
+## Tech Lead - Pleasanton, CA
+`Date posted on this page: September 9, 2024`
+
+I hope you doing well. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Position: Tech Lead
+* Location – Pleasanton, CA (Under 50 Miles)
+
+* Job description:
+
+  * Work with Front-end and back-end, building modern web applications/sites, Skills include JavaScript, Angular, React, HTML, Node.js HTML5 and CSS3, jQuery, and AJAX, API, Microservices.
+  * Experience leading large sized teams and technology engagements, including client and consulting staff.
+  * Experience conceptualizing, designing, building, and deploying Enterprise Content Management solutions.
+  * Strong understanding of SDLC methodologies (Agile, SCRUM, RUP, other).
+  * Strong ability to navigate ambiguity and manage competing priorities.
+  * Excellent written, oral and presentation abilities-must be able to communicate complex ideas in both technical and business-friendly language.
+  * Ability to foster collaborative relationships with other cross-functional teams.
+
+Regards,
+
+Ritansh Rana
+
+Sr. Recruiter
+
+Email: ritansh@zenotis.com
+
+https://www.linkedin.com/in/ritansh-rana-b60b821b4/
+
+ZenOtis Group (Web | LinkedIn)
+
+Staffing|Consulting|Outsourcing
+
+***
+
 ## Java full stack Lead - New York City, NY
 `Date posted on this page: September 6, 2024`
 
