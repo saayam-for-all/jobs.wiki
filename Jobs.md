@@ -3,6 +3,127 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 
 ## GenAI Engineer - Sunnyvale, CA
+`Date posted on this page: September 10, 2024`
+
+* Job Title: GenAI Engineer on W2
+* Locations: Sunnyvale, CA(Hybrid)
+* Duration: Long Term
+
+* Experience professional with expertise in training custom models, proficiency in handling embedding and vector data, and strong skills in python programming. The ideal candidate will have a deep understanding of machine learning techniques and a proven track record of developing and deploying custom models.
+ 
+* Responsibilities:
+  * Develop and train custom machine learning models.
+  * working with embedding and vector data to enhance model performance.
+  * Utilize python to implement and optimize learning machine learning algorithm.
+ 
+* Requirements:
+
+  * Expertise in custom model training.
+  * familiarity with embedding and vector data.
+  * proficiency in python Programming.
+  * Strong problem-solving skills and a collaborative mindset.
+
+* Kindly fill below detail and revert with VISA Copy and official references as well.
+
+  * Full Name
+  * Email id:
+  * Contact no#
+  * Visa:
+  * Current Location:
+  * Willing to relocate
+  * Rate:
+  * LinkedIn (Must)
+  * DOB (mm/dd)
+  * SSN (last 4 digits)
+  * Notice period
+
+Thanks & Regards,
+
+Niket Gupta | Sr. Technical Recruiter
+
+> Agama Solutions Inc
+
+> 39159 Paseo Padre Pkwy, Suite#311, Fremont, CA 94538,USA
+
+> Desk: (510)-698-5471Ext- 0939
+
+> Email: niket.gupta@agamasolutions.com |www.agamasolutions.com| www.agilocity.ca
+
+***
+
+## Azure DevOps - Remote
+`Date posted on this page: September 10, 2024`
+
+* Title- Azure DevOps (Terraform & Security Integration)
+* Location- Remote
+* Contract – 6 months+
+
+  * This one is a senior role, main part is helping build terraform pipelines for the azure team, key is build pipelines to work with integrations, not just building them and the security implementations as well.
+  * Security piece is a main part (not a nice to have), terraform integration #1 and #2 is security implementations.
+  * Good to have fabric experience as an add on.
+  * Does not want to see people with AWS experience, really wants those coming from all Azure. Some is okay but the person should have MORE Azure than AWS.
+  * Does not care about industry experience, just wants the strongest DevOps candidate
+
+Key Responsibilities:
+* Pipeline Development & Management:
+    * Design, develop, and manage Azure DevOps pipelines (build and release) to support continuous integration and continuous deployment (CI/CD) processes.
+    * Implement and manage Terraform-based infrastructure as code (IaC) to automate the provisioning and management of cloud resources in Azure.
+    * Utilize knowledge of Azure data solutions (such as Data Lake storage, ADF, App Services, Azure SQL database, Azure Blob Storage, Azure Functions, Fabric controller) proficient in using Azure Fabric to package, deploy, manage scalable and reliable microservices and containers
+    * Integrate Terraform scripts into Azure DevOps pipelines for seamless infrastructure deployment and updates.
+    * Experience in Deploying Infrastructure as code (IaC) using terraform and Git Version Control.
+* Infrastructure Automation:
+    * Develop and maintain Terraform modules and scripts for provisioning and managing Azure resources.
+    * Collaborate with engineering teams to define and implement best practices for infrastructure automation and deployment.
+    * Managing version control systems like Git, including branching, merging, and tagging strategies to support different environments.
+    * Working with QA teams to set up automated testing frameworks as part of the release pipeline to ensure code quality.
+    * Implement and secure Azure Test Plans to support automated and manual testing, ensuring comprehensive security testing coverage.
+* Security Integration & Management:
+    * Implement and manage security measures within Azure DevOps, including Boards, Repositories, Pipelines, Artifacts, and Test Plans.
+    * Develop and enforce security policies for managing sensitive information and code within Azure DevOps components.
+    * Integrate security tools and practices into the DevOps lifecycle, including automated security scanning, vulnerability assessment, and compliance checks.
+    * Provide guidance on best practices for structuring DevOps components to enhance security, scalability, and efficiency.
+
+* Configuration Management:
+    * Implement and manage configuration management tools and practices to ensure consistency and reliability of deployments.
+    * Support the integration of Terraform with other configuration management tools and services as needed.
+* Monitoring & Optimization:
+    * Monitor and optimize the performance and reliability of Azure DevOps pipelines and Terraform deployments.
+    * Troubleshoot and resolve issues related to pipeline failures, infrastructure provisioning, and deployment errors.
+* Collaboration & Documentation:
+    * Work closely with development, QA, and operations teams to gather requirements and ensure successful deployment of applications and infrastructure changes.
+    * Document pipeline configurations, terraform modules, and deployment processes to ensure knowledge sharing and maintainability.
+
+Qualifications
+* Education & Experience:
+    * Bachelor’s degree in computer science, Engineering, or a related field, or equivalent work experience.
+    * 6+ years of experience as a DevOps Engineer or similar role, with a strong focus on Azure DevOps and Terraform.
+    * Proven experience in developing and managing CI/CD pipelines in Azure DevOps.
+* Technical Skills:
+    * Proficiency in Azure DevOps services including Pipelines, Repositories, Artifacts, and Boards.
+    * Strong experience with Terraform for infrastructure as code (IaC) in Azure environments.
+    * Knowledge of cloud services and architecture, particularly in Microsoft Azure.
+    * Experience with scripting languages (e.g., PowerShell, Bash) and automation tools.
+* Soft Skills:
+    * Strong problem-solving and analytical skills.
+    * Excellent communication and collaboration abilities.
+    * Ability to work independently and as part of a team in a fast-paced environment.
+Preferred Skills
+* Certifications:
+    * Microsoft Certified: Azure DevOps Engineer Expert.
+    * HashiCorp Certified: Terraform Associate.
+* Additional Skills:
+    * Experience with containerization and orchestration tools (e.g., Docker, Kubernetes).
+    * Familiarity with other IaC tools and practices (e.g., Ansible, Puppet).
+    * Understanding of Agile methodologies and practices.
+
+Thanks and Regards
+
+Kishore Mishra | Technical Recruiter
+
+> 609-272-5113
+***
+
+## GenAI Engineer - Sunnyvale, CA
 `Date posted on this page: September 9, 2024`
 
 My name is Niket Gupta and I am a Staffing Specialist at Agama Solutions.
