@@ -2,6 +2,371 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Lead Java Developer - McLean or NYC
+`Date posted on this page: September 12, 2024`
+
+My name is Gurdeep Singh and I am a Staffing Specialist at Sibitalent.
+
+* Title: Lead Java Developer
+* Visa: No h1b/CPT/OPT
+* Location: McLean or NYC (Hybrid)
+* Duration: 6+ months
+* Experience: 11+ years
+* Client: Capital one
+
+> Note –   Need local candidate / client need candidate on his W2
+
+* Description: 
+  * Key Skills –
+    * Must have worked with VueJs and NodeJs extensively 
+    * Java, Spring boot, GoLang, Git, Jenkins, VueJS, Node.js,
+    * AWS Services
+
+* Job Overview:
+
+  * We are seeking a highly skilled and experienced Lead Java Developer to join our team. The ideal candidate will have strong expertise in Java, Spring Boot, GoLang, and front-end technologies like Vue.js and Node.js. Additionally, familiarity with AWS services, Git, Jenkins, and CI/CD pipelines is required. As a lead developer, you will guide the team in designing, developing, and deploying scalable and robust applications.
+
+* Key Responsibilities:
+  * Lead the design, development, and implementation of high-quality Java applications using Spring Boot.
+  * Collaborate with cross-functional teams to define, design, and ship new features.
+  * Develop and maintain applications using GoLang for specific microservices.
+  * Integrate front-end elements with server-side logic using Vue.js and Node.js.
+  * Utilize AWS cloud services to build and deploy scalable applications.
+  * Manage version control with Git and oversee CI/CD pipelines using Jenkins.
+  * Provide leadership in architecture and design discussions, ensuring best practices are followed.
+  * Mentor junior developers, conduct code reviews, and promote team development.
+  * Troubleshoot, debug, and optimize applications for performance and scalability.
+
+* Required Skills and Experience:
+  * Java: 10+ years of experience with strong expertise in Java and Spring Boot.
+  * GoLang: 2+ years of experience with GoLang for microservices.
+  * Vue.js and Node.js: Experience with modern front-end development, including Vue.js and Node.js frameworks.
+  * AWS Services: Hands-on experience with AWS services (e.g., EC2, S3, Lambda, API Gateway, RDS).
+  * Version Control: Proficient in Git for source control.
+  * CI/CD Pipelines: Strong experience with Jenkins or other CI/CD tools.
+  * Strong understanding of Agile/Scrum methodologies.
+  * Excellent problem-solving and debugging skills.
+  * Ability to lead and mentor a team of developers.
+
+Thanks & Regards
+
+Gurdeep Singh
+
+> Sr.Technical Recruiter
+
+> E-Mail:Gsingh@sibitalent.com
+
+> Website: www.sibitalent.com 
+
+***
+
+## Sr. Java Engineer - Issaquah, WA
+`Date posted on this page: September 12, 2024`
+
+Hello,
+I hope this finds you well!
+Please go through below job details.
+  
+* Title: Sr. Java Engineer
+* Duration: 6 months Contract to Hire
+* Location: Issaquah, WA (Hybrid)
+
+  * Live Java coding test in interview
+  * Candidate should be comfortable to do hands on
+  * Skills	Experience
+  * Java Architecture	
+  * React/Next-JS	
+  * GCP	
+  * APIGEE	
+  * Springboot	
+
+* Below is the job description for your reference:
+
+  * Software Engineers perform development work across the technology stack (both front-end/back-end expertise). They are versatile in how they can add value, demonstrating the ability to manage the completion of projects that involve databases, backend services, or the development of front-end applications. They should be able to demonstrate a strong understanding of emerging technologies to support the development of new solutions. Software Engineers understand the full technology stack and underlying applications, services, and databases in order to ensure optimal performance.
+The eCommerce Website Development Software Engineer is responsible for the overall design of a product and the definition of the technical blueprints/designs to fulfill specific requirements. They provide technical expertise to Product Managers and the Development Pods as they reconcile the users' needs and requirements with what the engineers have determined to be doable within the given (engineering) constraints. They work closely with Solution Architects, Product Managers, POD teams, and Product Owners to support the implementation and delivery of new and/or enhanced capabilities. Lastly, they are responsible for defining non-functional requirements (e.g., performance, resilience, etc.) to ensure the scalability and reliability of a given product within a complex ecosystem.
+
+* ROLE:
+  * Develops the conceptual systems architecture design and the supporting technologies needed to enable new and/or enhanced functionality within a given product/application, applying principles that promote availability, reusability, interoperability, and security into the design framework.
+  * Supports release planning activities in conjunction with Product Owners and teams.
+  * Identifies high level requirements to support the definition and refinement of a robust testing strategy.
+  * Supports the Product Owner with the identification and definition of enablers/work items to support the architectural runway of a given product/application.
+  * Defines the non-functional requirements (e.g., performance, security, resiliency, etc.) which support the development of epics and user stories aligned to a value stream.
+  * Identifies technical dependencies across several product/application teams to support the implementation of new or enhanced functionality.
+  * Performs development, optimization, and automation activities to support the implementation of a product/application.
+  * Develops and implements front-end architecture to support user interface concepts.
+  * Increases proficiency and understanding of relational and non-relational databases, distributed application architectures, user interfaces and user experience, quality assurance, security concerns, and business value creation.
+  * Drives engineering best practices to deliver higher quality and scalable solutions.
+  * Provides the team with the development strategy, solution recommendations, and estimates for a given product/application.
+  * Participates in scrum ceremonies (sprint planning, retrospective, showcases/demos, stand-ups, backlog refinement, etc.).
+  * Creates and executes unit tests which validate the code changes made to support the implementation of a user story.
+  * Uses test driven development (TDD) practices to assist with the detection/recognition of software defects early in the development process.
+  * Estimates, plans, and manages all implementation tasks and reports on development progress.
+  * Designs, builds, debugs, optimizes, and implements solutions in approved tool sets and databases.
+  * Develops high quality, efficient, and fault tolerant software.
+  * Supports, extends, and builds automated CI and CD pipelines.
+  * Designs and delivers DevSecOps automation for app deployment and testing.
+  * Uses APM/monitoring tools such as Dynatrace/Splunk and browser tools to perform request purepath/waterfall analysis to identify bottlenecks and suggest improvements.
+  * Participates in the development and documentation of department standards and best practices, and mentors’ junior engineers.
+  * Provides the team with solution recommendations and estimates for a given product/application.
+  * Identifies deficiencies within a product/application’s code base and identifies opportunities to improve overall code quality.
+  * Collaborates with team members (e.g., Systems Architects, Systems Analysts) to define project specifications and release documentation for all phases of the product development cycle from product definition to   design, through implementation.
+  * Conducts peer code reviews for the software changes made by other engineers within a team.
+  * Collaborates with Environment Analysts to define and refine the environment strategy needed to support day-to-day development activities.
+  * Defines product/application specific coding standards and patterns to guide the implementation of new features and capabilities.
+  * Supports the planning and execution of functional and non-functional (e.g., performance, fail-over, etc.) testing activities.
+  * Provides technical expertise in establishing specific coding standards, patterns, and procedures.
+  * Supervises systems and data analysis performed by Full Stack Engineers on products/applications to understand functional design requirements.
+  * Defines remediation tactics for large and complex defects impacting several features and/or capabilities within a given product/application.
+  * Supervises the development and preparation of technical documentation (e.g., runbooks, etc.).
+  * Drives operational efficiency and technical growth by mentoring PODs through documentation, workshops, and other methods in the areas of software applications design, development, automation, CI/CD pipeline, and architecture.
+  * Provides active support for business-critical outage situations.
+ 
+* REQUIRED
+  * 10+ years’ functional design and technical design experience with large-scale applications.
+  * Mastery of scaling applications from threading implementations to infrastructure scaling and topology planning.
+  * Experience with developing and running applications in a public cloud environment (Azure preferred).
+  * Experience working with a major relational database (DB2, SQL Server etc.) and/or NoSql.
+  * Experience in Java EE and specifically in developing Java based APIs. Spring Framework experience.
+  * Hands on Experience leveraging asynchronous communication patterns for developing distributed applications. Experience with IBM MQ, Biztalk, Azure EventHub, and Kafka is desirable
+  * Strong familiarity with API gateway management (Apigee).
+  * Data modeling experience.
+  * Understanding of integration patterns, concepts, and best practices.
+  * Familiarity with EDI solutions for batch and realtime transformations of data.
+  * Proven ability to work effectively and produce consistent results with minimal supervision.
+  * Proven ability to effectively mentor junior team members on design, data mapping, programming, and testing techniques.
+  * Strong conceptual, analytical, problem-solving, decision making, troubleshooting, and resolution skills.
+  * Strong written and verbal communication skills.
+  * Demonstrates a positive attitude, is self-motivated, responsible, conscientious, and detail oriented.
+  * Understanding of corporate IT policies, procedures, and standards.
+ 
+* Recommended:
+  * Bachelor's degree or higher in Computer Science or equivalent experience.
+  * Proven experience delivering Azure cloud technology solutions.
+  * Ability to lead and mentor devops teams.
+
+Thanks & Regards
+
+Pankaj Yogi Technical Recruiter
+
+> Phone: 512-648-8065
+
+> Email: pankaj.y@worknovas.com
+
+***
+
+## Solution Designer/Architect-Enterprise Solutions - Mt Laurel, NJ
+`Date posted on this page: September 12, 2024`
+
+* Position: Solution Designer/Architect-Enterprise Solutions
+* Location: Mt Laurel, NJ (2 days/week onsite)
+* Duration: 6+ Month
+ 
+* Job Description:
+  * Define and design a software solution for a complex system integration project.
+  * Understand the system architecture and ecosystem, identify the necessary components, and ensure they integrate effectively to meet the project’s requirements.
+  * Analyze & assess the technology environment.
+  * Understand the technical specifications for proposed solutions so that it can be developed efficiently.
+  * Collaborate with various teams to ensure successful implementation.
+  * Evaluate the effectiveness of the solution and make necessary adjustments.
+
+* Required:
+  * 5+ years of relevant experience.
+  * Good knowledge of strategic IT solutions.
+  * Hands-on experience in software development.
+  * Extensive knowledge of computer hardware and networking systems.
+  * Strong familiarity with programming languages, operating systems, databases, cloud computing and cloud technologies.
+  * Able to do detailed system design.
+  * Ability to solve complex IT issues.
+  * Familiar with security risk management, IT management, and cloud computing.
+  * Understand microservices, DB management, performance & networking.
+
+* Desired:
+  * Experience with HOPEX.
+  * Distributed Applications experience 
+
+Thank
+
+> tirath@vitsus.com
+
+***
+
+## Data Engineer - Sunnyvale, CA
+`Date posted on this page: September 12, 2024`
+
+* Role: Data Engineer
+* Location: Sunnyvale, CA (Hybrid)
+* Duration: 12+ Months
+ 
+* Needs:
+  * Data engineer
+  * Look/ Data Studio
+  * Scala
+  * Python
+  * Spark
+
+* Job Description:
+  * Will be doing Data Engineering work for a Marketing Technology Platform. The resource will be pulling data from structured and unstructures data sources. Then ETL the data using Scala, Python, JAva, utilize Spark . Everything is done in a GCP/ AZure environment with usage of Hive tables. 50 percent of the work is on looker virtualization and 50 percent is straight data engineering
+ 
+> muskan.rathod@cerebra-consulting.com
+
+***
+
+## AWS DevOps Engineer (With AI/ML experience) - Remote
+`Date posted on this page: September 12, 2024`
+
+I have one urgent requirement of “AWS DevOps Engineer (With AI/ML experience)” for location “100% Remote” If you are interested then please share me your updated resume at soubhagya@tekshapers.com .
+ 
+As it is an urgent requirement, your immediate response will be highly appreciated.
+ 
+* Job Title: AWS DevOps Engineer (With AI/ML experience)
+* Duration: Contract
+* Location: 100% Remote
+
+* 10 Years of overall experience required.
+> We are seeking a candidate who has substantial experience in Artificial Intelligence and machine Learning, additionally the candidate should be from PST zone but not limited.
+ 
+* Job Description:
+  * As a Senior Software Engineer, you will be at the forefront of designing, developing, and maintaining advanced AI-driven solutions, Slackbot integrations, and robust AWS infrastructure.
+  * You will work closely with cross functional teams to innovate, optimize, and deliver scalable solutions that enhance our operations and business processes.
+  * Your expertise in Python, AI technologies, and cloud infrastructure will be crucial in driving the success of our digital transformation initiatives.
+ 
+* Responsibilities:
+  * AI and Machine Learning Integration: Design, develop, and implement AI-drivensolutions to automate and enhance business processes, including predictive analytics, natural language processing, and machine learning models
+ 
+  * Slackbot Development: Create and maintain custom Slackbots that integrate with various internal systems, providing automated support, notifications, and interactive tools for team collaboration.
+  * AWS Infrastructure Management: Architect, deploy, and manage AWS infrastructure to support scalable applications, including setting up EC2instances, S3 storage, Lambda functions, and other AWS services.
+  * Collaboration and Cross-Functional Support: Work closely with data scientists, DevOps engineers, and other stakeholders to translate business requirements into technical solutions, ensuring alignment with overall strategic goals.
+  * Automation and Scripting: Develop scripts and tools to automate deployment, monitoring, and maintenance tasks, ensuring high availability and performance of the systems.
+ 
+  * CICD Pipeline Management: Implement and maintain CICD pipelines to streamline development processes, ensuring rapid delivery of high-quality code.
+ 
+  * Performance Optimization: Conduct performance tuning, troubleshooting, and debugging of AI models, Slackbots, and infrastructure components as needed.
+  * Stay Current with Emerging Technologies: Continuously research and integrate new tools, technologies, and best practices related to Python development, AI, and cloud infrastructure.
+
+  * Requirements:
+  * Educational Background: Bachelor s or Master s degree in Computer Science, Engineering, or a related field.
+  * Experience: 5+ years of experience in software engineering with a strong focuson Python development, AI technologies, and cloud infrastructure.
+ 
+  * Proficiency in Python: Extensive experience in Python programming, with a deep understanding of Python libraries and frameworks such as TensorFlow, PyTorch, Flask, and Django.
+ 
+  * AI Expertise: Proven experience in developing and deploying AI models, including familiarity with machine learning algorithms, natural language processing, and data analysis techniques.
+ 
+  * Slackbot Development: Experience in building and maintaining Slackbots, with knowledge of Slack APIs and integration best practices.
+ 
+  * AWS Infrastructure: Strong expertise in AWS services, including EC2, S3,Lambda, Cloud Formation, and other related technologies.
+ 
+  * Enterprise Platform Integration: Experience with integrating platforms like Databricks, Service Now, Workday, and other SaaS applications, ensuring seamless data exchange and process automation.
+ 
+  * Automation and Scripting: Proficiency in scripting and automation tools, with a focus on automating cloud infrastructure and deployment processes.
+ 
+  * CI/CD and DevOps: Experience with CI/CD pipelines, version control systems(e.g., Git), and containerization technologies (e.g., Docker, Kubernetes).
+ 
+  * Problem-Solving Skills: Excellent analytical and problem-solving abilities, with proactive approach to identifying and resolving technical challenges.
+ 
+  * Communication Skills: Strong verbal and written communication skills, with the ability to collaborate effectively with cross-functional teams and stakeholders.
+ 
+  * Agile Methodologies: Familiarity with Agile development practices and experience
+
+Warm Regards
+
+> Soubhagya Ranjan | Executive Talent Acquisition
+
+> soubhagya@tekshapers.com
+
+***
+
+## Oracle Fusion cloud - Phoenix, AZ
+`Date posted on this page: September 12, 2024`
+
+* Job Title: Data Engineering - Oracle Fusion cloud: Learning & Talent
+* Work Location (State, City and Zip): AZ-Phoenix-85054
+* Relevant Experience(in yrs): 5-8 years
+* Job Type: Full Time
+
+* Technical/Functional Skills:
+  * Must have 5-8 years of Data Engineering experience in a Big Data environment.
+  * Strong Data transformation/ETL skills using Spark, Python, PySpark, HiveQL 
+  * Must have hands on experience building data ingestion pipelines from Oracle Recruitment Cloud to a Big Data Environment cloud or on-prem.
+  * Must have strong hands-on experience on data processing tasks using Spark/Python for cleansing and curating to populate analytical models. 
+  * Familiarity with data models and business processes in Talent & Learning modules of Oracle Fusion Cloud
+  * Data Savvy with strong analytical skills 
+  * Capable of independently delivering work items and leading data discussions with Tech Leads, Architects, and Implementation Partners
+  * Prefer experience with CI/CD tools and code management processes.
+  * Having prior experience on transition from Taleo to Oracle Fusion Cloud – nice to have
+
+* Roles & Responsibilities:
+  * Must have hands-on experience for the required skill set mentioned above.
+  * Possess leadership ability to lead the deliverables independently without hand holding or assigning the work.
+  * Proactive in proposing design, new ideas and solutions.
+
+Thanks & Regards,
+
+Shalini Singh | Techincal Sourcer
+
+> 445 Furrows Road #446 Holbrook, NY 11741
+
+> Mobile: 631 214 2285 Ex No.184
+
+> Email: shalini.singh@okayainc.com
+
+> www.okayainc.com
+
+***
+
+## Cloud Enterprise Architect - Raritan, NJ
+`Date posted on this page: September 12, 2024`
+
+Hope you are doing well,
+I’m Akash, Sr Technical Recruiter, I’ve an Urgent position as  Cloud Enterprise Architect with our client this position is Raritan, NJ.
+“No Visa Restrictions – Any US Visa can apply for this position - US Citizen/GC /GC- EAD / H1b / H1B TRANSFER / TN / H4-EAD / CPT / OPT / F1 /L1/L2 etc”
+
+* Position: Cloud Enterprise Architect
+* Location: Raritan, NJ
+* Duration: C 2 C Role
+* End Client: J&J
+ 
+* Education Requirement: Must hold a degree in Computer Science (other streams will not be accepted)
+
+* Onsite Requirement: Must be onsite 5 days a week in Raritan, NJ
+
+* Job Description:
+  
+  * Educational Requirement: Candidate must have the highest degree in Computer Science (B.E / B.Tech or Masters).
+  
+  * Technical Skills:
+    * Extensive experience with Google Cloud Platform (GCP), including implementation of components like Data Flow and Vertex AI.
+    * Strong background in Microservices Architecture implementation.
+    * Excellent knowledge of cloud computing technologies and trends, especially with GCP and AWS.
+    * Experience in cloud infrastructure implementation and API integrations across business programs.
+ 
+* Responsibilities:
+  * Develop and maintain data management standards, policies, and guidelines.
+  * Assist in the development of project plans, timetables, and intermediate deliverables.
+  * Design and implement integration solutions that meet business needs.
+  * Provide thought leadership on technical innovations and support business objectives.
+  * Write technical and design documents for proposed solutions.
+  * Communicate current and emerging technological trends to the business to drive opportunities.
+  * Facilitate the establishment and execution of a roadmap and vision for information delivery and data management in analytics programs.
+  * Provide advice, guidance, and direction to support major business program plans.
+
+Thanks, and Regards
+
+Akash Aman | Technical Recruiter
+
+> Siri InfoSolutions Inc
+
+> Email: akash.aman@siriinfo.com
+
+> D: 848-455-4421
+
+> https://www.linkedin.com/in/theakashaman/ 
+
+> 3 Ethel Rd, Suite # 302, Edison NJ 08817
+
+> https://www.siriinfo.com/
+
+***
+
 ## GenAI Engineer - Sunnyvale, CA
 `Date posted on this page: September 10, 2024`
 
