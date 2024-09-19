@@ -2,6 +2,96 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Member of Technical Staff - Santa Clara, CA
+`Date posted on this page: September 18, 2024`
+
+Greetings,
+My name is Priya, I'm a Talent Acquisition Specialist with AgreeYa Solutions. We’re currently looking to hire a Member of Technical Staff (Python) for one of our direct clients based out of Santa Clara, CA (Onsite Role).
+ 
+* Job Title: Member of Technical Staff (Python)
+* Location: Santa Clara, CA – Onsite 4 days/week
+* Duration: 6 months plus – W2 ONLY
+ 
+* Work Schedule: Full Time: Monday-Friday
+
+* Required Skills:
+  * Excellent C++ and Python coding skills
+  * Experience with firmware management, tooling/scripting, CI/CD, OS fundamentals, Bash, Networking
+  * Experience using source code versioning tools like GitHub
+
+* Additional Info:
+
+  * Advanced C++ and Python coding skills, networking skills, low level hardware understanding,
+  * Tasks: embedded team to improve inventory management to enhance customer management; install software; improve infrastructure around software installment; designing, developing software and validating robust infrastructure.
+ 
+* Job Description:
+  
+  * Full life cycle software development from design through development, validation and release.
+  * Implementation of software for inventory, configuration, firmware and software management including versioning, updating, minimizing availability impact, etc.
+  * Integration with existing infrastructure, and cross-team development to support new features and capabilities.
+
+* Education:
+  
+  * Master's degree in CS or equivalent field with 5-7yrs of experience (First Preference will be given to candidates with a Master's degree)
+  * Bachelors in CS or equivalent field
+
+Thanks
+
+Priya Shukla
+
+> AgreeYa Solutions
+
+> 916.605.4606  
+
+> priya.shukla@agreeya.com
+
+> 605 Coolidge Drive, Folsom, CA 95630  
+
+> www.agreeya.com
+
+***
+
+## Senior IT - Developer - San Francisco, CA
+`Date posted on this page: September 18, 2024`
+
+My name is Tarun and I represent TalentBurst, an industry leading workforce management solution company.
+ 
+Full details of the job are included below, please take a moment to review the information. If you’re interested, please send an updated resume in an MS Word format along with your contact details and availability. I’m looking forward to speaking with you about the opportunity and answering any questions you may have.
+
+* IT - Developer - Enterprise Apps
+* Position: Senior IT - Developer - Enterprise Apps
+* Location: San Francisco, CA 94105
+* Duration: 12 Months 
+
+* Job Description:
+  * Capable of designing, implementing, and maintaining high-volume and low-latency Java applications
+  * Experience with distributed computing tools/frameworks such as HDFS, Spark and understanding of batch/analytics pipelines on Cloud (Microsoft Azure or other major cloud platforms).
+  * Knowledgeable with CI/CD workflows and build tools such as Gradle, ArgoCD, GitHub Actions, Kubernetes
+  * Familiarity with data analysis tools/frameworks is a plus (i.e. Databricks, Jupyter notebooks, etc.)
+  * Solid experience with Java, and Spring framework, RESTful API design and development
+  * Strong Experience reading & writing complex SQL queries & understanding of NoSQL technologies (esp. Hbase, Postgres)
+  * Some experience in one or more: Python, Spark/PySpark development using java/python/scala
+  * Team player with good communication, interpersonal and collaboration skills
+  * Ability to work PST hours and participate on-call rotations on the weekends
+
+You can call me directly at (415) 523-8579 or email me at tarun.bisht@talentburst.com. If you do respond by email, please include a daytime phone number so I can reach you.
+ 
+Again, if you don’t believe this role is an ideal fit for your career goals at this time, however, know someone who might be interested, we invite you to check out our brand-new referral program, TalentRefer+.
+
+Thank you,
+
+Tarun Bisht | Lead Recruiter
+
+> TalentBurst, Inc.
+
+> (415) 523-8579
+
+> tarun.bisht@talentburst.com
+
+> San Francisco CA 94105
+
+***
+
 ## Sr. Java Engineer - ISSAQUAH, Washington
 `Date posted on this page: September 16, 2024`
 
