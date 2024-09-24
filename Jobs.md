@@ -2,6 +2,371 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Sr Java Backend Developer - St Louis, MO
+`Date posted on this page: September 24, 2024`
+
+Greetings of the day
+This is Sai Krishna from Cays Corp; I'm trying to reach you regarding one of our exciting job openings.
+
+* Role: Sr Java Backend Developer
+* Location: St Louis, MO (Onsite from day 1)
+
+* Skills Required:  Java, Spring Boot, Microservices, Rest API, PCF, Oracle PostgreSQL, Jenkins, Kafka
+
+* Requirement:
+  * Strong Java developer with very good understanding of micro services.
+  * Grasp of software engineering skills in modular design, data structures, algorithms
+  * Deep knowledge and hands on experience with modern applications like spring boot, Angular.
+  * Experience building and operating critical production systems
+  * Solid understanding of modern API design and Restful principles
+  * Fluent with git (preferred) or other SCM system
+  * Write well designed and testable code
+  * Strong Experience in automation and build tools like Maven, Ant and Gradle.
+  * Bachelor's degree in computer science engineering or a related discipline, or equivalent work experience.
+  * Experience in software development design and implementation of large-scale distributed systems and web services building complex software that is testable and designed for extensibility.
+  * Good understanding of building, deploying and maintaining critical applications in a cloud-based environment.
+  * Work extensively with open-source software capable to modify or extend code maintained as part of an open-source project.
+  * Employ both Object-oriented development skills and Systems Engineering skills.
+
+Thanks & Regards 
+
+Sai Krishna Dasari
+
+> Senior Technical Recruiter Mail: saikrishna@cayscorp.com phone: 310 598 5676
+
+> LinkedIn: linkedin.com/in/sai-krishna-dasari-012083228
+
+> Web: www.cayscorp.com/
+
+> Address: 222 N Pacific Coast Hwy, Suite 2000 | El Segundo, CA 90245
+
+***
+
+## Director of Software Engineering - Remote
+`Date posted on this page: September 24, 2024`
+
+I hope you are having a great day! My name is John and I am a recruiter at Mondo, a leading digital marketing & analytics, creative, and IT staffing agency. 
+
+We are all about finding the right people for the right opportunities, which is why I am reaching out to you. I have a role that I believe would be something amazing for you to explore (inserted below).  
+
+* Job Title: Director of Software Engineering
+* Location-Type: Remote from Chicagoland area preferred but not required 
+* Start Date Is: ASAP
+* Duration: P ermanent placement on W2 (our client cannot sponsor or via transfer at this time)
+* Compensation Range: 40k-55k
+
+* Job Description:
+
+  * Ability to communicate well with global distributed teams
+  * Independently design, code, unit test and deliver testable user stories
+* Demonstrate solutions through documentation, diagrams, code comments with optimized code
+  * Lead and mentor a team of engineers, including offshore teams
+  * Maintain security standards compliance
+  * Engage with key stakeholders, internal and external
+  * Ability to analyze the issue in detail and provide multiple solutions approaches to a problem statement
+  * Develop high quality applications that meets the performance and scalability standards in a multi distributed platform
+
+* Requirements:
+  * Master's in computer science, Software Engineering, or related field preferred
+  * 8+ years of enterprise software development experience
+  * 5+ years experience with databases and SQL
+  * 3+ years experience with Python and Java
+  * 3+ years experience with Linux and bash shell scripting
+  * Experience with web scraping is a plus
+  * Experience with geospatial data is a plus
+  * Experience with Hive and/or Spark is a plus
+  * Agile Scrum experience required
+  * Large-scale big data experience preferred
+  * Retail industry experience is preferred
+  * Must have experience working with offshore and global distributed teams
+
+Thank you!
+
+John Cruz
+
+> Phone: (312) 509-4044
+
+> Email: john.cruz@mondo.com  
+
+> Website: mondo.com Address:
+
+> 1 N. Lasalle STE4300 Chicago IL 60602
+
+***
+
+## Sr. Technology Engineer – Continuous Integration - Hartford, CT
+`Date posted on this page: September 24, 2024`
+
+Hi,
+
+I hope you are doing great.!
+
+This is Mohammed from Encore Consulting. We are a staffing firm that deals with contract and full-time placement. I am looking for a Technology Engineer. Please send me your updated resume in WORD format along with the expected rate & availability. If you are not available for any positions, but you know someone who would be the best fit for this job, please don't hesitate to pass this message on to them.
+
+* Job Role: Sr. Technology Engineer – Continuous Integration
+* Location: Hartford, CT
+* Duration: 6 months Contract to hire
+
+* Description:
+  * Senior Technology Engineer (Continuous Integration) The Engineering Enablement Circle is seeking a Senior Technology Engineer with an everything-as-code mindset that is passionate about CI/CD, Kubernetes, and automation.
+  * In this position, you will support the enterprise Continuous Integration service, powered by CloudBees CI, to enable engineers to quickly build applications for deployment to targets from on-prem to Cloud.
+  * As an engineer supporting the CloudBees CI service, you will also design, develop, and support fast, frictionless, self-service patterns and solutions that continuously improve the enterprise Continuous Integration service and engineer experience.
+  * In general, Sr. Tech Engineers work under general supervision, demonstrate a thorough understanding of the activities performed related to engineering support, installation and/or operations of infrastructure technologies.
+  * Plan at an operational level designing and developing technology solutions interfacing with appropriate customers, management and technical resources.
+  * Facilitate and/or participates in the design, development, and implementation of large complex technology solutions supporting one or more business and/or technology areas.
+  * Develop and implements appropriate solutions that may involve multiple platforms, databases, software/hardware technologies and tools.
+  * Strong ability to multi-task in an environment of changing priorities.
+
+* What Will You Do?
+  * Evaluates systems specifications regarding customer requirements, transforming specifications into cost-effective, technically correct solutions.
+  * Prioritizes work and manages projects within established budget objectives and customer priorities.
+  * Responsible for establishing and managing to established quality control and security protocols.
+  * Provides the division, department and business area management with timely and accurate information regarding the status and performance of the assigned project(s).
+  * Leverages technology to develop, redesign and/or implement optimal technology solutions.
+  * Builds, leverages, and maintains effective alliances across technical and business community.
+  * Interacts with customers to achieve efficient, effective results.
+  * Multi-tasks, prioritizes according to business priorities and production availability requirements.
+  * Other duties as assigned.  
+
+* What Will Our Ideal Candidate Have? 
+  * Five years of experience in Technology preferred.
+  * Strong experience with Jenkins or CloudBees CI, Kubernetes, Linux, AWS and EKS, Java and Groovy scripting, and GitHub required.
+  * Knowledge of GitHub Actions, Argo CD, UCD, and security scanning tools preferred.
+  * Experience providing technical direction to project teams preferred.
+  * Working knowledge of infrastructure technologies such as Network, Database, Server, Storage etc. preferred.
+ 
+* Advanced knowledge of one or more of the following technical skills:
+  * Foundational IT Infrastructure 
+  * Operating Systems & Software
+  * Knowledge of process discipline and IDLC methodology
+
+* What is a Must Have?
+  * A bachelor’s degree in computer science or a related field, or its equivalent in work experience, required.
+  * Three years of experience in Technology required.
+
+Thanks & Regards
+
+Md Wahajuddin
+
+> Encore Consulting Services, Inc
+
+> 1701 E. Woodfield Road, Suite #910, Schaumburg, IL - 60173
+
+> Email: mwahajuddin@encore-c.com
+
+> http://www.encore-c.com
+
+***
+
+## Full Stack Software Developer IV - San Diego, CA / Mountain View, CA
+`Date posted on this page: September 24, 2024`
+
+Hi,
+
+I am Mobin Khan, a Sr. Technical Recruiter at Akraya, an award-winning staffing firm. We are currently working with one of our top clients to fill the position of Full Stack Software Developer IV: 24-02685 in San Diego, CA / Mountain View, CA (Hybrid).
+
+* Job Type: Full Stack Software Developer IV: 24-02685
+* Location: San Diego, CA / Mountain View, CA (Hybrid)
+
+You have an interesting background and I would like to see how this opportunity may align with your career goals. If this is not for you, surely you may know someone who would love to work with one of our partners. 
+
+Alternatively, feel free to contact me directly at (408) 512-2427 Ext.2427 if you have any questions.
+
+* Job Title: Full Stack Software Developer IV: 24-02685
+* Requirement #: 24-02685
+* Location: San Diego, CA / Mountain View, CA (Hybrid)
+
+* Job Description:
+  * Skills: React (Expert), JavaScript (Expert), Java (Advanced), REST-APIs (Proficient), AWS (Intermediate),
+  * Contract Type: W2 Only
+  * Duration: 18+ Months Contract
+  * Location: San Diego, CA / Mountain View, CA (Hybrid) 
+
+* JOB SUMMARY:
+
+  * We are seeking a Senior Software Engineer who will collaborate closely with the product and development teams to enhance user experience and build robust software solutions.
+  * The role includes designing and implementing both integration and unit tests, working within an agile environment, and developing from proof of concept to production-grade software.
+  * The ideal candidate will also maintain existing systems, assist in troubleshooting, and dedicate efforts to improve code quality and rapid deployment.
+
+* JOB RESPONSIBILITIES:
+
+  * Develop and maintain software solutions in collaboration with product and development teams.
+  * Design and implement integration and unit tests.
+  * Work within agile methodologies to deliver high-quality software.
+  * Provide support and bug fixes for existing software and infrastructure.
+  * Continuously strive for code quality improvements and efficient deployment processes.
+JOB REQUIREMENTS:
+  * Solid experience with frontend technologies including React and common web frontend (HTML, CSS, JavaScript).
+  * Experience in designing & developing back-end solutions to build and support platform capabilities
+  * Advanced knowledge of MySQL, Elasticsearch, and Redis.
+  * Experience in Rest API development.
+  * Previous experience in tech environments, preferably with experience or knowledge in Elasticsearch, PostgreSQL, and Flask, is highly desirable.
+
+Thank you,
+
+Best regards,
+
+Mobin Khan | Sr.Technical Recruiter
+
+> (408) 512-2427 Ext.2427
+
+> Mobin.Khan@akraya.com
+
+> 2261 Market Street STE 5885, San Francisco, CA 94114
+
+> Akraya, Inc. | Trusted Talent Home of Women Back to Work
+
+***
+
+## Java Engineer - Phoenix, AZ
+`Date posted on this page: September 24, 2024`
+
+Hi,
+Hope You’re Doing Well!!
+My name is Ranjana, and I am Technical Recruiter with E-Solution Inc. Just want to check if you are currently exploring out the new job opportunities in the market. Below is the required JD, please have a look over it and let me know your interest.
+
+* Role: Java Engineer
+* Location: Phoenix, Arizona (Onsite)
+* Duration: Contract
+
+* Job Description:
+  * Java Engineer with API AND Go
+  * API Engineer GoJava Engineer II
+  * Go Java API Google Kubernetes Engine
+
+* Skills
+  * Java-Springboot-API Gateway
+
+Thanks, and Regards,
+
+Ranjana Negi | Technical Recruitment,
+
+> email: ranjana.s@e-solutionsinc.com
+
+***
+
+## Service Catalog Engg - Remote
+`Date posted on this page: September 24, 2024`
+
+Hello,
+
+* Role Title: Service Catalog Engg
+* Location: Remote (Preferably EST)
+* Duration: Long term
+* Phone & Skype
+* Client: HCL
+* Immediate Interview
+
+* Job description:
+  * Strong, demonstrated experience with CI/CD pipelines, internal configuration management tools, GitHub / GitHub Enterprise, or equivalent
+  * Demonstrated experience deploying, operating, and maintaining enterprise level software and systems and Linux administration
+  * Expertise with at least one of the following languages: Golang (Go), Python, Ruby, Rust
+  * A strong interest and obsession with building quality software focused on enabling developers to iterate on their ideas
+  * A natural curiosity to identify gaps and propose scalable, enterprise-grade solutions and opportunities for automation
+  * Strong analytical, communication, and organizational skills
+  * Strong Opinions, Weakly Held
+
+Thanks & Regards,
+
+Bhawna Singh |   Technical Recruiter
+
+> Inherent Technologies
+
+> Desk: (480) 605-2820 |Email: Bhawna@inherenttech.com | www. inherenttechnologies.com
+
+***
+
+## Backend Java Developer - San Jose, CA
+`Date posted on this page: September 24, 2024`
+
+Hello,
+This is Satya from Amiseq! Hope you are doing good.
+Please go through the below job description and let us know your interest and best time to connect. 
+
+* Job Title: Backend Java Developer -W2
+* Duration: 12+months extendable
+* Location: San Jose, CA - Hybrid
+* Client: eBay
+
+* Interview process:
+
+  * Coding assessment
+  * Screening call with Amiseq Delivery Manager-15mins
+  * 2 Technical  interviews with Walmart
+
+* Please respond back with below details and updated resume if interested.
+
+  * Full name
+  * Work authorization 
+  * Current location   
+  * LinkedIn ID:
+  * Reason for job change 
+  * Availability to join
+  * Expected rate on W2
+  * Bachelor's Degree(Univ/Yr)
+  * Master's (Univ/Yr) 
+  * Best time to take Coding test(60mins) 
+
+* Job Description:
+
+  * 5 years of experience in Software development
+  * 4 years of Java programming experience in architecting highly scalable & back-end Applications
+  * Kafka experience with Elastic search
+  * Flink experience preferred
+  * eCommerce/Retail experience preferred
+
+Thanks & Regards,
+
+Satya | Senior IT Recruiter
+
+> 669-842-3502 | satya@Amiseq.com  
+
+> Amiseq, Inc. 
+
+> 1551 McCarthy Blvd Suite #207 Milpitas CA 95035  ***  
+
+***
+
+## Service Catalog Engineer - Remote
+`Date posted on this page: September 24, 2024`
+
+Hello,
+ 
+My name is Prashant Raj and I am a Staffing Specialist at Intellectt Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job Title: Service Catalog Engineer
+* Job type: Contract Role
+* Location: Remote (Preferably EST)
+
+* Job description:
+
+  * Strong, demonstrated experience with CI/CD pipelines, internal configuration management tools, GitHub / GitHub Enterprise, or equivalent
+  * Demonstrated experience deploying, operating, and maintaining enterprise level software and systems and Linux administration
+  * Expertise with at least one of the following languages: Golang (Go), Python, Ruby, 
+Rust
+  * A strong interest and obsession with building quality software focused on enabling developers to iterate on their ideas
+  * A natural curiosity to identify gaps and propose scalable, enterprise-grade solutions and opportunities for automation
+  * Strong analytical, communication, and organizational skills
+  * Strong Opinions, Weakly Held
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Hourly rate on 1099/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Prashant Raj
+
+> prashant.r@intellectt.com
+
+***
+
 ## Member of Technical Staff - Santa Clara, CA
 `Date posted on this page: September 18, 2024`
 
