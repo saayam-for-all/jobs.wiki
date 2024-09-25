@@ -2,6 +2,72 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Domain Architect - SFO, CA
+`Date posted on this page: September 25, 2024`
+
+Hello,
+ 
+Please email amita@intelliswift.com if interested in taking this forward.
+
+* Client Name: Sephora
+* Job Title: Domain Architect
+* Duration: 12+ months
+* Location: SFO, CA (Hybrid) – 1 day onsite
+* W2 ONLY
+
+* Must-Have skills:
+  * Full Stack (Java, Springboot, Microservices, React)
+  * CMS (Contentful or any Java-based CMS experience is ok
+  * Ecommerce Expertise
+  * Data Expertise (Either Data Bricks or Snowflake)- Heavy Data Processing, Data pipelines etc.
+  * ML Experience (Good to have)
+  * Need someone hands-on (Both Design and Code)- 30-40% Coding
+  * Need not do coding daily but be able to do coding, do code reviews, etc.)
+  * Should be able to advise on Best Practices
+
+* Detailed Job Description:
+  * Full Stack (Java, Springboot, Microservices, React)
+  * CMS (Contentful or any Java-based CMS experience is ok
+  * Ecommerce Expertise
+  * Data Expertise (Either Data Bricks or Snowflake)- Heavy Data Processing, Data pipelines etc.
+  * ML Experience (Good to have)
+  * Need someone hands-on (Both Design and Code)- 30-40% Coding
+  * Need not do coding daily but be able to do coding, do code reviews, etc.)
+  * Should be able to advise on Best Practices
+
+* If you are interested in pursuing the engagement, please send us your updated resume along with the following details:
+
+  * Why look for a change?
+  * Currently a contractor or full-time?
+  * Why open for contract roles (in case past/recent employment is full-time):
+  * Any other interviews/offers in the pipeline:
+  * Any vacation plans for the next few months:
+  * Ready to share 3 references?
+  * Full Name:
+  * Present Location:
+  * Ready to relocate (Y/N):
+  * Work Authorization:
+  * LinkedIn:
+  * Preferred mode of contact / Phone #:
+  * Expected W2 rate (all-inclusive):
+  * Availability to start (date):
+  * Earliest availability for Phone + Online coding Interview (Date/preferred time slots):
+  * Earliest availability for Skype / WebEx + Online coding Interview (Date/preferred time slots):
+
+Thanks,
+
+Amita Aggarwal | Team Manager Technical Recruitment
+
+> 510 695 2652
+
+> amita@intelliswift.com
+
+> 39600 Balentine Dr., Suite 200 Newark, CA 94560
+
+> www.intelliswift.com
+
+***
+
 ## Sr Java Backend Developer - St Louis, MO
 `Date posted on this page: September 24, 2024`
 
@@ -323,7 +389,7 @@ Satya | Senior IT Recruiter
 
 > Amiseq, Inc. 
 
-> 1551 McCarthy Blvd Suite #207 Milpitas CA 95035  ***  
+> 1551 McCarthy Blvd Suite #207 Milpitas CA 95035 
 
 ***
 
