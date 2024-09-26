@@ -78,7 +78,7 @@ Sai Revanth | Technical Recruiter  
 
 ***
 
-## AWS Architect - Iselin, NJ/ NYC, NY, SAN JOSE, CA
+## AWS Architect - Iselin, NJ/ NYC, NY/ SAN JOSE, CA
 `Date posted on this page: September 25, 2024`
 
 Greetings,
