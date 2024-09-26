@@ -2,6 +2,154 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Lead React developer - San Leandro, CA
+`Date posted on this page: September 25, 2024`
+
+Hello
+
+Hope you doing well.
+
+This is Ayushi, Senior Technical Recruiter, I am looking for a good consultant for this job role with our clients. Please let me know if you are looking for a job change.
+
+* Job Title- Lead React developer
+* Location- SAN LEANDRO, CA (Hybrid Onsite)
+* In-person interview
+* Duration- 24 Months (Contract Role)
+* Job I’D: 168939-1
+
+* Job Description:
+  * Lead React developer with proven lead experience.
+
+Best Regards,
+
+Ayushi Gupta | Technical Recruiter   
+
+> Agama Solutions Inc
+
+> ayushi.gupta@agamasolutions.com | www.agamasolutions.com| www.agilocity.ca
+
+> Cell: 510-698-5468
+
+> LinkedIn: linkedin.com/in/ayushi-gupta07
+
+***
+
+## Lead Java Developer - Iselin, NJ
+`Date posted on this page: September 25, 2024`
+
+Hello,
+
+* Job Position: Lead Java Developer
+* Location: Iselin, NJ – onsite (5x a week onsite)
+* Duration: 12+ months
+* Job Type: W2
+
+* Requirements:
+
+  * 10+ years of software engineering experience
+  * Java, Spring Boot, SQL
+  * Strong Experience with Business Logic, EPL, and JVM
+  * TDD experience and deployment technologies
+  * Cloud experience with PCF, Tanzu/Taz and/or Azure (preferred), AWS, or GCP
+  * Experience with Ansible and IaaC are a strong plus
+  * Prior Apex experience and banking/financial are highly preferred
+  * React Experience
+  * MongoDB
+
+* Job Description: 
+
+  * Seeking a skilled Full Stack Java Developer to join our team and drive the development of our middleware platform.
+  * Responsible for enhancing their API, which interfaces with Ansible to automate deployment processes.
+  * Will work closely with a small team to develop endpoints, ensure accuracy, and integrate them with their database systems.
+  * The ideal candidate will have a solid understanding of business logic and be proficient in Test-Driven Development (TDD), with experience in cloud deployment and infrastructure management.
+  * Experience with orchestration tools and familiarity with enterprise-level Java containers will be advantageous.
+
+Thanks  
+
+Sai Revanth | Technical Recruiter  
+
+> Cerebra Consulting Inc, 270 Lancaster Ave, Suite-D2, Malvern, PA 19355  
+
+> Email - revanth.patnala@cerebra-consulting.com  
+
+> Website| www.cerebra-consulting.com  
+
+> LinkedIn |linkedin.com/in/revanth143
+
+***
+
+## AWS Architect - Iselin, NJ/ NYC, NY, SAN JOSE, CA
+`Date posted on this page: September 25, 2024`
+
+Greetings,
+Hope you are doing Great
+I, Riya Sharma (Tekshapers Inc) would like to share a job opportunity with you. Kindly find the Job Description below and let me know if you are available for the same.
+
+Need candidates who started in development and have moved to the cloud.
+
+* Role: Java - AWS Architect
+* Location: Iselin, NJ/ NYC, NY, SAN JOSE, CA
+* Type of Hire: Contract/ C2H
+* Duration: 6-12 months
+
+* Job Description:
+	
+  * AWS Architect
+  * Strong AWS experience ( lambda, step functions, glue, API gateway)
+  * Strong development experience in Java (spring Boot)
+  * Hands on front end experience (react JS)
+  * Ability to work in agile environment.
+  * Should have good hands on design and architecture experience
+  * Strong research attitude to learn new technologies.
+  * Strong solution mindset
+  * Should be able to work with minimal support
+  * Should have experience in integrating standard industry products (JIRA, Okta etc.)
+
+Warm Regards,
+
+> Riya Sharma | Sr. Executive-Talent Acquisition
+
+> Riya.sharma@tekshapers.com
+
+> Tekshapers Inc 850 Stephenson Hwy, Suite 205, Troy, MI 48083 (W): (248 306 8448)
+
+***
+
+## Backend Java Developer - San Jose, CA
+`Date posted on this page: September 25, 2024`
+
+Hello,
+
+This is Raj Kumar Singh from Amiseq, inc. Please find the job description below and if you are interested, please forward your resume to Rajkumar.singh@amiseq.com.
+
+* Role: Backend Java Developer
+* Work Location: San Jose, CA (Hybrid)
+* Contract duration: 12 months+
+* Client: eBay
+
+* Job Description:
+
+  * Bachelor’s degree in computer science or computer information systems
+  * 5 years of experience in Software development
+  * 4 years of Java programming experience in architecting highly scalable & back-end Applications
+  * Kafka experience with Elastic search
+  * Flink experience preferred
+  * eCommerce/Retail experience preferred
+
+Regards,
+
+Raj Kumar Singh | Technical Recruiter
+
+> Email: - Rajkumar.singh@amiseq.com
+
+> Contact: +1 (669) 900-5627
+
+> Amiseq Inc | www.amiseq.com/
+
+> 1551 McCarthy Blvd Suite #207 Milpitas CA 95035
+
+***
+
 ## Domain Architect - SFO, CA
 `Date posted on this page: September 25, 2024`
 
