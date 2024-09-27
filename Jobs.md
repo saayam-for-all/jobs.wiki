@@ -2,6 +2,98 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java Kafka Developer - Pittsburgh, PA / Cleveland, OH
+`Date posted on this page: September 26, 2024`
+
+Hi,
+
+Hope you are doing great!
+
+This is Rajat Parashar from Crox Consulting. I have a new job opportunity for you, please let me know if you are available in the job market for the below role.
+
+* Job Role: Java Kafka Developer
+* Location: Pittsburgh, PA / Cleveland, OH
+* Full-Time Employment
+
+* Job Description:
+
+  * Must have strong experience in Java; Spring Boot; Kafka streaming, OCP.
+  * Performing requirement analyses.
+  * Developing high-quality and detailed designs.
+  * Conducting unit testing using automated unit test frameworks.
+  * Identifying risk and conducting mitigation action planning.
+  * Conducting configuration of your own work.
+  * Reviewing the work of other developers and providing feedback.
+  * Using coding standards and best practices to ensure quality.
+
+* Primary Skill:
+
+  * Apache Kafka, Java SpringBoot.
+  * OpenShift Container Platform or other Kubernetes.
+  * Java application development.
+  * Distributed caching solutions like Redis.
+ 
+* Desired Skills:
+  * Java | Kafka | Spring Boot
+
+Thanks & Regards
+
+Rajat Parashar | Sr. Technical Recruiter
+
+> Email: [rajat@croxconsulting.com](mailto:rajat@croxconsulting.com)
+
+> Phone: +1 (917) 332-1762
+
+> Crox Consulting
+
+> [www.thecroxgroup.com](http://www.thecroxgroup.com/)
+
+***
+
+## BLOCKCHAIN ENGINEER - NYC, NY
+`Date posted on this page: September 26, 2024`
+
+Hi,
+
+Hope you are safe and doing well today. This is Shivam from HireX. Please have a look and do let me know if you are interested.
+
+* Job Position: BLOCKCHAIN ENGINEER
+* Location: (3 DAY ONSITE 2 DAY REMOTE IN MIDTOWN) NYC, NY
+* Job Type: FULL TIME
+
+* Responsibilities:
+
+  * Design and implement a private and permissioned distributed ledger using DAML / Canton and other open source blockchain frameworks
+  * Build and maintain a RESTful API using Python and FastAPI
+  * Provide technical leadership to motivate and guide team members and mentor junior engineers
+  * Actively participate in daily stand-up meetings
+  * Actively participate in Peer Code Reviews as part of our standard SDLC and Change
+  * Stay current with the latest developments in blockchain technology and incorporate them into our ecosystem Qualifications
+  * 8+ years software engineering experience building enterprise SaaS cloud-based solutions
+  * 2+ year technical leadership and management experience
+  * Experience with DAML, Solidity, or other blockchain programing languages
+  * Experience with Python and FastAPI
+  * Demonstrated understanding of relational database concepts and modeling practices
+  * Experience building APIs for large scale applications using AWS
+  * Experience with tokenization and blockchain-based investments
+  * Familiarity with security best practices and encryption techniques
+  * Basic knowledge of finance and business (e.g., capital markets, alternative investments)
+  * Excellent writing, communication, and presentation skills
+  * Exceptional ability to understand client needs, scope projects, develop detail-oriented execution plans, and communicate results 
+  * An entrepreneurial hunger to own problems from start-to-finish, manage projects, overcome operational bottlenecks, and execute effectively  
+
+Thanks,
+
+Shivam Kumar Singh | Sr. Delivery Executive
+
+[Shivam@hirexcorp.com](mailto:Shivam@hirexcorp.com)
+
+> D: 302-298-0986 Ext: 323 |F: 302-480-9131
+
+> HQ: 1441 Broadway # 6100, 6th Floor | New York, NY 10018
+
+***
+
 ## Lead React developer - San Leandro, CA
 `Date posted on this page: September 25, 2024`
 
