@@ -2,6 +2,143 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Process Engineer - Remote
+`Date posted on this page: September 28, 2024`
+
+Hi, 
+ 
+Greetings from Saxon Global !!!
+ 
+This is Isha from Saxon Global . Saxon Global is one of the fastest growing Inc 500 Companies in the US, providing enhanced IT consulting to top Notch Direct IT Clients. Would appreciate it if you could render the requirement details below and if interested, kindly share a copy of your resume, else please take a moment to forward these Job details to someone you think might be interested and a good fit for the job.
+ 
+* Position: Process Engineer
+* Duration:  6-12 months
+* Rate: W2 or 1099
+* Visa: USC/GC/H4-EAD
+* LinkedIn Must Have
+* Rate: 0/hr. on 1099 and 5/hr. on W2
+* Alviso, CA- Remote
+ 
+* Job Description:
+  * Definition, design, implementation of vertical and horizontal ITIL framework and ITSM processes. 
+  * Understand the Services, Services Providers, and the Services metrics- SLAs, KPI associated with various processes associated from Service management point of view 
+  * Ensure various process standards and designs are created, updated on periodic basis working closely with the respective Process Owners and Stakeholders
+  * Analysis of the IT Metrics, draw inferences and engineer service improvement processes to increase speed, quality and reduce costs of IT infrastructure deployments.
+  * Drive meetings, interactions with Services teams and to improve the quality of services, metrics data and reporting. 
+  * Feed process engineering workflows into templates for technical writing documentation to fulfill infrastructure team requirements.
+  * Develop/enhance an audit framework for Service Delivery processes to address gaps and improve Maturity
+  * Participate in audits, Services reviews and provide inputs on improving effect
+ 
+* Primary Skills
+  * Strong Background of Process Engineering, Design and IT and Business, Optimization, Audits and documentation
+  * Excellent understanding and 9 related years of experience working with/implementing ITIL/ITSM framework
+  * Service Request Management, Incident Management, Problem Management, Change Management, Release and Deployment Management, Configuration Management, Service Level Management, Capacity Management, Availability Management and Continual Service Improvement
+  * Thorough understanding of the IT Metrics and ability to identify/develop KPIs which can be effectively used to track IT performance
+  * Understanding of Service Design and Delivery principles
+  * Good understanding of IT Applications and Infrastructure domain
+  * Ability to Objectively Analyze, Assess, Communicate, and report metrics and perform analytics to draw logical inferences and identify improvements
+  * Excellent communications skills ? Written, Verbal and Presentation and Process documentation
+  * Proficiency of developing process flows using Visio, PowerPoint and reports using excel, Word and tools like SNOW
+  * Influencing, negotiation, conflict resolution
+  * Candidate should be self-driven and should be able to Lead/manage activities with minimal guidance with lots of ambiguity.
+
+Thanks,
+
+Isha Jangra | IT Recruiter
+
+> Saxon Global Inc.
+
+> 1320 Greenway Drive, Suite 460, Irving, TX 75038
+
+> Phone: 972-362-2543 Ext: 315
+
+> Email: isha.j@saxonglobal.com
+
+***
+
+## Enterprise Solutions Architect - Tampa, Florida
+`Date posted on this page: September 28, 2024`
+
+Hello,
+
+Hope you are doing great! Please find below job description & let me know if it matches with your job profile. Please share your updated resume copy along with your contact information.
+
+* Title: Enterprise Solutions Architect
+* Location: Tampa, Florida (Onsite)
+* Duration: Long Term Contract
+
+> Need resources who have strong and in-depth knowledge of AWS Designing to deployment and doing hands-on coding.  
+
+* Job description:-
+
+  * Ability to shape strategies that align with the business's goals and facilitates stakeholder buy-in. They should be proficient in developing clear and actionable roadmaps, envisioning future-state architecture, and steering architecture-centric transformation projects.
+  * Demonstrates a solution-oriented mindset that prioritizes understanding the nuances of business processes and problems, then designing tailored architectural solutions that meet the specific needs of the business.
+  * Work effectively with cross-functional teams, bridging the gap between technical and non-technical stakeholders, and facilitating effective communication and understanding.
+  * Develop technical standards, guidelines, and reference architectures based on industry trends.
+  * Collaborate with IT business partners and leaders to create technical solutions for business needs.
+  * Prototype solution development to ensure component compatibility and pattern adoption.
+  * Lead in the establishment and regular maintenance of comprehensive system and application architectures that support the agility and scalability of business operations.
+  * Define engineering standards, capture implementation patterns, and ensure high-quality documentation.
+  * Oversee cloud architecture design, testing, and prototyping of cloud-native applications, ensuring rapid deployment and system reliability.
+  * Deep understanding of AWS and Azure, with experience in deploying scalable, distributed, and fault-tolerant systems.
+  * Proficiency in Generative AI frameworks, staying updated on technology trends, risks, and opportunities in the Cloud and AI domain.
+  * Implement effective CI/CD pipelines, version control, and configuration management.
+Knowledge, Skills & Abilities:
+  * Utilize problem-solving skills to dissect complex business problems and devise effective solutions.
+  * Demonstrate ability to translate business needs into technical requirements.
+  * Leverage industry knowledge to predict potential challenges and instigate proactive solutions.
+  * Showcase analytical thinking in problem-solving, able to identify root causes and strategic solutions.
+  * Excellent verbal and written communication skills to engage with diverse stakeholders.
+  * Strong relationship building skills to maintain positive interactions with key stakeholders.
+  * Exceptional analytical skills to provide data-driven insights.
+  * Utilize negotiation skills to resolve business conflicts and achieve mutually beneficial outcomes.
+  * Proficiency in persuading others towards achieving a common goal through effective communication.
+  * Display adaptability in solving problems in a rapidly changing business environment.
+
+Regards,
+
+Lohit Tiwari
+
+> Sibitalent Corp.
+
+> 101 E. Park Blvd., Suite 600
+
+> Plano, TX – 75074
+
+> Phone: 972-736-8310
+
+> Email: lohit.tiwari@sibitalent.com
+
+***
+
+## Sr Cloud Developer – Java/AWS - 
+`Date posted on this page: September 28, 2024`
+
+Hi Rao,
+
+I came across your LinkedIn Profile and it perfectly fits one of my client's requirements.
+
+My direct client, Federal Reserve Bank of San Francisco is looking to hire a Sr Cloud Developer – Java/AWS for a hybrid 2 days/week onsite role.
+
+* The primary skills they are looking for in the ideal candidate are:
+
+  * Strong Java developers with at least 10 years of experience
+  * No SQL database experience preferably DynamoDB
+  * Cloud experience preferably AWS
+  * Nice to have: Javascript and NodeJS experience
+
+Would you be able to take some time out of your schedule to discuss this role today? Please suggest, with your availability and the best contact method to reach you (phone/email).
+
+Let me know your thoughts and expectations!
+
+Thanks,
+
+[Prakhar Prakash](https://www.linkedin.com/comm/in/connectwithprakhar?lipi=urn%3Ali%3Apage%3Aemail_email_hire_inmail_initial_single_01%3BKZ2UjB2yQ3OFDprCrHxSjA%3D%3D&midToken=AQE2NYoFHgoVNg&midSig=3BqRG17qZBkrs1&trk=eml-email_hire_inmail_initial_single_01-ProfileCard-0-profile_name&trkEmail=eml-email_hire_inmail_initial_single_01-ProfileCard-0-profile_name-null-wbb8~m1l63zrj~vm-null-null&eid=wbb8-m1l63zrj-vm)
+
+> Asst. Manager - Recruitment & Delivery
+
+***
+
 ## Java Kafka Developer - Pittsburgh, PA / Cleveland, OH
 `Date posted on this page: September 26, 2024`
 
