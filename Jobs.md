@@ -2,6 +2,184 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Sr Java Engineer - Sunnyvale, CA
+`Date posted on this page: September 29, 2024`
+
+Hi, 
+
+I am Kaviarasan from Exaways Corporation!  Exaways Corporation. (https://www.exaways.com/), is an Equal Opportunity Employer, is an IT consulting firm headquartered in Fremont, CA servicing clients nationwide. We provide services in IT, Telecom, Finance & Accounting and Engineering categories.
+
+If you are interested, kindly send me your updated resume, contact details and a convenient time to talk to you
+ 
+* Role: Sr Java Engineer (Face to Face interview)
+* Location: Sunnyvale, CA
+
+* Job Description:
+
+  * Engineer 4, Software Development & Engineering Responsible for planning and designing new software and web applications, working as part of a team responsible for software development and delivery of data pipelines for Xfinity Data Platform (XDP).
+  * XDP as a cloud platform manages configurations and operational data for millions of Xfinity routers, offers features for xFi residential and business customers to simplify & improve their network connectivity needs & experience.
+
+* Core Responsibilities:
+
+  * Designs new software and web applications, supports applications under development and customizes current applications.
+  * Develops software update process for existing applications.
+  * Assists in the roll-out of software releases and periodic tasks and participation in Site Reliability engineering (SRE) of platform applications.
+  * Design and develop low latency, high throughput server applications that handle large volume of data stream processing by leveraging big data technologies, example Apache Spark or Flink, Kafka, AWS services like Kinesis, SNS, SQS, Opensearch. Develop application using Java or Scala, python scripting, microservices with Spring framework e.g. Spring boot, NoSql databases like Cassandra or Mongo.
+  * Assists in developing, monitoring and evaluating performance metrics.
+  * Writing and editing of documentation and technical requirements, including evaluation plans, test results, technical manuals and formal recommendations and reports.
+  * Keeps current with technological developments within the industry.
+  * Monitors and evaluates competitive applications and products. Reviews literature, patents and current practices relevant to the solution of assigned projects.
+  * Provides technical leadership throughout the design process and guidance with regards to practices, procedures and techniques. Serves as a guide and mentor for junior-level Software Development Engineers.
+  * Works with Quality Assurance team to determine if applications fit specification and technical requirements.
+  * Displays expertise in process design and redesign skills. Presents and defends architectural, design and technical choices to internal audiences.
+  * Regular, consistent and punctual attendance.
+  * Must be able to work nights and weekends, variable schedule(s) and overtime as necessary.
+  * Other duties and responsibilities as assigned.
+  * Employees at all levels are expected to: Understand our Operating Principles; make them the guidelines for how you do your job.
+  * Own the customer experience - think and act in ways that put our customers first, give them seamless digital options at every touchpoint, and make them promoters of our products and services.
+  * Know your stuff - be enthusiastic learners, users and advocates of our game- changing technology, products and services, especially our digital tools and experiences.
+  * Win as a team - make big things happen by working together and being open to new ideas.
+  * Be an active part of the Net Promoter System - a way of working that brings more employee and customer feedback into the company - by joining huddles, making call backs and helping us elevate opportunities to do better for our customers.
+  * Drive results and growth.
+  * Respect and promote inclusion & diversity.
+  * Do what's right for each other, our customers, investors and our communities.
+
+> Disclaimer: This information has been designed to indicate the general nature and level of work performed by employees in this role. It is not designed to contain or be interpreted as a comprehensive inventory of all duties, responsibilities and qualifications.
+
+Thanks,
+
+Kaviarasan Exaways Corporation
+
+> kavi@exaways.com
+
+> LinkedIn:linkedin.com/in/kavi-arasan-707a69209 
+
+***
+
+## Team Lead Frontend Engineer - Remote
+`Date posted on this page: September 29, 2024`
+
+* Role: Team Lead Frontend Engineer
+* Salary: Up to $200k + Tokens
+* Location: Europe (Remote)
+
+Hi,
+
+Plexus is looking for an experienced Frontend Team Lead to join a web3 crypto education platform. You'll be part of a rapidly growing team that is already self-sustaining and generating revenue independently.
+
+* They are looking for:
+  
+  * 7+ Years Experience Frontend Development
+  * 5+ Years JavaScript/ typescript experience
+  * 5+ Years Experience in React
+  * 2+ Years Experience in web3. Bonus if you have hands on smart contract experience
+  * 2+ Years Experience in a leadership role
+  * Must be based in Europe
+ 
+
+Thanks
+
+Misha Vaikunthavasan
+
+> Consultant | Plexus Resource Solutions 
+
+> 1 Great Tower St, London EC3R 5AA
+
+> www.plexusrs.com +44 208 004 3330
+
+***
+
+## Lead Microservices Engineer - San Francisco, CA/San Jose, CA
+`Date posted on this page: September 29, 2024`
+
+Role: Lead Microservices Engineer
+Location: San Francisco, CA/San Jose, CA (Hybrid)
+Duration: 6+ months
+Interview: Video/Skype
+
+* Must Have:
+
+  * Hands on Lead Java Engineer / Jr Architect
+  * 3 years of experience as a Java Lead
+  * A part of code review process with the team
+  * 15+ years of experience in application and software engineering, and Java technologies
+  * Expert with Java 17 or more recent who understands specifications and differences
+  * Experience with Springboot, MicroServices, Kafka
+  * Hands on experience with Java, JPA, RESTFul web services, SLF4J logging, Kafka Topic and consumer, Application configuration management
+  * Expert with designing and developing scalable microservices using open-source Java Frameworks: Spring MVC/Web Flux and SpringBoot, Design patterns
+  * Retail or supply chain domain experience
+  * Experience working with multiple database tools like DB2, SQL, Oracle
+  * Experience working cross-functional and strong stakeholder management between Project Management, Product Management, Technology leadership, etc.
+  * Process-oriented, experience working with Jira
+
+Thanks,
+
+Adarsh Gupta| Technical Recruiter
+
+> KPG99, INC
+
+> Direct:  609 357 9436
+
+> adarsh@kpgtech.com
+
+> www.kpgtech.com 
+
+> 3240 E State St EXT, Hamilton, NJ 08619
+
+***
+
+## Senior Full Stack Developer - Remote
+`Date posted on this page: September 29, 2024`
+
+Greetings,
+
+Hope you are doing great!!   This is Gurpreet Singh from EHUB Global.
+ 
+* Position: Senior Full Stack Developer
+* Location: Remote
+* Type: Fulltime
+
+* Skills and JD:
+
+  * Strong front-end and Java Script experience
+  * Familiar with PHP, PHP to React refactor experience.
+  * Familiar with on-prem
+  * On-prem to cloud migration experience
+  * Cloud run experience.
+  * API development experience (MS Graph)
+  * RESTful APIs / Fast / GraphQL
+  * HTML/CSS, JavaScript, React / Angular
+  * SQL Databases (e.g., PostgreSQL, MySQL)
+  * NoSQL Databases (e.g., MongoDB, Cassandra)
+  * Authentication & Authorization (OAuth, JWT, SSO)
+  * CI/CD Tools (e.g., Jenkins, GitLab CI, Azure ADO), Docker, Kubernetes, GCP, Terraform
+  * Git Framework, Testing Frameworks (e.g., Jest, JUnit, Selenium), Code Quality
+  * Software – Design, Architecture & Performance optimization skills 
+
+* Nice to have:
+
+  * CMS/AEM/WordPress skills are advantage
+  * Python / Nodejs We are looking for candidates who can take our current on-prem PHP search portal application, refactor it to a modern programming language like React, migrate the application to GCP, and manage it in Cloud Run.
+  * We also need candidates who can write custom APIs (preferably experience with MS Graph custom APIs) to integrate our target search sources with MS Graph (Sumal's architecture routes everything through Graph API, which will then be connected to the GCP Vertex index.
+ 
+Will appreciate your reply or please do refer to friends or colleagues. If you are looking for a new opportunity in the market, please share your interest I will search for a good job for you.   Have a Great Day!!
+
+Best Regards
+
+Gurpreet Singh | Account Coordinator
+
+> Ehub Global
+
+> M: 214-751-8342
+
+> gurpreet.s@ehub.global
+
+> 450 Century Parkway, Suite 250, office 230 Allen, Texas,75013
+
+> www.ehub.global
+
+***
+
 ## Process Engineer - Remote
 `Date posted on this page: September 28, 2024`
 
@@ -10478,25 +10656,4 @@ Azure Data Lake Principal Architect.
 
 Candidate needs to have experience doing solution architecture on Azure.
 
-The Architect will play a crucial role in designing, developing, and maintaining our data infrastructure and platform integration solutions. Responsible for advancing our data engineering capabilities, ensuring data quality, and contributing to the success of data-driven initiatives.  Candidate needs to have experience doing solution architecture on Azure. The company has a mature data platform currently and Architect will be responsible for all new designs moving forward.
-
-Qualifications:
-
-Bachelor's or Master's degree in Computer Science, Information Technology, or related fields; or comparable work experience
-8+ years of related professional experience including 5+ years in data lake development in large reporting environment(s)
-Expert in Azure cloud computing, specializing in Azure data engineering stacks like ADF (Azure Data Factory), ADLS, Event Hubs, Snowflake, Databricks, streaming, Azure PowerShell, and Log Analytics.
-Hands-on development experience with Design and Architecture of big data frameworks/tools: Azure Data Lake, Snowflake, Azure Data Bricks.
-Expert experience with Hadoop based technology (e.g. Spark) and programming (Python, SQL, PySpark)
-Knowledgeable about cloud computing costs and performance and capable of providing ongoing suggestions for cost & performance optimization.
-Solid understanding of Snowflake computing, including its integration with Azure Data Lake, utilizing ADLS as a source for data processing.
-Thanks & Regards,
-
-Rajat Singh
-Saxon Global
-
-Direct: 9725509346 ,Office: 9725285922 | Ext:334
-
-1320 Greenway Drive, Suite #660, Irving, TX
-
-
-***
+The Architect will play a crucial role in designing, developing, and maintaining our data infrastructure and platform integration solutions. Responsible for advancing our data engineering capabilities, ensuring data quality, and 
