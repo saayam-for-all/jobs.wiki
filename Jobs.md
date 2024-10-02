@@ -2,6 +2,155 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Lead Java Microservices Developer - Rocklin, CA/ San Francisco, CA/ San Jose, CA
+`Date posted on this page: October 1, 2024`
+
+Hello,
+Hope you are doing well,
+I came across your profile from Job Boards and wanted to reach out regarding a unique opportunity. 
+I work for Sibitalent Corp and we’re looking to hire an Lead Java Microservices Developer.
+
+* Role – Lead Java Microservices Developer
+* Location – Rocklin or San Francisco or San Jose, California (Hybrid)
+* Duration – Long term contract(W2 Contract)
+* Interview - WebEx/Video Interview
+* End Client - Williams Sonoma
+
+* Skill Description:
+
+  * Hands on Lead Java Engineer / Jr Architect
+  * 3 years of experience as a Java Lead
+  * A part of code review process with the team
+  * 15+ years of experience in application and software engineering, and Java technologies
+  * Expert with Java 17 or more recent who understands specifications and differences
+  * Experience with Springboot, MicroServices, Kafka
+  * Hands on experience with Java, JPA, RESTFul web services, SLF4J logging, Kafka Topic and consumer, Application configuration management
+  * Expert with designing and developing scalable microservices using open-source Java Frameworks: Spring MVC/Web Flux and SpringBoot, 
+
+* Design patterns:
+
+  * Retail or supply chain domain experience
+  * Experience working with multiple database tools like DB2, SQL, Oracle
+  * Experience working cross functional and strong stakeholder management between Project Management, Product Management, Technology leadership, etc
+  * Process oriented, experience working with Jira
+
+Thanks,
+
+Dhruv Bohra | Sr. Technical Recruiter
+
+> Sibitalent Corp
+
+> Direct: :+19727378721
+
+> Email: dhruv@sibitalent.com
+
+> www.sibitalent.com
+
+> Add: 101 E. Park Blvd., Suite 600,
+Plano, TX - 75074
+
+***
+
+## DevOps Engineer with Golang - Remote
+`Date posted on this page: October 1, 2024`
+
+* Job Position: DevOps Engineer with Golang
+* Location: 100% Remote Role
+* Duration: 6-18+ Month
+* Interview: Video
+
+* Job Description:
+
+  * combination is a Golang + DevOps skill set.
+
+* MUST HAVE:
+
+  * Must have strong proficiency in Golang AND Python Programming
+  * Must have deep AWS Cloud experience, lots of different services
+  * Must have strong Kubernetes (K8s) or AWS EKS expertise
+  * Must have Terraform OR AWS Cloud Formation IaC experience
+  * Ideally we are looking for a true Senior level resource, 10+ years but if they are strong I will take under that
+
+Thanks,
+
+Dheeraj Kumar
+
+> Technical Recruiter
+
+> KPG99,INC
+
+***
+
+## Sr. Golang DevOps Engineer - Remote
+`Date posted on this page: October 1, 2024`
+
+Hello, I hope you Are doing Great I am sonal From KPG99 I have an excellent opportunity with a Remote role if you are interested in this role please send me your updated resume
+
+* Duration: Long Term 6-18+ Months
+* Position: Sr. Golang DevOps Engineer
+* Location: 100% REMOTE
+
+* MUST HAVE:
+
+  * Must have strong proficiency in Golang AND Python Programming
+  * Must have deep AWS Cloud experience, lots of different services
+  * Must have strong Kubernetes (K8s) or AWS EKS expertise
+  * Must have Terraform OR AWS Cloud Formation IaC experience
+  * Ideally we are looking for a true Senior level resource, 10+ years but if they are strong I will take under that
+ 
+Please let me know if you have any questions, thank you for your help!!!!
+
+Thanks and Regards,
+
+Sonal Shristy| IT Recruiter 
+
+> KPG99, INC
+
+> MBE Certified Firm
+
+> Direct: 201-474-0319
+
+> Sonal@kpgtech.com
+
+> www.kpgtech.com
+
+> 3240 E State St EXT , Hamilton, NJ 08619
+
+> Linkedin Url- https://www.linkedin.com/in/sonal-shristy-88434626a
+
+***
+
+## Sr. Golang DevOps Engineer - Remote
+`Date posted on this page: October 1, 2024`
+
+* POSITION: Sr. Golang DevOps Engineer
+* LOCATION: Remote
+* DURATION: 6-18+ Months
+* INTERVIEW TYPE: Video
+
+* REQUIRED SKILLS:
+
+  * Must have strong proficiency in Golang AND Python Programming
+  * Must have deep AWS Cloud experience, lots of different services
+  * Must have strong Kubernetes (K8s) or AWS EKS expertise
+  * Must have Terraform OR AWS Cloud Formation IaC experience
+  * Ideally we are looking for a true Senior level resource, 10+ years
+
+Best regards 
+Ramesh Bantu, 
+
+> IT Recruiter 
+
+> Gemini Consulting Services 
+
+> 3636 S Geyer Rd # 270, St. Louis, MO 63127, United States 
+
+> Email: ramesh.b@gemini-us.com 
+
+> Phone: (314) 431-0369 
+
+***
+
 ## Sr Java Engineer - Sunnyvale, CA
 `Date posted on this page: September 30, 2024`
 
