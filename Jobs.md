@@ -2,6 +2,151 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Data Scientist - Remote
+`Date posted on this page: October 2, 2024`
+
+Greeting,
+
+Please review the job role and let me know if you are interested.
+
+* Role Name: Data Scientist
+* Location: Remote
+* Duration: Long Term
+* Role Type: Contract              
+
+* Role Description:
+
+  * Cognito Data Fusion
+  * Competencies:  Digital: Data Science
+  * Experience (Years): 4-6
+  * Essential Skills:  Cognito Data Fusion
+
+Thanks and Regards,
+
+Preeti Thakur | Sr. Technical Recruiter
+
+> iBridge Techsoft Pvt.Ltd
+
+> +19048727636
+
+> preetithakur@ibridgetechsoft.com
+
+***
+
+## Electrical Engineer - Oakland, CA
+`Date posted on this page: October 2, 2024`
+
+Hello,
+
+My name is Adriana and I'm a recruiter at Axelon Services Corporation.  Please review the job description below. 
+
+If you are qualified and interested in pursuing this opportunity, please call me at (212) 306-0103 ASAP.  You may also send me an e-mail, if you do respond via e-mail please include a daytime phone number and an updated resume so I can reach you.  In considering candidates, time is of the essence, so please respond ASAP. 
+
+If you do not feel like you are a good fit, but you know someone who may be looking for a position like this, please feel free to forward this email onto them.  I also encourage you to visit our website at www.axelon.com for all of our job openings. 
+
+* Job Position: Electrical Engineer
+* Location: Oakland, CA
+* Duration: 5 Months
+* Pay rate: $60-70/ hr
+
+* LOCAL CANDIDATES ONLY. Onsite and Hybrid. It should be 2 days at OGO and potentially 1 day at Dublin, CA
+
+* Client laptop will be provided. Can expense travel for mileage outside of Dublin and OGO. Client will provide hardhat and safety vest and safety glasses for occasionally visits.
+
+* Aggregate data coming from substation assets
+* Substation work methods and procedures
+* Optimize asset, create programs
+* Assist w/ Breakers, Transformers,
+* Knowledge of Utility and Substations
+* 10= years of experience
+* Local candidates only Hybrid
+* Will reimburse for travel mileage
+
+
+* TOP THINGS:
+
+  * Ability to read single line diagrams
+  * Explain all substations and how they work
+  * Explain how GIS equipment, Breakers and Transformers work
+
+* This position will work with a team of electrical engineers to:
+
+  * Review and analyze distribution automation schemes
+  * Review protective device settings and automated switching device settings
+  * Prepare circuit single-line diagrams
+  * Review status of SCADA devices and initiate corrective action.
+
+
+* B.S. in Electrical Engineering
+* Familiarity with substation equipment, protective device settings, electric transmission operations or significant experience in the field
+* Company is an AA/EEO employer that actively pursues and hires a diverse workforce.
+
+  * We are seeking a highly skilled Electrical Engineer with specific experience in substation operations to join our team. The ideal candidate will have extensive knowledge of substation design, equipment operation, and electrical systems.
+  * You will be responsible for reviewing technical documentation, analyzing single line diagrams, and supporting the design, maintenance, and operation of substations.
+  * This role requires familiarity with both Gas Insulated Switchgear (GIS) and air-insulated substations, as well as a strong understanding of transformers, circuit breakers, relays, and monitoring tools like DGA (Dissolved Gas Analysis) and partial discharge monitoring.
+  * Occasional field travel may be required for on-site inspections, testing, or troubleshooting.
+  * Preference will be given to candidates with prior field experience working directly with substation equipment and operations.
+
+* Key Responsibilities:
+
+  * Review and Interpret Single Line Diagrams (SLDs): Analyze, review, and provide expert input on substation single line diagrams to ensure accuracy and compliance with industry standards.
+  * Substation Equipment Operation: Demonstrate a thorough understanding of substation components, including relays, circuit breakers, transformers, and other associated equipment.
+  * Gas Insulated Substation Documentation: Evaluate and review documentation related to gas-insulated substations (GIS), ensuring proper specifications and operational functionality are met.
+  * Transformer, Circuit Breaker, and Relay Knowledge: Apply expertise in transformer, relay, and circuit breaker operations, including maintenance, protection, troubleshooting, and control.
+  * Online Monitoring Tools: Monitor and interpret data from Dissolved Gas Analysis (DGA), partial discharge monitoring, and other online substation monitoring tools to assess equipment health and predict potential failures.
+  * Station Reads: Monitor and interpret station readings and system data, providing insights into the performance of substation components and identifying potential issues.
+  * Substation Design Review: Collaborate with design teams to ensure that substation designs meet all functional requirements, industry standards (e.g., IEEE, IEC), and regulatory codes.
+
+* Compliance and Safety:
+  * Ensure that all substation operations and equipment are compliant with industry regulations, safety protocols, and company standards.
+
+* Field Travel:
+  * Travel to substations for inspections, troubleshooting, testing, or commissioning as needed.
+
+* Technical Support and Troubleshooting:
+
+  * Provide technical support during installation, commissioning, and ongoing operations of substation equipment.
+  * Collaboration: Work closely with project managers, other engineers, and operations teams to ensure project milestones are achieved on time and within scope.
+
+* Qualifications:
+
+  * Bachelor’s degree in Electrical Engineering or a related field.
+  * 5+ years of experience in electrical engineering with a focus on substations, including gas-insulated substations (GIS).
+  * Strong knowledge of single line diagrams and ability to review, interpret, and explain them in detail.
+  * Proficiency in breaker, transformer, and relay operations, including maintenance, protection, and control.
+  * Experience with online monitoring tools, including DGA and partial discharge monitoring.
+  * Familiarity with substation design standards and industry codes such as IEEE, IEC, and others.
+  * Experience with station reads and substation monitoring equipment.
+  * Excellent communication skills, both written and verbal, with the ability to explain complex technical concepts to non-technical stakeholders.
+  * Strong problem-solving skills and attention to detail.
+  * Willingness to travel for field work and substation site visits as needed.
+  * Preference for candidates with field experience working with substation equipment and systems.
+
+* Preferred Qualifications:
+
+  * Professional Engineer (PE) license is a plus.
+  * Experience in substation design  and construction.
+  * Familiarity with project management tools and methodologies.
+  * Experience in both air-insulated and gas-insulated substation systems.
+
+If you are not currently seeking employment, or if you would prefer I contact you at some later date, please indicate your date of availability so that I may honor your request. In any event, I respectfully recommend you continue to avail yourself to the employment options and job market information we provide with our e-mail notices.
+
+Thank you,
+
+Adriana Marshall | Recruiter
+
+> Axelon Services Corporation
+
+> 44 Wall Street, 4th Floor
+
+> New York, NY 10005
+
+> Phone: (212) 306-0103
+
+> adriana.marshall@axelon.com
+
+***
+
 ## Lead Java Microservices Developer - Rocklin, CA/ San Francisco, CA/ San Jose, CA
 `Date posted on this page: October 1, 2024`
 
@@ -10449,141 +10594,4 @@ Required Skills
 
 ·         Highly organized and efficient
 
-·         Flexibility to respond and react to changing priorities quickly and efficiently
-
-·         Excellent oral and written communication in English
-
- 
-
-Highly Desired Skills
-
-·         Big data processing, e.g. Spark/Hadoop
-
-·         Cloud based services, e.g. AWS
-
-·         Workflow management tools, e.g. Apache Airflow
-
-·         SQL
-
-·         UI design fundamentals
-
-·         Web development technologies, such as React for JS
-
-·         QA/QE
-
- 
-
-Thrilled about the opportunity, but fear you may lack some requirements. Try it out; we love to see great engineers succeed!
-
-Even if we've recently discussed a different position, if you are qualified, available, interested, planning to make a transition, or know of a friend who is, please contact me as soon as possible. If you answer by email, please provide a daytime phone number so I can reach you. Time is of the essence when reviewing prospects, so please respond as soon as possible. I'm grateful.
-
-Sincerely yours,
-Kumar Saurabh
-Intelliswift, Newark, CA
-### May 17, 2024 - Sr. Data Scientist :: sunnyvale, CA :: Remote :: Full time
-I am Deepak from Emonics LLC. We have a job opportunity for below mentioned role, please let me know your interest.
-
-REQUIREMENT
-
- 
-
-Title: Sr. Data Scientist– Experimental
-
-Location: Sunnyvale, CA
-
-Remote: Yes.
-
-Position type: Full-Time
-
- 
-
-KEY QUALIFICATIONS (Please refer to turbo hire for the complete JD)
-
-• Expertise in experimentation and statistical hypothesis testing (e.g., sample size determination/power analysis, statistical tests, confidence intervals, etc.).
-
-• Strong communication and presentation skills, including presenting analyses to a diverse group of stakeholders, including data scientists, creatives, and marketing leaders.
-
-• Outstanding digital analytics experience with the ability to derive insights from multiple quantitative and qualitative data sources.
-
-• Strong data querying skills (SQL) and experience with a scripting language (Python or R).
-
-• Excellent time management skills and ability to manage multiple A/B testing projects in various stages of development.
-
-• Team player who enjoys collaborating with others. Highly beneficial:
-
-• Experience with advanced statistics, econometrics, or causal inference.
-
-• Experience with predictive analytics and ML algorithms such as regression, decision trees, clustering, and neural nets.
-
- 
-
-Core responsibilities cover three pillars:
-
-DIGITAL ANALYTICS:
-
-Lead a select number of strategic analyses to provide teams and leaders with actionable
-
-insights regarding opportunities to improve traffic, engagement, and conversion.
-
-Turn optimization hypotheses into A/B test proposals. Partner with Marcom Producers,
-
-Creatives, and Developers to determine the A/B test population, user experience, KPIs, and
-
-runtime requirements.
-
-EXPERIMENT ANALYSIS:
-
-Design experiments, analyze results, develop insights, and summarize recommendations.
-
-Work closely with the A/B Test Platform Engineering Team to ensure the analytics
-
-implementation suits our needs.
-
-RESEARCH & DEVELOPMENT:
-
-Partner with Data Scientists across Marcom, Retail, and Operations on projects to increase the sophistication of our experimentation program and deliver deeper insights about marketing performance.
-
-EDUCATION & EXPERIENCE:
-
-Bachelor’s degree with quantitative emphasis. Statistics, Data Science, Mathematics,
-
-Operations Research, Computer Science, Marketing Analytics, or related field.
-
- 
-
- 
-
-Regards,
-
-Deepak
-
-SI Technical Recruiter
-
-[Deepak3@emonics.com](mailto:Deepak3@emonics.com)
-
-Emonics LLC
-
-[www.emonics.com](http://www.emonics.com/)
-
-
-
-Cell : (201) 623-9436 Ext.-5377
-
-[www.emonics.com](http://www.emonics.com/)
-
-[www.linkedin.com/in/deepak-arya-aaa6a0104](http://www.linkedin.com/in/deepak-arya-aaa6a0104)
-### May 17, 2024 - Urgent need of Java Architect with AWS (New Jersey / New York (Hybrid 3 days onsite) FTE
-
-This is Akhilesh from Tekshapers Inc . We have an immediate position for Java Architect with AWS below is the Complete job description, please go through it and let me know your interest at  [Akhilesh@tekshapers.com](mailto:Akhilesh@tekshapers.com) and 2488467372 ,Ext. 110
-
- 
-
-Position: Java Architect with AWS
-
-Location: New Jersey  / New York (Hybrid 3 days onsite)
-
-Hiring Mode: Fulltime role 
-
- 
-
-Yes – need is for a Java architect who comes with hands-on development expertise and cloud experience (preferably A
+·         Flexibility to respond and react to changing pr
