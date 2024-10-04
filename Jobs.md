@@ -2,6 +2,336 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java JDK 17+ Engineer - Buffalo, NY
+`Date posted on this page: October 3, 2024`
+
+Hi,
+
+I hope you are doing well; we have a job opening below with the job description please have a look and if you feel interested, please reply with your updated resume at Krishan@hirexcorp.com
+
+* Job Title: Java JDK 17+ Engineer
+* Location: Buffalo, NY - Hybrid/onsite
+* Job Type: Contract
+
+* What You'll Be Doing:
+  * Complete and oversee basic to complex systems analysis, design and development. Play a key role as an individual contributor on complex projects. Maintain an excellent functional understanding of the supported application(s).
+  * Direct and monitor less experienced resources and coordinate development tasks on small to large scope projects.
+  * Prepare and manage the technical component of project plans.
+  * Participate with other Development, operations and Technology staff in overall systems development direction from technical analysis to user acceptance testing.
+  * Prepare and review test data and execute detailed test plans. Complete any required debugging.
+  * Evaluate and understand complex interrelationships and effects among programs, interfacing applications and platforms. Provide highly analytical consulting and leadership in identifying and implementing new uses of information technologies to assist business units in meeting strategic objectives.
+  * Prepare thorough, clear technical and functional specifications and update systems documentation. Prepare charts, tables and diagrams to assist in analyzing problems. Review documentation prepared by less experienced staff.
+  * Prepare and review assessments to include required tasks, estimated time frames and effort for any scope project.
+  * Maintain efficient operation and effectiveness of supported applications.
+  * Recommend new technology, policies or processes to benefit the organization and improve deficiencies. May lead or participate in technical evaluations of vendor software.
+  * Follow and promote use of development standards and procedures.
+  * Maintain a good understanding of the business being supported and its functions, processes, operations and strategic direction.
+  * May assist in developing expense and capital budgets.
+ 
+* ﻿What You'll Need to Have:
+  * Minimum of 2 years of hands on experience with the following technologies:
+  * Open JDK 17+
+  * Spring Boot 3.x
+  * Angular\Typescript and DevOps
+* Nice to Haves: 
+  * Linux Shell Script
+  * ELK Monitoring
+  * Service Now concepts
+  * Minimum of an Associates degree
+  * Minimum of 5 years systems analysis/application development experience
+  * Application development software and hardware platforms.
+  * Proficiency with personal computers as well as pertinent project management, word processing and spreadsheet software.
+  * Capable of working on multiple projects of a complex nature.
+
+Thanks,
+
+Krishan Kushwaha | Delivery Lead
+
+> HIREX INC.
+
+> 1441 Broadway # 6100, 6th Floor | New York, NY 10018
+
+> krishan@hirexcorp.com 
+
+> O: 302-298-0986 x 317
+
+***
+
+## Generative AI Architect - Irving, TX
+`Date posted on this page: October 3, 2024`
+
+Greetings,
+
+My name is Avinash I'm a Talent Acquisition Specialist with AgreeYa Solutions.
+
+* Location: Generative AI Architect
+* Location: Irving, TX – Hybrid
+* Duration: Long Term Contract
+
+* Position Overview:
+  * We are seeking an experienced Generative AI Project Manager to lead our innovative projects in the generative AI space.
+  * The ideal candidate will have a strong background in project management and a deep understanding of AI technologies.
+  * You will be responsible for overseeing project lifecycles from conception to deployment, ensuring that projects meet business objectives and are delivered on time and within budget.
+
+* Key Responsibilities:
+  * Lead AI project development from concept to execution.
+  * Collaborate with Cross functional teams, engineers, and stakeholders.
+  * Ensure timely delivery and manage project risks.
+  * Utilize knowledge of Generative AI models such as ChatGPT, DALL-E, and RAG (Retrieval Augmented Generation) for real-world applications.
+  * Oversee budget management and resource allocation.
+
+* Key Responsibilities:
+  * Project Planning: Develop detailed project plans, including scope, objectives, timelines, and resource allocation.
+  * Team Leadership: Lead cross-functional teams of data scientists, engineers, and stakeholders to drive project success.
+  * Communication: Serve as the primary point of contact for all project-related communications, providing regular updates to stakeholders.
+  * Risk Management: Identify project risks and implement strategies to mitigate them, ensuring project continuity and success.
+  * Quality Assurance: Establish and maintain quality standards for project deliverables, ensuring they meet business and technical requirements.
+  * Performance Tracking: Monitor project progress against milestones and KPIs, adjusting plans as necessary to meet objectives.
+  * Stakeholder Engagement: Collaborate with business leaders to align project goals with organizational strategy and priorities.
+  * Documentation: Ensure thorough documentation of project processes, decisions, and outcomes for future reference and compliance.
+
+For more information, visit www.agreeya.com
+
+Sincerely yours,
+
+Avinash Shukla
+                          
+> Direct : 916.358.7419
+
+> avinash.shukla@agreeya.com
+
+> AgreeYa Solutions
+
+> 605 Coolidge Drive, Folsom, Folsom, CA 95306
+
+> www.agreeya.com
+
+***
+
+## Sr. Full-Stack Engineer - Vue.JS, Golang - Remote
+`Date posted on this page: October 3, 2024`
+
+Good afternoon,
+
+I'm reaching out to you today hoping that you may be interested or know of a friend or colleague who would be interested in a position we are currently engaged in recruiting.
+Here are the details
+
+* Remote - flex work hours but must be on from 10-3 pm EST (Candidate should be comfortable working 10-3 PM EST) - 8-hour days
+* Job position: Sr. Full-Stack Engineer - Vue.JS, Golang, 100% REMOTE WORK
+* Duration: 3-6 months contract
+* Phone/Skype Interview
+ 
+* Requirements:
+  * 5+ years of software engineering experience with the below 
+  * Vue.JS 
+  * JavaScript/TypeScript
+  * GoLang
+  * Jenkins
+  * Git/GitHub
+ 
+* Description:
+  * Project Overview:
+    * Application: Homegrown web application developed in Vue.js for the frontend and Go-Lang for the backend.
+    * Purpose: The application is used to manage various aspects of trucks and install software on them. Users can click buttons to deploy software, following established workflows.
+    * Current Status: The primary engineer managing the application has left the company, necessitating a new hire to take over and improve the system.
+
+* Responsibilities:
+
+  * Frontend Work: Clean up and improve the platform UI, focusing on enhancing user workflows related to software deployment and truck mission lifecycle processes.
+  * Backend Work: Implement new features in the Go-Lang backend API, such as health checks for network hosts, running jobs to sync files from remote hosts, and deploying software.
+  * Refactoring: Refactor the application to better handle use cases where services are limited due to differences in installation locations (truck, bench, local machine).
+  * Documentation: Refresh and update usage documentation to ensure clarity and usability.
+  * Collaboration: Work closely with a team of 5 engineers, engaging in code pairing and collaborative problem-solving.
+
+* Technical Requirements:
+
+  * Frontend: Proficiency in Vue.js for frontend development.
+  * Backend: Strong experience in Go-Lang, with at least 5+ years of experience.
+  * APIs: All data interactions are handled through REST APIs.
+  * DevOps Tools: Familiarity with Jenkins and GitHub for CI/CD and version control.
+  * Additional Skills: Experience with logging systems and handling data from sensors (cameras, lidars, radars) is a plus.
+
+Thanks,
+
+Nathan
+
+> PRIMUS Global Services
+
+> Email: nathan@primusglobal.com
+
+***
+
+## .Net Lead - Las Vegas, NV
+`Date posted on this page: October 3, 2024`
+
+Dear IT Professional,
+
+My name is Ivan and I'm an IT recruiter at Atika Technologies.
+
+I am sending you the details of the requirements, please let me know if you are interested in this position. If not, please feel free to forward this to anyone that you know is a right fit and looking. Thank you for your time, here are the details. 
+
+* Position: .Net Lead
+* Location: Las Vegas, NV (onsite - Mon to Fri)
+* Client: Photon
+
+* Experience:
+
+  * .NET Lead, .Net core, Web API and Microservices
+  * Experience in C# or other development language (Java, C/C++, Go, or Rust)
+
+Thanks 
+
+Ivan Flores
+
+> XL Impex Inc
+
+> dba Atika Technologies
+
+> 1 Clyde Road Suite 201, Somerset NJ, 08873
+
+> P: +732 907 9001 X 443 or +1 6092100004
+
+> ivan@atikatechnologies.com
+
+> linkedin.com/in/ivan-flores-as hish-0803a6145
+
+***
+
+## Associate Architect - Louisville, KY
+`Date posted on this page: October 3, 2024`
+
+Hi,
+
+Greetings from Maintec.
+My name is Srividya from Maintec Technologies Inc working as Sr.US IT recruiter. Kindly go through the below job description and share me your profile with the contact details to get more information about the below position.
+
+* Job Title - Associate Architect
+* Duration – Long term
+* Location - Louisville, KY (Day 1 Onsite)
+
+* Job Description:
+
+  * Experience executing architecture reviews, working with application teams, and delivering concise analysis.
+  * Experience in software architecture, particularly with Python and Kubernetes/microservices architecture.
+  * Experience in designing and implementing API solutions using Python frameworks like FastAPI (preferred), Django, or Flask.
+  * Proficiency in cloud services and deployment technologies (GCP, Azure, Docker, Kubernetes). (At least one cloud GCP/Azure is must)
+  * Strong background in modern DevOps tools (GitHub, Actions CI/CD Pipelines, Argo, Artifactory).
+  * Proficiency in hosting API backends via API management platforms (Apigee, Azure API Management). (At least one is must Apigee or Azure API Management)
+  * Demonstrated ability in MongoDB data platform integration and JSON document schema design
+  * Exceptional problem-solving, communication, and interpersonal skills, embodying a positive attitude and a strong sense of ownership.
+  * Experience in Agile methodologies and backlog management.
+Secondary Skill Set*API Management, Apigee, Azure, Docker, GCP, Kubernetes, Python
+ 
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+ 
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Srividya chakrapani
+
+> srividya@maintec.com
+
+***
+
+## Full Stack Developer (Vue and GoLang) - Remote
+`Date posted on this page: October 3, 2024`
+
+* Job Position: Full Stack Developer (Vue and GoLang)
+* Location: 100% Remote
+* Client: TORC Robotics (A Subsidiary of Daimler-Chrysler)
+
+* Requirements:
+  * 5+ years of software engineering experience with the below 
+  * Vue.JS 
+  * JavaScript/TypeScript
+  * GoLang
+  * Jenkins
+  * Git/GitHub
+ 
+* Description:
+  * Project Overview:
+    * Application: Homegrown web application developed in Vue.js for the frontend and Go-Lang for the backend.
+    * Purpose: The application is used to manage various aspects of trucks and install software on them. Users can click buttons to deploy software, following established workflows.
+    * Current Status: The primary engineer managing the application has left the company, necessitating a new hire to take over and improve the system.
+
+  * Responsibilities:
+
+    * Frontend Work: Clean up and improve the platform UI, focusing on enhancing user workflows related to software deployment and truck mission lifecycle processes.
+    * Backend Work: Implement new features in the Go-Lang backend API, such as health checks for network hosts, running jobs to sync files from remote hosts, and deploying software.
+    * Refactoring: Refactor the application to better handle use cases where services are limited due to differences in installation locations (truck, bench, local machine).
+    * Documentation: Refresh and update usage documentation to ensure clarity and usability.
+    * Collaboration: Work closely with a team of 5 engineers, engaging in code pairing and collaborative problem-solving.
+
+  * Technical Requirements:
+
+    * Frontend: Proficiency in Vue.js for frontend development.
+    * Backend: Strong experience in Go-Lang, with at least 5+ years of experience.
+    * APIs: All data interactions are handled through REST APIs.
+    * DevOps Tools: Familiarity with Jenkins and GitHub for CI/CD and version control.
+    * Additional Skills: Experience with logging systems and handling data from sensors (cameras, lidars, radars) is a plus.
+
+Thanks
+
+Nitesh Singh (Sr. Technical Recruiter)
+
+> Intellisoft Technologies Inc.
+
+> Phone: 972 756 1212, Ext. 160
+
+> 1320 Greenway Drive STE 460 Irving TX 75038
+
+> nitesh@intellisofttech.com | www.intellisofttech.com
+
+> (A DFWMSDC, NCTRA Minority and Texas HUB certified Firm)
+
+> Oracle Gold Partner & Intel Software Partner
+
+***
+
+## Senior Java Full Stack Developer with Spring boot - Jersey City, NJ
+`Date posted on this page: October 3, 2024`
+
+Greeting,
+Please review the job role and let me know if you are interested.
+
+* Role Name: Senior Java Full Stack Developer with Spring boot
+* Location: Jersey City, NJ
+* Duration: Permanent
+* Role Type: Full Time      
+ 
+* Roles & Responsibilities:
+  * Java 8
+  * Spring Boot
+  * Angular 2-8,
+  * HTML, CSS, JavaScript
+  * Microservices
+  * Angular 4 and above
+  * GiT/ Bitbucket
+  * PCF, CF CLI
+  * Oracle
+  * Jenkins
+  * Maven, Junit, Mockito, Log4j/SLF4J, Log back
+  * Hibernate/iBATIS
+
+Thanks, and regards,
+
+Preeti Thakur | Sr. Technical Recruiter
+
+> iBridge Techsoft Pvt.Ltd
+
+> +19048727636
+
+> preetithakur@ibridgetechsoft.com
+
+***
+
 ## Data Scientist - Remote
 `Date posted on this page: October 2, 2024`
 
@@ -10413,185 +10743,4 @@ E-Mail: [nicky@1pointsys.com](mailto:nicky@1pointsys.com)
 
 E-Mail: [nickyvrecruiter@gmail.com](mailto:nickyvrecruiter@gmail.com)
 
-Linkedin: https://www.linkedin.com/in/nicky-verma-216a70228/
-
-Website: http://www.1pointsys.com/
-
-115 Stone Village Drive • Suite C • Fort Mill, SC • 29708
-
-### May 17, 2024 - Azure Data Lake Principal Architect || Hybrid Position || FTE
-Azure Data Lake Principal Architect || Hybrid Position 1-2x a week onsite in Somerville, Massachusetts || FTE only
-
-For Submission Candidate Proper LinkedIn & 2 Professional References is Must
-
-Must Have :
-
-Azure Data Lake Principal Architect.
-
-Candidate needs to have experience doing solution architecture on Azure.
-
-The Architect will play a crucial role in designing, developing, and maintaining our data infrastructure and platform integration solutions. Responsible for advancing our data engineering capabilities, ensuring data quality, and contributing to the success of data-driven initiatives.  Candidate needs to have experience doing solution architecture on Azure. The company has a mature data platform currently and Architect will be responsible for all new designs moving forward.
-
-Qualifications:
-
-Bachelor's or Master's degree in Computer Science, Information Technology, or related fields; or comparable work experience
-8+ years of related professional experience including 5+ years in data lake development in large reporting environment(s)
-Expert in Azure cloud computing, specializing in Azure data engineering stacks like ADF (Azure Data Factory), ADLS, Event Hubs, Snowflake, Databricks, streaming, Azure PowerShell, and Log Analytics.
-Hands-on development experience with Design and Architecture of big data frameworks/tools: Azure Data Lake, Snowflake, Azure Data Bricks.
-Expert experience with Hadoop based technology (e.g. Spark) and programming (Python, SQL, PySpark)
-Knowledgeable about cloud computing costs and performance and capable of providing ongoing suggestions for cost & performance optimization.
-Solid understanding of Snowflake computing, including its integration with Azure Data Lake, utilizing ADLS as a source for data processing.
-Thanks & Regards,
-
-Rajat Singh
-Saxon Global
-
-Direct: 9725509346 ,Office: 9725285922 | Ext:334
-
-### May 17, 2024 - Full Stack Developer :: 100% Remote :: Contract
-Job Description:
-
-Full Stack Developer
-
-100% REMOTE  
-
-1 YEAR Contract
-
-W2 Only
-
-Full Stack DevOps Software Engineer in Javascript, React, Node.js,  
-
-Preferred Experience: : Full stack with strong UI skills, AWS, Postgres, API Development (REST), Relational Database, Graph QL, GO, and Agile.   
-
-Thanks & regards,
-
-Nikhil Sharma
-Technical Recruiter
-Direct: 732-313-2049
-
-### May 17, 2024 - Technical Lead/Architect 
-Position: Technical Lead/Architect    
-
-Location:   Los Angeles, CA----------Day one onsite
-
-Duration: C2H/Full time
-
-              
-
-Job Description:
-
- 
-
-15+ years of hands-on experience in software design and development, database design and development, and system integration
-Hands-on experience with Microsoft technologies, specifically:. NET/ASP.NET MVC, .Net Core, Web API, C#, SQL Server
-Hands-on experience with web technologies including JSON/XML, RESTful and SOAP-based web services, JavaScript, CSS, jQuery
-Strong in Angular.
-Good knowledge on Azure cloud platform (Event hub, Azure functions, Logic Apps, AppInsights, Cosmos DB, Azure SQL, etc.)
-Strong knowledge of Microservice architecture and patterns.
-Strong knowledge of DevOps process using Azure services
-Experience with test-driven development and proper unit testing of code
-Proficient in design patterns and best practices.
-Familiarity with UI/UX design.
-Ability to solve problems in coding, testing, and deployment.
-Good knowledge of different software systems, client/server architectures, and various compatibility requirements.
-Experience in troubleshooting, software development processes, and ability to understand and implement client requirements.
-Healthcare domain knowledge is preferable.
- 
-
- 
-
- 
-
-Thanks & Regards
-
-Surya Maurya
-
-Sr Technical Recruiter
-Email: - [surya.maurya@convextech.com](mailto:surya.maurya@convextech.com) 
-
-Website: [www.convextech.com](http://www.convextech.com/)
-[linkedin.com/in/surya-prakash-maurya-b5575b185](https://www.linkedin.com/in/surya-prakash-maurya-b5575b185)
-### May 17, 2024 - .NET Developer - San Ramon, CA 94582 _ Full time/ Permanent position Only _5 Opening _ Salary + Benefits
-Role: .NET Developer
-Location: - San Ramon, CA 94582
-Type: Full time/ Permanent position Only
-Opening: 5
- 
-.NET Developer - San Ramon, CA 94582
- 
-Dot net 4.5 framework development experience required.
-2.            Fundamentally strong in C Sharp and Object Oriented programming concepts  
-3.            Excellent understanding and hands on experience on:
-1.            Dependency injection,
-2.            Design patterns,
-3.            Exception handling,
-4.            Data types, Access modifiers,
-5.            Generics, Collections, LINQ,
-6.            Task Parallel Library (TPL), async/await methods,
-7.            Entity Framework, ADO.Net
-8.            Unit testing.
-4.            SQL database with good understanding of T-SQL programming
-5.            Understanding of Service oriented architecture, basic to intermediate knowledge of WCF services
-6.            Readiness to work in Agile model and onsite offshore collaborative work environment
-Good-to-Have
-1.            Advanced Windows Communication Foundation (WCF).
-2.            Exposure to web applications (preferably React framework)
-3.            Exposure to WebApis, .Net Core
-4.            Exposure to DevOps, Microsoft Cloud Azure.
- 
- 
- 
-Best Regards,
- 
-Pankaj Bansal
- 
-ApTask is a global, diversity certified staffing and recruiting company that specializes in IT, finance and accounting, and blockchain developer placements.
-Connect: 551-317-5169 | [pankajb@aptask.com](mailto:pankajb@aptask.com)  
-Address: 120 Wood Ave South, Suite # 300, Iselin, NJ 08830
-### May 17, 2024 - 100% Remote - Python Developer (PST Working Hours)
-I am [Kumar Saurabh](https://www.linkedin.com/in/kumartherookie/), recruiter with [Intelliswift](https://www.intelliswift.com/).
- 
-According to our records, you appear to have substantial expertise as an IT professional, and I understand you may be actively seeking new employment prospects. I'm writing to tell you of an available opportunity for a Python Developer. Your assistance in giving references for individuals who may be interested in this position would be highly appreciated. If you are unable or unwilling to meet this request, I entirely understand and appreciate your decision.
-
- 
-
-** NO 3rd PARTY or Independent C2C. **  MUST BE W-2 **
-
-Location: 100% Remote
-Type: 12+ Months Contract
-
- 
-
-Must Have Skills: Python, AWS, SQL, Spark/Hadoop, UI/React/JavaScript
-
- 
-
-Responsibilities
-
-·         Develop data pipeline to orchestrate the lifecycle of crowd grading tasks, build dashboard to monitoring and reporting the quality of tasks
-
-·         Strong Python Programming
-
-·         Audit a wide variety of data for correctness
-
- 
-
-Required Skills
-
-·         Programming language - Python
-
-·         Familiarity with Git or similar version control system
-
-·         Good understanding of data processing concepts and data engineering process.
-
-·         Able to frequently collaborate closely with a diverse tight-knit team
-
-·         Experience investigating and/or debugging problems
-
-·         Able to track, analyze, and report issues in a timely manner
-
-·         Attention to detail and a commitment to quality, while delivering work on schedule
-
-·         Highly organized and efficient
-
-·         Flexibility to respond and react to changing pr
+Linkedin: https://www.linkedin.com/in
