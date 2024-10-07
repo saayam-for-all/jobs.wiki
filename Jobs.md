@@ -2,6 +2,151 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Full Stack Engineer - Python, IoT, AWS Cloud Integration - Remote
+`Date posted on this page: October 7, 2024`
+
+Good Afternoon,
+
+I am contacting you today hoping that you may be interested or know of a friend or colleague who would have an interest in a position we are currently engaged in recruiting.
+
+Here are the details
+
+* Mid-Level Openings
+  * Pay Rate: 48/hr. on W2
+  * Interview Times NEXT WEEK.
+  * Candidate should be comfortable working in EST Time Zone.
+  * Full Stack Engineer - Python, IoT, AWS Cloud Integration, 100% Remote Work
+  * Employment Type: 6+ month contract with extensions
+  * Phone/Skype Interview
+ 
+* Must Have:-
+  * Languages/Frameworks: Python (for APIs) - MUST, React or Vue (for front-end) - Anyone
+  * Cloud Services: AWS (Kinesis, DynamoDB, NoSQL, AWS Lambda)
+  * Protocols: MQTT (for IoT), RESTful APIs, Microservices architecture = IoT is MUST
+  * Testing: Strong focus on unit and simulation testing for safe deployments
+
+* Job Overview:
+  * We are looking for a motivated Mid-level Full-Stack Engineer to join our team and help build cloud-based logistics and IoT systems for autonomous vehicles. You will work on API development, simulation testing, and cloud infrastructure, with a focus on real-time communication between autonomous vehicles and cloud systems. This is a great opportunity for someone enthusiastic about cloud-based technologies and eager to take ownership of unit testing and the full development lifecycle.
+
+* Key Responsibilities:
+  * IoT Integration: Assist in developing bi-directional communication systems using MQTT protocols for high-frequency IoT data transmission.
+  * API Development: Build and maintain domain-specific APIs in Python, running on AWS services, to handle mission-critical logistics and vehicle data.
+  * Cloud Infrastructure: Work with AWS services such as Kinesis for data streaming and DynamoDB/NoSQL for real-time data storage.
+  * Simulation & Testing: Participate in unit and simulation testing to ensure the safety and reliability of the vehicle systems.
+  * Full-Stack Development: Contribute to front-end development using React or Vue, focusing on RESTful APIs and microservices for real-time data visualization and processing.
+  * Autonomous Vehicle Communication: Support the development of systems that monitor and communicate vehicle health, mission status, and logistics information to customers.
+  * Continuous Delivery: Participate in 2-week sprints, managing your own code, testing, and release cycles in a decoupled environment. 
+ 
+* Requirements:
+
+  * Experience with unit testing, cloud infrastructure, and Python API development.
+  * Strong enthusiasm for learning and building scalable cloud-based systems.
+  * Willingness to take full ownership of the development cycle, including coding, testing, and deployment.
+  * Experience with AWS services, IoT systems, or logistics systems is a plus but not required.
+  * A positive attitude and the ability to work collaboratively in a fast-paced, agile environment.
+
+* Preferred Qualifications:
+  * Previous experience with logistics systems (e.g., EDI) and cloud-based data streaming.
+  * Interest in working with autonomous vehicle technologies.
+  * Strong communication and problem-solving skills.
+ 
+> Notes from Qual Call:
+* Roles:
+  * Senior Software Engineer (1 position):
+      * Extensive experience (at least 2-3 years) in supporting and operating similar large-scale, production-level IoT and cloud-based systems.
+      * Proven track record of working with high-volume data ingestion, processing, and transformation at massive scales.
+      * Hands-on experience with infrastructure definition, testing, and simulation for complex distributed systems.
+  * Mid-level Software Engineers (2 positions):
+      * 1-2 years of experience in building and maintaining microservice architectures, cloud-based applications, and data-intensive systems.
+      * Familiarity with unit testing, infrastructure as code, and a strong commitment to hitting the ground running.
+      * Enthusiasm for taking on full-stack responsibilities, including front-end, back-end, and cloud infrastructure.
+  * The new hires will be integrated into the existing team structure, working as peers with the current team members.
+  * The team is distributed across the United States, with core hours from 9am to 5pm local time.
+  * There is a ramp-up period before taking on-call production support responsibilities, with the duration depending on the level of seniority (60-90 days for more junior candidates).
+
+* Technical Points:
+
+  * The system architecture involves a mix of on-board and cloud-based components:
+      * On-board systems handle pre-trip inspections and vehicle health monitoring.
+      * Cloud-based systems are responsible for logistics integration, mission clearance, and remote vehicle control.
+  * The communication between the vehicle and cloud systems is facilitated by IoT technologies, using MQTT protocols.
+  * The cloud-based components leverage AWS managed services, including:
+      * Kinesis for high-volume data ingestion and processing
+      * DynamoDB for NoSQL data storage
+      * Python-based APIs and microservices
+  * The team uses a full-stack approach, with engineers involved in infrastructure, testing, and simulation.
+  * A custom web application is used to visualize real-time data from the autonomous vehicles, utilizing React and Vue.js for the front-end and REST APIs for the back-end.
+  * The team operates in an agile manner, with quarterly planning and two-week sprints.
+  * The work is driven by a commercialization roadmap and operational accelerators, coordinated by a technical product manager.
+
+* Projects:
+
+  1. Product Readiness Report Project:
+      * Join test results from CICD pipelines with system requirements stored in Jama.
+      * Leverage existing infrastructure like Jenkins, AWS, and Bazel.
+      * Automate the generation of a product readiness report.
+      * Tight deadline to deliver an initial report by mid-October and a full report by end of October.
+      * Assign a senior engineer to manage the contracted resources.
+  2. GitHub Tooling Project:
+      * Create a merge request template in GitHub to capture additional data.
+      * Integrate with GitHub APIs to extract data for release readiness reporting.
+      * Work with a senior engineer experienced in GitHub tooling.
+      * Longer timeline with a delivery date in December.
+Focus on exceptional communication skills to drive adoption of the new tooling
+
+Nathan,
+
+> PRIMUS Global Services
+
+> Email: [nathan@primusglobal.com](mailto:nathan@primusglobal.com)
+
+***
+
+## Java Developer with JBoss - Phoenix, AZ
+`Date posted on this page: October 7, 2024`
+
+Hi,
+
+Hope you are doing well.
+I am from MSR Technology would like to offer you the job please confirm if interested.
+
+* Job Position: Only W2
+* Job Position: Java Developer with JBoss
+* Location: Phoenix, AZ (Onsite)
+
+* Job Description:
+
+  * Service Lead specializing in Java/JBoss role involves managing and maintaining critical applications within an ASM framework:
+    * Application Management: Oversee the administration, maintenance, and support of Java-based applications running on JBoss application servers.
+    * Architecture Documentation: Manage and maintain application architecture documentation and procedures for installation and maintenance.
+    * Technical Support: Analyze, debug, support, and occasionally modify software enhancements and new products used in local, networked, or Internet-related computer programs.
+    * Team Leadership: Provide day-to-day direction to development teams, ensuring adherence to standard patterns, architectures, and best practices using open-source tools.
+    * Integration Solutions: Develop and support JMS-based integration solutions and APIs (based on REST principles) for internal applications and third-party system integration scenarios.
+    * Collaboration: Work closely with the technical team to determine systems planning, scheduling, and implementation timelines.
+
+  * Desired Skills:
+    * Java/JBoss, Opentext, .NET a. Proficiency in Java: As a Service Lead, you'll need a strong grasp of the Java programming language. b. Custom Web Services: You'll develop custom web services using Java, automate migration processes, and implement security features. c. Message Bus: Expertise in using custom Java-based data delivery buses for ultra-stable and high-performance inter-application communication.
+    * JBOSS: Application Server Expertise: JBOSS (now known as WildFly) is an open-source application server. Familiarization with its architecture, deployment, and configuration. Manage applications, resources, and security within JBOSS. b. Deployment and Troubleshooting: Familiarization to deploy applications on JBOSS, monitor performance, and troubleshoot issues effectively.
+    * Architecture Design: Expertise in application architecture design and business processes.
+    * Defect Tracking: Proficiency in using tools like Jira and JUnit for defect tracking.
+    * Agile Methodology: Experience with Agile methodology and optimizing software development processes.
+    * Web/E-commerce Knowledge: Familiarity with web and e-commerce architectures and technologies.
+    * Soft Skills: a. Communication: Excellent communication skills are crucial. You'll collaborate with cross-functional teams, interact with stakeholders, and lead discussions. b. Problem-Solving: Service Leads often encounter complex challenges. Develop strong problem-solving abilities and think critically when addressing issues. c. Leadership: As a lead, you'll guide and mentor team members. Effective leadership ensures successful project delivery.
+
+Thanks and Regards,
+
+Debasis Giri
+
+> 732-844-8958
+
+> MSR Technologies Group LLC (Doing Business as I3infotek)
+
+> Debasis.g@msrtechnologies.com / debasis.g@i3infotek.com
+
+> 379 Thornall Street, 9TH Floor, Edison, NJ, 08837
+
+***
+
 ## Angular Lead Developer - Northridge, California
 `Date posted on this page: October 4, 2024`
 
@@ -10334,38 +10479,5 @@ Direct Client: Sephora
 
 Job Description:
 
-·         Seeking a Senior Fullstack Developer with a focus on backend technologies, particularly Java, Spring Boot, Microservices, and Kafka, encompassing approximately 60% of responsibilities.
-
-·         Hands-on experience in backend development, including designing, implementing, and maintaining scalable systems.
-
-·         Proficiency in frontend technologies, with approximately 40% of responsibilities allocated to React development for user interface design and development.
-
- 
-
-If you are interested to pursue the engagement, please send us your updated resume along with the following details:
-
- 
-
-Full Name:
-
-Present Location:
-
-Ready to relocate (Y/N):
-
-Work Authorization:
-
-LinkedIn:
-
-Preferred mode of contact / Phone #:
-
-Expected W2 rate (all-inclusive):
-
-Availability to start (date):
-
-Earliest availability for Phone + Online coding Interview (Date/preferred time slots):
-
-Earliest availability for Skype / WebEx + Online coding Interview (Date/preferred time slots):
-
- 
-
-Shoul
+·         
+***
