@@ -2,6 +2,106 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## NodeJS Developer with AWS - Hartford, CT
+`Date posted on this page: October 7, 2024`
+
+Hello,
+
+if you are looking for any full-time, please do share your resume with LinkedIn URL.
+
+* Job Title: NodeJS Developer with AWS
+* Location: Hartford, CT (Hybrid)
+* Hire Mode: FTE
+* Primary Skills: NodeJS Developer with AWS
+
+* Job Description:
+
+  * At least 5 to 7 years of Experience with Microservice development.
+  * 5 years of experience with Node JS API development.
+  * Strong SQL skills
+  * Must have experience in Mongo DB
+  * Must to have Containerization AWS Basics knowledge
+  * Familiarity with data modelling and database design
+  * Must understand Pub Sub eg RabbitMQ or Kafka
+  * Excellent problem solving and troubleshooting skills
+  * Strong communication and collaboration skills
+
+* Key Responsibilities:
+
+  * Design and implement serverside applications using Nodejs and related frameworks.
+  * Collaborate with crossfunctional teams to gather and understand project requirements
+  * Develop highperformance and scalable APIs microservices and backend systems
+  * Write clean maintainable and efficient code while adhering to coding standards and best practices
+  * Optimize applications for maximum speed and scalability
+  * Debug and resolve complex technical issues and bugs
+  * Stay uptodate with the latest trends and best practices in Nodejs development
+  * Mentor and provide technical guidance to junior developers
+  * Participate in code reviews to maintain code quality and ensure adherence to coding standards
+  * Collaborate with Prod support teams to deploy monitor and maintain production environments
+  * Perform thorough testing including unit testing integration testing and endtoend testing
+  * Continuously improve development processes and tools to enhance team productivity
+  * Move existing on premises applications to AWS cloud
+  * Good Understanding of Kafka and Kafka topics
+  * A full understanding of TDD
+  * Full understanding of Mongo DB
+  * Experience with tools like Kubernetes Dash board Graylogs Dynatrace OCF Argo CICD GitHub Actions.
+
+Thanks& Regards,
+
+Rakesh
+
+> prakesh@futransolutions.com
+
+***
+
+## Java Developer - San Diego, CA
+`Date posted on this page: October 7, 2024`
+
+* Position: Java Developer
+* Role: Full Time
+* Location: San Diego, CA (Hybrid)
+ 
+ 
+* Technical Expertise:
+
+  * Strong hands-on experience with Java development (JDK 1.7 and 1.8), including Java frameworks.
+  * Extensive experience with AWS native services including EC2, API Gateway, S3, SQS, SNS, ECS, CloudWatch, and Docker.
+  * Proven experience with event-driven architectures and managing applications that rely on such paradigms.
+  * Expertise in code repository management, including merging and unmerging with Git or Bitbucket, and managing code versions effectively.
+  * Strong experience with third-party collaboration and communication, ensuring seamless integration and coordination with external partners.
+  * Proficient in container management with Kubernetes, EKS, or similar frameworks, including cluster management.
+  * Hands-on experience with Docker, including local setup, configuration, and troubleshooting.
+  * Extensive DevOps CI/CD experience, including hands-on with CI/CD pipelines and tools like Jenkins and Nexus Repository Manager.
+  * Strong troubleshooting and analysis skills, with a demonstrated ability to diagnose and resolve complex issues.
+  * Experience with local setup and debugging, ensuring efficient development environments and resolving issues swiftly.
+
+* Methodologies and Practices:
+
+  * Experience with Agile methodology.
+  * Excellent communication and client interpersonal skills.
+  * Experience with Atlassian apps (Jira, Bitbucket, Confluence) and IDEs such as IntelliJ.
+  * Experience with monitoring tools like Datadog.
+
+* Additional Experience:
+
+  * Core Java knowledge and experience with Hibernate, JPA.
+  * Experience with the insurance domain (optional).
+  * Basic knowledge of Python is a plus.
+  * Insurance policy lifecycle expertise includes understanding the end-to-end process of policy issuance, processing, and compliance.
+  * Payment experience covers integrating payment gateways and adhering to security standards to ensure secure transaction handling.
+
+Best Regards,
+
+Amit | Sr. Recruiter, Mamsys World
+
+> Email: Amit.Gupta@mamsys.com
+
+> Contact Number +1 646-933-3546 Ext 142
+
+> LinkedIn ID: https://www.linkedin.com/in/amit-gupta-b978571b4/ 
+
+***
+
 ## Full Stack Engineer - Python, IoT, AWS Cloud Integration - Remote
 `Date posted on this page: October 7, 2024`
 
@@ -10230,254 +10330,3 @@ client  :: UCOP (University of California Office of the President
 
 Location: Oakland, CA (100% Remote, PST candidates only)  
 
-Type: 12 Month Contract  (Can Be Extended)
-
-Visa ::GC or USC
-
-Rate  ::$60 C2C
-
-9+ years
-
-Interview Details
-
-2 Zoom Interviews  
- 
-
-Must Have:
-
-Advanced skills and experience administering ServiceNow environments, scripting and custom/scoped applications in ServiceNow.
-Advanced skills associated with software design, modification, implementation and deployment, including object-oriented programming concepts.
-In addition to supporting our normal operational requests (i.e., supporting catalog items, implementations, integrations, admin, etc.), the developer will need to have experience and knowledge of SN Asset Management as well as Configuration Management and Discovery (which may be needed to support Asset Management).
-Must Live in California
-LinkedIn with a picture
-Completion of at least one of the following: Certified System Administrator, Certified Implementation
-The University of California, one of the largest and most acclaimed institutions of higher learning in the world, is dedicated to excellence in teaching, research and public service. The University of California Office of the President is the headquarters to the 10 campuses, six academic medical centers and three national laboratories and enrolls premier students from California, the nation and the world. Learn more about the UC Office of the President
-
- 
-
-NOTES: In addition to supporting our normal operational requests (i.e., supporting catalog items, implementations, integrations, admin, etc.), the developer will need to have experience and knowledge of SN Asset Management as well as Configuration Management and Discovery (which may be needed to support Asset Management).
-
- 
-
-Position Summary
-
-Serves as a technical leader and primary point of contact for all operational support issues related to our ServiceNow Instance. Applies advanced IT skills as a seasoned, experienced professional with a full understanding of IT service management industry practices, community standards and relevant policies and procedures ranging from medium to large projects with major scope and complexity. Resolves a wide range of highly complex issues. Demonstrates competency in selecting and deploying tools, methods and techniques to obtain results. Independently manages systems and services for all instances of ServiceNow. As an experienced professional, provides architectural guidance and makes recommendations.
-
- 
-
-Key Responsibilities
-
-30% Provide on-going production and end user support. Provide administration functions such as managing users, workflows, tables, and data. Ensure application tool meets security industry standards or best practices. Identify system deficiencies and recommend solutions. Follow established IT department procedures, such as change control and release management. Understands and applies industry practices, community standards and department policies and procedures relating to work assignments. Negotiates project plans with stakeholders, interacts with senior level and internal personnel. May lead a team of IT or Business professionals. Support of the operation and delivery to agreed service levels
-
- 
-
-30% Performs data modeling, performance and integration testing and builds interfaces for a variety of internal and external constituents. Monitors and employs source code control techniques and configuration management. Ensure tool configuration is consistent across development, test, QA and production environments. Knowledge and understanding of the relationships and integrations via Active Directory and other identity management systems, APIs, and other tools.
-
- 
-
-20% Plans, designs, develop, modify, debugs, deploys and evaluates complex software for functional areas. Analyzes the design and use of complex data sources. Applies moderate to complex programming security practices. Negotiates, develops and executes moderate to complex test plans. Develops system implementation plans. Negotiates with stakeholders on the creation of software specifications or requirements
-
- 
-
-20% Provides and develops user training related to the use of ServiceNow. Demonstrate ability to document complex application configuration and system workflows. Trains users in the implementation of system as needed. Develops both conceptual and detailed data models for projects. Initiates, designs or modifies, processes and procedures where standardized policies or procedures may not exist.
-
- 
-
-Skills and Abilities
-
-Required Qualifications
-
-Advanced skills and experience administering ServiceNow environments, scripting and custom/scoped applications in ServiceNow.
-Advanced skills associated with software design, modification, implementation and deployment, including object-oriented programming concepts.
-Ability to create software specifications.
-Demonstrated ability to understand functional needs and how systems can support those needs.
-Demonstrated ability to develop conversion and system implementation plans.
-Experience with planning for deployment and creation of feedback mechanisms.
-Thorough experience with the identification and use of code libraries and open-source forums.
-Experience with API integrations (SOAP, REST, and JSON).
-Demonstrated software repository skills.
-Demonstrated testing and test planning skills.
-Experience in incident response and demonstrated broad problem-solving skills, including error examination, analysis and technical recommendations on the ServiceNow platform or related systems.
-Demonstrated ability to contribute technical narrative to proposals.
-Ability to write technical documentation in a clear and concise manner.
-Demonstrated effective communication and interpersonal skills.
-Ability to communicate technical information to technical and non-technical personnel at various levels in the organization.
-Strong customer service and interpersonal skills.
-Self-motivated and works independently and as part of a team.
-Ability to learn effectively and meet deadlines.
-Preferred Qualifications Experience with ServiceNow Service Portal. Experience with ServiceNow Discovery tools. Experience with AWS Cloud applications and integrations with ServiceNow. Experience with Agile methodologies.
-
- 
-
-Education Required Qualifications Bachelor's degree in a related area and / or equivalent experience/training.
-
- 
-
-Licenses and Certifications
-
-Required Qualifications Completion of ServiceNow Fundamentals.
-Preferred Qualifications
-Completion of at least one of the following: Certified System Administrator, Certified Implementation
-Specialist, Certified Application Developer.
- 
-
-Thanks and Regards,
-
-Rahul Prakash Sharma
-
-IT Recruiter
-
-INTELLECTS HUB LLC
-
-E: [rahul@intellects-hub.com](mailto:rahul@intellects-hub.com)
-
-2912 N MacArthur Blvd, Suite 111, Irving, TX 75062
-
-Website: [https://intelectshub.com](http://email.notify.siraconsultinginc.com/c/eJxUyz1PBCEQgOFfA-WGGYaPLSguxu38iMbCcmFZIa5gjjmT-_dGuyvf5H22YNWs0ZPMARx47WcHRpaANvvoDMWoMtAeN0JKDt2qsqbZoqwBFZKyQODRa5iSmY2NiTZKsHsiQap1rvt1GvW8pt7G5eDaPmpLU-pf8giF-XsIfRK4CFxq43zkxKNc4t8gcJHn8BlL5rI2Qeq6lt7_KYe7p4fn0-M7kcHbenu9fwHw8ifgbwAAAP__w1FA0Q)
-
-### June 14, 2024 - Lead Full stack Engineer - 3-6 months C2H - San Francisco, CA
-Lead Full stack Engineer
-
-3-6 months C2H
-
-San Francisco, CA (Hybrid)
-
- 
-
-Must – Lead, Java, Microservices, Springboot, React. 60% Backend & 40% Front-end
-
-Seeking a Lead Fullstack Developer with a focus on backend technologies, particularly Java, Spring Boot, Microservices, and Kafka, encompassing approximately 60% of responsibilities.
-Hands-on experience in backend development, including designing, implementing, and maintaining scalable systems.
-Proficiency in frontend technologies, with approximately 40% of responsibilities allocated to React development for user interface design and development.
-Should you require further clarification, please feel free to call/email me.
-
-Thank You,
-
-Sailesh Singh
-
-Lead Technical Recruitments
-
-Intelliswift Software Inc 
-
-510 370 4480
-
-9600 Balentine Dr., Suite 200 Newark, CA 94560
-
-[Sailesh.singh@intelliswift.com](mailto:Sailesh.singh@intelliswift.com)
-### June 14, 2024 - HYBRID / Full Stack Eng with React / San Francisco, CA
-Client Name Sephora
-
-Job Title        Software Engineer
-
-Duration       Full Time with Intelliswift
-
-Location(s)  San Francisco, CA. Hybrid (1 day onsite)
-
- 
-
-W2 ONLY
-
-Open for Transfers
-
- 
-
-          
-
-Must Have skills     in Java, Microservices, API, Gateway to Microservices, and React.
-
- 
-
-Requirements:
-
-Strong Java development skills with experience in microservices architecture and React.
-
-Proficiency in API management platforms.
-
-Familiarity with gateway technologies for microservices.
-
-Excellent problem-solving and communication skills.
-
-Ability to work in a fast-paced environment and meet deadlines.
-
- 
-
- 
-
-If you are interested in pursuing the engagement, please send us your updated resume along with the following details:
-
- 
-
-Why look for a change?
-
-Currently a contractor or full-time?
-
-Why open for contract roles (in case past/recent employment is full-time):
-
-Any other interviews/offers in the pipeline:
-
-Any vacation plans for the next few months:
-
-Ready to share 3 references?
-
- 
-
- 
-
-Full Name:
-
-Present Location:
-
-Ready to relocate (Y/N):
-
-Work Authorization:
-
-LinkedIn:
-
-Preferred mode of contact / Phone #:
-
-Expected W2 rate (all-inclusive):
-
-Availability to start (date):
-
-Earliest availability for Phone + Online coding Interview (Date/preferred time slots):
-
-Earliest availability for Skype / WebEx + Online coding Interview (Date/preferred time slots):
-
- 
-
- 
-
- 
-
-Stay safe!
-
-
-Thanks,
-
-Amita Aggarwal
-
-Team Manager Technical Recruitment
-
-510 695 2652
-
-amita@intelliswift.com
-
-39600 Balentine Dr., Suite 200 Newark, CA 94560
-
-www.intelliswift.com
-
-### June 14, 2024 - Senior Fullstack Engineer role based out of San Francisco, CA
-Job Title: Senior Fullstack Engineer
-
-Location: San Francisco, CA (Hybrid 2 - days Onsite)
-
-Duration: 6+ months contract to hire
-
-Direct Client: Sephora
-
- 
-
-Job Description:
-
-·         
-***
