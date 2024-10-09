@@ -2,6 +2,195 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Confluent Cloud Kafka Developer - Remote
+`Date posted on this page: October 8, 2024`
+
+Hi,
+
+Hope you doing great!! 
+
+Please see the below job description and if interested then please share a copy of your updated resume. 
+
+* Role: Confluent Cloud Kafka Developer
+* Location: Remote
+* Duration: 6+ Months Contract
+* MOI: SKYPE
+
+* Job Description:
+
+  * We are seeking an experienced Confluent Cloud Kafka Developer to design, develop, and manage scalable, real-time data streaming solutions using Apache Kafka on Confluent Cloud. The ideal candidate will work with data engineering teams to architect streaming data pipelines, integrate diverse data sources, and optimize Kafka for high-performance applications. This role requires strong expertise in Apache Kafka, Confluent Cloud, and distributed streaming platforms, with a focus on real-time integrations.
+ 
+* Responsibilities:
+
+  * Develop, implement, and manage streaming data pipelines using Confluent Kafka and Apache Flink.
+  * Collaborate with data engineering teams to integrate streaming solutions with existing data platforms such as AWS and Snowflake.
+  * Design, build, and maintain real-time data pipelines and ensure high data quality, integrity, and reliability.
+  * Utilize Terraform to manage and automate code deployments on AWS or other cloud environments.
+  * Develop and maintain CI/CD pipelines for deploying and managing Kafka clusters and related infrastructure.
+  * Collaborate with development, DevOps, and data science teams to understand data needs and deliver optimal solutions.
+  * Provide support and guidance on Kafka-related issues and best practices to other teams.
+  * Stay updated with the latest Kafka and streaming technologies and provide recommendations for improvements.
+Required Skills/Qualifications:
+  * 3+ years of experience in software development, with a strong focus on Apache Kafka and distributed systems.
+  * 2+ years of experience in Python (preferred) or Java for building Kafka applications
+  * experience with Confluent Kafka, including Kafka Connect, Schema Registry, Apache Flink and KSQL.
+  * Experience with Infrastructure as Code (IaC) tools, particularly Terraform.
+  * Hands-on experience with AWS services (e.g., EC2, S3, IAM, Lambda) and Snowflake.
+  * Solid understanding of data integration, ETL processes, and data pipeline orchestration.
+  * Experience with operational monitoring and performance optimization of streaming pipelines.
+  * Ability to troubleshoot and resolve complex technical issues related to Kafka and its ecosystem.
+Preferred Skills/Qualifications:
+  * 2+ years of experience working with Confluent Cloud and implementing Kafka-based solutions.
+  * Experience with other data streaming tools and platforms.
+  * Familiarity with DevOps tools and practices, including CI/CD, Docker, and Kubernetes.
+  * Certification in AWS, Kafka, or related technologies.
+
+> There is the possibility of CTH in the future. Please make sure candidates are willing and able to convert.
+
+* Required: What are the top 3 requirements you are looking for on a resume or in their soft skills
+  * 1) 3+ years of experience in software development, with a strong focus on Apache Kafka and distributed systems.
+  * 2) 2+ years of experience in Python (preferred) or Java for building Kafka applications
+  * 3) experience with Confluent Kafka, including Kafka Connect, Schema Registry, Apache Flink and KSQL.
+
+Thanks and Regards,
+
+Anand Shukla | Sr. Technical Recruiter
+
+> KPG99 Inc.
+
+> E: Anand@kpgtech.com
+
+> Direct: (609) 357-0084
+
+> 3240 E State St EXT , Hamilton, NJ 08619
+
+***
+
+## Software Engineer/Data engineer/Full Stack Developer - New Brunswick, NJ
+`Date posted on this page: October 8, 2024`
+
+Hello,
+
+My name is Shivam Srivastava and I am a Staffing Specialist at 1 Point System LLC. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Title: Software Engineer/Data engineer/Full Stack Developer
+* Position: 3 days a week hybrid to New Brunswick (New Jersey)
+
+* Job Type: Contract
+* Iv Process: 3 steps
+> Virtual Code Pair, Virtual Resume Screen, Onsite Panel
+
+* Needs:
+
+  * Python 3.7+ backend;
+  * Docker and docker compose for local development;
+  * AWS hosted;
+  * Javascript frontend (Javascript experience is more of a nice-to-have);
+  * Neo4J database;- nice to have
+  * Knowledgeable about linux would help.
+  * Good University
+ 
+> Short Resume
+
+> Years don’t really matter as long as sharp
+
+* Position Responsibilities:
+
+  * We are looking for a Senior Python Developer to build functional and efficient server-side applications. Senior Python Developer responsibilities include participating in all phases of the software development lifecycle and coaching junior developers. If you’re a seasoned developer with a love for back-end technologies, we would like to meet you.
+Your ultimate goal is to create high-quality products that meet customer needs.
+Please be advised that this role is also a hands-on development position where the proper candidate will be involved with architecting, implementing, deploying, and supporting custom internally developed software.
+
+  * Help design and implement functional requirements
+  * Build efficient back-end features in Python
+  * Integrate front-end components into applications
+  * Manage testing and bug fixes
+  * Prepare technical documentation
+  * Collaborate with UX/UI designers to implement design into the code
+  * Coach junior team members
+  * Implement software enhancements and suggest improvements
+Provide technical domain leadership:
+  * Develops the Domain Model:  Works with business users as well enterprise technology members to architect, implement and own the Domain Driven model capable of modeling all pharmaceutical data sources internal/external to BMS.
+  * Owns the IT strategy: Drives the development of realistic and actionable multi-year strategic digital capability roadmaps, informed and prioritized by business and IT in an enterprise context. Prioritizes the portfolio appropriately and is accountable for the overall portfolio budget management.
+  * Develops compelling business cases: Leads the prioritization and development of strong and clear business cases for digital capability investments in support of the roadmap and aligned with the platform strategy. Defines, measures, & achieves business outcomes for highest value (at the lowest cost) digital capabilities.
+  * Brings an external view: Actively maintains awareness of external drivers in the business domain and relevant technology trends, and brings new ideas.
+  * Knows what value looks like: Understands where BMS should be competitively differentiated through technology, translates business needs into specific business requirements, sees realistic opportunities for IT to add more value, and balances this with a pragmatic understanding of “fitness for purpose”.
+  * Provide technical and strategic leadership:
+  * Builds high performance applications and platforms: Knows how to architect, implement, and deliver high performance applications as well as CI/CD systems to ensure the consistency of changes to the system.
+  * Builds strong partnerships with senior leaders: Is viewed by senior business leaders as an effective partner who plans and delivers digital capabilities, safeguards their digital assets and supports their strategic goals. 
+  * Recognized as a thought leader and trusted advisor: Influences the strategic thinking of senior business leaders, and helps business leaders to include future digital capabilities into their planning.
+  * Owns the relationship: Has effective working relationships with all relevant business leaders, is deeply involved with key business activities and forums, is responsible for building and managing effective business partnership at all levels during project execution, and takes full accountability for delivering the value proposition of IT. 
+  * Drives change: Ensures effective planning, execution and communication of business change management to support digital capability investments, including business process changes to achieve maximum value from investments. Accountable for ensuring an effective change management plan is in place for their individual projects.
+  * Leverages the matrix to drive portfolio execution:
+  * Demonstrates Matrix leadership by ensuring that all IT functions are successful in their delivery of services to the US Immunology business.
+  * Shows good judgement in communication: Communicates successes and issues accurately, urgently, and to the right audience, and takes accountability for ensuring effective management of expectations with business leaders.
+  * Boldly acts with urgency: Shows courage, tenacity and respect to provoke uncomfortable conversations in order to remove roadblocks to value delivery.
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Shivam  Srivastava
+
+> shivam.s@1pointsys.com
+
+***
+
+## Full Stack Developer (Backend) - Remote
+`Date posted on this page: October 8, 2024`
+
+Hello,
+
+* Title: Full Stack Developer (Backend)
+* Location: Remote
+* Duration: Full-Time
+
+* About the Role:
+  * Our client, a forward-thinking company, is on the lookout for an exceptional Senior Software Engineer. In this role, you will contribute to the development of innovative AI-driven software designed to revolutionize how district attorneys and detectives handle critical tasks. This position offers the chance to directly impact public safety by leveraging cutting-edge technology to streamline operations within the law enforcement sector.
+ 
+* Key Responsibilities:
+  * Strategic Collaboration: Work alongside a dynamic team of software engineers, machine learning scientists, and product designers to create robust AI solutions.
+  * AI Integration: Apply the latest advancements in Machine Learning and Artificial Intelligence to continuously improve our client’s products.
+  * Cloud-Native Architecture: Utilize modern cloud-native frameworks, including event-driven microservices and serverless technologies, to ensure system scalability, reliability, and cost efficiency.
+  * DevOps Practices: Implement CI/CD pipelines to automate software development and deployment, ensuring efficient and smooth release cycles.
+  * Infrastructure as Code (IaC): Manage and provision cloud resources effectively using IaC practices to maintain a high level of infrastructure efficiency.
+  * High-Quality Coding: Write clean, efficient, and maintainable code that follows industry best practices, focusing on performance and scalability.
+  * Data-Driven Development: Leverage data insights and customer feedback to optimize and enhance the user experience.
+ 
+* Qualifications:
+  * Minimum of 7+ years of professional software development experience, with a proven track record in delivering high-quality, well-tested products.
+  * Advanced proficiency in cloud platforms like AWS, with experience in serverless technologies, Python, and Golang.
+  * Experience with modern data stores such as PostgreSQL, NoSQL, and Elasticsearch.
+  * Strong background in Machine Learning (ML), successfully putting ML-driven products into production and providing ongoing support.
+  * Proven experience in system architecture and design, particularly in building scalable and reliable software systems.
+  * Bachelor’s or Master’s degree in Computer Science, Software Engineering, or a related field is preferred.
+  * Passionate about technology, particularly in using AI to drive positive change in law enforcement.
+ 
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+ 
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Ketan Prakash
+
+> ketan@inasolution.com
+
+***
+
 ## NodeJS Developer with AWS - Hartford, CT
 `Date posted on this page: October 7, 2024`
 
@@ -10236,97 +10425,4 @@ Good To Have:
 Event Streaming: Kafka/RabbitMQ.
 Database: SQL (Postgres)/NoSQL(Cassandra).
 Caching: Familiarity with Redis or similar is desirable.
-Cloud migration: CDC / ACLs / Hybrid Deployments.
-Frameworks: Reactive  Programming/Spring.
-Technical Skills:
-Core Java (Solid foundation in latest version of java including how java memory model, jvm performance tuning and concurrency works). Knowing other functional languages is a plus.
-Database: SQL (Postgres)/NoSQL(Cassandra).
-Caching: Familiarity with Redis or similar is desirable.
-Event Streaming: Kafka/RabbitMQ.
-Cloud Native: Docker/Kubernetes/Ansible/ Helm/AWS/OCP.
-Frameworks: Reacitve  Programming/Spring.
-Cloud migration: CDC / ACLs / Hybrid Deployments.
-DevOps: Pipelines/CICD/Git/TDD/ Automated Testing/Chaos Engineering.
- 
-
-Regards,
- 
-Anvita Gupta
-Cynet Systems
-D: (571) 385-1451 | E: [anvita.g@cynetsystems.com](mailto:anvita.g@cynetsystems.com)
-[LinkedIn](https://www.linkedin.com/) | [Open Jobs](https://www.cynetsystems.com/jobs/)
-
-### June 14, 2024 - MLOPS technical || Fully REMOTE
-Title      :: MLOPS technical Position.
-Rate     :: 60/hr on CTC. Fully REMOTE 
-
-Client   :: TURING
-Visa      :: USC GC
-
-Perspective of the role that customer is looking for
-Lead  and hands on is Must . Customer facing capability 
-1.    Team will be of  few outside and offshore developers.
-2.    They need someone here who voices out strongly , and comes with a strong data background. 
-3.    Who should have an opinion , Just not  opinion but backed with data or experience.
-4.    Someone who was command to be able to lead ,make comments , well sounded in fundamentals.
-5.    Customer facing role.
-6.    Understanding what are the real requirements of the end to end project, figuring out where the bottlenecks could be from a technical perspective.
-7.    Must be hands on , roll up their sleeves to code.
-8.    Best mind map is a Technical Lead rule effectively 
-
- 
-
-Job description. 
-
-o    Rapidly develop and deploy production-ready ML models, with a focus on scalability and monitoring across a broad range of applications within healthcare
-o    Write efficient, maintainable, and scalable Python code tailored to specific business needs
-o    Build high-performance, multi-tenant deployment architectures, and sophisticated model monitoring systems
-o    Directly engage with internal stakeholders to incorporate feedback and refine the ML-driven products through quick iteration cycles
-o    Uphold stringent security protocols and processes in the deployment and maintenance of machine learning models
-o    Drive the continuous advancement of MLOps practices within the healthcare industry by developing innovative solutions and advocating for best practices
-
-Job Requirements:
-
-o    Bachelor’s/Master’s degree in Engineering, Computer Science (or equivalent experience)
-o    At least 5+ years of relevant experience as an MLOps Engineer
-o    At least 3+ years of experience with transformer-based models and NLP, preferably in a healthcare context
-o    Strong track record of fine-tuning, running large-scale training jobs, and managing model servers like vLLM, TGI, or TorchServe
-o    Proficiency in data science tools such as Pandas, Notebooks, Numpy, and Scipy
-o    Demonstrable experience with both relational and non-relational databases
-o    Extensive experience with TensorFlow or PyTorch, and familiarity with HuggingFace
-o    Knowledge of model analysis and experimentation frameworks such as MLFlow, W&B, and tfma is preferred
-o    Comfortable with a Linux environment and stringent data security practices
-o    Must pass a rigorous vetting process, including extensive background checks to ensure the highest standards of data security and integrity
-o    Fluent in English communication, both written and spoken
-
- 
-
- 
-
- 
-
-Thanks and Regards,
-
-Rahul Prakash Sharma
-
-IT Recruiter
-
-INTELLECTS HUB LLC
-
-E: [rahul@intellects-hub.com](mailto:rahul@intellects-hub.com)
-
-2912 N MacArthur Blvd, Suite 111, Irving, TX 75062
-
-Website: [https://intelectshub.com](http://email.notify.siraconsultinginc.com/c/eJxUyz1PBCEQgOFfA-VmGIaPLSguxu38iMbCcmBZIa5gbjmT-_dGuyvf5H3WYGHW6EnmoJzy2s1GkyzBQzI6R1itBR_Jo0PODleOzAgMsgYEJLCKlNGeaLKg1Oy2bN2cYGMjCFofdbtORz1z6u247KO2j9rSlPqX3EMZ4_sQ-iRwEbjUNvKe0zjKJf4NAhd5Dp-x5FG4CYIrl97_6Qh3Tw_Pp8d3IoO39fZ6_6KUlz8BfwMAAP__0iNA7A)
-
-### June 14, 2024 - Sr. ServiceNOW Developer || Oakland, CA
-Title ::Sr. ServiceNOW Developer
-
-Please include a summary with the must haves 😊
-
- 
-
-client  :: UCOP (University of California Office of the President
-
-Location: Oakland, CA (100% Remote, PST candidates only)  
-
+Cl
