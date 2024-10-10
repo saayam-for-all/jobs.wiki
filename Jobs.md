@@ -2,6 +2,130 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Golang Support - Remote
+`Date posted on this page: October 9, 2024`
+
+Hi,
+Hope You’re Doing Well!!
+
+This is Aditya Garg and I’m an Assistant Recruiter with E-Solutions. A diversity-inclusive global workforce solutions company headquartered in San Jose, California.
+Here’s the job description for your reference.
+
+* Job Title: Golang Support
+* Work Location- Remote
+
+* Job Description:
+
+  * We seek someone with experience managing at least one of those infrastructure components (Kafka is preferred). I'd also say that this engineer also needs some sort of coding experience, as they may have to look at some code, and change configs, etc.
+  * ALso Terraform and Ansible needed here .
+  * Role - That person would perform maintenance operations (upgrades, configuration, etc.) on infra components we managed (Kafka, Scylla, Prometheus/Thanos). We need someone who is experienced with Terraform and Ansible. This is a critical role; we seek someone detail-oriented and cautious, as those infra components are heavily used.
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Work Authorization:
+  * Reason For change :-
+  * How much you are comfortable as per JD
+  * Please let me know your availability today or this week for a quick call.
+ 
+Thanks, and regards,
+
+Aditya Garg | Associate Recruiter
+
+> m: +1(732) 867-8190
+
+> w: www.e-solutionsinc.com
+
+> e: Aditya.g@e-solutionsinc.com
+
+> E-Solutions Inc
+
+***
+
+## Oracle Cloud Admin - OCI ADMIN - King of Prussia, PA
+`Date posted on this page: October 9, 2024`
+
+Hello,
+
+My name is Rajni and I am a Staffing Specialist at Scalable Systems. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Role: Oracle Cloud Admin - OCI ADMIN
+* Location: King of Prussia, PA (Onsite)
+
+* Role Description:
+
+  * Experience on complete OCI Administration on strong understanding of Tenancy , VCN, Compartments, Network Layers, handling firewalls, subnet, storage options, FSS, Block Volume, Object storage.
+  * OCI infra-administration (Install, configure, migrations, tuning, patching, administration & monitoring).
+  * Hands-on experience in writing and modifying Terraform scripts for application deployments on OCI and for managing OCI Infrastructure.
+  * Hands on experience in performance tuning, hardware upgrades, and resource optimization as required. 
+  * Configure CPU, memory, and disk partitions as required and ensure high availability of infrastructure.
+  * Experience in Application of OS patches and upgrades on a regular basis and upgrade administrative tools and utilities.
+  * Configure/add new services as necessary.
+  * Experience on Handling OS related or Application related security vulnerabilities is an added advantage.
+  * Exposure to using code repository like GIT.
+  * Hands-on Experience with provisioning storage, compute nodes, network and understanding requirements for the same.
+  * Experience in Handling Certificate renewals on OCI.
+
+* Competencies:
+  * Cloud Administration and Operation, Digital: EAS: Oracle Cloud Infrastructure
+
+* Essential Skills:
+
+  * Deploying and managing various OCI resources like Compute instances, Objects storage buckets, load balancers, File storage etc., as per the organizations requirements.
+  * Ensuring the security of OCI resources by implementing appropriate security measures, managing IAM (Identity and Access Management) policies, monitoring for security threats, and responding to security incidents.
+  * Experience in Cloud Guard, Vulnerability scanning, Vault, etc is required.
+  * Implementing backup and disaster recovery strategies to protect critical data and services from potential data loss or outages. Experience in snapshots, blocks storage backups, etc is required.
+  * Experiences in logging, monitoring, streaming, functions, etc is required.
+  * Configuring monitoring tools (Observability and Management) and integrating with call out tools to track the performance and health of OCI resources, setting up logging to collect and analyze system and application logs, as well as alerting right team.
+  * Managing OCI accounts, setting up new accounts, and configuring account-level settings such as billing, access controls, and security.
+  * Monitoring and optimizing OCI resource usage to control costs and ensure efficient resource utilization.
+  * Setting up and managing networking components like Virtual Private network (VPN), subnets, route tables, security groups, DRG and VPN connections.
+  * Utilizing OCI automation tools, such as OCI CLI, Ansible, Terraform..etc to automate resource deployment and management tasks.
+  * Resolving issues related to OCI resources, identifying root causes of problems, and providing technical support to users or other teams within the organization.
+  * Optimizing the performance of OCI services by fine-tuning configurations, scaling resources as needed, and implementing best practices.
+  * Keeping OCI resources up to date with the latest patches, updates, and security fixes.
+  * Working closely with development teams to understand their requirements, provide guidance on OCI best practices, and assist in deploying applications.
+  * Documenting configurations, processes, and best practices, as well as sharing knowledge with team members and stakeholders.
+
+* Desirable Skills:
+
+  * Understanding and hands on experience of HA architecture in an OCI environment.Strong understanding of HA concepts in DR and setting up on Infrastructure for DR Site.
+  * Experience with IaaS solutions: virtual machines/networks, on-premise/hybrid cloud computing, cloud identity, security models, cloud monitoring, logging, local and cloud storage.Should be well verse with ITIL based service delivery for Incident Management, Change Management, Problem Management, Capacity Management, Configuration Management.
+  * Effective collaboration with infrastructure teams, application development teams, testing and release teams
+
+Best Regards,
+
+Rajni
+
+> rajni.singh@scalable-systems.com
+
+***
+
+## Sr. Java Developers - Santa Clarita, CA
+`Date posted on this page: October 9, 2024`
+
+Hello,
+
+Please let me know if you would be interested in below position
+
+* Position: Sr. Java Developers
+* Location: office 3 days a week – Santa Clarita, CA
+* Length: (6 months)
+
+* Job responsibilities:
+
+  * Sr. Java Developers, 10 years of experience.
+  * Will be building Spring boot apps with REST APIs, no e-commerce background necessary, will only be working on internal apps (won’t be working on guest facing apps)
+  * They support finance apps (reservations, dining reservations, enterprise, and revenue generating apps.)
+  * Some database experience necessary
+
+Thanks & Regards
+
+Namita kumari| IT Recruiter
+
+***
+
 ## Confluent Cloud Kafka Developer - Remote
 `Date posted on this page: October 8, 2024`
 
@@ -10192,237 +10316,4 @@ Technical/Functi006Fnal Skills | Requirements:Bachelor’s degree in Computer Sc
 -- | --
 
 
-<p class="yiv5308649932MsoNormal" style="outline: none !important; margin: 0cm 0cm 0.0001pt; line-height: 15.6933px; font-size: 11pt; font-family: Calibri, sans-serif; color: rgb(29, 34, 40); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;"> </span></b></span></p><p class="yiv5308649932MsoNormal" style="outline: none !important; margin: 0cm 0cm 0.0001pt; line-height: 15.6933px; font-size: 11pt; font-family: Calibri, sans-serif; color: rgb(29, 34, 40); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;">Thanks, with Warm Regards<br style="outline: none !important;"></span></b></span><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;"><br style="outline: none !important;"></span></b></span><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;">Khayal Abbas</span></b></span><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;"><br style="outline: none !important;"></span></b></span><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;">Sr. Technical Recruiter</span></b></span><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;"><br style="outline: none !important;"></span></b></span><span style="outline: none !important;"></span><a rel="nofollow noopener noreferrer" ymailto="mailto:khayal.abbas@scalable-systems.com" target="_blank" href="mailto:khayal.abbas@scalable-systems.com" style="color: rgb(5, 99, 193); text-decoration: underline; outline: none !important;"><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px; color: windowtext; text-decoration: none;">khayal.abbas@scalable-systems.com</span></b></span></a><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;"></span></b></span></p><span style="outline: none !important; color: rgb(29, 34, 40); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"></span><span style="color: rgb(29, 34, 40); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;"></span><p class="yiv5308649932MsoNormal" style="outline: none !important; margin: 0cm 0cm 0.0001pt; line-height: 15.6933px; font-size: 11pt; font-family: Calibri, sans-serif; color: rgb(29, 34, 40); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;">Scalable Systems | Inspiring Innovation</span></b></p><p class="yiv5308649932MsoNormal" style="outline: none !important; margin: 0cm 0cm 0.0001pt; line-height: 15.6933px; font-size: 11pt; font-family: Calibri, sans-serif; color: rgb(29, 34, 40); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;">Big Data | Analytics | Integration | Intelligence</span></b></p><p class="yiv5308649932MsoNormal" style="outline: none !important; margin: 0cm 0cm 0.0001pt; line-height: 15.6933px; font-size: 11pt; font-family: Calibri, sans-serif; color: rgb(29, 34, 40); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;">www.scalable-systems.com</span></b></p>My name is Khayal Abbas and I am a Staffing Specialist at Scalable Systems. I am reaching out to you on an exciting job opportunity with one of our clients.
-
-To Apply: Please submit your resume and cover letter detailing your relevant experience to [khayal.abbas@scalable-systems.com](mailto:khayal.abbas@scalable-systems.com).
-
-Job Summary:
-
-We are seeking a Lead Solution Architect with a strong background in blockchain technology and financial services. You will lead a team of solution architects and provide technical leadership in designing and implementing our blockchain-based financial services infrastructure. This role involves close collaboration with product managers, engineers, and business leaders to define the technical roadmap and ensure the successful delivery of products and services.
-
-(Contract)
-Role: - Lead Solution Architect - Blockchain Financial Services
-Location: NEW YORK 1, NY, Dallas, TX, Jersey City, NJ
-Client is TCS
-
-
-Technical/Functi006Fnal Skills
-
-Requirements:
-
-Bachelor’s degree in Computer Science, Software Engineering, or a related field.
-8+ years of experience in software development and architecture.
-Proven track record of leading the design and implementation of complex, scalable, and secure solutions.
-Strong knowledge of blockchain technology and its applications in the financial services industry.
-Experience with microservices architecture and cloud-based solutions.
-Proficiency in programming languages such as Java, C++, or Python.
-Excellent leadership and communication skills.
-Ability to collaborate effectively with cross-functional teams.
-Knowledge of industry regulations and compliance standards.
- 
-
-Thanks, with Warm Regards
-
-Khayal Abbas
-Sr. Technical Recruiter
-[khayal.abbas@scalable-systems.com](mailto:khayal.abbas@scalable-systems.com)
-
-Scalable Systems | Inspiring Innovation
-
-Big Data | Analytics | Integration | Intelligence
-
-www.scalable-systems.com
-### June 18, 2024 - Urgent Role - Lead Full stack Engineer - 3-6 months C2H - San Francisco, CA( -- HYBRID
-Lead Full stack Engineer
-
-3-6 months C2H
-
-San Francisco, CA (Hybrid)
-
- 
-
-Must – Lead, Java, Microservices, Springboot, React. 60% Backend & 40% Front-end
-
-Seeking a Lead Fullstack Developer with a focus on backend technologies, particularly Java, Spring Boot, Microservices, and Kafka, encompassing approximately 60% of responsibilities.
-Hands-on experience in backend development, including designing, implementing, and maintaining scalable systems.
-Proficiency in frontend technologies, with approximately 40% of responsibilities allocated to React development for user interface design and development.
-Should you require further clarification, please feel free to call/email me.
-
-Thank You,
-
-Sailesh Singh
-
-Lead Technical Recruitments
-
-Intelliswift Software Inc 
-
-510 370 4480
-
-9600 Balentine Dr., Suite 200 Newark, CA 94560
-
-[Sailesh.singh@intelliswift.com](mailto:Sailesh.singh@intelliswift.com)
-
-### June 18, 2024 - Immediate Position - Full Stack Software Engineer -- Sunnyvale, CA (Hybrid) - 3+ Months
-Job Title  - Full Stack Software Engineer (Contractor) - Natural Language Processing / Machine Learning
-
-Location - Sunnyvale, CA
-
-Duration 3+ Months
-
- 
-
-MUST -
-
-•                     ReactJS for the frontend
-
-•                     NodeJS for the backend
-
-•                     Python for the data processing / machine learning scripts
-
-•                     MongoDB for the database
-
-•                     Git for version control
-
-•                     Kubernetes, Docker for virtualization
-
- 
-
-Job Summary
-
-We are looking for a motivated, self-starting software engineer to help transform the initial version of our natural language processing-related web application into a more user friendly, and robust application that can be easily used by multiple internal teams across the company.
-
- 
-
-This will be done via several small but significant enhancements to the front end user interface, and integration with back end scripts, APIs, and database, working in collaboration with other data scientists and user studies researchers. This project also offers an opportunity to delve into improving the performance of topic modeling algorithms, exploring large language models, and developing visualizations for NLP applications, if the candidate is interested.
-
- 
-
- 
-
-Preferred Qualifications
-
-It is unlikely a single candidate will have all desired qualifications — we’re looking for someone who is strong in some of these skills, and has keen interest and ability to pickup new skills to solve dynamic problems in a collaborative, supportive, and inclusive environment.
-
-•         3+ years experience building and deploying web applications
-
-•         Familiarity with majority of the following frameworks / technologies used in our technical stack
-
-•                     ReactJS for the frontend
-
-•                     NodeJS for the backend
-
-•                     Python for the data processing / machine learning scripts
-
-•                     MongoDB for the database
-
-•                     Git for version control
-
-•                     Kubernetes, Docker for virtualization
-
-•         Appreciation for clean and well documented code
-
-•         Strong interest in peer collaboration and teamwork and a willingness to solicit input and accept feedback
-
-•         Experience writing code for data analysis, and generating visualizations that enable insights into data is a plus
-
-•         Interest / experience in developing web applications for machine learning / natural language processing applications is a plus
-
- 
-
-If you are interested to pursue the engagement, please send us your updated resume along with the following details:
-
- 
-
-Full Name:
-
-Present Location:
-
-Ready to relocate (Y/N):
-
-Work Authorization:
-
-LinkedIn:
-
-Preferred mode of contact / Phone #:
-
-Expected W2 rate (all-inclusive):
-
-Availability to start (date):
-
-Earliest availability for Phone + Online coding Interview (Date/preferred time slots):
-
-Earliest availability for Skype / WebEx + Online coding Interview (Date/preferred time slots):
-
- 
-
-Thank You,
-
- 
-
-Sailesh Singh
-
-Lead Technical Recruitments
-
-Intelliswift Software Inc 
-
-510 370 4480
-
-9600 Balentine Dr., Suite 200 Newark, CA 94560
-
-[Sailesh.singh@intelliswift.com](mailto:Sailesh.singh@intelliswift.com)
-
-### June 18, 2024 - Full Time || Java Developer/ Backend Java Developer || NYC/Midtown (Hybrid 3 days)
-Job Title: Java Developer/ Backend Java Developer
-Location: - NYC/Midtown (Hybrid 3 days)
-Full Time
- Our platform sits on top of a micro-services architecture with services built in Scala, Ruby, Node.js and Python. If you are not already familiar with the technologies used at you will have the opportunity to pick up these new tools and technologies while on the job—with support from management and mentors.
-
-Responsibilities
-
-Building cloud native services using Scala using open-source frameworks Akka, ZIO etc.
-Unit and integration test development using Scala Test
-Active participation in stand-up meetings
-Active participation in Peer Code Reviews as part of our standard SDLC and Change Management Process
- 
-Qualifications
-Degree in Software Engineering
-9+ years of web-based application development
-Experience in Scala, Node.js or Java
-An understanding of how SSO works is a big plus
-Demonstrated understanding of relational or NoSQL database concepts and modeling practices
-Passion for actively learning new technologies
-Ability to work independently or as part of a group effort, as required
-Solid problem-solving abilities
-Excellent communication skills
-Collaborative approach to software development
-
-Krishan Kushwaha | Delivery Lead
-HIREX INC.
-1441 Broadway # 6100, 6th Floor | New York, NY 10018
-[krishan@hirexcorp.com](mailto:krishan@hirexcorp.com) 
-O: 302-298-0986 x 317
-### June 18, 2024 - Looking for Lead Java Developer - Chicago, IL - (3 days onsite)
-My name is Anvita, recruiting specialist with CYNET SYSTEMS. We are a national recruiting company which partners with many of the leading employers in US and Canada. Find more about us at [www.cynetsystems.com](http://www.cynetsystems.com/)  . You may also visit our career site at [jobs.cynetsystems.com](http://jobs.cynetsystems.com/) .
-
-We have an opportunity for Lead Java Developer with one of our clients in Chicago, IL. 
-
-Please see the job details below and let me know if you would be interested in this role. 
-
-If interested, please send me a copy of your resume, your contact details, your availability and a good time to connect with you.
-
-Job Title: Lead Java Developer
-Job Location: Chicago, IL (Locals only)
-Job Type: Contract
-
-
-Job Details:
-Must Have (at least 3 years of experience):
-Java/Spring.
-Cloud Native: Docker/Kubernetes/Ansible/ Helm/AWS/OCP (preferably AWS).
-DevOps.
-Team Lead experience.
-Good To Have:
-Event Streaming: Kafka/RabbitMQ.
-Database: SQL (Postgres)/NoSQL(Cassandra).
-Caching: Familiarity with Redis or similar is desirable.
-Cl
+<p class="yiv5308649932MsoNormal" style="outline: none !important; margin: 0cm 0cm 0.0001pt; line-height: 15.6933px; font-size: 11pt; font-family: Calibri, sans-serif; color: rgb(29, 34, 40); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;"> </span></b></span></p><p class="yiv5308649932MsoNormal" style="outline: none !important; margin: 0cm 0cm 0.0001pt; line-height: 15.6933px; font-size: 11pt; font-family: Calibri, sans-serif; color: rgb(29, 34, 40); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;">Thanks, with Warm Regards<br style="outline: none !important;"></span></b></span><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;"><br style="outline: none !important;"></span></b></span><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;">Khayal Abbas</span></b></span><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;"><br style="outline: none !important;"></span></b></span><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;">Sr. Technical Recruiter</span></b></span><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;"><br style="outline: none !important;"></span></b></span><span style="outline: none !important;"></span><a rel="nofollow noopener noreferrer" ymailto="mailto:khayal.abbas@scalable-systems.com" target="_blank" href="mailto:khayal.abbas@scalable-systems.com" style="color: rgb(5, 99, 193); text-decoration: underline; outline: none !important;"><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px; color: windowtext; text-decoration: none;">khayal.abbas@scalable-systems.com</span></b></span></a><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;"></span></b></span></p><span style="outline: none !important; color: rgb(29, 34, 40); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 13px; font-style: normal; font-varian
