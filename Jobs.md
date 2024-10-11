@@ -29,7 +29,7 @@ Please share your resume to vipul@convextech.com
   * Experience in working on Azure/AWS clouds
 
 Thanks,
- 
+
 Vipul Dubey | Sr Recruiter
 
 > Email: vipul@convextech.com
@@ -10341,43 +10341,4 @@ Ability to lead small projects and platform initiatives.
 
 * Experience with some or all the following:
   * Java, Kotlin, Scala
-  * Spring Framework/http4s.
-  * MySQL
-  * Amazon DynamoDB/ScyllaDB
-  * TestNG/Junit/Weaver
-  * Docker/ Kubernetes
-  * Maven/Gradle/SBT
-  * Jenkins/Spinnaker
-  * GitLab/GitHub
-  * Kafka/AWS Kinesis/AWS SQS/AWS SNS
-  * OpenTelemetry/NewRelic/DataDog/AWS CloudWatch
-  * AWS CloudFormation/Terraform
-
-* Additional Information  % of Time Spent on role:
-  * Implementation 60%
-  * Test automation, drive quality on the platform 15%
-  * Support, system troubleshooting and monitoring, debugging, and   analysis 15%
-  * Sprint Planning, documentation and release 10%
-
-* Top 3 Skills:
-  * JAVA/AWS and Scala (Nice to have)
-
-Thanks & Regards
-> Daud Khan
-
-> Team Lead
-
-> 510-400-4162 Ext: 217
-
-> 5000 Hopyard RD, Suite 415 Pleasanton, CA 94568
-
-***
-
-## Cloud Native Senior Engineer
-`Date posted on this page: June 23, 2024`
-
-Please be aware that to qualify for this position, you need to be able to work on a direct W-2 basis with Genesis10 (no corp-to-corp).
-
-* Required Basic Qualifications:
-  * Bachelor's degree in Computer Science or related area of study and/or relevant work experience; High School Diploma or GED equivalent required
-  * Java experie
+  * Spring Framewor
