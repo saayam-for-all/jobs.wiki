@@ -2,6 +2,40 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Data Scientist/ AI/ML - Remote
+`Date posted on this page: October 11, 2024`
+
+Please share your resume to vipul@convextech.com
+
+* Job Position: Data Scientist/ AI/ML
+* Worksite: Remote
+* Interview: video
+* Duration: Full-time
+
+* Job Requirements:
+
+  * Total 7+ years of experience in Data Science with 3+ years of experience in ML
+  * Should be good in DataScience/ML algorithms
+  * Expertise in programming using Python
+  * Excellent communication skills
+  * Entrepreneurial attitude and spirit - should be able to think and build business use cases by analyzing data
+  * Expertise in Data Analysis using SQL
+  * Experience in ML techniques like Clustering, Classification, Regression
+  * Experience in working with Neural Networks
+  * Work experience in at least one of the Natural Language Processing/Computer Vision
+  * Hands-on experience in working with frameworks like Tensorflow, PyTorch, SkLearn
+  * Working knowledge of deploying ML models as REST APIs
+  * Working knowledge of Docker/Kubernetes
+  * Experience in working on Azure/AWS clouds
+
+Thanks,
+ 
+Vipul Dubey | Sr Recruiter
+
+> Email: vipul@convextech.com
+
+***
+
 ## AWS with API Technical Lead - Alameda, CA
 `Date posted on this page: October 10, 2024`
 
@@ -10346,139 +10380,4 @@ Please be aware that to qualify for this position, you need to be able to work o
 
 * Required Basic Qualifications:
   * Bachelor's degree in Computer Science or related area of study and/or relevant work experience; High School Diploma or GED equivalent required
-  * Java experience in application development
-  *  Ability to lead, influence, mentor, and provide feedback to others within team
-  *  Must be eligible to work in the United States without need for work visa or residency sponsorship
-
-* Key Responsibilities:
-  *  Analyze complex problems and turn them into development stories
-  *  Design, develop, test, deploy and maintain technology solutions that integrate Prime with JUDI
-  *  Build CICD pipeline for technology solutions owned within Strategic Solutions
-  *  Collaborate cross functionally with team members across Prime to achieve desired technology solutions
-  *  Remain engaged with camera on when working remote
-  *  Ask questions
-  *  Delivery within any and all system development methodologies (most likely agile)
-  *  Create and Maintain software documentation (including logical application solution diagrams)
-
-* Tech Stack
-  *  Java (React & Spring) 
-  *  Git Hub
-  *  Structure Database like - Postgres or Oracle
-  *  Unstructured Database like - Mongo
-  *  WS02
-  *  Cloud development (GCP or AWS)
-  *  JIRA
-  *  Teams
-  *  RabbitMQ
-  *  Tanzu
-  *  Kubernetes
-
-* Other Skills:
-  *  Communication (written and verbal at all levels)
-  *  Collaboration
-  *  Technical and business analysis
-  *  PBM knowledge
-  *  Healthcare knowledge
-  *  Adjudication knowledge
-  *  Ability to adapts quickly to changing direction, timelines, and people needs
-  *  Curiosity
-
-Tristan Schulz
-> Technical Recruiter
-
-> Ex-Amazon - 612-494-2747
-
-> Minneapolis, MN
-
-> [tschulz@genesis10.com](mailto:tschulz@genesis10.com)
-
-> [LinkedIn Profile](https://www.linkedin.com/in/tristan-schulz)
-
-***
-
-## Cloud Solution Architect - Plano TX/ Reston, VA
-`Date posted on this page: June 23, 2024`
-
-* Role : Cloud Solution Architect
-* Client location: Plano TX/ Reston, VA
-* Experience : 15+ Years
-
-We need Cloud Solution Architect with Application experience (primarily on Java) with Microservice Architecture and database.
-Mandatory Skills:- Solution Architect/Cloud Application Architect, architecture, Java, Microservices, AWS (EC2, ECS, SQS , SNS, AWS Lambda)
-
-* Description:
-  * Consult with management on development of processes and procedures for designing and implementing components of technological structures.
-  * Create solutions with a process-driven view, as well as maintain and/or update existing structures.
-  * Determine the needs of diverse and complex customer groups by applying understanding and resolution of complex or unusual business problems.
-  * Translate functional requirements into technical solutions and engage matrixed teams.
-  * Oversee existing structures, as well as the implementation and ongoing monitoring of governance.
-  * Perform modeling, analysis, and planning to solve technical business problems and identify opportunities and risks.
-Skills:
-  * Develop target state architectures, including compliance for cloud inventory – influence delivery toward target state with the business and firm-wide technology products.
-  * Promote deeper understanding of the executing production architecture to address and optimize patterns, anti-patterns and areas requiring agility for more rapid innovation.
-  * Strategic thought leadership to advance product architecture tooling and operation models related to application portfolio modernization and tech debt that is visible and actioned.
-  * Ensure standards, principles and tech stack are refreshed and guide application modernization.
-  * Design architecture patterns.
-  * Experience Leading strategy and roadmap of capabilities from architecture perspective. Coach and mentor other Architects within the organization.
-  * Collaborate with other Architects on application architecture, data architecture, deployment architectures, functional design specifications; assist with other project deliverables as needed.
-  * Expertise in Database and Management technologies including both relational and NoSQL DBs. Expertise in AWS Data Migration Service and Test Data management frameworks including encryption, masking, data and database migration.
-  * Experience with cloud migration, microservices architecture
-  * Skilled in Amazon Web Services (AWS) offerings, development, and networking platforms
-  * Experience using JIRA and Confluence.
-
-Sandeep Dixit
-> Talent Acquisition
-
-> T: (860) 718-9980
-
-> E: [sandeep.dixit@vitsus.com](mailto:sandeep.dixit@vitsus.com)
-
-> H: [sandpdixit@gmail.com](mailto:sandpdixit@gmail.com)
-
-> W: [vitsus.com](https://www.vitsus.com/)
-
-> Visionary Innovative Technology Solutions LLC | 276 Mulberry Street, Plantsville CT 06479
-
-***
-
-## Gen AI Specialist - Houston, TX
-`Date posted on this page: June 22, 2024`
-
-Please find the below requirement, if you are fine then request to revert with your updated resume.
-
-* Position Title: Gen AI Specialist
-* Start Date: July 22nd
-* Interview Process: Virtual 30-minute interview the week of July 1st  
-* Houston, TX
-* Job Duration: Contract 3-4 months
-
-* Reason for need: They are looking to do innovation on some of the prototypes and chatbot technology. This person would be responsible for creating chatbot, security trimming, doing full POC full development, and ensuring this can be a repeatable process so internal employees can find internal knowledge.
-
-* Must Have Skills: 
-
-  * Experience with developing a GenAI Chatbot 
-  * Google or Microsoft AI technology (Microsoft preferred)
-  * Open AI experience
-  * GPT 3.5+ experience
-  * Strong Azure suite experience
-
-Ashwini Teli
-> Technical Recruiter
-> Compunnel Software Group, Inc.
-
-> 103 Morgan Lane, Suite 102, Plainsboro, NJ- 08536
-
-  > T: (609) 606-9010, Extn: 1415
-
-  > T: (800) 696-8128
-
-  > F: (240) 414-0343
-
-  > E: [ateli@compunnel.com](mailto:ateli@compunnel.com)
-
-  > W: [www.compunnel.com](http://www.compunnel.com/)
-
-***
-
-### June 18, 2024 - Job Opportunity for Lead Solution Architect - Blockchain Financial Services
-<p style="outline: none !important; color: rgb(29, 34, 40); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; font-family: sans-serif;">My name is<span> </span><b style="outline: none !important;">Khayal Abbas</b><span> </span>and I am a<span> </span><b style="outline: none !important;">Staffing Specialist</b><span> </span>at<span> </span><b style="outline: none !important;">Scalable Systems</b>. I am reaching out to you on an exciting job opportunity with one of our clients.<br style="outline: none !important;"><br style="outline: none !important;"><b style="outline: none !important;">To Apply:</b><span> </span>Please submit your resume and cover letter detailing your relevant experience to<span> </span></span></span><a rel="nofollow noopener noreferrer" ymailto="mailto:khayal.abbas@scalable-systems.com" target="_blank" href="mailto:khayal.abbas@scalable-systems.com" style="color: rgb(5, 99, 193); text-decoration: underline; outline: none !important;"><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; font-family: sans-serif; color: windowtext; text-decoration: none;">khayal.abbas@scalable-systems.com</span></b></span></a><span style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; font-family: sans-serif;">.</span></span></p><p class="yiv5308649932MsoNormal" style="outline: none !important; margin: 0cm 0cm 8pt; line-height: 15.6933px; font-size: 11pt; font-family: Calibri, sans-serif; color: rgb(29, 34, 40); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="outline: none !important;"><b st
+  * Java experie
