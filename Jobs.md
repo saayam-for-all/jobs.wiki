@@ -2,6 +2,176 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## AWS with API Technical Lead - Alameda, CA
+`Date posted on this page: October 10, 2024`
+
+Hi,
+ 
+I hope you are doing well,
+ 
+This is Saravanan from Exaways Corporation. We have an urgent requirement for the position below, If you are interested, kindly send me your updated resume, contact details and a convenient time to talk to you
+
+* Title: AWS  with API Technical Lead 
+* Employment Type: Contract
+* Location: Alameda, CA-Onsite
+
+> Need only Locals
+
+Educational Qualification: BE/Btech 
+
+* Job Overview:
+
+  * As an API / Solutions Architect, you will be responsible for designing, developing, and maintaining complex API solutions that meet the requirements as well as adhere to established architectural principles, standards, and patterns.
+  * He / She will collaborate closely with cloud engineering platform team to work on API and Devops tools.
+  * He / she will collaborate with software developers, system architects, product managers, and stakeholders, to ensure APIs are robust, scalable, and secure.
+
+* Mandatory Skills:
+
+  * Total IT 13+ Years Minimum: 5 Years AWS Cloud Experience AWS API Gateway AWS Lambda   
+  * Able to write Lambda functions using Python
+
+* Primary (Must have skills):
+
+  * Key Responsibilities:
+    * 1. API Design and Development:
+      * Lead the design and development of APIs that enable integration between various AWS components
+      * Define API standards, best practices, and guidelines to ensure consistency across APIs.
+    * 2. Architectural Guidance:
+      * Provide reviews on present AWS architecture implementation
+      * Provide technical leadership and guidance on API architecture, design decisions, and implementation strategies.
+      * Collaborate with solution architects and development teams to integrate API solutions into larger systems or platforms.
+    * 3. Technologies and Frameworks:
+      * Use of Okta for authentication make use of CSRF and Access tokens
+      * Knowledge of aws well architected framework pillars
+    * 4. Performance and Scalability:
+      * Design APIs with a focus on performance, scalability, reliability, and security.
+      * Conduct performance tuning and optimization of APIs to handle high traffic and large volumes of data.
+    * 5. Security and Compliance:
+      * Implement security measures such as authentication, authorization, encryption, and data protection mechanisms in APIs.
+      * Understand AWS SSO API working and cross role working across accounts
+    * 6. Continuous Improvement:
+      * Stay updated on emerging technologies, industry trends, and best practices related to APIs and integration.
+      * Drive initiatives for continuous improvement of API development processes, tools, and methodologies has context menu
+
+* Soft skills/other skills:
+
+  * Good communication skills Team bonding and collaboration Good attitude
+
+With Warm Regards,
+
+Saravanan Arasu Recruitment Manager
+
+> [Saravanan.arasu@exaways.com](mailto:Saravanan.arasu@exaways.com)
+
+***
+
+## ServiceNow Developer - Remote
+`Date posted on this page: October 10, 2024`
+
+Hello,
+
+This is Jimmy from Panzer Solutions, we have an immediate need ServiceNow developer Resources Reply to me with your best number to reach and updated resume in word format.
+
+* Job Title:  ServiceNow Developer
+* Client:- Unisys
+* End Client: AAE (Electric Boat)
+* Duration: 6+ month contract (probable contract to hire)
+* Location: 100% Remote – East Coast strongly preferred
+* Pay: $60/w2 hourly
+
+* Key Qualifications:
+
+  * Requires a bachelor’s degree in computer engineering/computer science and a minimum of 5 years of related experience or related degree or equivalent work experience
+  * Experience with Employee Center, Vulnerability Response (SecOps) application, ITSM, ITOM, LDAP/AD configuration, etc.
+  * Must have 5+ years of ServiceNow experience supporting the implementation, administration, configuration, and/or development of the ServiceNow tool
+  * ServiceNow System Administrator Certification required
+  * CIS - ITSM cert is desired
+
+* Job Profile Summary:
+
+  * Models and applies software engineering methods and techniques to the design, development, evaluation, integration, qualification and/or support of complex products, tools, or technologies in one or more areas of expertise.
+  * May work independently or cooperatively with other software developers, often assuming technical and project leadership roles.
+  * Recognized as specialist and may function as a technical project manager, consultant or researcher.
+
+* Key Responsibilities:
+
+  * Work with the product owners to understand detailed requirements and own your code from design, implementation, test automation and delivery of high-quality product to our user. 
+  * Build high-quality, clean, scalable and reusable code by enforcing best practices around software engineering architecture and processes (Code Reviews, Unit testing, etc.)
+  * Analyzes, designs, programs, debugs, and modifies software enhancements and/or new products used in local, networked, cloud-based or Internet-related computer programs.
+  * Code may be used in commercial or end-user applications, such as materials management, financial management, HRIS, mobile apps or desktop applications products.
+  * Using current programming language and technologies, writes code, completes programming, and performs testing and debugging of applications.
+  * Completes documentation and procedures for installation and maintenance.
+  * May interact with users to define system requirements and/or necessary modifications
+
+Thanks,
+
+Jimmy Smith| Talent Acquisition
+
+> Direct:  860-598-7247/ Mobile: 304-919-2182
+
+> Panzer Solutions LLC | 50 Washington Street, 9th Floor, SONO Corporate Center, Norwalk CT 06854
+
+> If you can't reach me for any escalations, please reach my resource manager at john.coper@panzersolutions.com or 860-598-7247
+
+***
+
+## Junior Software Design Engineer/ Jn Design Engineer - Remote
+`Date posted on this page: October 10, 2024`
+
+Hello,
+
+My name is Gaurav Chaudhary and I am a Staffing Specialist at Business Integra Inc. I am reaching out to you on an exciting job opportunity with one of our clients. Please find below the complete Job Description and let me know if you are interested in exploring further. 
+
+* Role: Junior Software Design Engineer/ Jn Design Engineer (Only 4 to 6 yrs experience )
+* Location: Remote
+* W2 Contract
+* Long Term Project
+
+* Summary: 
+
+  * Looking for candidates interested in pursuing a Software Database Engineer role in the future, as this role is essentially for a very junior SDE candidate who is willing to be trained on the job  
+
+* Candidate Requirements:
+
+  * Years of Experience Required – 1-3 years
+  * Degrees or certifications required – bachelor’s degree in computer science required (master’s degree preferred)
+
+* Disqualifiers: 
+
+  * Not looking for people that have only worked with apps – need development experience that goes beyond the scope of apps
+  * Best vs. Average – the best candidate has a willingness to learn new things.
+  * They are outgoing and inquisitive, ready to ask questions and learn! A broad range of experience is a plus
+  * Performance Indicators – Performance will be measured by communication with engineering team, and ensuring that processes are running smoothly
+
+* Top 3 Hard Skills Required + Years of Experience:
+
+  * 1. SQL proficiency – knowledgeable about basic server and database interactions (the more they know about SQL databases the better) | 2+ years of experience
+  * 2. Strong understanding of coding logic - ideally be comfortable writing in at least one of the following: C#, Bash, C, C++, PowerShell, Python, etc | 2+ years of experience
+  * 3. Basic understanding of the different components that make up a computer and how those components interact
+
+* Hard Skills Assessments:
+
+  * Expected Dates – TBD, though as soon as possible
+  * Assessment Process – 2-3 rounds
+  * Candidate Preparation - 2-3 dev team engineers will talk about the process & job, then ask the candidate questions about their SQL experience, hardware memory status and ask the candidate how they would code or automate a process.
+  * There will also me questions on basic computer components
+
+Thanks & Regards,
+
+Gaurav Chaudhary
+
+> Business Integra Inc.
+
+> Direct Number: +1 667 458 0609   Text 786 741 1029
+
+> Gaurav.chaudhary@biitservices.com
+
+> Gaurav Chaudhary | LinkedIn
+
+> www.businessintegra.com
+
+***
+
 ## Golang Support - Remote
 `Date posted on this page: October 9, 2024`
 
@@ -10311,9 +10481,4 @@ Ashwini Teli
 ***
 
 ### June 18, 2024 - Job Opportunity for Lead Solution Architect - Blockchain Financial Services
-<p style="outline: none !important; color: rgb(29, 34, 40); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; font-family: sans-serif;">My name is<span> </span><b style="outline: none !important;">Khayal Abbas</b><span> </span>and I am a<span> </span><b style="outline: none !important;">Staffing Specialist</b><span> </span>at<span> </span><b style="outline: none !important;">Scalable Systems</b>. I am reaching out to you on an exciting job opportunity with one of our clients.<br style="outline: none !important;"><br style="outline: none !important;"><b style="outline: none !important;">To Apply:</b><span> </span>Please submit your resume and cover letter detailing your relevant experience to<span> </span></span></span><a rel="nofollow noopener noreferrer" ymailto="mailto:khayal.abbas@scalable-systems.com" target="_blank" href="mailto:khayal.abbas@scalable-systems.com" style="color: rgb(5, 99, 193); text-decoration: underline; outline: none !important;"><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; font-family: sans-serif; color: windowtext; text-decoration: none;">khayal.abbas@scalable-systems.com</span></b></span></a><span style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; font-family: sans-serif;">.</span></span></p><p class="yiv5308649932MsoNormal" style="outline: none !important; margin: 0cm 0cm 8pt; line-height: 15.6933px; font-size: 11pt; font-family: Calibri, sans-serif; color: rgb(29, 34, 40); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;">Job Summary:<br style="outline: none !important;"><br style="outline: none !important;"></span></b></span><span style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;">We are seeking a Lead Solution Architect with a strong background in blockchain technology and financial services. You will lead a team of solution architects and provide technical leadership in designing and implementing our blockchain-based financial services infrastructure. This role involves close collaboration with product managers, engineers, and business leaders to define the technical roadmap and ensure the successful delivery of products and services.<br style="outline: none !important;"><br style="outline: none !important;"><b style="outline: none !important;">(Contract)<br style="outline: none !important;">Role: - Lead Solution Architect - Blockchain Financial Services<br style="outline: none !important;">Location: NEW YORK 1, NY, Dallas, TX, Jersey City, NJ<br style="outline: none !important;">Client is TCS<br style="outline: none !important;"><br style="outline: none !important;"></b></span></span></p><span style="outline: none !important; color: rgb(29, 34, 40); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"></span><span style="outline: none !important; color: rgb(29, 34, 40); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"></span>
-Technical/Functi006Fnal Skills | Requirements:Bachelor’s degree in Computer Science, Software Engineering, or a related field.8+ years of experience in software development and architecture.Proven track record of leading the design and implementation of complex, scalable, and secure solutions.Strong knowledge of blockchain technology and its applications in the financial services industry.Experience with microservices architecture and cloud-based solutions.Proficiency in programming languages such as Java, C++, or Python.Excellent leadership and communication skills.Ability to collaborate effectively with cross-functional teams.Knowledge of industry regulations and compliance standards.
--- | --
-
-
-<p class="yiv5308649932MsoNormal" style="outline: none !important; margin: 0cm 0cm 0.0001pt; line-height: 15.6933px; font-size: 11pt; font-family: Calibri, sans-serif; color: rgb(29, 34, 40); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;"> </span></b></span></p><p class="yiv5308649932MsoNormal" style="outline: none !important; margin: 0cm 0cm 0.0001pt; line-height: 15.6933px; font-size: 11pt; font-family: Calibri, sans-serif; color: rgb(29, 34, 40); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;">Thanks, with Warm Regards<br style="outline: none !important;"></span></b></span><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;"><br style="outline: none !important;"></span></b></span><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;">Khayal Abbas</span></b></span><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;"><br style="outline: none !important;"></span></b></span><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;">Sr. Technical Recruiter</span></b></span><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;"><br style="outline: none !important;"></span></b></span><span style="outline: none !important;"></span><a rel="nofollow noopener noreferrer" ymailto="mailto:khayal.abbas@scalable-systems.com" target="_blank" href="mailto:khayal.abbas@scalable-systems.com" style="color: rgb(5, 99, 193); text-decoration: underline; outline: none !important;"><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px; color: windowtext; text-decoration: none;">khayal.abbas@scalable-systems.com</span></b></span></a><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; line-height: 14.2667px;"></span></b></span></p><span style="outline: none !important; color: rgb(29, 34, 40); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 13px; font-style: normal; font-varian
+<p style="outline: none !important; color: rgb(29, 34, 40); font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; font-family: sans-serif;">My name is<span> </span><b style="outline: none !important;">Khayal Abbas</b><span> </span>and I am a<span> </span><b style="outline: none !important;">Staffing Specialist</b><span> </span>at<span> </span><b style="outline: none !important;">Scalable Systems</b>. I am reaching out to you on an exciting job opportunity with one of our clients.<br style="outline: none !important;"><br style="outline: none !important;"><b style="outline: none !important;">To Apply:</b><span> </span>Please submit your resume and cover letter detailing your relevant experience to<span> </span></span></span><a rel="nofollow noopener noreferrer" ymailto="mailto:khayal.abbas@scalable-systems.com" target="_blank" href="mailto:khayal.abbas@scalable-systems.com" style="color: rgb(5, 99, 193); text-decoration: underline; outline: none !important;"><span style="outline: none !important;"><b style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; font-family: sans-serif; color: windowtext; text-decoration: none;">khayal.abbas@scalable-systems.com</span></b></span></a><span style="outline: none !important;"><span lang="EN-US" style="outline: none !important; font-size: 10pt; font-family: sans-serif;">.</span></span></p><p class="yiv5308649932MsoNormal" style="outline: none !important; margin: 0cm 0cm 8pt; line-height: 15.6933px; font-size: 11pt; font-family: Calibri, sans-serif; color: rgb(29, 34, 40); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="outline: none !important;"><b st
