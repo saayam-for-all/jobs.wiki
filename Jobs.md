@@ -2,6 +2,128 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## DevOps - Solution architect - Bellevue, WA
+`Date posted on this page: October 16, 2024`
+
+Greetings!
+
+Hope you are doing well.
+kindly go through the Job description and let me know if interested.
+
+* Job Title: DevOps - Solution architect
+* Location: Bellevue, WA
+* Employment type: Long-term contract – C2C /W2
+
+* Job Description:
+
+  * A DevOps architecture refers to the framework or structure used to integrate development (Dev) and operations (Ops) teams, fostering collaboration and automating processes for continuous integration (CI), continuous delivery (CD), and faster, more reliable software deployment. 
+
+* Below are the key components of a typical DevOps architecture:
+
+    * 1. Version Control System (VCS)
+      * Tools: Git, Bitbucket, GitLab
+      * Purpose: Source code management and version control to track changes made by developers.
+    * 2. Continuous Integration (CI)
+      * Tools: Jenkins, CircleCI, Travis CI, GitLab CI
+      * Purpose: Automated testing and integration of code into a shared repository, ensuring new changes are tested and integrated frequently.
+    * 3. Continuous Delivery/Deployment (CD)
+      * Tools: Jenkins, GitLab CI, Spinnaker, ArgoCD
+      * Purpose: Automated deployment of applications to different environments, including production, ensuring every change is deployable.
+    * 4. Configuration Management
+      * Tools: Ansible, Chef, Puppet, SaltStack
+      * Purpose: Automating the configuration of servers and infrastructure, ensuring consistency across environments.
+    * 5. Containerization
+      * Tools: Docker, Podman
+      * Purpose: Packaging applications with all dependencies in lightweight containers to ensure consistency across different computing environments.
+    * 6. Orchestration
+      * Tools: Kubernetes, Docker Swarm, Mesos
+      * Purpose: Managing, scheduling, and scaling containerized applications in clusters of machines.
+    * 7. Cloud Infrastructure/Infrastructure as Code (IaC)
+      * Tools: Terraform, AWS CloudFormation, Azure ARM, Google Cloud Deployment Manager
+      * Purpose: Automating the provisioning and management of cloud infrastructure through code to ensure repeatability and scalability.
+    * 8. Monitoring and Logging
+      * Tools: Prometheus, Grafana, ELK Stack (Elasticsearch, Logstash, Kibana), Splunk, Datadog
+      * Purpose: Real-time monitoring of application performance, infrastructure health, and logs to detect issues proactively.
+    * 9. Security Integration (DevSecOps)
+      * Tools: Snyk, OWASP ZAP, Aqua Security, Clair
+      * Purpose: Integrating security practices in the development process to ensure vulnerabilities are caught and fixed early.
+    * 10. Collaboration and Communication
+      * Tools: Jira, Slack, Confluence, Microsoft Teams
+      * Purpose: Facilitating seamless communication between development, operations, and other teams for tracking issues and project management.
+
+* Example Workflow
+  * 1. Code Commit → Developer pushes code to a Git repository.
+  * 2. CI Pipeline Trigger → Jenkins or GitLab CI automatically runs tests and builds the code.
+  * 3. Artifact Creation → Docker container images are built and stored in a container registry (e.g., Docker Hub or AWS ECR).
+  * 4. CD Pipeline → The deployment pipeline automatically deploys the containerized application to Kubernetes or another cloud environment.
+  * 5. Monitoring & Feedback → Monitoring tools like Prometheus detect anomalies, while logs from ELK Stack provide insights for debugging.
+
+This architecture promotes the "automation of everything" concept, reducing manual intervention and streamlining the software delivery lifecycle (SDLC).
+
+This is for Onshore & the potential for a long-term engagement and growth further.
+
+Thanks & Regards
+
+Akash Chaudhary | Talent Acquisition Lead – North America
+
+> Email: akash.chaudhary@tekishub.com
+
+> Phone: 3024016548 Ext -507
+
+> www.tekishub.com
+
+> linkedin.com/in/akash-chaudhary-26496915a
+
+***
+
+## Software Engineer - McLean, VA/ Richmond, VA/ Plano, TX
+`Date posted on this page: October 16, 2024`
+
+Hello,
+
+I'm Simran from NextGen, and I wanted to discuss an exciting job opportunity with you on behalf of my direct client.
+
+* Job Company: Capital One
+* Title: Software Engineer
+* Location: McLean, VA/ Richmond, VA/ Plano, TX
+* Job Type: Contract
+
+* Key Responsibilities:
+  * Develop, test, and maintain server-side applications using Python, Go, and FastAPI.
+  * Design and implement RESTful APIs and microservices architecture using FastAPI.
+  * Build and optimize scalable cloud-based applications using AWS services such as EC2, Lambda, S3, RDS, and API Gateway.
+  * Work closely with frontend developers to ensure seamless integration of backend services.
+  * Write clean, maintainable, and efficient code, following best practices in software development.
+  * Troubleshoot and resolve issues in existing applications, improving performance and scalability.
+  * Collaborate with the DevOps team to ensure smooth CI/CD pipeline execution.
+  * Conduct code reviews and provide mentorship to junior developers.
+  * Stay updated with emerging technologies and industry best practices to drive continuous improvement.
+
+* Required Skills and Qualifications:
+  * 3+ years of experience in backend development using Python.
+  * Proficiency in Go programming language.
+  * Experience with FastAPI for building APIs and microservices.
+  * Strong knowledge of AWS cloud services, including EC2, Lambda, S3, and RDS.
+  * Experience with containerization and orchestration tools such as Docker and Kubernetes.
+  * Familiarity with databases such as PostgreSQL, MySQL, or NoSQL solutions.
+  * Experience with CI/CD tools such as Jenkins, GitLab CI, or AWS CodePipeline.
+  * Strong problem-solving skills and a passion for delivering high-quality software.
+  * Ability to work in a fast-paced, agile environment with cross-functional teams.
+
+If you are interested, then please call me at 669-333-3059 or you can revert this mail by attaching your updated resume
+
+Thanks & Regards,
+
+Simran Rawat | Technical Recruiter
+
+> Contact No: +1 (669) 333 - 3059
+
+> Email: simran@nextgentechinc.com
+
+> Website: www.nextgentechinc.com
+
+***
+
 ## Data Scientist/ AI/ML - Remote
 `Date posted on this page: October 11, 2024`
 
