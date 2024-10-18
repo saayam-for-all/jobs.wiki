@@ -2,6 +2,122 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Software Engineer - Mountain View, CA
+`Date posted on this page: October 17, 2024`
+
+Hello,
+
+I am Ansh Pratap, a recruiter with Pyramid Consulting, Inc. a leading staffing organization.
+
+* Title: Software Engineer
+* Duration: 6+ Months Contract
+* Location: (Hybrid) Mountain View, CA
+* Pay Rate: 70 - 85/hr. on W2.
+* Employee benefits include but are not limited to, health insurance (medical, dental, vision), 401(k) plan, and paid sick leave as per state regulation.
+
+* Job Description:
+
+  * Client is the world’s largest professional network, built to help members of all backgrounds and experiences achieve more in their careers. Our vision is to create economic opportunity for every member of the global workforce. Every day our members use our products to make connections, Client opportunities, build skills, and gain insights. We believe amazing things happen when we work together in an environment where everyone feels a true sense of belonging, and that what matters most in a candidate is having the skills needed to succeed. It inspires us to invest in our talent and support career growth. Join us to challenge yourself with work that matters.
+
+  * We trust each other to do our best work where it works best for us and our teams. This role offers a hybrid work option, meaning you can both work from home and commute to a Client office, depending on what’s best for you and when it is important for your team to be together.
+
+  * We are looking for a Software Engineer to join our team. In this role, you will develop and operate mission critical services and applications that are used customers and employees worldwide.
+
+* Responsibilities:
+
+  * Lead the technical design, implementation, and deployment of software solutions
+  * Coordinate and lead cross-functional teams, ensuring that projects are successfully executed meeting Client’s standards for quality software engineering
+  * Design and ship high volume of elegant code with foresight to avoid performance, scalability, usability, maintainability, availability and testability issues.
+  * Maintain understanding of latest technologies and tools and leverage them to improve existing products and services.
+  * Identify opportunities within the team for potential leverage and reuse by developing libraries, APIs, and shared services
+  * Assist in the onboarding and ramp-up of new engineers
+  * Contribute towards the definition of product and technical roadmaps
+
+* Basic Qualifications:
+
+  * BA/BS degree in Computer Science or related field
+  * 4+ years of software engineering experience
+
+* Preferred Qualifications:
+
+  * Proven track record of developing large-scale highly available services and systems in either Java or Python or C#/, net.
+  * Working experience in the development as well as consumption of Web Services APIs (JSON / XML / RPC)
+  * Working experience of build systems, databases, and Linux-based infrastructures
+  * Demonstrated understanding of Computer Science fundamentals
+  * Demonstrated understanding of architectural models and technology stack used for developing highly scalable and highly available web applications and systems
+  * Demonstrated communication skills, both written and verbal
+  * Understanding of Agile Software Development methodologies
+
+* Suggested Skills:
+
+  * Developer
+  * Communication
+  * Collaboration
+
+> Note: Please do share an updated copy of your resume in order to proceed further.
+
+Thanks and Regards,
+
+Ansh Pratap Singh
+
+> Step - OJT
+
+> Pyramid Consulting, Inc
+
+> 3060 Kimball Bridge Rd Suite 200, Alpharetta, GA
+
+> Email: Ansh.Singh@pyramidci.com; Desk: (415) 645-4823 Ext.4823
+
+> Web: www.pyramidci.com
+
+***
+
+## Sr. Hadoop Admin - Mount Laurel, NJ
+`Date posted on this page: October 17, 2024`
+
+Hello,
+
+My name is Shruti Kapoor, and I am a Staffing Specialist at GTECH LLC.
+
+* Role: Sr. Hadoop Admin
+* Location: Mount Laurel, NJ- Hybrid
+
+* Job Description:
+
+  * Require Sr. Hadoop Admin who has strong experience to install, configure and setup Hadoop Stack end to end on Azure Cloud and good to have experience in JENKINS & DevOps CI/CD.
+  * Expert in E2E installation, configuration, tuning, and
+  * troubleshooting Hadoop stack, including HDFS, YARN , MapReduce, Hive, HBASE, Spark and other components 
+  * Experience in optimizing Hadoop cluster, ensuring security and reliability of the Hadoop Environment 
+  * Experience in provision and maintain Hadoop clusters in on-premises and must on any of cloud ( Azure , AWS, GCP) 
+  * Experience in monitoring and tuning of Hadoop clusters and optimizing any resources 
+  * Experience in upgrades, patch update, version control
+  * Experience in ETL pipelines and any such troubleshoot is added advantage 
+  * Experience to Automate cluster management using and of such tools like SALT, ANSIBLE, PUPPET, CHEF 
+  * Experience in SQL and NOSQL database is added advantage 
+  * Experience in DevOps JENKINS, containerization is added advantage
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Thanks, and regards,
+
+Shruti Kapoor | Technical Recruiter
+
+> GTECH LLC
+
+> IT and Telecom Staffing | Consulting | Digital Transformation
+
+> Data Analytics and Data Governance | 5G Network Design
+
+***
+
 ## Cloud DevOps Engineer/Lead - Remote
 `Date posted on this page: October 17, 2024`
 
@@ -10355,8 +10471,4 @@ Here’s the Job Description & related details for the role.
   * This role involves managing petabytes of data for machine learning applications and designing and implementing new frameworks to build scalable and efficient data processing workflows and machine learning pipelines. The successful candidate will be responsible for ensuring complete data lineage and legal workflow integration while optimizing performance and scalability. You will also be responsible for monitoring the performance of the system, optimizing it for cost and efficiency, and solving any issues that arise. This is an exciting opportunity to work on cutting-edge technology and collaborate with cross-functional teams to deliver high-quality software solutions. The ideal candidate should have a strong background in software development, experience with public cloud platforms, and familiarity with distributed databases.
  
 * Must Have skills:
-  * 10+ years of experience in software engineering with deep knowledge in computer science fundamentals.
-  * Strong in data structures and algorithms. Must write good quality code with test cases and review PR's in fast faced environment.
-  * Expert in one or more functional or object-oriented programming languages.
-  * Fluent in Python.
-  * Experience or knowledge in distributed data systems like Hado
+  * 10+ years of experience in software engineer
