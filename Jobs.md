@@ -2,6 +2,235 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Sr S/w Engineer - Remote
+`Date posted on this page: October 22, 2024`
+
+Hello,
+
+We have the following job opening. If you are interested, please apply with the link below or respond with your resume to Jake@tansoncorp.com
+
+* W2 - Sr S/w Engineer (Google Cloud, .Net, Cloud Run, GCP Operations Suite, VPCs, Networking) -Remote
+* Job Code: TSM34007746
+* Location:  Minnesota, N/A
+* Duration: 12 months
+
+* Job Description:
+
+  * Duties:
+
+    * This position will be joining our platform engineering team in support of our Google Cloud Platform efforts.
+    * The scope of the work would be to bring on an individual to support our other cloud engineers on the team in establishing golden pathways for engineering teams to leverage to speed up the time to deploy software to our GCP environments.
+    * Specifically, provisioning and deploying backend .NET core services to Google Cloud Run for our client Clinic patient portals.  
+ 
+  * Required:
+
+    * Google Cloud Platform experience, specifically Cloud Run, GCP Operations Suite, VPCs, Networking  
+
+* Preferred:
+
+  * Deploying applications from GitHub enterprise to Google Cloud via CI/CD
+  * Experience with GCP databases and other GCP APIs/services
+  * Working in an agile environment
+  * Experience with .NET core applications
+  * Experience with diagramming Google Cloud and API architectures
+  * Any GCP certifications would be a plus, not required  
+
+* Position Overview: (Major Functions and Non-Essential Functions):
+
+  * We are seeking a Senior Software Engineer to design and build back-end services that support our portfolio of data-centric clinical and analytic applications.
+  * These applications leverage cloud computing, big data, mobile, data science, data warehousing, machine learning using state of the art software development applications and frameworks.
+  * Our Software Engineers ensures that these cloud-based micro-services adhere to uptime and accuracy targets, are resilient, and scale as data volumes and traffic increase.
+  * They work closely with the data engineering, platform, and solutions teams to develop applications as required to benefit our practice and patients.
+  * Works closely with the Product Owners, Product Managers, Architects to translate requirements into code.
+  * Developing services around data warehousing, big data, cloud computing, business intelligence, analytics and machine learning.
+  * Participate in DevOps, Agile, continuous development and integration frameworks.
+  * Programming in high-level languages such as Go, Python, Java etc.
+  * Ensure all appropriate documentation of processes and source code is created and maintained.
+  * Communicate effectively with peers, leaders, and customers throughout the organization.
+  * Participate in expert level troubleshooting and resolve problems through root cause analysis, data and system investigation.
+  * Contributes to design and architecture discussions with Principals and Architects.
+  * Leads targeted cross-functional improvement efforts and mentors more junior software engineers.
+  * Solves complex problems; takes a new perspective on existing solutions.
+  * Work independently with minimal guidance. You may lead projects or project steps within a broader project or have accountability for ongoing activities or objectives.
+  * Act as a resource for colleagues with less experience.
+
+* Skills:
+
+  * Additional Experience and/or Qualifications: (Has Achieved Competency in the Following Areas, Job Knowledge and Additional Considerations)
+  * Preferred qualifications for this position include: â€¢ master's degree in computer science/Engineering or related field.
+  * Ability to use a wide variety of open-source technologies and cloud-based services. â€¢ Experience writing software for the cloud (GCP, AWS, Azure).
+  * Experience in databases, analytics, big data systems or business intelligence products.
+  * Experience building high-performance, highly available and scalable distributed systems. â€¢ Experience developing software for healthcare related industries.
+
+* Education:
+
+  * Minimum Education and/or Experience Required: (Education Requirements and Experience):Required qualifications for this position include: Bachelor's Degree in Computer Science/Engineering or related field with 5 years of experience as noted below; OR an Associate's degree in Computer/Science/Engineering or related field with 7 years of experience. 
+  * Have in-depth knowledge of software engineering with experience coding applications or services in a high-level language (C, C++, Golang, Java, C# etc.) and a basic knowledge of related fields.
+  * Demonstrated problem solving and time management skills. Possesses strong technical aptitude for designing and implementing software solutions.
+  * Experience with modern application development frameworks Knowledge of professional software engineering practices & best practices for the full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations.
+  * Deep hands-on technical expertise, excellent verbal and written communication skills. Experience with Agile software development techniques.
+
+* Schedule Notes:
+
+  * This position will be joining our platform engineering team in support of our Google Cloud Platform efforts.
+  * The scope of the work would be to bring on an individual to support our other cloud engineers on the team in establishing golden pathways for engineering teams to leverage to speed up the time to deploy software to our GCP environments.
+  * Specifically, provisioning and deploying backend .NET core services to Google Cloud Run for our Mayo Clinic patient portals.
+  * Required: -Google Cloud Platform experience, specifically Cloud Run, GCP Operations Suite, VPCs, Networking
+  * Preferred: -Deploying applications from GitHub enterprise to Google Cloud via CI/CD -Experience with GCP databases and other GCP APIs/services -Working in an agile environment -Experience with .NET core applications
+  * Experience with diagramming Google Cloud and API architectures -Any GCP certifications would be a plus, not required
+
+* Required Skills: GOOGLE CLOUD PLATFORM, .NET,
+
+* Additional Skills: CLOUD RUN,
+
+* Hours Per Day: 8.00
+* Hours Per Week: 40.00
+* Pay range: 7 to 6 per hour on W2.
+
+* Application:
+   
+  * if interested in this position, please apply on our career site using the link above. OR please email your updated resume with the below details:
+
+    * Full Legal Name (Including Middle Initial):
+    * Email:
+    * Phone #:
+    * Expected Hourly rate:
+    * Last five digits SSN: 
+    * Month/Day of Birth:
+    * Are you authorized to work lawfully in the United States for any employer without sponsorship:
+    * Will you now, or in the future, require sponsorship (i.e. H-1B visa, etc.) to legally work in the U.S:
+    * If so, are you currently in a period of Optional Practical Training (OPT):
+
+> "In compliance with federal law, all persons hired will be required to verify identity and eligibility to work in the United States and to complete the required employment eligibility verification form upon hire."
+
+Thanks,
+
+Jake
+
+> Jake@tansoncorp.com
+
+***
+
+## DevOps Lead - Dallas, TX
+`Date posted on this page: October 22, 2024`
+
+Hello,
+
+Hope you are doing well today.
+Please review the below job description and let me know if you would like to apply for this position.
+
+* Title: DevOps Lead
+* Location: Dallas, TX (Hybrid)
+* Duration: 6+ months contract
+* W2 Only
+
+* Job Description:
+
+  * Experience: 9+ years
+
+  * This opportunity is for Cloud Engineering role who also have some experience with Infrastructure migrations, this will be a complete hands-on job, with focus on migrating clients' workloads to the cloud, reporting to the Solution Architect/Team Lead and along with that you are also expected to work on different projects for building out the Sitecore Infrastructure from scratch.
+
+  * Highlights: Azure DevOps, AKS, Terraform, APIM, Helm Charts, Azure AD, Azure Storage Accounts 
+
+* Responsibilities:
+
+  * The Cloud Solution Architect/Engineer specializing in migrations is a cloud role in the project delivery cycle with hands on experience migrating customers to the cloud.
+  * Demonstrated experience in cloud infrastructure project deals for hands on migration to public clouds such as Azure.
+  * Strong background in linux/Unix and/or Windows administration
+  * Ability to use wide variety of open source technologies.
+  * Closely work with Architects and customer technical teams in migrating applications to Azure cloud in Architect Role.
+  * Mentor and monitor the junior developers and track their work.
+  * Design as per best practices and insustry standard coding practices
+  * Ensure services are built for performance, scalability, fault tolerance and security with reusable patterns.
+  * Recommend best practises and standards for Azure migrations
+  * Define coding best practices for high performance and guide the team in adopting the same
+ 
+* Skills:
+  * Mandatory:
+    *  6+ Years Experience/ Conceptual knowledge on AWS technologies and tools:S3, Lambda, EC2, VPC, SQS, Cognito, IAM, WAF, Route 53, CloudFront, CloudWatch, Load Balancer, Transit-Gateway, Storage-Gateway, Security-Group, VPN, SES, AWS Transfer Family, AWS Backup Service, Cloud-trail, ECS, EKS and Landing Zone
+    * 5+ Years Experience/ Conceptual knowledge on Azure technologies and tools:Azure AD, Azure Storage Accounts, Azure Virtual Machines, Azure SQL, Recovery Service Vault, Azure Load balancer, Azure Monitor, Azure Public\Private DNS, vNet (Peering) and Azure VPN, WebApps, ARM, CLI
+    *  Experience with cloud migration technologies such as Azure Migrate
+    *  Azure trained / certified architect – Associate or Professional Level
+    *  Understanding of hybrid cloud solutions and experience of integrating public cloud into tradition hosting/delivery models
+    *  Strong understanding of cloud migration techniques and workflows (on premise to Cloud Platforms)
+    *  Configuration, migration and deployment experience in Azure apps technologies.
+    *  High Availability and Disaster recovery implementations
+    *  Experience architecting and deploying multi-tiered applications.
+    *  Experience building and deploying multi-tier, scalable, and highly available applications using Java, Microsoft and Database technologies
+    *  Experience in performance tuning, including the following ; (load balancing, web servers, content delivery Networks, Caching (Content and API))
+    *  Experience in large scale data center migration
+    *  Experience of implementing architectural governance and proactively managing issues and risks throughout the delivery lifecycle.
+    *  Good familiarity with the disciplines of enterprise software development such as configuration & release management, source code & version controls, and operational considerations such as monitoring and instrumentation
+    *  Experience in designing or implementing data warehouse solutions is highly preferred.
+    *  Experience in automation/configuration management using Puppet, Chef, Ansible, Saltstack, Bosh, Terraform or an equivalent.
+    *  Experience with source code management tools such as GitHub, GitLab, Bitbucket or equivalent
+    *  Solid understanding of networking and core Internet Protocols such as TCP/IP, DNS, SMTP, HTTP and routing in distributed networks.
+    *  A working understanding of code and script such as: PHP, Python, Perl and/or Ruby.
+    *  A working understanding with CI/CD tools such as Jenkins or equivalent
+    *  A working understanding of scheduling and orchestration with tools such as: kubernetes, Docker swarm or equivalent
+
+Thank You,
+
+Bhupender Singh | Senior Technical Recruiter
+
+> E: bhupender.s@worknovas.com | P: +1 (512) 325-0113                    
+
+> WorkNovas Technologies
+
+> 701, Tilery Street Unit 12, Austin, TX.
+78702
+
+***
+
+## Lead Software Engineer with ROR - Wilmington, DE / Baltimore, MD / Charlotte, NC / Dallas, TX / New York, NY and Evansville, IN
+`Date posted on this page: October 22, 2024`
+
+Hi,
+
+* Hope you are doing well.  We are looking for a Lead Software Engineer with ROR in Wilmington, DE / Baltimore, MD / Charlotte, NC / Dallas, TX / New York, NY and Evansville, IN (Hybrid) - Contract with one of our clients. If you are available and interested, then please reply to me with details below the Job Description along with your updated resume in Word format.
+
+* Please give me a call back at Desk: 609-333-9000 Ext: 63 or you can E-Mail me at sravan.kumar@softcomsystems.com
+
+* Position: Lead Software Engineer with ROR
+* Locations: Wilmington, DE / Baltimore, MD / Charlotte, NC / Dallas, TX / New York, NY and Evansville, IN (Hybrid)                                                                               
+* Duration: Contract
+
+> Note: Need Senior consultants from East coast and Who can go travel occasionally.
+
+Job Description:
+
+* What we want you to do:
+
+  * Lead development and maintenance of complex web-based applications & enterprise systems based on Typescript, Angular, NodeJS. Ruby, and Ruby on Rails.
+  * Develop target state technology that modernizes core lending platform services leveraging GraphQL with Apollo Client, Server, and Router, BPMN using Camunda v8, and Event-Driven Architecture using Kafka on AWS.
+  * Demonstrate courage - be willing to take a position to advance design and implementation decisions. Capable of principled pushback with both peers and superiors.
+  * Continuously enhance and optimize code quality, scalability, security, and 
+performance.
+  * Create clean, maintainable, and well-documented code adhering to best practices and coding standards.
+  * Write automated tests and conduct thorough testing to deliver high-quality, shippable software every sprint.
+  * Collaborate with product owners, user experience designers, and other team members contributing to the product development process, actively participate in discussions and development ceremonies, propose technical solutions, and translate them into working software.
+  * Collaborate with DevOps teams to deploy and maintain applications into the Production environment.
+  * Stay up to date with industry trends, emerging technologies, and best practices to continuously improve development processes and skills:
+  * Have a strong bias for action and learning by doing mindset.
+  * Thrive working in a fast-paced environment.
+
+> The position could be extended.
+
+* TOP 3 SKILLS:
+  * Engineering/technical leadership, AWS, modern web application technologies (NodeJS, Typescript, Angular, Ruby, Ruby on Rails), GraphQL
+
+Thanks & Regards,
+
+Sravan Kumar | Technical Recruiter
+
+> Softcom Systems, Inc. |104 Tamarack Circle, Skillman NJ 08558
+
+> Desk: 609-333-9000 Ext: 63 | Email: sravan.kumar@softcomsystems.com
+
+> Website: www.softcomsystems.com | LinkedIn
+
+***
+
 ## Software Engineer - Mountain View, CA
 `Date posted on this page: October 17, 2024`
 
@@ -10365,110 +10594,4 @@ Best Regards,
 
 Ankur Bhatnagar
 
-Recruitment Lead
-
-> Direct: 510-456-0911
-
-> ankur.bhatnagar@agamasolutions.com
-
-> www.agamasolutions.com| www.agilocity.ca
-
-***
-
-## Java architect
-`Date posted on this page: June 25, 2024`
-
-Kindly find the Job Description below.
- 
-* Java architect
-* Only fulltime (Remote)
-* Certification:- Please share Java or AWS solution Architect certified candidates                                                                                                   
- 
-* We need JAVA Architect with Sprint Boot & Micro-Services background.
-* Should be good at basics of architecture and java programming
-* Able to articulate well on modern database choices.
-* Design principles.
-* Person has to be Hands on with coding.
-* Must have experience with green field project i.e. Build project from scratch.
-* Able to articulate well for some of transformation strategies related to session management and microservices.
-* Should have experience on required modern high-performance patterns like NIO and reactive programming.
-* RDBMS and NoSQL related technologies
-* Able to articulate distributed session
-* Should Financial industry level knowledge
-* Candidate should have banking or financial domain experience.
-
-Warm Regards,
-
-Riya Sharma
-
-Sr. Executive-Talent Acquisition
-
-> [Riya.sharma@tekshapers.com](mailto:Riya.sharma@tekshapers.com)
-
-> Tekshapers Inc 850 Stephenson Hwy, Suite 205, Troy, MI 48083 (W): (248 306 8448)
-
-***
-
-## Java Tech lead - Hybrid(2 days onsite at the local Deloitte office)
-`Date posted on this page: June 25, 2024`
-
-Exciting opportunity with one of our direct clients. Please find the job description below.
-* Job Title: Java Tech lead
-* Job Location: Hybrid(2 days onsite at the local Deloitte office)
-* Job Duration: 12+ Months(2096 hours)
-* Job Id: DLTJP00036126
-* Only W2 Candidates
-> Candidates need to work as per central time zone
-
-* Tech lead (Java FW3 & FW4 + Peoplesoft):               
-  * Experience level: 10 years
-  * 3 Month CTH position
-  * Contractor required to work in Central time
-  * Billing will start on client onboarding completion
-  * This is a HYBRID position requiring 2 in-office days at candidate’s local Deloitte office per week. Travel costs are not reimbursable. 
-Key skillsets:
-  * At least ten years of technical experience with solid analytical skills in the roles of techno-functional lead
-  * Technical expertise with Java technologies (Java, SpringBoot, Microservices Architecture, SQL, ReactJS, Kafka, Azure)
-  * Good knowledge in peoplesoft technologies
-  * Working knowledge of some of the legacy technologies like JSP, Servlets, Ajax, JavaScript etc.
-  * Solid familiarity with a variety of log tracing tools like Splunk, Dynatrace etc.
-  * In-depth understanding of relational database systems (Oracle, DB2)
-  * Outstanding analytical and problem-solving skills
- 
-* Responsibilities:
- 
-  * Lead a team of developers & support testing team members to design, develop, validate and maintain applications
-  * Collaborate with relevant stakeholders & SMEs to understand requirements and translate them into solution that meet the acceptance criteria
-  * Showcase strong analytical skills for reverse engineering existing systems in order to map current state processes
-  * Be a thought leader to bring in a perspective while participating in technical design meetings to offer design & implementation suggestions
-  * Experience with Open System development skills such as Java, JEE (HTML, JavaScript, JSP, Servlets, Struts), Microservices (Spring Boot, Spring JPA, REST, JSON), SpringBatch, JUnit, React, SQL are required.
-  * Strong experience with API development (with knowledge of latest features)
-  * Working knowledge & hands-on experience with Microservices Architecture
-  * Working experience with Project Management tools & techniques
-  * Working knowledge with message streaming infrastructure – Kafka (Nice to have)
-
-Thanks! 
-
-Shivam
-
-***
-
-## Software Engineer III - Cupertino, CA, 95014 (Hybrid)
-`Date posted on this page: June 24, 2024`
-
-Greetings from Intelliswift!
- 
-For one of our esteemed clients, we are looking to fill a Software Engineer III role based out of Cupertino, CA, 95014 (Hybrid). Duration of the engagement is 3+ months contract with high possibility of extension.
- 
-Here’s the Job Description & related details for the role.
- 
-* Job Title: Software Engineer III
-* Location: Cupertino, CA, 95014 (Hybrid)
-* Job Type: 3+ months
-> Note: This is W2 role, we can not do C2C or 1099.
- 
-* Job Description:
-  * This role involves managing petabytes of data for machine learning applications and designing and implementing new frameworks to build scalable and efficient data processing workflows and machine learning pipelines. The successful candidate will be responsible for ensuring complete data lineage and legal workflow integration while optimizing performance and scalability. You will also be responsible for monitoring the performance of the system, optimizing it for cost and efficiency, and solving any issues that arise. This is an exciting opportunity to work on cutting-edge technology and collaborate with cross-functional teams to deliver high-quality software solutions. The ideal candidate should have a strong background in software development, experience with public cloud platforms, and familiarity with distributed databases.
- 
-* Must Have skills:
-  * 10+ years of experience in software engineer
+Recruitme
