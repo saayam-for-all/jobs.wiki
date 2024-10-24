@@ -2,6 +2,107 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Cloud DevOps Engineer - Newport Beach, California, OR Omaha, Nebraska
+`Date posted on this page: October 23, 2024`
+
+Greetings,
+
+Hope you are doing great, I wanted to let you know about this great job opportunity Cloud DevOps Engineer here in Newport Beach, California, OR Omaha, Nebraska On a Contact If this position interests, you then please forward updated resume with the expected hourly rate enabling me to call you for the next step in the process.
+
+* Job Title: Cloud DevOps Engineer
+* Location: Newport Beach, California, OR Omaha, Nebraska
+* Duration: 6+ Months
+* Type: Contact
+
+> Note: Exclusive Role,Interview Times Set.Must be able to work hybrid (1-2 days/week) in either the Newport Beach, CA location or Omaha, NE 
+
+* Job Description:
+
+  * We’re actively seeking a talented Sr Cloud Engineer to join our Cloud DevOps Team in Newport Beach, CA or Omaha NE. This role is hybrid.
+  * We believe in empowering our employees to get work done both in and out of the office.
+  * As a Sr Cloud Engineer you’ll move Pacific Life, and your career, forward by building the cloud foundation used by a variety of application development teams.
+  * You will fill a role that sits on a team of 6 people people in PL Technology, Corporate Division.
+  * Your colleagues will include other Cloud Engineers, SecOps and Cloud Operations professionals. 
+
+* How you’ll help move us forward:
+
+  * Collaborate with Application Developers, Cloud Engineers and Architects to determine the appropriate Cloud Services that will meet the business requirements.
+  * Configure cloud services, including establishing and/or communicating strategies for networking (VPCs, VPCEs, Access Points), security groups, roles and policies.
+  * Create runbooks and ensure the operational readiness of the delivered solution has been met.
+  * Build operational services and solutions to ensure Cloud accounts are secure, monitored, data is protected, and systems & services are recoverable in the event of a failure with the Cloud provider.
+  * Ensure security of all assets in the cloud by integrating security best practices for shared secrets, key rotation, and other security requirements. Work with our corporate security team to enforce policies and deploy cloud security tools to protect and monitor access
+  * Work within a Scrum team to prioritize and organize work efforts
+  * Ensure end-to-end availability and performance of mission critical services and build automation to prevent problem recurrence; eventually automate response to all non-exceptional service conditions
+  * Experienced with CI/CD pipelines and train application owners on building Azure ADO CI/CD pipelines for their application code
+  * Build IaC using scripting such as Terraform and ability to train others.
+  * Collaborate with other infrastructure, information security, application and support teams, reviewing design and test plans. Work with architects and other engineers to determine potential gaps and alternative solutions
+  * Think outside the box to deliver stable, reliable, secure and efficient solutions to drive core technology and digital transformation systems.
+  * Mentor others in the principles and best practices of cloud-native architecture and design, implementation strategies and software development methodologies
+  * Communicate complex details in a way that people can understand
+  * Serve as an expert within the organization. Interpret internal or external business issues and recommend process, product, or service improvements
+Tech & Tools You’ll Use Agile methodology, Amazon Web Services, Ansible, Terraform, CyberArk, Azure DevOps Pipelines, Programming languages such as Python, Java, Node.JS 
+
+* The experience you bring:
+
+  * 4+ years experience in an applicable cloud, DevOps, SecOps or software engineering role
+  * 4+ years hands-on experience in building cloud infrastructure or cloud-native applications via IaC, preferably in AWS.
+  * Minimum of 2 AWS certifications, excluding AWS Practitioner
+  * Experience with AWS services such as: EC2, EBS, EFS, S3, Glacier, ECR, ELB, Lambda, Fargate, Auto Scaling, Cost Explorer, System Manager, Trusted Advisor, RDS, Redshift, CloudTrail, CloudWatch, Cost Optimization and overall AWS account management.
+  * Experience with Linux: CentOS, RedHat, AL2, Ubuntu and Windows OS.
+  * Experience scripting using Terraform, Python, JSON and/or Cloudformation.
+What makes you stand out:
+  * BS in Computer Science and/or Engineering, or equivalent experience and 
+certifications.
+  * Experience with CloudGuard Dome9, Imperva, Terraform,/TFE, Azure ADO, Ansible, CyberArk products, Splunk, SonarQube, Qualys and Logic Monitor.
+
+Thanks,
+
+Vinay Maddi
+
+> Saxon Global Inc.
+
+> Ph.no: 9725287422,EXT:223
+
+> a: 1320 Greenway Dr, Ste 460 Irving TX-75038
+
+> w: www.SaxonGlobal.com e: vinay@saxonglobal.com
+
+***
+
+## Software Engineer III - Remote
+`Date posted on this page: October 23, 2024`
+
+Dear,
+
+* Client: Apple
+* Role: Software Engineer III
+* Position: 12+ Month Contract Location -100% Remote
+
+* Job Description:
+
+  * We are seeking a highly skilled Server Software Engineer to join our dynamic team. 
+  * This role will focus on designing, building, and maintaining large-scale distributed systems to support the end-to-end machine learning (ML) lifecycle. 
+  * The server engineer is responsible for design and implementation of existing micro services written in GoLang and Python.  
+
+* Qualifications:
+
+  * 1. Proficiency in programming languages such as Python, Java, or Go,
+  * 2. Experience with developing REST APIs in complex distributed systems
+  * 3. Familiarity with Database (SQL or NoSQL), and message queue such as Kafka.
+  * 4. Experience with Cloud platform such as AWS and containerization technology such as Docker and Kubernetes.
+
+Thanks,
+
+Gaurav | Sen Technical Recruiter
+
+> 510-370-4484
+
+> gaurav.sen@intelliswift.com
+
+> 9600 Balentine Dr., Suite 200 Newark, CA 94560
+
+***
+
 ## Sr S/w Engineer - Remote
 `Date posted on this page: October 22, 2024`
 
@@ -10215,383 +10316,4 @@ Only citizens, GC, GC-EAD Holders with more than 8 years of experience, willing 
   * Develop/Integrate security protection mechanisms for AI systems, to protect customer data and detect/prevent from cyber-attacks (e.g., injection attacks, etc.). 
   * 5+ years of work experience in the Security domain engineering/integrating solutions and consulting with product teams on the security architecture. 
   * 3+ years of experience and in-depth knowledge of any one major cloud platform (e.g., AWS, Azure, GCP) and containerized deployments  
-  * Proficiency in architecting security controls in Cloud environments (Azure, AWS or GCP) and containerized technologies. 
-  * Hands-on work experience with Machine Learning, Deep Learning, or Artificial Intelligence.
- 
-Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
- 
-* Full Name:
-* Current Location:
-* Yearly rate on W2:
-* Work Authorization:
-* Earliest Available date to start:
-* Date and times available to interview:
-* Two Professional References:(Preferably Supervisory references):
-
-Best Regards,
-
-Henna Zainab
-
-> 6365651092
-
-> [Henna@proit-inc.com](mailto:Henna@proit-inc.com)
-
-***
-
-## Java Backend with Strong React - Irvine, CA (Onsite)Local Only
-`Date posted on this page: June 28, 2024`
-
-My name is Deepika and I am a Staffing Specialist at Tekishub Consulting Services. I am reaching out to you on an exciting job opportunity with one of our clients.
- 
-* Position: Java Backend with Strong React
-* Location: Irvine, CA (Onsite)Local Only
-* Duration : Long Term contract
-* Experience : 10+ Years
- 
-* Must Have Skill: 
-  * Core Java with backend, React, AWS, CI/CD Pipeline.
- 
-* Description:
-  * Communicate with the tech lead, to understand the technology thoroughly.
-  * 10+ years of experience in design and development of Microservice using java with Spring-Boot and REST API
-  * experience as backend on microservices , spring boot.
-  * Develop and maintain applications as requested by business by performing code changes using ReactJS following React reusable component,       
-  * React optimization techniques for faster performance.
-  * Implement custom React Hooks for form validation and used React Router for navigation.
-  * Implement React Lazy Loading Feature to improve the application performance by reducing the initial load time.
-  * Optimized components for maximum performance across a vast array of web capable devices and browsers.
-  * Execute CICD pipeline.
-
-Warm Regards
-
-Deepika Verma
-
-> TekisHub Consulting Services Pvt Ltd
-
-> 1000 N West St, Wilmington, DE 19801
-
-> Desk: 302 352 9461 EXT - 522
-
-> Email Id: [deepika.v@tekishub.com](mailto:deepika.v@tekishub.com)
-
-> LinkedIn: https://www.linkedin.com/in/deepika-verma-0a3341214/
-
-***
-
-## Lead AWS Onsite Engineer – Boston, MA
-`Date posted on this page: June 28, 2024`
-
-* Job Title: Lead AWS Onsite Engineer
-* Hybrid – Boston, MA
-* Contract
-
-* Experience Required:
-  * Infrastructure Design, DevOps and Security:
-      * Over 5 years in Design and Develop AWS Services including AWS
-Outposts setup, configuration security controls, access policies, and
-encryption mechanisms for on-premises and for AWS services.
-      * Design and Develop AWS data storage and compute resources (such as
-EC2) for workloads running on AWS Outposts.
-      * Experience in the lead in implementing CI/CD (Continuous
-Integration/Continuous Deployment) practices.
-      * Design code onto AWS Outposts and other AWS Services, streamlining
-the development and deployment process.
- 
-  * Data Integration Experience:
-      * Collaborate with the architecture team to standardize applications for data
-integration to the cloud.
-      * Proven technical expertise on AWS services and assist in the migration
-process.
- 
-  * Monitoring and SLA Management:
-      * Design and implement robust monitoring tools for continuous tracking of
-Service Level Agreements (SLAs).
-      * Proactively identify performance bottlenecks, troubleshoot issues, and
-optimize AWS resources
- 
-* Responsibilities:
-  * Team Leadership and Mentorship:
-      * Lead the offshore team members in a collaborative environment for
-financial industry encouraging knowledge sharing and skill development
-within the team.
-      * Ensure compliance with financial industry and best practices related to
-AWS Services and experience in integrating on-prem and cloud resources
- 
-  * Code Reviews and Best Practices:
-      * Conduct thorough code reviews, emphasizing coding standards, best
-practices, and maintainability.
-      * Collaborate with developers to improve code quality and efficiency.
- 
-* Qualifications:
- 
-  * Bachelor’s degree in Computer Science, Information Technology, or related field.
-  * AWS certifications (e.g., AWS Certified Solutions Architect, AWS Certified
-DevOps Engineer) preferred.
-  * Strong experience with AWS services, including Outposts, EC2, S3, Lambda,
-and RDS.
-  * Proficiency in scripting languages (Python, Bash, etc.) and infrastructure as code
-(Terraform, CloudFormation).
-  * Excellent communication skills and the ability to work effectively in a collaborative
-environment.
-
-Thanks & Regards
-
-Razeen Khan
-
-> Talent Acquisition Associate 
-
-> +1-551-270-5009/+1-201-815- 5544
-
-> [m.razeen@keasis.com](mailto:m.razeen@keasis.com)
-
-> [linkedin.com/in/razeen-khan- 702183171](https://www.linkedin.com/in/razeen-khan-702183171)
-
-***
-
-## Ruby on Rails Integration Engineer - Chicago, IL (Hybrid)
-`Date posted on this page: June 28, 2024`
-
-Immediate Need – Ruby on Rails Integration Engineer - Chicago, IL – Hybrid - 6 months with possibility of extension
- 
-* Ruby on Rails Integration Engineer
-* Chicago, IL - Hybrid (2 to 3 days/week in client office per week)
-* 6 months with possibility of extension
- 
-* Job Description:
-  * 3+ years of experience in leading a team of engineers.
-  * 10+ years of development experience with at least 3+ years’ experience in Ruby and Ruby on Rails.
-  * Proficient in REST API
-  * Experience in system integration and / or backend software development.
-  * Strong interpersonal and client communication skills.
-  * Understanding of clean code and testing principles.
-  * Experience working with a Linux- and AWS-based environment.
-  * Proven resilience to handle challenges and solve complex client problems.
- 
-* Nice to have:
-  * Experience in system integration roles as part of an enterprise software implementation in a cloud-based environment.
-  * Familiarity with GraphQL API.
-  * Prior experience in workforce management solutions.
-  * Prior experience working with Quick Service Restaurant and/or Retail industries.
- 
-* Role & Responsibility:
-  * Be an integral part of our team responsible for implementation of the client platform for our large enterprise clients.
-  * Lead, coach and mentor a team of Integration Engineers in US.
-  * Understand client's business processes and technology environment.
-  * Lead technical discovery sessions with the clients to understand system and data integration requirements in collaboration with client's technology and operations teams.
-  * Integration architecture and specifications definition and documentation for the client.
-  * Estimation of integration efforts to support implementation planning process.
-  * Configure / customize platform and integrate with client's systems as per the defined integration approach.
-  * Develop a deep understanding LIFELENZ data model and data integration frameworks.
-  * Develop integrations with client’s systems for movement of data to / from client environments.
-  * Work with other teams to diagnose and improve overall data processing efficiency.
-  * Collaborate with client's internal technology teams and external partners to ensure timely completion of implementation projects.
-  * Serve as primary point of contact for any technical queries from the clients.
-  * Review, scoping and estimation for new integrations / ongoing integration changes.
-  * Develop and deploy ongoing enhancements and defect fixing as part of the implementation and testing process.
-  * Onboard new stores and rollouts to users.
-  * Support production incidents / defects.
-
-Best Regards,
-
-Kevin Pietersen - Resource Development Manager
-
-> Consulting Knights, Inc
-
-> Direct:  609-357-9397 extension 117
-
-> [kevin.pietersen@consultingknights.com](mailto:kevin.pietersen@consultingknights.com)
-
-***
-
-## Software Engineer III - Cupertino, CA- Hybrid
-`Date posted on this page: June 27, 2024`
-
-Greetings from Intelliswift!
-
-For one of our esteemed clients, we are looking to fill a “Software Engineer III” based out of Cupertino, CA (Hybrid).   Here’s the Job Description & related details for the role. Kindly provide your most recent resume and inform me of your availability today, if interested to apply.
- 
-* Software Engineer III
-* Job Ref: 33417682
-* 3+ months contract
-* Cupertino, CA- Hybrid
-(Tue, Wed & Thu onsite)
-* No Corp-Corp please
- 
-* Key Skills
-  * 7+ years’ experience
-  * Data pipelines
-  * Expertise in Python
-  * AWS
-  * S3/EKS
-  * Spark
-  * Airflow
-  * Kafka
-  * Data structures
-  * Algorithms
-  * Nice to have- Experience in Datahub OpenSource project is a plus
- 
-* This role involves managing petabytes of data for machine learning applications and designing and implementing new frameworks to build scalable and efficient data processing workflows and machine learning pipelines. The successful candidate will be responsible for ensuring complete data lineage and legal workflow integration while optimizing performance and scalability.
-* You will also be responsible for monitoring the performance of the system, optimizing it for cost and efficiency, and solving any issues that arise. This is an exciting opportunity to work on cutting-edge technology and collaborate with cross-functional teams to deliver high-quality software solutions.
- 
-* The ideal candidate should have a strong background in software development, experience with public cloud platforms, and familiarity with distributed databases.
- 
-* 7+ years of experience in software engineering with deep knowledge in computer science fundamentals. 
-* Strong in data structures and algorithms. Must write good quality code with test cases and review PR's in fast faced environment. 
-* Expert in one or more functional or object-oriented programming languages 
-* Fluent in Python
-* Experience or knowledge in distributed data systems like Hadoop, Spark, Kafka or Flink. 
-* Experience or knowledge in public cloud is a big plus, preferably AWS. 
-* Strong collaboration and communication (verbal and written) skills
-* Experience in Datahub OpenSource project is a plus
-
-Thanks
-
-Satya Mishra
-
-> Intelliswift Software Inc
-
-> 510-370-2582
-
-***
-
-## Java Developer - Quincy, MA and Princeton, NJ
-`Date posted on this page: June 27, 2024`
-
-* Position: Java Developer
-* Location: Quincy, MA and Princeton, NJ
-* Duration: Fulltime
- 
-* Job Description:
- 
-  * Designing and developing applications using the Java EE platform.
-  * Experience with Java EE components, Spring, Spring Boot Frameworks and Microservices Skills.
-  * Handling Large data in azure and databricks.
-  * Identify opportunities to improve existing Java code.
-  * Experience in developing REST API.
-  * Design, deploy, and manage scalable applications using Kubernetes.
-  * Collaborate with DevOps and development teams to streamline CI/CD pipelines.
-  * Monitor the health of Kubernetes clusters and troubleshoot any issues.
-  * Should have experience working in Agile Methodology.
-  * Good Communication and Stakeholder management skills is must.
-  * Experience in Financial Industry with some risk background.
- 
-* Diverse Lynx LLC is an Equal Employment Opportunity employer. All qualified applicants will receive due consideration for employment without any discrimination. All applicants will be evaluated solely on the basis of their ability, competence and their proven capability to perform the functions outlined in the corresponding role. We promote and support a diverse workforce across all levels in the company.
-
-Please advise your interest in exploring this opportunity.
-
-Sincerely Yours,
-
-Shubham Arora
-
-> Diverse Lynx, LLC
-
-> 300 Alexander Park Suite # 200
-
-> Princeton, NJ 08540
-
-> Tel: (732) 452-1006 Ext.407
-
-> [shubham.arora@diverselynx.com](mailto:shubham.arora@diverselynx.com)
-
-> [www.diverselynx.com](http://www.diverselynx.com/)
-
-***
-
-## AWS DevOps Lead - Sunnyvale, CA
-`Date posted on this page: June 27, 2024`
-
-* Position: AWS DevOps Lead
-* Location: Sunnyvale, CA(Need Local Candidate) (Hybrid – 2-3 days onsite)
-* Duration: Contract
-
-> Second round will be for ~2 hours in-person discussion including deep dive into Jenkins, EKS.
-* Job Description:: 
-
-
-  Must Have:
-
-  * Shell scripting and Python scripting
-  * DevOps (AWS)
-  * Jenkins for monitoring and automate data backup on Cassandra and Mongo clusters.
-  * Design and Automate the process of installation and configuration of secure Apache Cassandra and Mongo clusters using Ansible.
-  * Create instances using Terraform in AWS
-  * AWS EKS cluster knowledge
-  * Prometheus and Grafana monitoring.
-  * Knowledge in AWS to day-day activities
-  * Basic understanding of Kafka/Spark - infra wise
-
-  Good to Have:
-  * Performance testing and benchmark the results.
-
-Thanks and Regards
-
-Sugandhi Gupta
-
-Team Lead Recruitment
-
-> Direct Number :: 6092831904
-
-> Email: sugandhi.g@nityo.com
-
-> www.nityo.com
-
-> Nityo InfoTech Corp.
-666 Plainsboro Road, 
-Suite 1285,
-Plainsboro, NJ 08536
-
-***
-
-## React Native Consultant - Hoboken, NJ || Bentonville, AR || Sunnyvale, CA
-`Date posted on this page: June 25, 2024`
-
-Please review the job description below. Kindly forward your updated resume for immediate consideration if this position is not of your interest. Feel free to forward this job specification to your network who might be a good fit.
- 
-* Job Title: React Native Consultant
-* Location: Hoboken, NJ || Bentonville, AR || Sunnyvale, CA
-* Duration: 12+ Months Contract
-* Job Type: Long Term W2 Contract
- 
-> Note: Hybrid
- 
-* Job Description
-  * Auth Flow Navigation, App Distribution etc.
-  * Coding problem with a lot of hints/help and able to implement the infinite scrolling part due to time constraint.
-  * React Native is an open-source mobile application framework created by Facebook, Inc. It is used to develop applications for Android, iOS, Web and UWP by enabling developers to use React along with native platform capabilities
- 
-* Skills:
-  * 5 to 7 years of professional experience as hands-on Front-End Engineer on Android/iOS
-  * Expert in Android/iOS Mobile App Development with React Native technologies
-  * 3 years of experience in JavaScript and React Native/Redux
-  * Familiarity with OOP design principles
-  * Experience with third-party libraries and APIs
-  * Superior analytical skills with a good problem-solving attitude.
-  * Ability to perform in a team environment
-  * Strong oral and written communication skills
-  * Ability to interpret and follow technical plans
-  * Understanding of CI/CD, Unit testing and deterministic functional testing, End to End automation
-  * Just to reiterate, I will mention our process below.
- 
-* If you are Interested, please send me updated resume with few details in below format
- 
-  * Legal Full Name	
-  * Contact Number:	
-  * Email address:	
-  * SSN Four Digits	
-  * Birth Month & Day:	
-  * Visa with Validity:	
-  * $ W2 Rate:	
-  * Current Location:	
-  * Overall IT Experience	
-  * Education Details	
-  * LinkedIn Profile URL	
-  * Willing to Relocate	
-  * Current Project: (Working/Completed)	
-  * Any 2nd Round Interviews/Pending offers:	
-  * Reason For Change	
-
-Best Regards,
-
-Ankur Bhatnagar
-
-Recruitme
+  * Proficiency in architecting security controls in Cloud environments (Azure, AWS or GCP) and containerized technologies
