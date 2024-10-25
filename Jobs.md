@@ -2,6 +2,131 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Technical Lead – Spark Streaming Lead (Postgres SQL, Kafka) - Remote
+`Date posted on this page: October 24, 2024`
+
+* Role: Technical Lead – Spark Streaming Lead (Postgres SQL, Kafka)
+* Position: Contract to hire
+* Location: Remote (only prefer EST Zone)
+
+* Job Description:
+
+  * 10 +years Design and implement efficient data handling system based off Postgres or Spark tech stack.
+  * Experience investigating/troubleshooting & resolving PostgreSQL performance issues, SQL query tuning and optimization.
+  * Experience in Database Administration, specifically in PostgreSQL.
+  * Perform and oversee tasks such as writing scripts, calling APIs, and writing SQL queries.
+  * Implement data stores that support the scalable processing and storage of our high-frequency data.
+  * Hands-on experience with data cleaning, visualization, and reporting
+  * At least 4 years of relevant experience with real-time data stream platforms such as Kafka and Spark Streaming
+  * Experience working in an agile environment.
+  * Familiarity with the Hadoop ecosystem
+  * Experience with platforms such as MapReduce, Spark, Hive
+  * Experience with AWS is required.
+  * Excellent analytical and problem-solving skills
+Excellent communication and interpersonal skills
+
+Thank you,
+
+> Nikhil Tyagi | Technical Recruiter
+
+> ntyagi@xchangesoft.net
+
+***
+
+## Lead Software Engineer - Java/Azure/Microservices - Chicago, IL
+`Date posted on this page: October 24, 2024`
+
+Hello,
+
+Greetings of the day!!
+we have an excellent job opportunity with one of our clients. Please go through the below job description and if you are interested, please share your updated resume to proceed further. Thank you!!
+
+* Job Title: Lead Software Engineer - Java/Azure/Microservices
+* Location: ONSITE 3 days per week in Chicago, IL (Downtown)
+* Duration: 2 Years
+* Type: Only on W2
+
+* Required Skills:
+
+  * 11+ years professional experience Expertise in Azure Cloud, Java, Spring Boot, Microservices, API Security, and Kafka or Event Bus (no flex) Azure Certifications are highly preferred.
+
+* Job Description:
+
+  * We are seeking 3 Senior or Lead Engineers with strong experience in Devops and Azure Cloud Computing.
+  * Responsible for the analysis, design and development of scalable software solutions across the full secure software development life cycle – from conception to deployment.   
+  * Should be well familiar with CI/CD pipelines.  Knowledge of full secure software development lifecycle.
+  * Analytical and problem-solving skills. A positive goal-oriented attitude with a focus on delivery.
+  * Exp in REST API, Azure Functions, Event Consumer/Producer apps. Should know integration patterns with Azure services like APIM, Event hub, Key Vault, App config
+
+* REQUIRED EXPERTISE:
+
+  * Java
+  * Azure deployments
+  * Azure Functions
+  * Bus Architecture/Event Driven programming skills: Event Hub, Kafka
+  * General familiarity with database technologies such as MySQL, Oracle, Redis, and MongoDB.
+  * Competent using GIT based source code management tools.
+  * Cloud Deployment
+  * Knowledge of .Net a plus
+  * Knowledge on Kubernetes a plus
+  * Knowledge on secupi a big advantage
+﻿
+* Tasks and Responsibilities:
+  * Design and develop integration approaches for various Azure resource
+  * Design detailed technical solutions using the best available technologies
+  * Design, develop and unit test components as defined above
+  * On the technical side, work with architects, designers and enterprise framework groups on the best solution for both business and IT
+  * Ensure that non-functional requirements such as security, performance, maintainability, scalability, usability, and reliability are being considered when architecting solutions.
+
+Thanks & Regards,
+
+> Bala Sunil
+
+> Saxon Global Inc.
+
+> bala.s@saxonglobal.com
+
+> 972-699-5676 X 243
+
+> linkedin.com/in/sunilkumpati
+
+> www.saxonglobal.com
+
+> Greenway drive, suite 460,
+Irving,TX 75038.
+
+***
+
+## Senior, Software Engineer (Full Stack) - Sunnyvale, CA
+`Date posted on this page: October 24, 2024`
+
+Hi,
+
+* Position: Senior, Software Engineer (Full Stack)
+* Location: Sunnyvale, CA (Hybrid-2 days Onsite 3 days remote)
+* Duration: 12+ Months Contract C2C
+* Visa: USC and GC
+ 
+* What you will bring:
+
+  * Experience programming in an object-oriented language (Java or Scala).
+  * Experience developing large scale systems using a microservice architecture.
+  * Experience in frameworks such as Spring Boot, Play.
+  * Experience in implement user interfaces using ReactJS
+  * Experience in containerization and orchestration technologies like Docker, Kubernetes etc.
+  * Experience in creating and maintaining data processing workflows with tools including Airflow or Oozie.
+  * Experience working in AdTech with demonstrated knowledge of the AdTech business.
+  * Experience developing techniques to ascertain correctness of data processing and transformation implementations using unit, integration, and end-to-end pipeline testing.
+  * Experience designing and developing software to perform ETL operations on large datasets.
+
+Thanks & Regards,
+
+Rachendra
+
+> rachendra.s@xchangesoft.net
+
+***
+
 ## Cloud DevOps Engineer - Newport Beach, California, OR Omaha, Nebraska
 `Date posted on this page: October 23, 2024`
 
@@ -10202,118 +10327,4 @@ VIGNESHWAR
   * Experience using and deploying applications to cloud platforms such as Pivotal Cloud Foundry and Microsoft Azure
  
 * Typical Education/Experience:
-  * Typically, 5 or more years of related work experience or relevant military experience. Advanced degree (e.g. Bachelor, Master, etc.) preferred, but not required.
- 
-* Employee Benefits:
-  * At LanceSoft, full time regular employees who work a minimum of 30 hours a week or more are entitled to the following benefits:
-    * Four options of medical Insurance
-    * Dental and Vision Insurance
-    * 401k Contributions
-    * Critical Illness Insurance
-    * Voluntary Permanent Life Insurance
-    * Accident Insurance
-    * Other Employee Perks
-
-LanceSoft is a certified Minority Business Enterprise (MBE) and an equal opportunity employer. We prohibit discrimination and harassment of any kind based on race, color, sex, religion, sexual orientation, national origin, disability, genetic information, pregnancy, or any other protected characteristic as outlined by federal, state, or local laws.
-
-This policy applies to all employment practices within our organization, including hiring, recruiting, promotion, termination, layoff, recall, leave of absence, compensation, benefits, training, and apprenticeship. LanceSoft makes hiring decisions based solely on qualifications, merit, and business needs at the time.
-
-Thanks & Regards
-
-Sagar Koti || Senior Associate
-
-> Direct Line: (703) 936 5783
-
-> Email: [sagar.koti@lancesoft.com](mailto:sagar.koti@lancesoft.com)
-
-> Website: [www.Lancesoft.com](http://www.lancesoft.com/)
-
-> 2121 Cooperative Way, Suite 130, Herndon, VA 20171
-
-***
-
-## Technical Lead - Hybrid
-`Date posted on this page: June 28, 2024`
-
-we have an excellent job opportunity with one of our clients. Please go through the below job description and if you are interested, please share your updated resume to proceed further. Thank you!!
- 
-* Title: Technical Lead
-* Duration: 12 months
-* Location: Hybrid
-* Only on W2
- 
-* Required Skills: 
-  * API Development (Spring Boot, Apollo, Node) Databases (Oracle, Cosmos, Neo4j) Cloud (Azure Cloud, AKS, ACA, Kubernetes..) React.js
- 
-* Job Description:
-  * Project Overview / Contractor's Role:
-
-    Specializes in full stack development and implementing end-to-end components of custom applications. Involves designing and developing the UI, business logic, data & integration layer along with testing and maintenance of these layers. Creating, querying & manipulating databases, APIs and integration, Front-end code (HTML/CSS, bootstrap, React JS) and web stack back-end technologies (Python, Java, Node, etc.).Uses specific knowledge of a discipline to achieve goals through own work. Has specific knowledge or expertise typically gained through formal education or equivalent experience. Uses expertise to provide guidance to others as a project manager or consultant.
-Requires in-depth conceptual and practical knowledge in own job discipline and basic knowledge of related job disciplines. Solves complex problems.
-    
-    Works independently; receives minimal guidance.
-
-    May lead projects or project steps within a broader project or may have accountability for on-going activities or objectives.
- 
-    Acts as a resource for colleagues with less experience
-
-    Solves complex problems
-
-    Takes a new perspective on existing solutions
-
-    Exercises judgment based on the analysis of multiple sources of information
-
-    Impacts a range of customer, operational, project or service activities within own team and other related teams
-
-    Works within broad guidelines and policies
- 
-* Qualifications:
-  * Acts as a resource for colleagues with less experience;
-  * May lead small projects with manageable risks and resource requirements
-  * Requires in-depth conceptual and practical knowledge in own job discipline and basic knowledge of related job disciplines
-  * Applies best practices and how own area integrates with others
-  * Is aware of the competition and the factors that differentiate them in the market
-  * Explains difficult or sensitive information; works to build consensus
- 
-* Summary:
-  * Would like a strong senior level full stack engineer that understands React and databases. Able to create processes in Azure cloud and understands APIs. Good documentation abilities and great communicator. Hoping for someone that can help lead on major initiatives as well as provide design suggestions.
- 
-* Priorities -
-  * API Development (Spring Boot, Apollo, Node)
-  * Databases (Oracle, Cosmos, Neo4j)
-  * Cloud (Azure Cloud, AKS, ACA, Kubernetes..)
-  * React.js
-
-Thanks & Regards,
-
-Prasanna
-
-> SAXON GLOBAL INC
-
-> Greenway Dr, Ste 660 Irving TX-75038
-
-> Email: [prasanna.s@saxonglobal.com](mailto:prasanna.s@saxonglobal.com)
-
-> Contact: 972-525-1442 x EXT : | 227
-
-> [www.saxonglobal.com](http://www.saxonglobal.com/)
-
-***
-
-## AI Security Engineer
-`Date posted on this page: June 28, 2024`
-
-My name is Henna Zainab and I am a Staffing Specialist at Pro IT Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
- 
-Only citizens, GC, GC-EAD Holders with more than 8 years of experience, willing to work on Fulltime basis can apply.
-* Role: AI Security Engineer
-
-* Job Description:
- 
-  * Helping define the ML/AI security architecture. 
-  * Collaborate across the company and perform security analysis, assessments, threat modeling, or other security-related research for GenAI use cases on cloud platforms. 
-  * Research, Engineer, Evaluate, and Integrate security solutions in AI development life cycle.   
-  * Develop/Integrate security protection mechanisms for AI systems, to protect customer data and detect/prevent from cyber-attacks (e.g., injection attacks, etc.). 
-  * 5+ years of work experience in the Security domain engineering/integrating solutions and consulting with product teams on the security architecture. 
-  * 3+ years of experience and in-depth knowledge of any one major cloud platform (e.g., AWS, Azure, GCP) and containerized deployments  
-  * Proficiency in architecting security controls in Cloud environments (Azure, AWS or GCP) and containerized technologies
+  * Typically, 5 or more years of related work experience or relevan
