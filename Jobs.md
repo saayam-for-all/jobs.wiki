@@ -2,6 +2,68 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Data Engineer III - Sunnyvale, CA / Hoboken NJ
+`Date posted on this page: October 25, 2024`
+
+Hello,
+
+My name is Yashwanth PSR Kumar, and I am a Staffing Specialist at Caspex Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job Position: Data Engineer III
+* Location: Sunnyvale, CA, Or Hoboken NJ.
+
+* About Team:
+
+  * Everyone has data, but the sheer volume of data at Walmart can be limitless. In the Data Engineering team, we help Walmart manage this data by building pipelines and data lakes to prepare big data for analysis and unlocking actionable insights in real-time. We also use cross-departmental data and machine learning to build a holistic view of true profitability, saving millions of dollars across item categories and geographies while assisting our leadership in making better decisions faster.  What you'll do:
+  * Build and maintain optimal data platform and pipeline architecture.
+  * Assemble large, complex data sets that meet functional / non-functional business requirements.
+  * Identify, design, and implement internal process improvements: automating manual processes, optimizing data delivery, re-designing infrastructure for greater scalability.
+  * Build the infrastructure required for optimal extraction, transformation, and loading of data from a wide variety of data sources using SQL and GCP ‘big data’ technologies.
+  * Work with stakeholders including the Executive, Product, Data and Design teams to assist with data-related technical issues and support their data infrastructure needs.
+  * Create data tools for analytics team members that assist them in building and optimizing our product into an innovative industry leader.
+  * Work with data and analytics experts to strive for greater functionality in our data systems.
+
+* What you'll bring:
+
+  * Advanced working knowledge with SQL, No-SQL databases.
+  * Experience building and optimizing ‘big data’ data pipelines, architectures and data sets.
+  * Experience performing root cause analysis on internal and external data and processes to answer specific business questions and identify opportunities for improvement.
+  * Strong analytic skills related to working with unstructured datasets.
+  * Build processes supporting data transformation, data structures, metadata, dependency and workload management.
+  * A successful history of manipulating, processing and extracting value from large, disconnected datasets.
+  * Working knowledge of message queuing, stream processing, and highly scalable ‘big data’ data stores.
+  * Strong project management and organizational skills.
+  * Experience supporting and working with cross-functional teams in a dynamic environment.
+
+* We are looking for a candidate with 3 to 6 Years of experience in a Data Engineer role, who has attained a Graduate degree in Computer Science, Statistics, Informatics, Information Systems or another quantitative field. They should also have experience using the following software/tools:
+
+  * Experience with big data tools: Hadoop, Spark, Kafka, etc.
+  * Experience with relational SQL and NoSQL databases, including Big Query, Cassandra.
+  * Experience with data pipeline and workflow management tools: Airflow, etc.
+  * Experience with GCP cloud services: GCS, Dataproc, Dataplex, etc.
+  * Experience with stream-processing systems: Spark-Streaming, Storm etc.
+  * Experience with object-oriented/object function scripting languages: Python, Scala.
+ 
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Yashwanth PSR Kumar
+
+> 408-459-1648
+
+> yashwanthp@caspex.com
+
+***
+
 ## Technical Lead – Spark Streaming Lead (Postgres SQL, Kafka) - Remote
 `Date posted on this page: October 24, 2024`
 
@@ -10237,94 +10299,4 @@ Team Lead – Talent Acquisition
 
 Plexus has teamed with a small (5-man) Bitcoin based startup. They are a trading platform for bitcoin native assets, based predominantly in US & APAC time zones.
 
-They have recently closed their pre-seed which has given them over 2-years of runway and are now looking for full stack engineers to join the team and help elevate the platform.
-
-* Requirements:
-
-  * JavaScript (React + Node) - happy for you to be more weighted on either side but preference is 50:50.
-  * Bitcoin experience (anywhere from 6m+ either professional and strong personal)
-  * Based globally, US or APAC is ideal but if based elsewhere a willingness to have some overlap.
-  * B2B set-up
-  * Tapscript experience is a huge bonus!
-
-Salary is a competitive base + Equity
-
-This is a fully remote and permanent role - if you are keen to apply then please send your resume to: Jayden.Lazarus@plexusrs.com  OR  TG: @JaydenLaz_12
-
-Jayden Lazarus
-
-Senior Consultant \| Plexus Resource Solutions
-
-> 1 Great Tower St, London EC3R 5AA
-
-> www.plexusrs.com +44 208 004 3330
-
-> [www.plexusrs.com](https://www.plexusrs.com/)
-
-***
-
-## Machine Learning Engineer - Austin or San Jose, CA (Hybrid)
-`Date posted on this page: July 1, 2024`
-
-Hope you are doing well. My name is Vigneshwar Jayakumar and I am from Exaways Corporation, we specialize in providing end-to-end Digital Transformation solutions and also provide technical staffing services for our customers. I am reaching out to you about a job opening we have, your profile seems to be a good fit for the below position.
- 
-* Position: Machine Learning Engineer
-* Location: Prefer Austin or SanJose, CA, Hybrid
-* Duration: Contract
-* Client : ALTIMETRIK 
-* Mandatory Skills: (Golang, GRPC, and Python Vertex AI, GCP) 
-* Senior Profiles with 10 Yrs and A Master's or Ph.D. degree in Computer Science, Statistics, Data Science, or a related field. 
-* Solid knowledge of software engineering best practices, including version control systems (e.g., Git), code reviews, and testing methodologies. Backend Server & SDK development - programming languages (GO/GRPC, Python) 
-* GCP Vertex AI Components and SDK Experience 
-* Experience with React UI is needed 
-
-Thanks & Regards
-
-VIGNESHWAR
-
-> [vigneshwar.jayakumar@exaways.com](mailto:vigneshwar.jayakumar@exaways.com)
-
-> o: 650.850 5010 Ext: 275| m: (650) 640-4049
-
-> a: 35640 Fremont Blvd, Ste. 634 | Fremont, CA, 94536
-
-***
-
-## Programmer Analyst (developer) - Renton, WA
-`Date posted on this page: July 1, 2024`
-
-* Job Title: Programmer Analyst (developer)
-* Estimated Length of Assignment: 12 Months
-* Est. Pay Range: 50.00 - 70.00 per hour on w2 (Rate is commensurate with experience)
-* Shift: 1st shift: 7:00 am 3:30 pm
-
-* Required Experience:
-  * Regular and predictable attendance is required
-
-> Talent Acquisition is seeking a Mid-Level Programmer Analyst to join the BCA Manufacturing Execution Systems team in Renton, WA.
-
-* The Manufacturing Execution Systems used by BCA (Velocity and Common Manufacturing Execution System or CMES) are the digital heartbeat of our factories at ***. Over 70,000 of people rely on these systems to be stable every single day of the year, and *** IT Product Systems is seeking a Developer (Level 3) to support them. This will include their core features and integrations with other systems.
-
-* This role will perform the design, programming, test, implementation, and documentation of multiple modules of Velocity and CMES. They will write and compile complex code based on documented design or design application architecture that integrates application software and delivery subsystems. Also, they will modify or upgrade complex applications to maintain functionality and performance. Finally, they will identify and recommend improvements and identify and resolve complex programming or application architecture problems.
-
-* Position Responsibilities:
-  * Design, integrate, test and deploy innovative, scalable and modular software for our BCA Manufacturing Execution Systems in accordance with *** Enterprise standards and industry best practices.
-  * Understand technical needs within the business to help define and further grow research goals and mature value-add technologies.
-  * Participate in technical reviews and provide regular status information on task alignment with project goals.
-  * Document design decisions and develop integration and verification procedures to demonstrate compliance to requirements.
-  * Support the software quality efforts to across the development lifecycle.
-  * Provide on-site technical discovery with users/development product team as needed.
-
-* Required Skills:
-  * 3+ year of experience with Agile
-  * Experience using team collaboration tools including GIT and/or Azure DevOps
-  * Strong proficiencies in frameworks such as Java, .NET, and Java Spring Boot
-  * Experience with interacting with Oracle databases
-
-* Preferred Qualifications:
-  * Experience automating software builds, unit tests, integration tests, deployment, and installations using a DevOps tool chain (Jenkins, Nexus, Artifactory, etc.)
-  * Working knowledge of containerization (Docker, Kubernetes)
-  * Experience using and deploying applications to cloud platforms such as Pivotal Cloud Foundry and Microsoft Azure
- 
-* Typical Education/Experience:
-  * Typically, 5 or more years of related work experience or relevan
+They have recently closed their pre-seed which has given them 
