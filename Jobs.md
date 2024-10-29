@@ -2,6 +2,284 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Platform Engineering Lead/Architect - Dallas, TX
+`Date posted on this page: October 28, 2024`
+
+Greetings!
+
+Hope you are doing well.
+I am open to the below role, kindly go through the Job description and let me know if interested.
+
+* Job Title: Platform Engineering Lead/Architect
+* Location: Dallas, TX – Hybrid
+* Employment type: Full time
+* Salary: DOE
+* Start Date: ASAP
+
+* Job description:
+
+  * We are seeking a highly skilled and experienced Platform Engineering Lead/Architect to lead our platform engineering initiatives for our Enterprise Customers.
+  * As a key member of our Consulting Delivery team, you will be responsible for designing, building, and maintaining robust, scalable, and secure platforms that empower development teams to deliver innovative solutions.
+
+* Responsibilities:
+
+  * Platform Architecture:
+  * Define and evolve the overall platform architecture, ensuring it aligns with business objectives and industry best practices.
+  * Design and implement scalable and resilient infrastructure solutions, including compute, storage, and networking components.
+  * Collaborate with security teams to establish and maintain strong security standards and controls.
+
+* Platform Development and Maintenance:
+
+  * Lead a team of talented engineers to develop, test, and deploy platform components.
+  * Automate infrastructure provisioning, configuration, and deployment processes using tools like Terraform, Ansible, or CloudFormation.
+  * Monitor platform performance, identify bottlenecks, and implement optimizations to ensure high availability and reliability.
+  * Stay up-to-date with emerging technologies and trends in the platform engineering domain.
+
+* Team Leadership:
+
+  * Recruit, hire, and mentor a high-performing team of platform engineers.
+  * Foster a culture of innovation, collaboration, and continuous learning.
+  * Provide technical guidance and support to team members.
+  * Set clear expectations and performance metrics.
+ 
+* Collaboration:
+
+  * Work closely with development teams to understand their needs and provide solutions that accelerate their delivery.
+  * Collaborate with other engineering teams to ensure smooth integration and shared services.
+  * Partner with operations teams to streamline deployment and maintenance processes.
+
+* Qualifications:
+
+  * Technical Skills:
+
+    * 15+ years of experience in DevOps, Cloud Infrastructure, or a related field.
+    * Deep understanding of cloud platforms (AWS, Azure, GCP) and infrastructure-as-code principles.
+    * Proficiency in scripting languages (Python, Bash, Typescript) and configuration management tools (Ansible, Puppet, Chef).
+    * Advanced proficiency in GitHub Actions, with experience in creating complex workflows and custom actions.
+    * Extensive hands-on experience in writing, managing, and deploying Terraform for infrastructure management.
+    * Deep knowledge of AWS, including services such as EC2, S3, RDS, Lambda, VPC, IAM, CloudWatch, and networking.
+    * Proven experience implementing security frameworks, compliance controls, and governance processes in cloud environments.
+    * Strong knowledge of containerization (Docker, Kubernetes) and monitoring tools (Datadog, Cloudwatch).
+ 
+* Leadership Skills:
+
+  * Proven ability to lead and inspire high-performing teams.
+  * Excellent communication and collaboration skills.
+  * Strong problem-solving and analytical skills.
+  * Ability to handle multiple projects and prioritize tasks effectively.
+
+* Experience:
+
+  * 5+ years of experience in platform engineering or a related field.
+  * 2+ years of experience leading engineering teams.
+  * Experience with DevOps practices and tools (CI/CD pipelines, monitoring tools).
+  * If you are a passionate platform engineer who thrives on solving complex technical challenges and building scalable solutions, we encourage you to apply.
+
+Thanks,
+
+Akash Chaudhary | Talent Acquisition Lead – North America
+
+> Email: akash.chaudhary@tekishub.com
+
+> Phone: 3024016548 Ext -507
+
+> www.tekishub.com
+
+> linkedin.com/in/akash-chaudhary-26496915a
+
+***
+
+## Tech PM - Denver, CO
+`Date posted on this page: October 28, 2024`
+
+Hello,
+
+My name is Keshav Mukeria and I am a Staffing Specialist at Nityo Infotech. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job Title: Tech PM
+* Bill Rate: 55/ hr
+* Location: Hybrid - Office in Denver, CO
+* Cognizant / TD Bank  
+
+* Job Description:
+
+  * 10+ years of Java Development experience
+  * In-depth knowledge of Spring framework, Spring boot and Spring cloud
+  * Building REST API, microservice in domain driven using hexagonal architecture principles
+  * Good demonstrated understanding of UI web-based application architectures and frameworks (Angular or React) and the way it integrates with services.
+  * Auth2 (industry standard protocol for authentication) and OIDC (identity layer on the top of Oauth 2)
+  * Knowledge of relevant security considerations for applications on cloud
+  * Familiar with CI/CD pipelines and experience with DevOps
+  * Solid understanding of both relational (Oracle, SQL server) and non-relational databases (MongoDB)
+  * Exceptional resilient application design pattern understanding to support mission customer facing technology assets.
+  * Experience in building low-latency, high-availability, and performing micro-services
+  * Ability to independently analyze and solve increasingly difficult business and cloud environment issues.
+  * Building REST API, microservice in domain driven using hexagonal architecture principles
+  * Familiar with Telemetry and Open Telemetry framework
+  * Familiar with Circuit Breaker design pattern
+  * DevOps practices including CI/CD, Jenkins, test automation
+  * Familiar with Log management tools like Splunk, Data Dog
+  * Exceptional understanding of Dynatrace to troubleshoot performance issue related to Time-Cost analysis.
+  * Embrace on learning mindset to take each task as a challenge to learn and share the knowledge as a way of continuous improvement
+  * Act with ownership culture to drive meaningful change that aligns with the overall enterprise product vision
+  * Be an active player in PoC and Solution Design Thinking
+  * Nice to have: Autosys
+
+* Top Skills Required:
+
+  * Core Java , Java , Angular , Springboot Microservices with project management experience
+
+* Please Share update resume with below details:
+
+  * Full Name:	
+  * Contact Number: (XXX)-XXX-XXXX	
+  * Email id:	
+  * Visa Status & Validity:	
+  * Date of Birth (DDMMM) (Ex—25FEB)	
+  * Relocation:	
+  * Current Employer Name	
+  * Current Location	
+  * Current/Last Project Company Name	
+  * Have candidate worked with Cognizant	Employee ID if Yes
+  * Rate (W2/C2C)	
+
+Thanks,
+
+Keshav Mukeria | Lead Technical IT Recruiter
+
+> Nityo Infotech Corp. 666 Plainsboro Road, 
+Suite 1285
+Plainsboro, NJ 08536
+
+> Phone: 609 -853-0818 Ext.2325
+
+> Direct: 609-857-8281 Fax: 609 -799 -5746 keshav.m@nityo.com www.nityo.com
+
+***
+
+## Java Developer - Remote
+`Date posted on this page: October 28, 2024`
+
+Hello,
+
+Hope you are doing good!!
+We at Cerebra Consulting, Inc. have an exciting job opening with one of our clients. Please go through the job description below and if you are interested, share your update resume with contact details.
+
+* Job Title: Java Developer
+* Location: Remote
+* Duration: Long term
+
+* What you’ll be doing:
+
+  * Hands-on software design and development using Spring Boot, Python, Node.JS, GraphQL, gRPC, JavaScript and Java / J2EE technologies.
+  * Experience developing Microservices, RESTful services, asyncAPI and web apps for several products/clients.
+  * Good understanding of various security schemes such as OAuth 2.0, OIDC, Basic Auth, APIM security configuration etc.
+  * Implement complex architectural solutions using AWS design principles, best practices, and industry standards.
+  * Develop software applications that are highly distributed and scalable
+  * Responsible for code quality via test coverage and test cases
+  * Communicate and explain technical/architectural decisions to product, development, and delivery teams 
+  * Drive continual improvement in quality and efficiency, including defect prevention/root cause analysis, as well as suggest and adopt improvements to technology and efficiency
+  * Ability to comprehend detailed project specifications as well as the ability to adapt to various technologies and simultaneously work on multiple projects
+  * Participates in reviews of software engineers’ code to deliver high quality solutions
+  * Lead and mentor junior members of the team.
+  * Research and implement performance tuning and enhancements to existing and newly developed systems to gain the most performance from existing Infrastructure.  
+Knowledge, Experience & Qualifications  What your background looks like:  
+  * Bachelor degree in Computer Science or related fields; Master’s degree preferred.
+  * 7+ years’ experience in key engineering roles, such as technical lead, software engineer, software architect, or other architecture/engineering position
+  * Strong experience in Java/Spring Boot microservices and cloud-based development (preferably AWS)
+  * Design and Develop API proxies in different vendor products such as Apigee, AWS API gateway.
+  * Uses deep experience with AWS (Cloud Computing: EC2, S3, RDS, VPC, Security Groups, ELB, Elastic Cache, Beanstalk, Redshift, Lambda, API Gateway, Kafka, SQS, SNS, SES, CloudFormation) for API and Microservices based project designs.
+  * 3+ years’ experience using Amazon Web Services (AWS) to architect and deploy reliable, cost-effective, scalable, and secure cloud native solutions Experience working in an agile / scrum environment
+  * Good understanding of distributed software applications including system integration, testing, and troubleshooting
+  * Experience in monitoring the health of distributed systems and strategy for error detection and recovery
+  * Systems integration experience, including design and development of APIs, Real-Time Systems, and Microservices
+  * Passionate to learn new frameworks, build new processes and procedures from scratch and train the analysts on best practices.
+  * Demonstrable familiarity with CI/CD process, testing frameworks and practices (Code Commit, Code Deploy, Code Pipeline, CLI, etc.)
+  * Experience integrating with async messaging, logging, or queues, such as Kafka, RabbitMQ, SQS.
+  * Strong knowledge of software development process and project management methodologies.
+  * Strong problem solving and analytical skills.
+  * Excellent written and oral communication skills.
+  * Enjoy working in a dynamic, fast-moving, and challenging environment
+  * Good team player and work with globally distributed teams.
+
+* Nice to have:
+
+  * Experience with monitoring and logging tools - Dynatrace, Splunk etc.
+  * Exposure to IAM products like Okta.
+  * Experience using API Management gateways like Apigee.
+  * Experience with Cryptography and Digital Signatures (ECDH, ECDSA, HPKE, JWE)
+  * Building automated and scheduled pipelines for analytical processes.
+
+Best regards,
+
+Dinesh Reddy Gujju | Technical Recruiter
+
+> Cerebra Consulting Inc, 270 Lancaster Ave, Suite-D2, Malvern, PA 19355
+
+> Email – dinesh.gujju@cerebra-consulting.com
+
+> Phone| 8148312410 *172
+
+> Website| www.cerebra-consulting.com
+
+***
+
+## Mid to Senior Level .NET Developers - Remote
+`Date posted on this page: October 28, 2024`
+
+* Position – Mid to Senior Level .NET Developers
+* Location – Remote
+* Duration – 6+Months
+
+* Ideally with experience building custom dialer integrations with Cisco On-Prem Phone Systems
+
+* Project/Problem Statement:
+
+  * We have five seconds from the push of a button to identify and start making phone calls to multiple individuals.
+  * We do not own software that integrates with the phone system that can assist with this, we do not have expertise to build that software, and we do not have dev resources to spend on learning how to build this niche software while supporting our current stakeholder's business requirements with our existing software.
+
+* We want these features to be built, specifically:
+
+  * 1. Uses Cisco CUCM version 15 or higher
+  * 2. Utilizes CTI (possibly through Route Points) to dial multiple numbers at once
+  * 3. Redirect the first answer to an extension
+  * 4. Redirect any following answers to an IVR
+  * 5. Hang up after certain timeframe if no answers
+  * 6. Hang up if voicemail detected
+  * 7. Can hook into our CPA or have its own
+
+* Technical Skills:
+
+  * Proficient in C# and .NET (specifically .NET 6/7/8)
+  * Experience with Cisco Unified Communications APIs
+  * Familiarity with the APIs provided by Cisco for integrating and managing telephony functions such as managing calls, controlling call behaviors, monitoring call statuses, and accessing user data.
+  * Experience building custom dialer integrations with Cisco On-Prem or Cloud Phone Systems.
+  * Familiar with RESTful API design and development.
+  * Knowledge of SQL Server and database design principles.
+  * Understanding of Agile/Scrum methodologies.
+
+* Soft Skills:
+
+  * Excellent communication skills, both verbal and written.
+  * Strong problem-solving abilities and attention to detail.
+  * Ability to work independently and manage time effectively.
+  * Collaborative mindset with a willingness to share knowledge and support team members.
+  * Strong analytical and adaptability skills.
+
+* Bonus Skills:
+
+  * Full Stack Development
+  * Experience with front-end technologies such as Angular and TypeScript.
+  * Microsoft Dynamics 365 experience
+
+Thanks,
+
+Vidya
+
+> vidya@kpg99.in
+
+***
+
 ## Data Engineer III - Sunnyvale, CA / Hoboken NJ
 `Date posted on this page: October 25, 2024`
 
@@ -10204,99 +10482,4 @@ Full details of the job are included below, please take a moment to review the i
   * Familiarity with logging and monitoring technologies such as ElasticSerach, Prometheus, Grafana etc.
   * Ability to install and configure software, gather test-stage data, and perform de-bugging.
   * Proficiency in documenting processes and monitoring performance metrics.
-  * Advanced knowledge of best practices related to data encryption and cybersecurity.
-  * Exceptional interpersonal and communication skills.
-  * Strong hardware/software troubleshooting skills
-  * Strong networking knowledge and experience is highly desired.
-  * Develop / Maintain Documentation on operational, configuration, or other procedures.
-  * 4-year college degree in Information Technology or Engineering strongly desired
-  * Must have excellent verbal and written communication skills.
-  * Ability to oversee and mentor junior software developers, as well as report to management
-  * Must be able to work independently and self-directed, as well as within a team.
-  * Successful candidates should be flexible and able to complete projects outside normal daily duties as needed.
-
-You can call me directly at (508) 848-0295 or email me at [aman.singh@talentburst.com](mailto:aman.singh@talentburst.com). If you do respond by email, please include a daytime phone number so I can reach you.
- 
-Again, if you don’t believe this role is an ideal fit for your career goals at this time, however, know someone who might be interested, we invite you to check out our brand-new referral program, TalentRefer+. Earning money and helping others find their dream job has never been this easy! [Sign up now](https://www.talentreferplus.com/)! Our goal here at TalentBurst is to match the best talent to the best businesses quickly. 
-
-Thank you,
-
-Aman Singh
-
-> TalentBurst, Inc.
-
-> Lead Recruiter
-
-> (508) 848-0295
-
-> [aman.singh@talentburst.com](mailto:aman.singh@talentburst.com)
-
-> Natick MA 01760
-
-***
-
-## Weblogic Admin - Richardson, TX,75082 /Frisco, TX /Alpharetta, GA
-`Date posted on this page: July 1, 2024`
-
-Greetings from Smart Folks…!!!
-
-My name is Kumar we have a job opportunity for you as Weblogic Admin one of our client based at Richardson,TX,75082 /Frisco, TX /Alpharetta, GA Please find the Job description below, if you are available and interested, please send us your word copy of your resume with following detail to kumar@smartfolksinc.com Or please call me on 469 888 5467 to discuss more about this position.  
-
-* Job Title: Weblogic Admin
-* Location: Richardson, TX,75082 /Frisco, TX /Alpharetta, GA
-* Duration: 12 Months
-* Start Date: ASAP
-
-* Must Have Skills
-  * Weblogic admin
-  * Middleware 
-  * Architect
- 
-* Detailed Job Description
-  * Responsible for creating and executing on a technology focused plan based on project delivery, sustainment of the production environments, and talent development of the Infrastructure and Application engineering team members. Additionally, you'll lead engineering efforts to enhance availability capabilities and perform hardware and software lifecycle management. Responsible for developing direct relationships with various infrastructure technology and business leaders across the Fiserv Enterprise
-
-* Top 3 responsibilities you would expect the Subcon to shoulder and execute
-  * Weblogic admin
-  * Middleware 
-  * Architect
- 
-If you are interested in the position, please fill the details:  
-
-* Name (As per passport) 
-* Contact Number 
-* Email Id 
-* Skype Id 
-* DOB (MMDD) 
-* Current location 
-* Visa status 
-* Relocation 
-* Availability for new project  
-* Interview Availability
-* SSN last 4 digits 
-* Highest degree / Completion Year 
-* LinkedIn Id
-* Passport Number
-* Rate 
-
-Shravan Kumar Kataboina
-
-Team Lead – Talent Acquisition
-
-> E-mail: Kumar@smartfolksinc.com
-
-> https://www.linkedin.com/in/shravan-kumar-68452513a/
-
-> A: McKinney, Texas (USA. INDIA. Mexico, UK)
-
-> P:  (+1) 469-888-5467 Ext - 104 F: (940) 461-5979
-
-***
-
-## Full-Stack Engineer @ Bitcoin Trading Platform - Remote
-`Date posted on this page: July 1, 2024`
-
-* Full-Stack Engineer @ Bitcoin Trading Platform
-
-Plexus has teamed with a small (5-man) Bitcoin based startup. They are a trading platform for bitcoin native assets, based predominantly in US & APAC time zones.
-
-They have recently closed their pre-seed which has given them 
+  * Advanced knowledge of best practices related to data
