@@ -2,6 +2,387 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Backend Engineer - Sunnyvale, CA
+`Date posted on this page: October 30, 2024`
+
+Hello,
+
+Hope! you are doing well.
+
+My name is Simran and I work with Caspex. I am currently looking for Backend Engineer with one of our direct client. Please see the job details below and let me know if you would be interested in this role. If interested, please send me a copy of your resume, your contact details, your availability and a good time to connect with you. 
+
+* Job Title: Backend Engineer
+* Location: Sunnyvale,CA /Hybrid
+* Duration- 6-12+ months
+
+* Requirements:
+
+  * Experience building applications with popular Java frameworks and libraries (Spring, Hibernate.).
+  * Solid understanding of object-oriented design and programming concepts, core Java concepts, multi-threading, MVC, and common design patterns, SQL/NoSQL Databases
+  * Experience with NoSQL technologies such as Apache Solr, Cassandra, Elasticsearch and In-Memory NoSQL
+  * Able to navigate full stack development easily
+  * Experience in leading projects with dependency - including design and execution and improving processes in the team
+  * Experience working with large scale applications, production rollouts, monitoring and debugging live issues
+  * Have a passion for quality and writing clean, solid, readable code that scales and performs well.
+  * Strong desire to learn, push the envelope, and share knowledge with others.
+  * Strong debugging and problem-solving skills across the whole tech stack - language, databases, web servers and system environment
+  * Proven interpersonal communication skills
+  * Extra credit if you have Stack Overflow profile or open source contribution
+  * Experience with Kafka/RabbitMQ (or any message broker)
+
+Best Regards,
+
+Simran Kumari
+
+> simrank@caspex.com
+
+***
+
+## AWS Principal Architect - Austin, TX
+`Date posted on this page: October 30, 2024`
+
+Hi,
+
+This is Muthu from Datacaliper, we have a job opportunity for AWS Principal Architect in Austin, Texas
+
+Please check the below job description and share your response.
+
+* Position: AWS Principal Architect
+* Location: Austin, TX (Hybrid)
+* Type: 6+ Months contract
+
+* MUST HAVES:
+
+  * AWS Certified Solutions Architect certification
+  * 7+ years as an AWS architect working on Enterprise Architecture scaled AWS services Technology and Strategy (SOA, SaaS, Serverless, EDA, DevOps, CI/CD)
+  * 5+ years working with corresponding AWS services to handle large-scale batch processing and Event Driven Architecture (EDA) tasks (AWS Batch, EC2, AWS Step Functions, S3, Lambda, DynamoDB)
+
+* Duties:
+
+  * Guides the company on strategic Architecture decisions and provides advice that has a significant impact on strategic planning.
+  * Designs and develops IT architecture (integrated process, applications, data and technology) solutions to business problems in alignment with the enterprise architecture direction and standards.
+  * Performs technical planning, architecture development and modification of specifications.
+  * Develops specifications for new products/services, applications and service offerings.
+  * Assesses the compatibility and integration of products/services proposed as standards in order to ensure an integrated architecture across interdependent technologies.
+  * Anticipates internal and/or external business challenges and/or regulatory issues; recommends process, product or service improvements.
+  * Solves unique and complex problems that have a broad impact on the business. Leads cross-departmental project teams to achieve milestones and objectives.
+  * Possesses industry-wide authority and represents the organization externally.
+  * Widely recognized Architecture expert and thought leader by both internal and external community and is responsible for the technical leadership of a major department/multiple departments across a function.
+
+* Skills:
+
+  * AWS services Technology Strategy
+  * Enterprise Architecture SOA
+  * Microservices
+  * SaaS AppsCloud Platforms
+  * AWS
+  * GCPCloud
+  * DevOps
+  * Engineering: Java, Nodejs, C/C++, Python, NoSQL, AI/ML, Kafka, Spark, PEGA
+  * AWS Large Batch Distributed Architecture
+
+* Required Skills:
+
+  * JAVA
+  * EC2, S3
+  * AWS Step Functions
+  * AWS DynamoDB
+  * Aws Lambda
+  * Enterprise Architecture
+  * Amazon Web Services
+  * Soa
+  * Technical Planning
+
+* Additional Skills:
+
+  * Saas
+  * Kafka
+  * Node.Js
+  * Pega
+  * Technical Leadership
+  * Strategic Planning
+  * C/C++
+  * Nosql
+  * Microservices
+  * Gcp
+  * Devops
+  * Ci/Cd
+  * Software As A Service
+  * Python
+
+Thanks & Regards,
+
+Muthu,
+
+> 919-504-0008
+
+> muthu@datacaliper.com
+
+> DATACALIPER LLC
+
+> www.datacaliper.com
+
+***
+
+## Java Architect - Remote
+`Date posted on this page: October 30, 2024`
+
+Greetings,
+
+Hope you are doing well!!
+
+My name is Sourav Paul associated with Avanciers, Inc.
+
+Please go through the below job description and revert with your updated resume, if you would be interested.
+
+* Job Title: Java Architect
+* Location: Remote 
+* Type of Hire: Long-Term Contract/ W2 Hiring 
+
+  * Oversee the development and implementation of strategic plans to achieve business goals.
+  * Provide technical expertise in Java microservices development to support project requirements. MongoDB, Postgress knowledge.
+  * Collaborate with cross-functional teams to ensure seamless integration of solutions.
+  * Develop and maintain strong relationships with clients and stakeholders.
+  * Conduct market research to identify trends and opportunities for growth.
+  * Prepare and deliver presentations to potential clients and partners.
+  * Monitor and analyze performance metrics to optimize business strategies.
+  * Ensure compliance with industry standards and regulations.
+  * Support the finance and accounting teams with domain-specific insights.
+  * Drive continuous improvement initiatives to enhance service delivery.
+  * Manage project timelines and deliverables to ensure successful outcomes.
+
+Thanks & Regards,
+
+Sourav Paul | Sr.Technical Recruiter
+
+> (613) 423-2065
+
+> Sourav.Paul@avanciers.com
+
+***
+
+## Java Backend Dev with AWS - Berkley Heights, NJ
+`Date posted on this page: October 30, 2024`
+
+Hi,
+
+Greetings from Intelliswift!
+
+Intelliswift is one of the fastest growing IT staffing & profession services company based out of Silicon Valley and having multiple other offices in USA & India.
+Recently, Intelliswift has been awarded as the “Best Place to Work” in the small business category. For one of our Hi-tech client requirements, we are looking to fill Java Backend Dev with AWS - Berkley Heights, NJ(4 days in a week), 12 Months Contract-W2  Only looking for Backend Developers. 
+
+* Role: Java Backend Dev with AWS
+* Position: 12+ Months-W2
+* Location: Berkley Heights, NJ (4 days a week)
+* Skill: Java, Spring Boot, Microservices, AWS   
+
+* Looking for java developers with backend AWS skills In office 4 days a week.
+* Communication skills / Soft skills and presentation of person will be very important.
+
+Thank You,
+
+Swatantra Verma | Technical Recruiter
+
+> Intelliswift Software Inc
+
+> 510-370-4516
+
+> 39600 Balentine Dr., Suite 200 Newark, CA 94560
+
+***
+
+## Senior Software Engineer III - Cupertino, CA
+`Date posted on this page: October 30, 2024`
+
+Dear,
+
+I came across your profile on Job Portal and want to reach out regarding a unique opportunity and it would be great if you can share your updated resume if you are interested in this opportunity
+
+* Client – Direct Client
+* Role: Senior Software Engineer III
+* Position: 12+ Month Contract
+* Location - Cupertino, CA/Hybrid – Remote on Monday and Friday
+
+* Description:
+
+  * Working Knowledge of Java
+  * Strong Python skills
+  * Writing from scratch and maintaining scripts to ingest various metadata on various storage platforms
+  * Integrate scrips within pipelines to create fully automated solutions
+  * Excellent knowledge of test case creation and implementation. Creating end to end regression suites for APIs
+  * Google Cloud Storage (GCS) experience preferred
+  * Familiar with data platforms, ETL pipelines, data analytics
+  * Strong problem-solving skills and self-driven
+
+Thanks,
+
+Gaurav | Sen Technical Recruiter
+
+> 510-370-4484
+
+> gaurav.sen@intelliswift.com
+
+> 9600 Balentine Dr., Suite 200 Newark, CA 94560
+
+***
+
+## Telecom and Webcast technician - Santa Clara, CA
+`Date posted on this page: October 30, 2024`
+
+Hi,
+
+I hope you are doing well,
+My name is Aditya, I am US IT recruiter, I am having a below position which is perfectly matching your profile.
+Please find the job description below and if interested, please help me out with your updated resume with the contact details and best time to reach you.
+
+* Job Title: Telecom and Webcast technician
+* Job Location: Santa Clara, CA
+* Job Duration: Long-Term
+
+* Job Description:
+
+  * Run corporate webcasts and provide support for UC technologies such as Webex, Microsoft Teams and Cisco video conferencing.
+  * Organization, Planning, executing, tracking multiple meetings
+  * Ability to keep up to date on virtual event technology
+  * Liaison between facilities, Booking team Coordinating (Webcast production)
+  * Scheduling and booking
+  * Attend in client meetings and conference calls to identify issues and make recommendations Technical skills
+  * Knowledge of current platforms and social media technology is a plus
+  * Microsoft Teams, MS Live Events, Pearl 2, IBM (Ustream), Webex Meeting, WebEx Events, Jira, VC Systems Video editing programs (Adobe Premiere Pro) Video and audio CODECS MS O365 Suite proficient Proficiency with working with AV equipment, mixers, HD, and various support and trouble-ticket systems (Service Now)
+
+* Skills:
+
+  * Minimum 3 years of experience in IT working as Telecom and Webcast technician
+  * Minimum Bachelor's degree in Computer Science, Engineering or related discipline
+  * Experience using collaboration and conferencing tools such as Cisco Webex, Microsoft Teams
+  * Experience with Vyopta, Synergysky, MagicInfo, Cisco TMS and Expressway is a plus Technical, analytical, and presentation skills with a high degree of self-motivation and can-do attitude with strong MS office skills
+  * Ability to work in a dynamic environment and adhere to tight deadlines
+  * Resilient and result driven to meet the required deadlines
+  * Strong communication and interpersonal skills (verbal and written)
+
+  * (1) To provide support for on call escalations and doing root cause analysis of given issue
+  * (2) To independently resolve tickets within agreed SLA of ticket volume and time
+  * (3) To adhere to quality standards, regulatory requirements and company policies
+  * (4) Work on value adding activities such Knowledge base update and management, Training freshers, coaching analysts
+  * (5) To ensure positive customer experience and CSAT through First Call Resolution and minimum rejected resolutions or Reopen Cases	
+
+Regards,
+
+Aditya Srivastava | Sr. Technical  Recruiter
+
+> C: (205) 990-6867 EXT:974
+
+> E: aditya.srivastava@apptadinc.com
+
+***
+
+## Java Fullstack Engineer - San Francisco, CA
+`Date posted on this page: October 30, 2024`
+
+Dear,
+ 
+Greetings from Intelliswift!
+ 
+For one of our esteemed clients, we are looking to fill a Java Fullstack Engineer (Retail Domain) role based out of San Francisco, CA (Hybrid 1 – 2 days / week onsite). Duration of the engagement is FTE with Intelliswift.
+
+Here’s the Job Description & related details for the role.
+
+* Job Title: Java Fullstack Engineer (Retail Domain)
+* Location: San Francisco, CA (Hybrid 1 – 2 days / week onsite)
+* Job Type / Duration: FTE with Intelliswift
+
+* Responsibilities:
+
+  * Collaborate with the Personalization Team to develop and implement solutions that enhance user experiences.
+  * Engage in frontend development (40%) using React to create dynamic and user-friendly interfaces.
+  * Handle backend development (60%) by working with microservices and Spring Boot, with an emphasis on Azure and cloud technologies.
+  * Utilize databases, including NoSQL and relational database management systems (RDBMS), and work with tools like Databricks for data processing.
+  * Implement event processing using technologies like Kafka to support real-time data flow and analysis.
+  * Leverage CMS experience, specifically with Contentful, to manage content effectively.
+  * Prioritize and improve user experiences in the Retail/ECommerce domain.
+  * Ensure that all development work is hands-on, with an emphasis on coding and problem-solving.
+  * Collaborate with cross-functional teams to gather and understand requirements, design technical solutions, and deliver high-quality software.
+
+* Requirements:
+
+  * Proven experience as a Fullstack Developer with a strong focus on both frontend and backend development.
+  * Proficiency in React for frontend development.
+  * Solid backend development skills with microservices and Spring Boot, with experience in cloud environments (Azure preferred).
+  * Experience with databases, both NoSQL and RDBMS, and tools like Databricks for data processing.
+  * Knowledge of event processing, particularly Kafka.
+  * CMS experience, especially with Contentful.
+  * Experience with Retail or Ecommerce industry is mandatory.
+
+* If you are interested to pursue the engagement, please send us your updated resume along with the following details:
+
+  * Full Name:
+  * Present Location:
+  * Ready to relocate (Y/N):
+  * Work Authorization:
+  * LinkedIn:
+  * Preferred mode of contact / Phone #:
+  * Expected base salary (all-inclusive):
+  * Availability to start (date):
+  * Earliest availability for Phone Interview (Date/preferred time slots):
+  * Earliest availability for Skype / WebEx Interview (Date/preferred time slots):
+
+Should you require further clarification, please feel free to call/email me.
+
+If this project does not match your skills or if you are not available at this point in time, feel free to forward the job to someone you may know, who fits the job role.
+
+Thanks and Regards,     
+
+Shishir Shekhar | Team Lead Talent Acquisition Group (TAG)
+
+> (510)-370-4457
+
+> shishir.shekhar@intelliswift.com
+
+***
+
+## Full stack Engineer - San Francisco CA
+`Date posted on this page: October 30, 2024`
+
+Hello,
+
+I hope you are doing Well!
+If interested; please share your resume @ Priya.tiwari@intelliswift.com
+
+* Title: Full stack Engineer
+* Location: San Francisco CA (1-2 days onsite)
+* Duration: Full time role with Intelliswift
+
+* MUST Have Skills:
+  * React
+  * Java
+  * Springboot
+  * Kafka
+
+* Job Description:
+
+  * Frontend:
+  * Strong expertise in React
+  * Solid understanding of JavaScript (ES6+), HTML5, CSS3.
+  * Experience in building responsive, modular, and reusable UI components.
+
+* Backend:
+
+  * Proficient in Java and hands-on experience with the Springboot framework.
+  * Deep knowledge of building and consuming RESTful APIs and microservices architecture.
+  * Solid experience with relational databases (MySQL, PostgreSQL) and NoSQL databases like MongoDB.
+
+Thanks,
+
+Priya Tiwari
+
+> Senior Technical Recruiter
+
+> 510-370 -4486
+
+> Priya.tiwari@intelliswift.com
+
+***
+
 ## Platform Engineering Lead/Architect - Dallas, TX
 `Date posted on this page: October 28, 2024`
 
@@ -10271,215 +10652,4 @@ My name is Baby Kumari and I am a Staffing Specialist at Crox Consulting Inc. I
  
 * Job Description:
   * 8+ YEARS
-  * Strategically architect, Design, develop industry-specific solutions in support of core enterprise functions based on client requirement and manage and upgrade existing applications. 
-  * Articulate, Design, develop to re-platform to new Java based API service 
-  * Ability to design the migration design from existing API to new API design 
-  * Ability to translate client’s business requirements into technical solution.  
-  * Strong understanding of software engineering principles, databases and data modeling/design techniques; data interface protocols; caching/performance improvements; software design patterns and integration patterns. 
-  * Provide inputs and direction to senior developers on the team for design and implementation. 
-  * Responsible to run design and development calls with offshore and own the development of new API design with DB, Search engine and third parties. 
-  * Ability to define the integration scenarios in the design. 
-  * Maintenance of code repository and co-ordination for automated build deployments.  
-  * Define implementation processes, quality gates and standards. 
-
-Thanks & Regards
-
-Baby Kumari
-
-> (Sr.Technical Recruiter)
-
-> Crox Consulting Inc
-
-> Phone: +16467790005 Ext- 192
-
-> [baby.kumari@croxconsulting.com](mailto:baby.kumari@croxconsulting.com%20) [www.croxconsulting.com](http://www.croxconsulting.com/)
-
-* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
-  * Full Name:
-  * Current Location:
-  * Fulltime only /W2:
-  * Work Authorization:
-  * Earliest Available date to start:
-  * Date and times available to interview:
-  * Two Professional References:(Preferably Supervisory references):
-
-***
-
-## Azure Data Architect II - Austin, TX (Hybrid)
-`Date posted on this page: July 1, 2024`
-
-Please let me know if you are interested in the below position and share your updated resume and linked ID.
-* Azure Data Architect II W2/C2C Contract II
-* Location: Austin, TX Hybrid
-* Must interview on-site in Austin, TX for the 2nd round interview
-* For Submission Candidate LinkedIn & Two Professional References is must.
-* Over 10 years of IT experience, including at least 5 years as Data Architect, with over 3 years specializing in the Azure public cloud platform. Proven expertise in large-scale implementations and hands-on experience with Azure Data Projects and Azure Databricks. Experience with AI/ML is a valuable plus.
-
-* Description:
-  * We are looking for a hands-on Azure Data Architect who is experienced with Azure data services, Databricks, and has worked with a data scientist team. This is a hybrid role that requires the ability to work with data engineering / Data science projects. The ideal applicant will have demonstrated experience creating and deploying data solutions on Azure data services and Databricks, as well as a good understanding of data architecture principles. 
-
-* Responsibilities:
-  * Design and implement data solutions in Azure, using services such as Microsoft Fabric, Synapse Analytics, Databricks, Databricks MLflow, Azure Event Hub, Azure SQL, Azure Blob Storage, ADLS Gen2, Log Analytics, Purview, Azure Functions, Azure Key Vault.
-  * Use Snowflake cloud technology, Power Automate and other AI/ML services to develop and implement data solutions.
-  * Lead data engineering efforts, including designing, and implementing data pipelines and data transformations.
-  * Work with stakeholders to understand data requirements and implement solutions to meet those needs.
-  * Ensure data solutions are scalable, reliable, and secure.
-  * Work with other team members to integrate data solutions into existing systems and processes. 
-
-* Requirements:
-  * Overall 10+ years of IT experience and minimum 5 years of experience as an Architect on Data & Analytics solutions.   
-  * Minimum 3+ years of experience working in the Azure public cloud platform.   
-  * Proven experience as a Data Architect or similar role in enterprise level data-centric projects.
-  * Experience with Azure data services, including Azure Key Vault, Azure Blob Storage, ADLS Gen2, Synapse Pipeline - Serverless SQL pools, Log Analytics, Purview, Azure Functions, and Azure Search.
-  * Experience with SharePoint Syntex / AI Builder, Snowflake, MLFlow, Forms Recognizer, Power Automate, Databricks, Azure SQL, Cognitive Services, and Azure ML.
-  * Strong understanding of data architecture principles.
-  * Excellent communication and leadership skills.
-  * Ability to work in a cross functional enterprise level team and coordinate with other professionals in Infra/Ops and Information Security departments.
-
-Best Regards
-
-Ayushi Sharma
-
-> Contact Details: 972 850 0539, 972-550-9346 Ext-459
-
-> Email: [ayushi.s@saxonglobal.com](mailto:ayushi.s@saxonglobal.com)
-
-> Address: 1320 Greenway Drive, Suite 460, Irving, TX 75038
-
-***
-
-## Fullstack Developer- Remote
-`Date posted on this page: July 1, 2024`
-
-100% Remote Fullstack Developer opportunities with KForce | AI/ML, ability to obtain a secret clearance
-Learn about a new opportunity.
-
-My name is John Long with Kforce Tech Staffing, our client is seeking a talented Full Stack Engineer who will have high impact on the design and development of software solutions at the nexus of analytics, simulation, real-time operations, and big data. They will perform technical team leadership and engineering-oriented tasks to support the integration of data and systems within a team that includes engineers, data scientists, analysts, and subject matter experts. Focused on developing enterprise-scale data-intensive systems, the Full Stack Engineer will employ leading edge technologies in modern DevOps, data engineering, stream processing, MLOps, containerization, and distributed architectures. The environment is Agile team-based where the client and support team are all remote, leveraging modern development and collaboration tools and utilizes modern Continuous Integration and Continuous Development (CI/CD) practices in support of a service and microservice-based architecture of cloud and containerized technologies.
-
-* Role: Principle Fullstack Developer
-* Program: Internal
-* Clearance: USC | Ability to obtain a secret clearance
-* Rate: 90hr + W2
-* Duration of the Contract: 6 months contract to perm.
-* Location: 100% Remote
-* Project year/option: Contract to Perm
-
-If you are interested, please share your resume jlong2@kforce.com [mailto:jlong2@kforce.com].
-
-we also have a referral program Welcome to KFORCEconnect (workllama.com) [https://kforce.workllama.com/atsuser/referral/bzKRkG]  if you know anyone who would be interested.
-
-* Minimum Requirements:
-  * Experience with CI/CD automation including DevSecOps tools and processes. Experience with Azure DevOps and artifact management (e.g. Artifactory) preferred.
-  * Experience with container technologies such as Docker, Kubernetes, and Helm;
-  * Experience with messaging and streaming technologies (e.g. Kafka, RabbitMQ) and familiarity with distributed processing concepts.
-
-John Long
-
-> Connecting our established clients with qualified talented IT professionals.
-
-***
-
-## Technical Lead - CHICAGO, IL (Hybrid)
-`Date posted on this page: July 1, 2024`
-
-This is Peter with Saxon Global Inc wanted to let you know about the job opportunity for Technical Lead if interested please share your updated resume along with expecting rate.
- 
-* Title: Technical Lead
-* Duration: 6+ Months
-* Location: Hybrid CHICAGO, IL
-* ONLY W2
- 
-* Required Skills:
-  * API Development (Spring Boot, Apollo, Node) 
-  * Databases (Oracle, Cosmos, Neo4j) 
-  * Cloud (Azure Cloud, AKS, ACA, Kubernetes..) 
-  * React.js
- 
-* Project Overview / Contractor's Role:
-  * Specializes in full stack development and implementing end-to-end components of custom applications. Involves designing and developing the UI, business logic, data & integration layer along with testing and maintenance of these layers. Creating, querying & manipulating databases, APIs and integration, Front-end code (HTML/CSS, bootstrap, React JS) and web stack back-end technologies (Python, Java, Node, etc.).Uses specific knowledge of a discipline to achieve goals through own work. Has specific knowledge or expertise typically gained through formal education or equivalent experience. Uses expertise to provide guidance to others as a project manager or consultant.
- 
-  * Requires in-depth conceptual and practical knowledge in own job discipline and basic knowledge of related job disciplines. Solves complex problems.
- 
-  * Works independently; receives minimal guidance.
-  * May lead projects or project steps within a broader project or may have accountability for on-going activities or objectives.
- 
-  * Acts as a resource for colleagues with less experience
-  * Solves complex problems
-  * Takes a new perspective on existing solutions
-  * Exercises judgment based on the analysis of multiple sources of information
-  * Impacts a range of customer, operational, project or service activities within own team and other related teams
-  * Works within broad guidelines and policies
- 
-* Qualifications:
-  * Acts as a resource for colleagues with less experience;
-  * May lead small projects with manageable risks and resource requirements
-  * Requires in-depth conceptual and practical knowledge in own job discipline and basic knowledge of related job disciplines
-  * Applies best practices and how own area integrates with others
-  * Is aware of the competition and the factors that differentiate them in the market
-  * Explains difficult or sensitive information; works to build consensus
- 
-* Summary:
-  * Would like a strong senior level full stack engineer that understands React and databases. Able to create processes in Azure cloud and understands APIs. Good documentation abilities and great communicator. Hoping for someone that can help lead on major initiatives as well as provide design suggestions.
- 
-* Priorities -
-  * API Development (Spring Boot, Apollo, Node)
-  * Databases (Oracle, Cosmos, Neo4j)
-  * Cloud (Azure Cloud, AKS, ACA, Kubernetes..)
-  * React.js
-
-Peter B - IT Technical Recruiter
-
-> E: [peter.b@saxonglobal.com](mailto:peter.b@saxonglobal.com)
-
-> Direct number : 469-828-6213 x (270)
-
-> Saxon Global Inc.
-
-> A: 1320 Greenway Drive, Suite #660, Irving, TX
-
-> w: [www.SaxonGlobal.com](http://www.saxonglobal.com/)  
-
-> https://www.linkedin.com/in/aslam-bin-mohammed-4b08362ba/
-
-***
-
-## DevOps Engineer - Sunnyvale, CA
-`Date posted on this page: July 1, 2024`
-
-My name is Aman and I represent TalentBurst, an industry leading workforce management solution company. I came across your resume and wanted to connect with you to see if you are available in the market for new job opportunities? Our mission is to hire amazing people and place them in business cultures where they can grow, develop, innovate, and thrive; that’s why I am letting you know about this opportunity at our direct client in Sunnyvale CA. Based on your credentials you may align or know of someone that would be interested in this DevOps Engineer position.
- 
-Full details of the job are included below, please take a moment to review the information. If you’re interested, please send an updated resume in an MS Word format along with your contact details and availability. I’m looking forward to speaking with you about the opportunity and answering any questions you may have.
-
-
-* Role: DevOps Engineer
-* No c2c
-* Only w2 contract
-* Duration: ~4 months
-* Location: Sunnyvale, CA, 94086
-* Hybrid (2-3 days onsite)
-
-* Details:
-  * Write automation code for provisioning and operating infrastructure at scale.
-  * Identify and drive opportunities to improve automation for code deployment, management, and visibility of application services.
-  * Develop tools and frameworks to automate operational tasks and deploy machines, services, and applications.
-  * Establish end-to-end monitoring and alerting on all critical components of the application
-  * Audit existing services for problems in infrastructure with security, configuration or other possible issues
-  * Providing support to the infrastructure hosting Critical DevOps tools and Applications.
-  * Support engineering Linux systems.
-  * Ability to keep up with software development trends and innovation
-
-* Skill/Job Requirements:
-  * 4+ Years` Experience in DevOps Engineering, team management, and collaboration.
-  * Experience with IaaS (Terraform) implementing scalable cloud / On-prem based environments and systems; service-oriented architectures and microservices; deploying resilient, scalable, high-throughput systems.
-  * Experience in developing and maintaining CI/CD processes for enterprise SaaS and on-prem applications using tools like GitHub, Jenkins, GitLab, Bitbucket, Confluence, Jira, packer, etc.
-  * 3+ years of administering Linux versions of RHEL, Ubuntu, and CentOS.
-  * Support, to include Linux subsystems, patching, packaging (rpm), performance tuning, networking, user management, and security.
-  * Experience with configuration management tools like Ansible, Chef, Puppet
-  * Good knowledge of programming languages such as Python and Java and writing code and scripts.
-  * Experience working with virtualization Platforms as VMWare, AWS, Nutanix AHV.
-  * Hands-on experience in building and administering VMs using automation tools like terraform
-  * Hands-on experience in building and administering Containers using tools such as Docker / Kubernetes and Helm.
-  * Familiarity with logging and monitoring technologies such as ElasticSerach, Prometheus, Grafana etc.
-  * Ability to install and configure software, gather test-stage data, and perform de-bugging.
-  * Proficiency in documenting processes and monitoring performance metrics.
-  * Advanced knowledge of best practices related to data
+  * Strategically architect, Design, develop industry-specific solutions in support of core enterprise functions based on client requirement and manage and upgrade existing applic
