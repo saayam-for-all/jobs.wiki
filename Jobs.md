@@ -260,11 +260,11 @@ Please find the job description below and if interested, please help me out with
   * Resilient and result driven to meet the required deadlines
   * Strong communication and interpersonal skills (verbal and written)
 
-  * (1) To provide support for on call escalations and doing root cause analysis of given issue
-  * (2) To independently resolve tickets within agreed SLA of ticket volume and time
-  * (3) To adhere to quality standards, regulatory requirements and company policies
-  * (4) Work on value adding activities such Knowledge base update and management, Training freshers, coaching analysts
-  * (5) To ensure positive customer experience and CSAT through First Call Resolution and minimum rejected resolutions or Reopen Cases	
+    * (1) To provide support for on call escalations and doing root cause analysis of given issue
+    * (2) To independently resolve tickets within agreed SLA of ticket volume and time
+    * (3) To adhere to quality standards, regulatory requirements and company policies
+    * (4) Work on value adding activities such Knowledge base update and management, Training freshers, coaching analysts
+    * (5) To ensure positive customer experience and CSAT through First Call Resolution and minimum rejected resolutions or Reopen Cases	
 
 Regards,
 
@@ -10287,369 +10287,4 @@ Ayushi Agrawal
 ## Backend Engineer - San Francisco
 `Date posted on this page: July 9, 2024`
 
-* The Duckbill Group (aka: Corey Quinn and Mike Julian, they are the ones with the snarky take on AWS and cost management) are hiring for a Backend Engineer (engineer #2) based in San Francisco to join a team building a new SaaS product in the cloud cost management space. We are only a few months in, so you'll be architecting and owning systems, and generally being in charge of 50% of engineering for the initial effort.
-
-* Corey and Mike have been consulting for the specific enterprise cost management space for 5 years--- they’ve got a unique edge on knowledge, experience, and data access. They’re building a very different product from the dime-a-dozen cost optimization SaaS startups that show up on HN every month. They have some unfair advantages when it comes to building a startup in this space😊, from existing enterprise clients, to Corey’s uncanny ability to cut through the noisy marketing space with authenticity.
-
-* Our tech stack includes AWS, Python + Flask, React, PostgreSQL, ClickHouse, Typescript. While experience with AWS billing data (Cost & Usage Report) is a nice-to-have, it's not required.
-
-If you are interested in joining a dynamic and innovative team, and if you meet the requirements outlined above, I would love to discuss this opportunity with you in more detail. Please feel free to reach out to me at your earliest convenience.
-
-Thanks,
-
-Jeff Graves
-
-Lead Talent Acquisition Partner- Skyway
-
-> Jeff@skyway.cloud
-
-> 206-551-5270
-
-***
-
-## API Architect - Atlanta, GA
-`Date posted on this page: July 8, 2024`
-
-Greeting,
-
-Please review the job description and let me know if you are interested.
-
-* Role Name: API Architect
-* Location: Atlanta, GA
-* Duration: Contract
-* Role Type: Contract
-
-* JD:
-  * At 8-9 years' experience as a Node.js developer with NestJS Framework
-  * Extensive knowledge of JavaScript, web stacks, libraries, and frameworks.
-  * Extensive knowledge on Azure Cloud, JEST, Swagger, MongoDB and Redis Cache
-  * Developing and maintaining all server-side network components.
-  * Ensuring optimal performance of the central database and responsiveness to front-end requests.
-  * Collaborating with front-end developers on the integration of elements.
-  * Designing customer-facing UI and back-end services for various business processes.
-  * Developing high-performance applications by writing testable, reusable, and efficient code.
-  * Implementing effective security protocols, data protection measures, and storage solutions.
-  * Running diagnostic tests, repairing defects, and providing technical support.
-  * Documenting Node.js processes, including database schemas, as well as preparing reports.
-  * Recommending and implementing improvements to processes and technologies.
-  * Keeping informed of advancements in the field of Node.js development.
-  * Superb interpersonal, communication, and collaboration skills.
-  * Exceptional analytical and problem-solving aptitude.
-  * Great organizational and time management skills.
-
-Thanks and Regards,
-
-Preeti Thakur
-
-Sr. Technical Recruiter
-
-> +19048727636
-
-> iBridge Techsoft Pvt.Ltd
-
-> [preetithakur@ibridgetechsoft.com](mailto:preetithakur@ibridgetechsoft.com)
-
-***
-
-## Coherence SME/Sr. Architect - Whippany, NJ
-`Date posted on this page: July 8, 2024`
-
-* Role: Coherence SME/Sr. Architect
-* Location: Whippany, NJ (Locals only Preferred)
-* Duration: Long Term
-* Client: IBM/Barclays
-
-* Job Description
-  * Essential Skills/Basic Qualifications:
-  * Strong expertise on Coherence caching including messaging in addition to Grid Gain and Redis, coherence expertise is must. 
-  * Should be able to review existing Oracle Coherence cache setup in the organization from producer and consumer perspective, cache patterns, identify opportunities to improve and implement a strategic scalable, reliable, high performing solution to ensure stability of USCB customer channels relying on this cache for every day operations.
-  * Strong Understanding of Messaging concepts and technologies Active MQ/RabbitMQ/IBMMQ etc.
-  * Very Strong understanding of Object Oriented Design using Java or any other Language.
-  * Strong experience in Java 1.8
-  * Hands on experience in JEE frameworks e.g. spring, Spring MVC, Spring Boot, JPA or other ORM frameworks.
-  * Hands on experience on SOAP Webservices, Microservices/REST endpoints. Good understanding Service Discovery, Load Balancing, Resiliency, etc.
-  * Strong DevOps concepts and understanding of Open source cloud technologies. AWS, OpenShift will preferred.
-  * Authentication OAuth, OAuth 2
-  * Experience in Build tools like, Maven/Gradle etc.
-  * Experience with Devops tools, Jenkins Pipelines, etc.
-  * Desirable skills/Preferred Qualifications:
-  * Enterprise Containerization technologies e.g. Docker, Kubernetes/OpenShift etc.
-  * Experience in TDD (Test Driven Development), Junit, Mockito
-  * Experience in Code Scan tools SonarQube, Veracode, Prisma Scan, etc.
-  * Experience with API development and integration with 3rd party vendors.
-  * Stakeholder Management and Leadership
-  * The person should have good leadership skills with excellent Stakeholder Management skills.
-  * The person should have excellent problem-solving and reasoning skills. The decision-making has to be quick and crisp adhering to business expectations
-
-Thanks and Regards
-
-Jeevan siddu
-
-Lead information technology specialist
-
-> M - +1 908-448-0579
-
-> Lorhan Corporation Inc.
-
-> https://www.linkedin.com/in/jeevan-siddu-4b5273224
-
-> 400 South Ave, Suite #9, Middlesex, NJ-08846
-
-> [www.lorhancorp.com](http://www.lorhancorp.com/)
-
-***
-
-## AWS Technical Lead - Remote
-`Date posted on this page: July 3, 2024`
-
-This is Love Kumar from United Software Group. Hope you are doing well. Please have a look at the job, you may reply to this e-mail directly with resume.
-
-AWS Technical Lead Remote Fulltime  
-
-* Job Description
-  * Must have skills: 
-    
-    Apache Spark Apache Hadoop Big Data Java/Scala OR Kubernetes
-
-Thanks & Regards
-
-Love Kumar
-
-> Technical Recruiter
-
-> [Lovekumar@usgrpinc.com](mailto:Lovekumar@usgrpinc.com)
-
-> United Software Group Inc. 
-
-> 6000 Venture Dr, Suite C & D, Dublin, Ohio 43017, USA 
-
-***
-
-## Associate Principal - Software Engineering - Irvine, CA
-`Date posted on this page: July 3, 2024`
-
-Opening for Associate Principal - Software Engineering-Irvine, CA(Hybrid role)
- 
-Regards,
- 
-Himani Singh
-
-Senior Technical Recruiter
-
-> Phone: 908-941-2267
-
-> Email: himani@clifyX.com [mailto:himani@clifyX.com]
-
-***
-
-## Solutions Architect - Remote
-`Date posted on this page: July 3, 2024`
-
-This is Gurpreet Singh from EHUB Global. Please send me the updated resume with your salary expectation for this potential opportunity.
- 
-* Position: Solutions Architect
-* Strong Solution Architect + Hands On GCP, python, React etc.
-* Location: REMOTE Type: Fulltime  
-  * Thought leader and advisor to customer on key technology related decisions. 
-  * Product Leader tasked with Rapid Prototyping. 
-  * Emerging Technologies and Performance Optimization across Resources/Tools. 
-  * Risk Management and Quality Assurance 
-  * Cross Functional Leadership (Product development and collaboration) 
-  * Technical Solutions Architect (Ai) 
-  * Full Stack Development Experience(SDLC) 
-  * Expertise deploying solutions on multiple hyper scalars(GCP) with Cost Analysis. 
-  * Proven track record on SLA/SLO's undertaken. 
-  * Healthcare (Provider) Experience. 
-  * Client Relationship Management
-
-Best Regards
-
-Gurpreet Singh
-
-Account Coordinator
-
-> M: 214-751-8342
-
-> gurpreet.s@ehub.global
-
-> Ehub Global
-
-> www.ehub.global
-
-> 17304 Preston Road Suite 800, Dallas, TX, 75252
-
-***
-## MongoDB Admin - Atlanta, GA
-`Date posted on this page: July 3, 2024`
-
-My name is Ankur and I'm a Sr. Recruiter at Diverse Lynx. We provide IT/Non IT/Healthcare Consulting Services to our customers’ immediate and long-term resource needs. 
-
-* Job Title: MongoDB Admin
-* Location: Atlanta, GA
-* Duration: Full-Time
-
-* Desired Skills: Mongo DB
-
-* Job Description :
-  * Strong understanding of MongoDB architecture, including replica sets, sharded clusters, and data distribution.
-  * Proficiency in MongoDB database performance tuning and optimization techniques.
-  * Experience with MongoDB backup and recovery strategies,
-  * including point-in-time recovery and disaster recovery procedures.
-  * Azure DevOps
-
-* Good-to-Have:
-
-  * Maintain MongoDB databases while optimizing the performance, security, the availability of MongoDB clusters.
-  * Responsibility of / Expectations from the Role:
-  * Maintain and configure MongoDB instances.
-  * Keep clear documentation of the database setup and architecture.
-  * Write procedures for backup and disaster recovery.
-  * Ensure that the databases achieve maximum performance and availability.
-  * Design indexing strategies.
-  * Configure, monitor, and deploy replica sets
-
-Diverse Lynx LLC is an Equal Employment Opportunity employer. All qualified applicants will receive due consideration for employment without any discrimination. All applicants will be evaluated solely on the basis of their ability, competence and their proven capability to perform the functions outlined in the corresponding role. We promote and support a diverse workforce across all levels in the company.
-
-Please advise your interest in exploring this opportunity.
-
-Sincerely Yours,
-
-Ankur Yadav
-
-> Diverse Lynx, LLC
-
-> 300 Alexander Park Suite # 200
-
-> Princeton, NJ 08540
-
-> Tel: (732) 452-1006 Ext.617
-
-> [ankur.yadav@diverselynx.com](mailto:ankur.yadav@diverselynx.com)
-
-> [www.diverselynx.com](http://www.diverselynx.com/)
-
-***
-## React.JS Developer - Phoenix, AZ
-`Date posted on this page: July 3, 2024`
-
-I hope you are doing well. Kindly let me know your interest in the below position.
-* Job Title : React.JS Developer          
-* Location ::  Phoenix, AZ (“Onsite”)
-* Rate  - $53/C2C
-
-* Must have skills: 
-  * A well versed Java full stack engineer with Min of 8 yrs of experience required for a financial domain client 
-  * Experience in building web services using various Spring Framework 
-  * Experience in various spring framework modules like Spring Boot, spring AOP, spring security, spring cloud, spring data, spring batch, Spring IOC, spring Transaction management. 
-  * Experienced in developing web UI applications using ReactJS 
-  * Good coding and communication skills
-
-Thanks & Regards
-
-Ankita Pal
-
-> Talent Acquisition – North America
-
-> Email: [Ankita.pal@tekishub.com](mailto:Ankita.pal@tekishub.com)
-
-> Phone : 3023523680 Ext -523
-
-> [www.tekishub.com](http://www.tekishub.com/)
-
-> [linkedin.com/in/ankita-pal-504578181/](http://linkedin.com/in/ankita-pal-504578181/)
-
-***
-
-## Lead Azure DevOps Engineer (Remote)
-`Date posted on this page: July 2, 2024`
-
-* COMPLETE JOB DESCRIPTION IS BELOW FOR YOUR REVIEW:
-* Job ID: 24-13821
-* Job Title: Lead Azure DevOps Engineer (remote work)
-* Job Location: Dallas, TX, United States
-* Job Duration: Full Time Opportunity
-
-* Type of Hire: Direct Placement
-* Mode of Interview: Telephone Interview Followed by Video Interview.
-* No. of Opening: 1
-
-* JOB DETAILS:
-
-  * Role : Lead Clienture DevOps Engineer
-  * Location: Remote
-  * Hire Type: fulltime
-
-  * Cloud Platform: Clienture
-  * Preference : Clienture Certifications
-  * Clienture Services: App Gateway, ADF, Clienture Databricks, Clienture Managed Oracle (VMs),App Service, Container Registry, Clienture Key Vault, Clienture CLI, VMs, Storage, Clienture Managed
-Postgres
-  * 7+ yrs of Expertise with Clienture DevOps, Terraform, Ansible, Containerization, DB deployments, Shell, PowerShell, SOL scripting and Good to have Python scripting Experience in Setup, administrator Terraform infrastructure, perform maintenance and configuration and provide SME level support
-
-If you are qualified, available, interested, planning to make a change, or know of a friend who might have the required qualifications and interest, please call me ASAP at (732) 553-0566 Ext.170, even if we have spoken recently about a different position. If you do respond via e-mail please include a daytime phone number so I can reach you. In considering candidates, time is of the essence, so please respond ASAP.
-
-Thanks & Regards,
-
-Ashok Huria
-
-> Resource Logistics Inc.|| [Open Jobs](https://www1.jobdiva.com/portal/?a=v5jdnwmfiyl9d4oqkeydr0r8u15iv70726pdsax2gvvkhz4hwiev7ten2d0repvy#/)
-
-> Address: 39 Milltown Road, East Brunswick, NJ-08816
-
-> Desk No: (732) 553-0566 Ext.170 ||Fax No: 732-553-0568||
-
-> E-Mail: [Ashok.Huria@resource-logistics.com](mailto:Ashok.Huria@resource-logistics.com)
-
-> Website: [www.resource-logistics.com](http://www.resource-logistics.com/)
-
-***
-
-## Full Stack Engineer Contractor - Remote
-`Date posted on this page: July 2, 2024`
-
-My name is Manish Aswal and I'm working as a Sr. Technical Recruiter at First Tek. We are currently sourcing for a No C2C only W2.
-REMOTE Role-  Software Engineer, Full Stack Engineer Contractor (Future Req# 33431039). Kindly share your resume if comfortable with the following job description.
-* 6 months REMOTE CONTRACT
-* Interview Process: Manager Screen, First Round, Technical Screen
-> Notes: Although this role will be remote, we have a preference for those that are based on the West Coast or Central Time zones.
-* Full Stack Engineer Contractor
-* Responsibilities:
-  * Create simple and intuitive full stack web applications
-  * Design, develop and deploy integrated solutions
-  * Help team implement enhancements to our existing Web application used by our Suppliers and Internal Users.
-  * Ability to collaborate with stakeholders and users in order to understand pain-points and effectively communicate solutions
-  * Collaborate effectively with product managers and engineers.
-  * Excellent communication skills, both written and verbal.
-Requirements:
-  * Experienced building applications in JavaScript/TypeScript
-  * Proficient in HTML 5, CSS, TypeScript and JavaScript frameworks, like React
-  * Java experience using Spring Boot
-  * Knowledge of building restful APIs for internal and external products
-  * Independent, proactive, and able to deliver production-ready code with minimal guidance
-  * Rigor in automated testing, code quality, and engineering best practices
- 
-* Team: We are part of Enterprise Engineering who helps our finance operations team with their custom tools needs. Candidates will work closely with other engineering teams and stakeholders(Supplier Operations team) apart from internal team members.
-
-Thanks & Regards,
-
-Manish Aswal | Sr. Recruiter | First Tek, Inc. 
-
-> Phone: (609)245-0020 x 610 | Direct: ((732) 746-0045 | Fax: (732) 909-2773
-
-> [www.first-tek.com](http://www.first-tek.com/) | [manish.aswal@first-tek.com](mailto:manish.aswal@first-tek.com)
-
-***
-
-## JAVA Springboot Developer with GCP - Atlanta,GA (Onsite)
-`Date posted on this page: July 1, 2024`
-
-My name is Baby Kumari and I am a Staffing Specialist at Crox Consulting Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
- 
-* Role: JAVA Springboot Developer with GCP
-* Location: Atlanta,GA(Onsite)
-* Job: Fulltime only
-* Visa: Only USC/GC
- 
- 
-* Job Description:
-  * 8+ YEARS
-  * Strategically architect, Design, develop industry-specific solutions in support of core enterprise functions based on client requirement and manage and upgrade existing applic
+* The Duckbill Group (aka: Corey Quinn and Mike Julian, they are the ones with the snarky take on AWS and cost management) are hiring for a Backend Engineer (engineer #2) based in San Francisco to join a team building a new SaaS product in the cloud cost management space. We are only a few months in, so you'll be architecting and owning systems, and generally bein
