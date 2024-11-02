@@ -2,6 +2,103 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Full Stack Programmer IV - Fremont, CA
+`Date posted on this page: November 1, 2024`
+
+Hi,
+
+I work for SPECTRAFORCE Technologies, and we’re recruiting on behalf of our client for a Full Stack Programmer IV. The pay rate starts from 80.00-90.00 / Hourly. This client is one of the top fortune 50 companies, excellent work environment, and is considered one of the Big Five American information technology companies. We offer a competitive and comprehensive benefits package, detailed in the attached benefits overview.
+
+If you’re interested in learning more, I’d love to connect with you! Please email an updated copy of your resume to me at soni.sharma@spectraforce.com as soon as possible, and I’ll reach out to schedule a quick phone call so that we can discuss the opportunity further.
+
+* Job Title: Full Stack Programmer IV
+* Duration: 12 months
+* Location: Fremont, CA, 94555
+
+* Summary:
+
+  * The main function of a full stack developer is to code for both front and back-end programming. The typical full stack developer will be able to design user interactions and develop servers and databases for website functionality.
+Top 3 must-have HARD skills:
+  * ReactJS
+  * PHP/Hack
+  * Python
+
+* Good to have skills:
+
+  * Verbal and written communication skills, problem solving skills, customer service and interpersonal skills.
+  * Ability to work independently and manage one’s time.
+  * Ability to troubleshoot issues and make system changes as needed to resolve issue.
+  * Knowledge of computer hardware and software.
+  * Knowledge of end-to-end systems development life cycles.
+  * Knowledge of computer development software as it relates to systems, such as SQL, Visual basic, etc.
+
+* Job Responsibilities:
+
+  * Design, code, test, document, implement, and maintain application programs and interfaces.
+  * Devise or modify procedures to solve complex problems considering computer equipment capacity and limitations, operating time, and form of desired results.
+  * Modify, install, and prepare technical documentation for system software applications.
+  * Monitor systems capacity and performance, plan and execute disaster recovery procedures, and provide technical support.
+  * Identify, escalate and document production impact issues.
+  * Evaluate user requests for new or modified computer programs to determine feasibility, cost, time required and compatibility with current systems and capabilities.
+  * Create full stack applications from scratch utilizing ReactJs, PHP/Hack
+  * Create Python Applications E.g. Data swarm pipelines, automation libraries etc.
+
+* Skills:
+
+  * Verbal and written communication skills, problem solving skills, customer service and interpersonal skills.
+  * Ability to work independently and manage one’s time.
+  * Ability to troubleshoot issues and make system changes as needed to resolve issue.
+  * Knowledge of computer hardware and software.
+  * Knowledge of end-to-end systems development life cycles.
+  * Knowledge of computer development software as it relates to systems, such as SQL, Visual basic, etc.
+  * Expertise with Reactjs, PHP, Hack.
+  * Expertise with Python and Web Applications.
+
+* Education/Experience:
+
+  * Master’s degree in computer science preferred.
+  * 7 - 10 years of experience.
+  * At least a bachelor's degree is required.
+  * Candidates with HS as the highest level of education will be DQ'd.
+
+* Story Behind the Need – Business Group & Key Projects:
+  * These are some of the P0 projects where we'll be making use of them to help our customers (shared in comments as well) PSAT Operates across multiple functions and we have roadmap planned out for multiple full stack applications, python applications etc (examples listed below)
+  * 1. FDM Ownership: Create end to end full stack web pages in FDM for Ports, switches which support facilities, data center networks etc Impact - Time savings of more than 2k manual hours to search, query data
+  * 2. We plan to add Factop Management Modules to support crucial privacy and security related applications. Impact - Advanced Data Center security, Savings in s by reducing use of ports and optimizing unwanted switches plugged into ports which can free up more than 10k-50k existing configurations
+  * 3. BAM - We plan to add advanced alerting Systems for network and data center alarm notifications, provide auto remediation capability. Impact - Helps reduce on call load for more than 5 teams thus saving at least 40 Hours/week (*52 = 2080Hours). This also helps in advanced alerting systems to mitigate issues and catch them before a SEV
+  * 4. Workflow Reliability and Process automation across Facops, ENS etc. This tool helps the engineers to create their own tool to create workflows and support the existing ones. We support more than 200 Workflows and 250 Building blocks at the moment and save more than 20k hours each year using these workflows.
+
+* Typical Day in the Role:
+
+  * Completion of tasks for full stack development
+  * More than 80% time would require coding skills, 20% meetings and discussion
+  * Code review of peers
+  * Mentoring juniors.
+
+* CPRA: Notice to California Applicants: SPECTRAFORCE is committed to complying with the California Privacy Rights Act (“CPRA”) effective January 1, 2023; and all data privacy laws in the jurisdictions in which it recruits and hires employees. A Notice to California Job Applicants Regarding the Collection of Personal Information can be located on our website. Applicants with disabilities may access this notice in an alternative format by contacting NAHR@spectraforce.com.
+
+* About Us: Established in 2004, SPECTRAFORCE® is one of the largest and fastest-growing diversity-owned staffing firms in the US. The growth of our company is a direct result of our global client service delivery model that is powered by our state-of-the-art A.I. proprietary talent acquisition platform, robust ISO 9001:2015/ISO 27001 certified processes, and strong and passionate client engaged teams. We have built our business by providing talent and project-based solutions, including Contingent, Permanent, and Statement of Work (SOW) services to over 140 clients in the US, Canada, Puerto Rico, Costa Rica, and India. Key industries that we service include Technology, Financial Services, Life Sciences, Healthcare, Telecom, Retail, Utilities and Transportation. SPECTRAFORCE is built on a concept of “human connection,” defined by our branding attitude of NEWJOBPHORIA®, which is the excitement of bringing joy and freedom to the work lifestyle so our people and clients can reach their highest potential. Learn more at: http://www.spectraforce.com
+
+* Benefits: SPECTRAFORCE offers ACA compliant health benefits as well as dental, vision, accident, critical illness, voluntary life, and hospital indemnity insurances to eligible employees. Additional benefits offered to eligible employees include commuter benefits, 401K plan with matching, and a referral bonus program. SPECTRAFORCE provides unpaid leave as well as paid sick leave when required by law.
+
+* Equal Opportunity Employer: SPECTRAFORCE is an equal opportunity employer and does not discriminate against any employee or applicant for employment because of race, religion, color, sex, national origin, age, sexual orientation, gender identity, genetic information, disability or veteran status, or any other category protected by applicable federal, state, or local laws. Please contact Human Resources at LOA@spectraforce.com if you require reasonable accommodation.
+
+* California Applicant Notice: SPECTRAFORCE is committed to complying with the California Privacy Rights Act (“CPRA”) effective January 1, 2023; and all data privacy laws in the jurisdictions in which it recruits and hires employees. A Notice to California Job Applicants Regarding the Collection of Personal Information can be located on our website. Applicants with disabilities may access this notice in an alternative format by contacting NAHR@spectraforce.com.
+
+* LA County, CA Applicant Notice: If you are selected for this position with SPECTRAFORCE, your offer is contingent upon the satisfactory completion of several requirements, including but not limited to, a criminal background check. We consider qualified applicants with arrest or conviction records for employment in accordance with all local ordinances and state laws, including the Los Angeles County Fair Chance Ordinance for Employers (FCO) and the California Fair Chance Act (FCA). The background check assessment will consider whether a criminal history could reasonably have a direct, adverse impact on the job-related safety, security, trust, regulatory compliance, or suitability for this role. Such findings may result in withdrawal of a conditional job offer. 
+
+* At SPECTRAFORCE, we are committed to maintaining a workplace that ensures fair compensation and wage transparency in adherence with all applicable state and local laws. This position’s starting pay is: $80.00/hr.
+
+Thanks,
+
+Soni Sharma | Recruiter
+
+> 919-230-9952 Ext. 4922
+
+> soni.sharma@spectraforce.com
+
+***
+
 ## Backend Engineer - Sunnyvale, CA
 `Date posted on this page: October 30, 2024`
 
@@ -10287,4 +10384,4 @@ Ayushi Agrawal
 ## Backend Engineer - San Francisco
 `Date posted on this page: July 9, 2024`
 
-* The Duckbill Group (aka: Corey Quinn and Mike Julian, they are the ones with the snarky take on AWS and cost management) are hiring for a Backend Engineer (engineer #2) based in San Francisco to join a team building a new SaaS product in the cloud cost management space. We are only a few months in, so you'll be architecting and owning systems, and generally bein
+* The Duckbill Group (aka: Corey Quinn and Mike Julian, they are the ones with the snarky take on AWS and cost management) are hiring for a Backend Engineer (engineer #2) based in San Francisco to join a team building a new SaaS product in the cloud cost management space. We are only a few months in, so you'll be architecting and owning systems, and gene
