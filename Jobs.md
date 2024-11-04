@@ -2,6 +2,91 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java Lead Consultant - Schlumberger, IL
+`Date posted on this page: November 4, 2024`
+
+Hello,
+
+This is Priyank from United Software Group. Hope you’re doing good.
+
+* Job Title: Java Lead Consultant
+* Location: Schlumberger, IL (Hybrid Onsite Role from Day 1-3 Days Onsite Per Week)
+* Duration: Fulltime Teams Meeting Video Call
+
+* Job Description:
+
+  * Mandatory Skills
+
+    * Java Full stack , Spring boot,
+    * Azure Cloud
+    * Microservice, REST API
+    * Public cloud orchestration/workflow services like SWF, Logic Apps, MS Purview
+    * GIT
+    * Docker, K8, CI/CD
+
+  * Nice to have Skills
+
+    * RDBMS, PostgreSQL, SQL Queries and Stored Procedures
+    * Frontend experience (Angular/React)
+
+Thanks & Regards,
+
+Priyank Srivastav | Team Lead
+
+Office: 614-495-9222 EXT 435
+
+> USG Inc.
+> HQ: 6000 Venture Dr,
+> Ste C-D, Dublin, Ohio 43017
+
+> www.usgrpinc.com
+
+***
+
+## Java Developer - Sunnyvale, CA/ Seattle, WA
+`Date posted on this page: November 4, 2024`
+
+Hello,
+
+* Job Title: Java Developer
+* Location: Hybrid 2-3 a week on-site in Sunnyvale, CA OR Seattle, WA     
+* Duration: 6+ Months
+* Job type: W2
+ 
+* MUST HAVES: Java, Spring boot, Kafka
+
+* Job Description:
+
+  * Design, build and maintain REST API services using technologies such as Java, Spring, Hibernate, Tomcat and data stores to enable user interaction with large volume datasets.
+  * Build highly scalable, low latency, fault-tolerant, and high-performance architecture solutions for customer facing web and mobile applications.
+  * Participate in software development life cycle (SDLC) phases including sprint planning, estimating, design, development, testing, and deployment within an Agile development environment.
+  * Build customer facing software application features and platform libraries.
+  * Engage in End-to-End Migration of back-end services and database platform from Oracle DB to Azure Cosmos DB.
+  * Leverage Reactive and Adaptive programming to handle change feeds from Azure Cosmos DB by creating robust reactive listeners and stored procedures.
+  * Build data communication between back-end systems using Kafka.
+  * Develop Unit and Automation Testing Frameworks, Test Suites, and Stubs/Mocks using Selenium, Mockito, JUnit, TestNG, Mocha, and Chai to thoroughly test the software applications for all possible positive and negative use case scenarios and achieve 100% code coverage.
+  * Troubleshooting open issues and bug-fixes. Enhancing design to prevent re-occurrence of defects. Use JIRA for Defect Reporting and Tracking.
+  * Run SonarQube on applications to measure continuous code quality by reporting code smells and vulnerabilities.
+  * Use Git Version Control System for coordinating work with the team. Integrate applications with Jenkins to set up Continuous Integration and Continuous Delivery Environments (CI/CD).
+  * Work on Splunk dashboard/queries to monitor application and system health and debug production issues.
+  * Use JMeter to load test software functional behavior and measure performance.
+  * Provide required Demos to Business stakeholders on software features and take required feedback for improvements.
+  * Provide inputs to relevant stakeholders for creation of project plans and ensure adherence to the project against approved milestones and timelines.
+
+Thanks,
+ 
+Sai Revanth | Technical Recruiter
+
+> Cerebra Consulting Inc, 270 Lancaster Ave, Suite-D2, Malvern, PA 19355
+
+> Email - revanth.patnala@cerebra-consulting.com
+
+> Website| www.cerebra-consulting.com
+
+> LinkedIn |linkedin.com/in/revanth143
+
+***
+
 ## Full Stack Programmer IV - Fremont, CA
 `Date posted on this page: November 1, 2024`
 
@@ -10222,166 +10307,4 @@ Hope you are doing well .
 * Employment type : Long term Contract – W2
 
 * Job Description-                                     
-  * We are seeking a skilled DevOps Engineer who is passionate about operational excellence through automation and engineering processes. As a DevOps Engineer, you will play a crucial role in ensuring the seamless integration of development and operations processes, to deliver best in class and highly available systems.
-
-  * You will work with the application development teams to understand infrastructure requirements, while promoting efficiency, scalability, security, and reliability throughout the software lifecycle. Your expertise in cloud platforms, automation, and infrastructure management will be crucial to the success of our projects. 
-
-* The main responsibilities for this position include:
-
-  * Design and implement engineering processes to maximize the effectiveness of development teams by simplifying the process of building, deploying, and operating software.
-  * Assess current application security to develop threat models and assessments.
-  * Provide guidance to the engineering organization on navigating security and compliance requirements.
-
-* Key Qualifications :
-
-  * 5+ years proven experience as a DevOps Engineer or in a similar role.
-  * Proven experience as a software engineer or architect.
-  * Proficiency with containerization and orchestration technologies such as Docker, Kubernetes or equivalent.
-  * Proficiency with programming and scripting languages such as Ruby, Python, Node or Bash.
-  * Experience with configuration management tools (e.g. Ansible, Terraform).
-  * Proficiency in CI/CD using Jenkins, GitHub Actions or similar systems.
-  * Proficiency with logging and observability technologies such as Prometheus, Grafana, Splunk or similar
-  * Experience with large-scale distributed data systems such as Hadoop, Redshift, Hive, Spark, etc...
-  * Experience integrating security practices into all stages of the software development lifecycle.
-  * Experience with preparing and executing PCI, SOC2, SOX, or other compliance audits
-  * Continuously work with the engineering teams to improve reliability, implementing actionable monitoring framework and be part of production on-call.
-  * Analytical & problem solving skills, ability to communicate ideas clearly.
-  * Excellent communication and collaboration abilities, with a strong focus on teamwork.
- 
-If comfortable and interested for the role , Please help with an updated resume and suggest a good time we can connect to coordinate to discuss more .
-
-Thanks & Regards
-
-Akash Chaudhary
-
-Talent Acquisition Lead – North America
-
-> Email:akash.chaudhary@tekishub.com
-
-> Phone : 3024016548 Ext -507
-
-> www.tekishub.com
-
-***
-
-## Java Backend Developer - Woonsocket RI or Dallas, TX or Chicago IL or New Jersey
-`Date posted on this page: July 9, 2024`
-
-Hope you are doing well!            
-
-My name is Darshik, and I was wondering if you are available in the Job market these days. I do have a fulltime requirement with my client, please have a look at the Job description and if you are comfortable with the requirement then kindly share your updated resume at darshik@aptask.com or give a call on my no. 551-373-4830.
-
-* Job Title: Java Backend Developer
-* Location: Woonsocket RI or Dallas, TX or Chicago IL or New Jersey (onsite)
-* Job Type: Fulltime
-
-* Job Description: 
-
-  * Java, Springboot, Microservices, GCP
-  * Required Technical Skill Set 
-  * Expertise in Java and Springboot 
-  * Good Exposure to GCP tool stack and hands-on working experience
-
-* Technical Skills:
-  * Overall 3-7 years of professional experience 
-  * Experience developing microservices and cloud native apps using Java/J2EE, REST APIs, Spring Core, Spring MVC Framework, Spring Boot Framework JPA (Java Persistence API) (Or any other ORM), Spring Security and similar tech stacks (Open source and proprietary) 
-  * Experience working with Unit testing using framework such as Junit, Mockito, JBehave 
-  * Build and deploy services using Gradle, Maven, Jenkins etc. as part of CI/CD process 
-  * Experience working in Google Cloud Platform –  
-  * GCP knowledge is mandatory for offshore 
-  * GCP knowledge is preferred for onshore, but any one cloud knowledge is mandatory 
-  * Experience with any Relational Database (Oracle, PostgreSQL etc.) 
-  * Soft skills 
-  * Designing, developing, and implementing custom software and database application capabilities with limited oversight 
-  * Excellent communication skills – design-related conversations, ability to build and nurture good relationships and foster an environment for collaboration 
-  * Acting as a member of the team supporting teammates and collaborating with a do what it takes attitude to ensure project and team success 
-  * Strong Customer orientation 
-  * Excellent written and oral communication skills 
-  * Excellent listening and interpersonal skills 
-  * Ability to communicate ideas in both technical and user-friendly language.
-
-Darshik Rajput
-
-> ApTask | Certified MBE
-
-> 120 Wood Ave South Suite # 300
-Iselin, NJ 08830
-
-> Email: darshik@aptask.com
-
-> Office: 551-373-4830
-
-***
-
-## AWS Cloud Architect - Torrence ,CA(Onsite)
-`Date posted on this page: July 9, 2024`
-
-Hope you are doing great!!!
-My name is Ayushi Agrawal and I am working as Senior Technical Recruiter at TekisHub Consulting Services, is a national recruiting company which partners with many of the leading employers in the Life Sciences, IT, and Financial Services sectors.
-
-One of our Client has a current opening at a competitive rate, for a multiple  DEMAND professional to add to their team. I wanted to reach out to you today about the below position .
-
-Appreciated if you can provide me your Updated Resume in MS-Word format with expected Salary/ Rate and the best time to reach you on phone or you can reply back to this email or call/text me at below mentioned contact details Below are some key highlights of the position, if this is of interest please let me know. I would be happy to arrange a time to discuss the details and /or to further determine which types of opportunities you may be interested in exploring 
-
-* Role: AWS Cloud Architect
-* Location: Torrence ,CA(Onsite)
-* Hiring mode: Full-Time
-
-* Job Description:
-
-  * Responsibilities / Expectations:
-    * Author the overall solution architecture & design (HLD, LLD…) for systems/applications (medium to large) by understanding the customer needs and the requirements.
-    * Good Knowledge on Supply Chain and Consumer Goods domains.
-    * Architect, design and develop applications on Cloud
-    * Understanding bundled/unbundled Packaged products and Architecting related interfaces Product
-    * Evaluation and implementation in Greenfield (and uncertain) environments.
-    * Create technically sound solutions for complex and non-standard vanilla assignments
-    * Provide technical leadership through the implementation.
-    * Conduct code reviews and mentor/direct developers as required
-    * Assist on consulting/advisory services for customers digital transformation journey
-    * Conducting PoC’s / PoT’s and position papers and recommending the right solutions
-    * Contribute to the business development activities by working on the proposal responses and getting involved in the customer presentations
-    * Contribute towards development of IP’s, Assets, solutions and accelerator kits around the service offerings
-    * Self motivated person to learn new technologies and industry models and keep themselves up to date. Leverage Wipro’s internal / extended training platform to stay up to date with the industry changes
-    * Be able to provide thought leadership through sharing technical best practices/insights, publishing articles, whitepapers and through participation in select technology forums either internally or externally
-
-* Skills:
-
-  * Hands on Java/J2EE Full Stack technologies
-  * Working in-depth hands-on technical knowledge in AWS Resources Storage, Networking, Security, Identity, Management and all the related Resources.
-  * Migration legacy applications to AWS
-  * Deep understanding of cloud computing technologies, business drivers, and emerging computing trends
-  * Single Page Architecture (SPA) and the Javascript frameworks like Angular JS
-  * API Management solutions
-  * Microservices and containers
-  * Cloud Native Architectures, Cloud foundry, serverless architectures
-  * CI/CD, DevOps and agile delivery
-  * Decent exposure to IoT, Blockchain
-  * Event processing, cognitive solutions
-  * Excellent Communication skills
-  * Stakeholder management skills
-
-Thanks and Best Regards,
-
-Ayushi Agrawal
-
-> TekisHub Consulting Services
-
-> 1000 N West Street, Suite 1200, Wilmington, DE, 19801
-
-> ayushi.a@tekishub.com | (D) 302-549-3045 Ext :404
-
-> Linkedin: linkedin.com/in/ayushi-agrawal-010399176
-
-> Global : USA | Canada | India | Singapore | UAE
-
-> India : Hyderabad | Bangalore | Noida | Lucknow
-
-> Note: For any escalation or queries please reach out to support@tekishub.com
-
-***
-
-## Backend Engineer - San Francisco
-`Date posted on this page: July 9, 2024`
-
-* The Duckbill Group (aka: Corey Quinn and Mike Julian, they are the ones with the snarky take on AWS and cost management) are hiring for a Backend Engineer (engineer #2) based in San Francisco to join a team building a new SaaS product in the cloud cost management space. We are only a few months in, so you'll be architecting and owning systems, and gene
+  * We are seeking a skilled DevOps Engineer who is passionate about operational excellence through automation and engineering processes. As a DevOps Engineer, you will play a crucial role in ensuring the seamless integration of development and operations pr
