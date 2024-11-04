@@ -33,7 +33,9 @@ Thanks & Regards,
 
 Priyank Srivastav | Team Lead
 
-Office: 614-495-9222 EXT 435
+> Office: 614-495-9222 EXT 435
+
+> [priyank.s@usgrpinc.com](mailto:priyank.s@usgrpinc.com)
 
 > USG Inc.
 > HQ: 6000 Venture Dr,
@@ -10219,92 +10221,4 @@ Sr. Technical Recruiter
 
 > 917-810-4726
 
-> arpit.saxsena@croxconsulting.com
-
-> www.croxconsulting.com
-
-***
-
-## Developer - Hybrid
-`Date posted on this page: July 9, 2024`
-
-Hope all is well with you. I have a hybrid Developer role open that is willing to start interviews ASAP. Send me your resume if interested!
-
-* Pay is dependent on experience but the range is $75-$80/hour
-* Must be a US Citizen or have an active green card
-* *No C2C*.
-* The role is hybrid (1-2 days on site in Seattle, Santa Monica, or San Francisco
-* This role is a 18-month contract role.
-
-* Basic Qualifications
-
-  * 3+ years of meaningful relevant work experience
-  * Strong programming (Scala/Java) and shell scripting skills
-  * Experience with real-time processing technologies like Spark/Storm/Flink
-  * Experience with Hadoop/Hive
-  * Knowledge of cloud big data services and technologies
-  * Knowledge of lambda architecture and data-warehousing concepts
-Preferred Qualifications:
-  * Self-motivated, collaborative, proactive, and capable of committing to results under pressure and ambiguity
-  * Experience in Software Development Lifecycle and its activities
-  * Experience with Couchbase and/or MemSQL
-
-Robert O'Malley
-
-Senior Sourcing & Recruiting Professional
-
-> 845-531-8400
-
-> robert.omalley@roberthalf.com
-
-***
-
-## IT Developer (Senior Cloud Application Developer) - Remote
-`Date posted on this page: July 9, 2024`
-
-I hope this email finds you well. Let me quickly introduce myself. This is Devendra from RighIT Solutions. RighIT is one of the finest niche consulting firms known for being a leader in the ERP space and a top employer to work for. It has been featured in the CIO magazine lately. One of the services it also provides is to recruit top talent for its existing global client base.
-
-I am contacting you for one such opportunity, IT Developer (Senior Cloud Application Developer). Please review the job description and share your updated resume if interested. You may reply to this email or call me at your earliest convenience.
-
-* Title: IT Developer (Senior Cloud Application Developer)
-* Location: Remote
-* Duration: Long-term
-
-* Description:
-
-  * To design, develop, implement and maintain new IT solutions, or changes/enhancements to existing solutions that align with business initiatives and corporate strategies.
-
-* Required:
-  * Established track record with Kafka technology, with hands-on production experience and a deep understanding of the Kafka architecture and internals of how it works
-  * Design, develop, and manage Kafka-based data pipelines
-  * Recent experience with large Event driven financial transactions to external sources (on-prem to cloud)
-  * Advanced experience and programming knowledge in distributed Java and SpringBoot
-
-* Plus:
-  * Experience with both Oracle Cloud Infrastructure and Oracle Integration Cloud
-  * Experience with Azure Cloud, Azure Kubernetes Service, Docker, and Event Hubs
-
-Best Regards,
-
-Devendra Kumar
-
-> Devendra.Kumar@RightIT.com
-
-> 7575160683
-
-> RightIT.com
-
-***
-
-## DevOps Engineer - Austin, TX / Sunnyvale, CA
-`Date posted on this page: July 9, 2024`
-
-Greetings!
-Hope you are doing well .
-
-* Job Title : DevOps Engineer
-* Location: Austin , TX/Sunnyvale , CA
-* Employment type : Long term Contract – W2
-
-* Job Description-                                     
-  * We are seeking a skilled DevOps Engineer who is passionate about operational excellence through automation and engineering processes. As a DevOps Engineer, you will play a crucial role in ensuring the seamless integration of development and operations pr
+> arpit.saxsena@croxcons
