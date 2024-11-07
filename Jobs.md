@@ -2,6 +2,85 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Software Engineering Role
+
+Hello,
+
+Hope you are doing good!!
+We at Cerebra Consulting, Inc. have an exciting job opening with one of our clients. Please go through the job description below and if you are interested, share your update resume with contact details.
+
+* Job Position: Software Engineering Role 
+* Client: Walmart/Apex systems
+* Duration: Longterm contract
+* Job Type: w2 requirement
+* Needs to come onsite for one round of interview
+* Visa: USC, GC, GC EAD
+
+* Job Description:
+
+  * Looking for a software engineer that specializes in java but has some scala.
+Spring Scala Coming from a technology company or a tech provider    Has experience working on highly scalable, large scale distributed systems
+
+  * Has hands on experience working on Java, Spring boot and Scala.
+  * Has some exposure to AI, ML and SEO
+  * Open for in person coding interview with our team
+  * Available to work from Sunnyvale office
+  * Who can hit the ground running within 2 to 3 weeks.
+  * Is able to work independently with little to no supervision.
+
+Regards,
+
+Varalakshmi | Technical recruiter
+
+> Cerebra Consulting Inc, 270 lancaster Ave, Suite-D2, Malvern, PA 19355
+
+> Phone|(814) 756-7053 ext-158|Email: varalakshmi.miriyala@Cerebra-Consulting.com
+
+> Website| www.cerebra-consulting.com
+
+***
+
+## Software Engineer - Sunnyvale, CA
+
+
+Hi,
+
+I Am Aryan Singh, a Senior IT recruiter with Agama Solution. Hope you are doing great! I have an urgent requirement, Mentioned below. If you find yourself comfortable with the requirement. Please reply with your updated resume and I will get back to you asap.
+
+* Role: Software Engineer
+* Location: Sunnyvale, CA
+* Rate: 80$/HR on W2
+
+* Job Description:
+
+  * Java
+  * Spring
+  * Scala
+  * Coming from a technology company or a tech provider
+
+Thanks & Regards
+
+Aryan Singh | Senior Technical Recruiter
+
+> aryan.singh@agamasolutions.com | www.agamasolutions.com| www.agilocity.ca
+
+> US: +1 (510)-980-9895   Ext - 0923
+
+> Agama Solutions Inc. (USA)
+> Agilocity Staffing and IT Solutions Inc. (Canada)
+> (A wholly owned subsidiary of Agama Solutions Inc.)
+
+> USA Headquarters:
+39159 Paseo Padre Pkwy, Suite#311, Fremont, CA 94538,USA 
+
+> Canada Office:
+1285 West Broadway, Suite 600,Vancouver BC V6H 3X8, Canada
+
+> India Office:
+Agama Solutions India Pvt Ltd. #202, H-163, Sector 63, Noida, Uttar Pradesh - 201301
+
+***
+
 ## Java Lead Consultant - Schlumberger, IL
 `Date posted on this page: November 4, 2024`
 
@@ -10217,8 +10296,4 @@ Thanks & Regard
 
 Arpit Saxena
 
-Sr. Technical Recruiter	
-
-> 917-810-4726
-
-> arpit.saxsena@croxcons
+Sr. T
