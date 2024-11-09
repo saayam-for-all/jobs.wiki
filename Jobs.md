@@ -2,7 +2,91 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Software Engineer - Sunnyvale, CA
+`Date posted on this page: November 8, 2024`
+
+Hello,
+
+My name is Suraj Singh and I am a Staffing Specialist at 1 Point System LLC. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job Title: Software Engineer
+* Location: Sunnyvale, CA
+* Client: Walmart
+
+* Needs:  Java
+
+  * Spring Scala Coming from a technology company or a tech provider  Cannot require sponsorship now or in the future and has experience working on highly scalable, large scale distributed systems
+
+  * 1. Has hands on experience working on Java, Spring boot and Scala.
+  * 2. Has some exposure to AI, ML and SEO
+  * 3. Open for in person coding interview with our team
+  * 4. Available to work from Sunnyvale office
+  * 5. Who can hit the ground running within 2 to 3 weeks.
+  * 6. Is able to work independently with little to no supervision.
+
+Thanks & Regards
+
+Suraj Singh | Senior Technical Recruiter
+
+> 115 Stone Village Drive • Suite C • Fort Mill, SC • 29708
+
+> If you are unable to reach me directly, please feel free to contact my supervisor at vaibhav.s@1pointsys.com  . They will be able to assist you with any inquiries or provide the support you need.
+
+***
+
+## Java Fullstack Engineer - San Francisco, CA
+`Date posted on this page: November 8, 2024`
+
+Hello,
+
+Greetings from Intelliswift !
+Intelliswift is one of the fastest growing IT staffing & profession services company based out of Silicon Valley and having multiple other offices in USA & India. Recently, Intelliswift has been awarded as the “Best Place to Work” in the small business category. For one of our Hi-tech client requirements, we are looking to fill Java Fullstack Engineer
+Here’s the Job Description & related details for the role.
+
+* Job Title: Java Fullstack Engineer
+* Location: San Francisco, CA (Hybrid 1 – 2 days / week onsite)
+* Job Type / Duration: FTE with Intelliswift
+
+* Responsibilities:
+
+  * Collaborate with the Personalization Team to develop and implement solutions that enhance user experiences.
+  * Engage in frontend development (40%) using React to create dynamic and user-friendly interfaces.
+  * Handle backend development (60%) by working with microservices and Spring Boot, with an emphasis on Azure and cloud technologies.
+  * Utilize databases, including NoSQL and relational database management systems (RDBMS), and work with tools like Databricks for data processing.
+  * Implement event processing using technologies like Kafka to support real-time data flow and analysis.
+  * Leverage CMS experience, specifically with Contentful, to manage content effectively.
+  * Prioritize and improve user experiences in the Retail/ECommerce domain.
+  * Ensure that all development work is hands-on, with an emphasis on coding and problem-solving.
+  * Collaborate with cross-functional teams to gather and understand requirements, design technical solutions, and deliver high-quality software.
+
+* Requirements:
+
+  * Proven experience as a Fullstack Developer with a strong focus on both frontend and backend development.
+  * Proficiency in React for frontend development.
+  * Solid backend development skills with microservices and Spring Boot, with experience in cloud environments (Azure preferred).
+  * Experience with databases, both NoSQL and RDBMS, and tools like Databricks for data processing.
+  * Knowledge of event processing, particularly Kafka.
+  * CMS experience, especially with Contentful.
+  * Experience with Retail or Ecommerce industry is mandatory.
+
+> Should you require further clarification, please feel free to call/email me.
+
+Thank You,
+
+Sailesh Singh | Lead Technical Recruitments
+
+> Intelliswift Software Inc
+
+> 510 370 4480
+
+> 9600 Balentine Dr., Suite 200 Newark, CA 94560
+
+> Sailesh.singh@intelliswift.com 
+
+***
+
 ## Software Engineering Role
+`Date posted on this page: November 6, 2024`
 
 Hello,
 
@@ -41,7 +125,7 @@ Varalakshmi | Technical recruiter
 ***
 
 ## Software Engineer - Sunnyvale, CA
-
+`Date posted on this page: November 6, 2024`
 
 Hi,
 
@@ -10236,64 +10320,4 @@ Kajal Singh
 
   * Should be a having good hands-on working experience in Python and Scala
   * Should be having good hands-on working knowledge on spark framework, spark SQL, spark streaming and spark performance tuning
-  * Should be having experience in Aerospike or Solr.
-  * Should have deep understanding of big data systems.
-  * Ansible knowledge is good to have.
-
-Thanks, and Best Regards,
-
-Prakash Singh
-
-> Veridian Tech Solutions, Inc
-
-> Certified by WOSB, WBENC, HUB
-
-> +1 8322402880
-
-> K.Prakash@veridiants.com
-
-> www.veridiants.com
-
-> 11931 Wick Chester Lane Suite 150
-Houston, TX, 77043
-
-***
-
-## Palo Alto Network Architect - Wilmington, DE
-`Date posted on this page: July 9, 2024`
-
-This is Arpit Saxena Sr. Technical Recruiter at Crox Consulting. I have an urgent job opening with one of my clients. Please go through with the job description and let me know your interest. In case you are not interest, it will be nice to let your friend and colleagues know of the position who may be a potential fit.
-
-* Job Role: Palo Alto Network Architect 
-* Job Location: Wilmington, DE (Onsite) 
-* Job Type: Full-Time
-
-* Job Description:
-  * Palo Alto firewall , Palo Alto Networks Prisma Access Secure Access Service Edge (SASE)
-  * Experience on Network and Security architecture designing.
-  * Excellent knowledge on Palo Alto firewall, content update, wild fire , URL filtering, NAT .
-  * Hands on experience on Panorama, log collector, management of template, policies.
-  * Hands on Experience on Prisma, Prisma Gateway, security policy, dns security , decryption ,file block and Tunnel Management 
-  * Good Troubleshooting skill on Firewall issue, Global Protect, application slowness issue.
-  * Experience on Firewall VPN/rule/policy Management (Palo Alto), Panorama, Prisma .
-  * Excellent network security administration and troubleshooting skills.
-  * Perform operational activities to maintain to all types of Firewall systems including backup, health check, patching, configuration, BCP testing etc
-  * Good Understanding TCP/IP, SSL , TLS, Certificate management .
-  * Good Knowledge & Hands on experience on Cisco and Juniper Firewalls
-  * Familiarity with network-centric applications such as TACACS, RADIUS, and Syslog would be advantageous, as would experience of 802.1x network authentication.
-
-If interested, please send me a copy of your updated resume along with the following details ASAP.
-
-  * Full Name:
-  * Current Location:
-  * Contact Number:
-  * Expected annual Salary:
-  * Work Authorization:
-  * Earliest Available date to start:
-  * Date and times available to interview:
-
-Thanks & Regard
-
-Arpit Saxena
-
-Sr. T
+  * Should be having experience in Aerospike
