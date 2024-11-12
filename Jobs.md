@@ -2,6 +2,134 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Sr Front End Developer - Foster City, CA
+`Date posted on this page: November 11, 2024`
+
+I hope you are doing well,
+This is Gokul Raj from Exaways Corporation. We have an urgent requirement for the position below, If you are interested, kindly send me your updated resume, contact details and a convenient time to talk to you.
+
+* Job Title: Sr Front End Developer
+* Location: Foster City, CA
+* Client: Winwire || Gilead Science
+* Duration: Long-term contract
+
+* Job Description:
+
+  * React, Node etc. who will develop the User experience by consuming the services, APIs etc. developed by the PDM Data Science team.
+  * This person is to be in the Bay Area
+
+* If interested, please share your below details along with your updated resume.
+
+  * Full Legal Name:
+  * Contact number:
+  * Email ID:
+  * LinkedIn URL (Mandatory):
+  * Visa Type/Work Authorization:
+  * Hourly Rate Expectations:
+
+Thanks,
+
+Gokul
+
+> gokul.raj@exaways.com
+
+***
+
+## Lead Java Developer - New Jersey /New York / Los Angeles
+`Date posted on this page: November 11, 2024`
+
+Hi,
+
+My name is Chandan Kumar and I am a Sr. Technical Recruiter with Convextech. We have a position for Lead Java Developer with one of our client.
+
+* Role: Lead Java Developer
+* Location: New Jersey /New York / Los Angeles (Hybrid)
+* Job type: Contract
+
+* Mandatory Skills:
+
+  * Java
+  * AWS
+
+* Technical Skills:
+
+  * Proficiency in AWS services (CloudWatch, Lambda, EC2, RDS, etc.).
+  * Strong experience with monitoring tools (e.g., Prometheus, Grafana, Datadog).
+  * Knowledge of container orchestration tools (e.g., Kubernetes, ECS).
+  * Proficiency in Java or Scala for backend development.
+  * Scripting and automation skills (Python, Bash, etc.).
+  * Experience with testing frameworks such as Selenium or Cucumber.
+  * Familiarity with CI/CD tools (e.g., Jenkins, GitLab CI).
+  * Experience with incident management tools, specifically PagerDuty
+
+* Roles and Responsibilities:
+
+  * Develop and maintain monitoring tools and dashboards to ensure 24/7 availability of our services.
+  * Design and implement automated solutions for incident detection, response, and resolution.
+  * Collaborate with development and operations teams to identify and resolve issues.
+  * Integrate with various APIs (Spinnaker, PagerDuty, Git, DataDog, etc…) to create platform for continuous testing
+  * Build and maintain CI/CD pipelines for operational tools.
+  * Create and execute automated tests using frameworks like Selenium or Cucumber to ensure tool quality and performance.
+  * Develop backend services and tools using Java or Scala.
+  * Integrate and manage incident response processes using PagerDuty.
+  * Create documentation and training materials for operational processes and tools.
+  * Participate in on-call rotations and incident response activities
+
+Thanks and Regards,
+
+Chandan Kumar| Sr. Technical Recruiter
+
+> Cell:   +1 469-848-1706
+
+> Email: chandan@convextech.com
+
+***
+
+## DevOps Engineer - Reston, VA
+`Date posted on this page: November 11, 2024`
+
+Hello,
+
+I am Himanshu from Futran Solutions. We help in hiring qualified employees for our clients. We are a technology solutions company helping organizations accelerate their business innovation and growth through project and talent solutions.
+
+Below is the new job opportunity with one of our esteemed clients. Kindly go through it and send me your latest resume along with your expected pay rate, if you are interested.
+
+* Job Position: DevOps Engineer
+* Location: Reston, VA
+
+* Job Description: DevOps with Python Engineer
+
+  * Over 10 years of experience in DevOps, Gitlab, Jenkins, Terraform module development, Python
+  * Should be proficient in Terraform script creations
+  * Write build scripts and automate the deployments for new applications
+  * Should be proficient in AWS cloud services – API Gateway, Cloudwatch, Eventbridge, SNS, SQS, Lambda, AWS monitoring tools, VPC etc
+  * Execute software builds & deployments
+  * Should be proficient in Unix environment, basic shell scripting, YAML and python programming
+  * Coordinate, manage, and perform production releases
+  * Coordinate with multiple teams to ensure application environment is working properly
+  * Automate repetitive tasks including system builds, configuration and application installation processes
+  * Coordinate escalation of issues/risks and remove impediments
+  * Initiate infrastructure setup for new and upcoming applications
+  * Submit Change/Incident Management Tickets, coordinate & obtain approvals
+  * Implement standards, processes, & controls for release & deployment activities in DevOps space
+  * Take ownership and act with high sense of urgency
+  * Manage AWS cloud adoption initiatives, Deploy applications in AWS Cloud environment
+  * Participate in planning and implementation of infrastructure on Amazon Web Services (AWS), migrate existing applications to AWS cloud
+  * Familiarity with artifact repository tools (SVN, Git, Nexus, etc.), software build-tools (Maven, ANT, Shell, Gradle), and continuous integration tools (e.g. Jenkins, AWS Code-Pipeline)
+  * Ability to work collaboratively and independently
+  * Ability to modify or author implementation/backout plans, best practice documents, and scripts which can be understood and used by others
+
+Thanks & Regards,
+
+Himanshu Rajput  | Sr. Technical Recruiter
+
+> Email: rhimanshu@futransolutions.com
+
+> 1235 US Highway 1 STE 2100,
+Edison, NJ, 08837
+
+***
+
 ## Software Engineer - Sunnyvale, CA
 `Date posted on this page: November 8, 2024`
 
@@ -10233,91 +10361,4 @@ My name is Shubham and I'm an IT recruiter at Talent Software Services, Inc. Our
 * Collaboration and Communication:
   * Engage with cross-functional teams to meet their needs.
   * Mentor junior engineers.
-  * Participate in architecture reviews focusing on security and performance.
-  * Communicate project status, risks, and metrics effectively.
-
-* Required Skills and Experience:
-  * Bachelor's degree in computer science, Engineering, or related fields.
-  * 5+ years in software engineering with a focus on DevOps, DevSecOps, orMLOps.
-  * Proficient in Python, Java, or Go.
-  * Experienced with CI/CD tools like GitHub Actions, Jenkins, Azure DevOps.
-  * Knowledgeable in Docker, Kubernetes, and Azure.
-  * Familiar with machine learning frameworks and libraries.
-  * Strong problem-solving, attention to detail, communication, and teamwork skills.
-
-* Preferred Qualifications:
-  * Experience with IaC tools like Ansible, BiCep.
-  * Security or cloud certifications.
-  * Experience with monitoring and logging tools.
-  * Knowledge of regulatory requirements and compliance.
-
-* Job Function: Please be informed that this role requires 70% of work on DevSecOps and 30% on MLOps.
-
-If you are qualified, available, interested, planning to make a change, or know of a friend who might have the required qualifications and interest, please call me ASAP at (408) 239-4673, even if we have spoken recently about a different position.  If you do respond via e-mail please include the best phone number for me to reach you at.  In considering candidates, time is of the essence, so please respond ASAP.  Thank you!
-
-Sincerely,
-
-Shubham Kataria
-
-Associate Recruiter
-
-> shubham.kataria@talentemail.com
-
-> (408) 239-4673
-
-> Talent Software Services, Inc.
-
-> 5353 Wayzata Blvd, Suite 200
-St. Louis Park, MN 55416 
-
-***
-
-## Backend Developer - Woonsocket RI/Dallas, TX, Chicago IL, New Jersey
-`Date posted on this page: July 9, 2024`
-
-My name is Kajal Singh and I am a Staffing Specialist at Veridian Tech. I am reaching out to you on an exciting job opportunity with one of our clients.
-
-* Role: Backend Developer
-* Location: Woonsocket RI/Dallas, TX, Chicago IL, New Jersey  
-* Job Type: Fulltime
-* Client/End Client: TCS
-
-* Job Description :
-  * Overall 3-7 years of professional experience 
-  * Experience developing microservices and cloud native apps using Java/J2EE, REST APIs, Spring Core, Spring MVC Framework, Spring Boot Framework JPA (Java Persistence API) (Or any other ORM), Spring Security and similar tech stacks (Open source and proprietary) 
-  * Experience working with Unit testing using framework such as Junit, Mockito, JBehave 
-  * Build and deploy services using Gradle, Maven, Jenkins etc. as part of CI/CD process 
-  * Experience working in Google Cloud Platform –  
-  * GCP knowledge is mandatory for offshore 
-  * GCP knowledge is preferred for onshore, but any one cloud knowledge is mandatory 
-  * Experience with any Relational Database (Oracle, PostgreSQL etc.) 
-
-* Soft skills 
-  * Designing, developing, and implementing custom software and database application capabilities with limited oversight 
-  * Excellent communication skills – design-related conversations, ability to build and nurture good relationships and foster an environment for collaboration 
-  * Acting as a member of the team supporting teammates and collaborating with a do what it takes attitude to ensure project and team success 
-  * Strong Customer orientation 
-  * Excellent written and oral communication skills 
-  * Excellent listening and interpersonal skills 
-  * Ability to communicate ideas in both technical and user-friendly language.
-
-Best Regards,
-
-Kajal Singh
-
-> Kajal@veridiants.com
-
-***
-
-## Data Engineer (Data Masking) - Scottsdale AZ
-`Date posted on this page: July 9, 2024`
-
-* Role: Data Engineer (Data Masking)
-* Location: Scottsdale AZ (100% Onsite)
-* Must have: AWS, Python, Scala, Spark, SQL (Aerospike or Solr)
-
-* JD:
-
-  * Should be a having good hands-on working experience in Python and Scala
-  * Should be having good hands-on working knowledge on spark framework, spark SQL, spark streaming and spark performance tuning
-  * Should be having experience in Aerospike
+  * Participate in architecture reviews focusing on security and perf
