@@ -2,6 +2,184 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## C# .NET Developer - Irvine, CA
+`Date posted on this page: November 12, 2024`
+
+If you are interested, then please reply to this email and attach your most recent resume.
+
+* Job Title: C# .NET Developer - 100% onsite
+* Duration: Permanent
+* Location: Irvine, CA
+
+* As a C# Software Developer, you’ll play a key role in designing and developing solutions that enhance user experience and drive operational efficiency. This is a full-time, hands-on role ideal for a problem-solver with a passion for building high-quality applications.
+
+* Key Responsibilities:
+
+  * Developing stable and innovative full-stack, web & desktop-based applications, services, and features
+  * Maintaining legacy .NET applications while troubleshooting critical problems quickly and efficiently
+  * Improve code quality through code reviews, standards creation, and technical documentation
+  * Partner with other teams and departments to align on broader engineering and company initiatives
+  * Estimate technical effort required to deliver assigned tasks and deliver as promised
+  * Communicate clearly with team members and end users to gather requirements, ensuring goals are aligned and deliverables meet or exceed business expectations
+  * Minimum 3 years of professional experience developing C# applications, websites and/or services
+  * Extensive knowledge of the .NET Framework and best practices
+  * Working knowledge of WCF, Classic Web Services, .NET remoting and Web API
+  * Experience with ADO.NET and other data access technologies
+  * Experience with unit/integration test frameworks
+  * Experience with and a good understanding of enterprise-level multi-tier architecture
+
+* Databases:
+
+  * Minimum 2 years of professional experience using Microsoft SQL Server 2012 or newer
+  * Strong experience with Microsoft SQL Server Management Studio and related tools
+  * Ability to create, tune, and modify SQL objects, including queries, stored procedures, views, and triggers.
+  * Strong database design knowledge, including table design, indexing, constraints, and normalization.
+
+* Preferred Qualifications:
+
+  * Strong experience using Team Foundation Server or Azure DevOps - including branching, merging, shelving
+  * Experience working in a rapid Agile environment, contributing equally to team projects or working individually on multiple parallel product versions
+  * Experience using HTML5, AJAX, JavaScript, Bootstrap toolkit, jQuery and jQuery plugins, XAML
+  * Experience with integration with hardware devices like payment reader, signature pad, document & barcode scanner etc.
+  * Comfortable presenting at daily stand-ups with other developers and QA personnel
+  * Ability to work in a dynamic, demanding, and challenging business environment
+  * Strong analytical and problem-solving skills
+  * Excellent oral and written communication skills, capable of conveying complex systems and logic to both technical and non-technical audiences.
+  * A desire to improve both the team and the product.
+Credit Cheks will be there , you should be ok with that
+
+Thank you,
+
+Shiva Mittal
+
+> smittal@calancejobs.com
+
+***
+
+## Devops Engineer - Pleasanton, CA
+`Date posted on this page: November 12, 2024`
+
+Hi,
+
+Hope you are doing good.
+
+This is Nitish from Zenotis INC is a global staff augmentation firm providing a wide-range of talent on-demand and total workforce solutions. We are constantly on the lookout for professionals to fulfil staffing needs of our clients, and we currently have a job opening that may interest you. Below is a summary of the position.
+
+If you are interested in the opportunity listed below, please forward your updated resume along with current contact information, or perhaps you can recommend someone who would be interested in this position.
+
+* Role: Devops Engineer
+* Type: Contract
+* Location: Pleasanton, CA (Hybrid – 3 days in a week)
+
+Requirement:
+
+  * Need Only Strong candidates
+  * Linkedin Must
+  * Need 12+ Years of experience and only local resources. 
+  * Need experience with Python
+  * Development, only scripting experience will not work.
+  * This is client location specific requirement for Bay Area CA.
+  * Candidate need to attend office 3 days a week.
+  * Candidate need to be local to the Bay Area, CA and available for an in-person introduction with project lead if selected.
+
+* Job description:
+
+  * 10+ year overall experience in a DevOps Engineer role
+  * Proven experience as a DevOps Engineer or similar software engineering role.
+  * Strong experience with Python and Groovy scripting languages.
+  * Proficiency with Git, GitHub CLI, and GitHub Actions.
+  * Experience with Azure Kubernetes Service (AKS) and managing containerized applications.
+  * Expertise in using Azure Resource Manager (ARM) for Infrastructure as Code (IaC) to manage cloud resources.
+  * Knowledge of integration and automation processes.
+  * Strong problem-solving and teamwork skills.
+  * Excellent verbal and written communication skills.
+
+Regards,
+
+Nitish Kumar | Techical Recruiter
+
+> Email: nitish.kumar@zenotis.com
+
+> Phone: +1-904.577.8177
+
+> ZenOtis Group (Web| LinkedIn)
+
+***
+
+## Cloud Full Stack Engineer - El Segundo, CA
+`Date posted on this page: November 12, 2024`
+
+Hi,
+
+Greetings for the day!
+
+* Job Title: Cloud Full Stack Engineer
+* Start Date: ASAP
+* End Date: 12/31/2025
+* Hours per week: 40
+* Location:  Apollo Insurance Solutions Group LLC
+2121 Rosecrans Avenue, Suite 5300,
+El Segundo, CA 90245 - 4 days a week Monday to Thursday in office
+
+* Position Overview:
+
+  * At Apollo, we’re a global team of alternative investment managers passionate about delivering uncommon value to our investors and shareholders. With over 30 years of proven expertise across Private Equity, Credit and Real Estate, regions, and industries, we’re known for our integrated businesses, our strong investment performance, our value-oriented philosophy – and our people.
+
+  * We are seeking hands on Full Stack Engineers to build our next generation solutions. The ideal candidate, a skilled programmer with excellent communication abilities, collaborates with colleagues to construct the foundational infrastructure from the ground up. The ideal candidate will have proven skills in independently owning the full software development lifecycle, working with business analysts and project managers to understand the problem statement, and delivering quality solutions on time. They will have the aptitude to quickly learn and embrace new technologies and proven methodologies to build and deliver solutions on time.
+
+* Primary Responsibilities:
+
+  * Responsible for full lifecycle of development tasks - analyze, design and code business-related solutions, as well as core architectural changes, using an Agile programming approach resulting in software delivered to tight deadlines.
+  * Participate and contribute to design discussions and code reviews.
+  * Understand changing priorities and be forward-thinking in context switching.
+  * Build positive relationships with other team members, collaborate, and communicate effectively to reach successful outcomes
+  * Utilize problem-solving skills to help your peers in the research and selection of tools, products, and frameworks (which is vital to support business initiatives)
+
+* Qualifications & Experience:
+
+  * Bachelor’s or Master’s degree in Computer Science or another STEM field.
+3-7+ years of proven hands-on, full-stack development expertise with both a scripting (e.g., Python) and OOP (e.g., C++, Java) programming language.
+  * Comfortable working in an agile software delivery environment, with Git and with exposure to CI / CD tools (e.g., Github, Docker, Jenkins)
+  * Experience with various JavaScript frameworks, including but not limited to Vue.js, React, and Angular. Ability to adapt to new frameworks and libraries as needed.
+  * Experience with messaging systems across application stack (e.g., Kafka)
+  * Proficiency in developing, deploying, and troubleshooting applications in both Linux and Windows environments. This includes familiarity with command-line interfaces, scripting, and system administration tasks on both platforms.
+  * Strong software experience in developing and a proven track record of delivering full-stack cloud-based applications.
+  * Demonstrated ability to build and deploy microservices in a scalable high throughput workflow.
+  * Passion for clean, maintainable code and are always looking to improve your engineering skills in fast-paced, ambiguous environments.
+
+Regards,
+
+Navneet Kumar
+
+> 732-369-4175
+
+***
+
+## Data Engineer - Sunnyvale, CA
+`Date posted on this page: November 12, 2024`
+
+Hi Rao,
+
+* Job Title: Data Engineer
+* Location: Sunnyvale, CA
+* Duration: Long term
+
+* Job Description: Role- Data Engineer
+* Client: Walmart
+* Location: Sunnyvale, CA (hybrid)
+* ON SITE INTERVIEW REQUIRED SO MUST ALREADY BE LOCAL.
+* Spark, Scala, SQL, Python & Distributed systems experience, Managing existing, and creating new data pipelines.
+
+Thanks,
+
+Abhishek Mishra | Sr Recruitment Executive (US Operations)
+
+> (630) 415 2595 | abhishek.Mishra@rulesiq.com
+
+> LinkedIn- linkedin.com/in/abhishek-mishra-99085912a
+
+***
+
 ## Sr Front End Developer - Foster City, CA
 `Date posted on this page: November 11, 2024`
 
@@ -10240,125 +10418,4 @@ Technical Recruiter
 * Job Description:
 
   * Java Lead Developer with GCP experience
-  * Act as a subject matter expert in data engineering and GCP data technologies.
-  * Work with client teams to design and implement modern, scalable data solutions using a range of new and emerging technologies from the Google Cloud Platform.
-  * Work with Agile and DevOps techniques and implementation approaches in the delivery.
-  * Be required to showcase your GCP Data engineering experience when communicating with clients on their requirements, turning these into technical data solutions.
-  * Be required to build and deliver Data solutions using GCP products and offerings.
-
-* Skill:
-  * Hands on and deep experience working with Java, Google Data Products (e.g. BigQuery, Dataflow, Dataproc, AI Building Blocks, Looker, Cloud Data Fusion, Dataprep, etc.).
-  * Experience in Spark (Scala/Python/Java) and Kafka.
-  * Experience in MDM, Metadata Management, Data Quality and Data Lineage tools.
-  * E2E Data Engineering and Lifecycle (including non-functional requirements and operations) management.
-  * Regulatory and Compliance work in Data Management.
-  * E2E Solution Design skills - Prototyping, Usability testing and data visualization literacy.
-  * Experience with SQL and NoSQL modern data stores.
-
-Job Senior Java Lead Developer with GCP is shared with you. To view the details please follow this [Click here](https://candidateportal.ceipal.com/jobs/job_description/QWJrUktaWUpZUEdsdGp4NTZ1NStwZz09).
-
-> Note: For quick response please email team@inherenttech.com
-
-Swati Nishad
-
-Technical Recruiter
-
-> (Managed services/Staff Augmentation)
-
-> (602) 288-8972
-
-> Swati@inherenttech.com
-
-***
-
-## MERN Application Architect with Program Manager Experience - Seattle, WA
-`Date posted on this page: July 9, 2024`
-
-Greetings,
-Hope you are doing great!!
- 
-This is Gurpreet Singh from EHUB Global. Please send me the updated resume with your salary expectation for this potential opportunity.
-
-* Position: MERN Application Architect with Program Manager Experience
-* Location: Seattle, WA (100% onsite only from Day 1)
-* Type: Fulltime
-
-* Strong experience building scalable web-based applications using React js, Node js.
-* Strong experience developing cloud-based applications within cloud preferably Azure
-* Client coordination with good communication skills.
-* Proactive coordination with Offshore team.
-* Project Delivery experience following AGILE/SCRUM methodology
-* Excellent communication and collaboration skills, with the knack to win grow business within the account.
- 
-
-* Required Skills/Experience:
-  * 4+ years of full-stack web application development experience with JavaScript, HTML and CSS.
-
-  * 4+ years of experience in developing web services using Node.js.
-
-  * 4+ years of experience in responsive web design and front-end framework – ReactJS, Redux, NestJS
-
-  * 4+ years of experience in building highly available, scalable Azure Cloud based infrastructure/applications for cloud native systems and enterprise integrations.
-
-  * 8+ years of experience in Project/ program management with excellent stakeholder management and sales skills.
-
-I Will appreciate your reply or please do refer to friends or colleagues. If you are looking for a new opportunity in the market, please share your interest.
-
-Have a Great Day!!
-
-Best Regards,
-
-Gurpreet Singh
-
-Account Coordinator
-
-> gurpreet.s@ehub.global
-
-> www.ehub.global
-
-> Ehub Global
-
-> M: 214-751-8342
-
-> 17304 Preston Road Suite 800, Dallas, TX, 75252
-
-***
-
-## Software Engineer: Cloud Orchestration Systems - III - Santa Clara, CA
-`Date posted on this page: July 9, 2024`
-
-My name is Shubham and I'm an IT recruiter at Talent Software Services, Inc. Our records show that you are an experienced IT professional with experience as Software Engineer: Cloud Orchestration Systems - III.  This experience is relevant to one of my current openings that I would like to connect with you about.
-
-* Job Title: Software Engineer: Cloud Orchestration Systems - III
-* Location: Santa Clara, CA (Hybrid Role)
-* Duration: 5+ Months Contract (with possible extension)
-
-* Job Description:
-
-  * Senior Engineer with expertise in MLOps and DevSecOps. The role demands a solid grasp of machine learning operations, DevSecOps practices, and integrating security within the CI/CD pipeline. Should possess a robust software engineering background, automation skills, and a zeal for enhancing system reliability and security.
-
-* MLOps:
-  * Develop scalable, reliableMLinfrastructure.
-  * AutomateMLmodel deployment, monitoring, and management.
-  * Implement data versioning, model training, and experimentation best practices.
-  * StreamlineMLworkflow in collaboration with engineers.
-  * Optimize model reproducibility and performance.
-
-* DevSecOps:
-  * Integrate security into the CI/CD pipeline.
-  * Perform security audits and vulnerability assessments.
-  * Manage tools like static code analysis, SAST, and Trivy.
-  * Enforce security standards with development teams.
-  * Develop dashboards for pipeline health and security metrics monitoring.
-
-* CI/CD:
-  * Design and maintain robust CI/CD pipelines.
-  * Optimize build processes for efficiency.
-  * Implement Continuous Build and Test strategies.
-  * Automate testing, deployment, and monitoring with GitHub Actions.
-  * Analyze and act on pipeline performance metrics.
-
-* Collaboration and Communication:
-  * Engage with cross-functional teams to meet their needs.
-  * Mentor junior engineers.
-  * Participate in architecture reviews focusing on security and perf
+  * Act as a subject matter expert 
