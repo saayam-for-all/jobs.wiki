@@ -2,6 +2,256 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Data Science Quality Engineer - Remote
+`Date posted on this page: November 14, 2024`
+
+Hello,  
+
+If you are interested in exploring this opportunity, I would like to request your updated resume.
+
+* Additionally, I would like to know your below details.
+
+  * Work Authorization and Expiry (If any)
+  * Current location (Zip Code)
+  * Reason for looking job change
+
+* Position: Data Science Quality Engineer
+* Location: Remote
+* Client: Confidential
+* Interview Process: Video
+* Project Duration: 6+ Months Contract
+* Pay Rate: $50/hour on W2
+
+* Required skills:
+
+  * Has a Quality Mindset, Advanced Python skills, Demonstrate skill in AI Model deployment and maintenance
+
+* Tools used within environment:
+  * Data Science IDE:
+    * Jupyter Labs
+
+* Machine Learning Framework:
+  * PyTorch
+  * MLFlow
+  * TensorFlow/TensorBoard
+  * Keras
+  * Scikit-learn
+
+* Deep Learning:
+  * RNN
+  * CNN
+  * Transformers
+  * GPT
+  * BERT
+
+* Generative AI:
+  * GANs
+  * Langchain
+  * Foundation model
+  * Hallucination
+  * Multimodal AI
+
+* Cloud Platform (deploy):
+  * Azure Blob Storage
+  * AWS S3 bucket
+  * GCP Google Cloud Platform
+
+* AI models platform:
+  * Galileo
+  * HuggingFace
+  * Grafana
+  * NVIDIA GPU Cloud
+
+Kind Regards,
+
+Vaibhav Kumar | Technical Recruiter
+
+> 1Point System LLC
+
+> Vaibhav.k@1pointsys.com
+
+> 115 Stone Village Drive • Suite C • Fort Mill, SC • 29708
+
+***
+
+## Sr Java Kafka Developer - Pittsburgh, PA
+`Date posted on this page: November 14, 2024`
+
+Hi,
+
+Hope you are doing great!
+
+This is Rajat Parashar from Crox Consulting. Please let me know if you are available in the job market for the below role.
+
+* Role: Sr Java Kafka Developer
+* Location: Pittsburgh, PA
+* Employment type: Full-Time Employment
+* Client: TCS/PNC
+
+> Note: Visa Transfer is not considerable
+
+* Job Description:
+
+  * Must have strong experience in Java; Spring Boot; Kafka streaming, OCP.
+  * Performing requirement analyses.
+  * Developing high-quality and detailed designs.
+  * Conducting unit testing using automated unit test frameworks.
+  * Identifying risk and conducting mitigation action planning.
+  * Conducting configuration of your own work.
+  * Reviewing the work of other developers and providing feedback.
+  * Using coding standards and best practices to ensure quality.
+
+* Primary Skill:
+
+  * Apache Kafka, Java Springboot.
+  * OpenShift Container Platform or other Kubernetes.
+  * Java application development.
+  * Distributed caching solutions like Redis.
+
+* Desired Skills: Java | Kafka | Spring Boot
+
+Thanks & Regards,
+
+Rajat Parashar | Sr. Technical Recruiter
+
+> Email: rajat@croxconsulting.com
+
+> Phone: +1 (917) 332-1762
+
+> Crox Consulting
+
+> www.thecroxgroup.com
+
+***
+
+## Cloud Software Engineer/Data Engineers Position
+`Date posted on this page: November 14, 2024`
+
+Dear,
+
+I hope this email finds you well.
+
+> Note: This is a long-term contract on W2 and h1 transfer is open for the right candidate so please apply with your updated resume and LinkedIn URL or any reference would be highly appreciated.
+
+* Position Description:
+
+  * Cloud Software Engineer/Data Engineers Position, we believe freedom of movement drives human progress.
+  * We also believe in providing you with the freedom to define and realize your dreams.
+  * With our incredible plans for the future of mobility, we have a wide variety of opportunities for you to accelerate your career potential as you help us define tomorrow’s transportation.
+  * The Global Data Insight & Analytics organization is looking for a Software Engineer to help build and drive the development of generative AI applications that will transform the future of mobility.
+  * In this role, you will work in a dynamic, cross-functional team, collaborating directly and continuously with engineers, business partners, product managers, and designers.
+  * You will be responsible for developing cutting-edge generative AI applications and systems that can be deployed across various domains within Ford, enabling smarter decision-making, enhancing customer experiences, and optimizing operations.
+
+* Position Responsibilities:
+
+  * Work closely with Tech Anchor, Product Manager and Product Owner to deliver MLOPs platform and Gen AI solution in GCP using Python and other tools for the data scientists and business across the company.
+  * Work with software and ML engineers/Data Scientist to tackle challenging AIOps and Gen AI problems.
+  * Maintain and mange current CI/CD ecosystem and tools
+  * Find ways to automate and continually improve current CI/CD processes and release processes
+  * Examine, inspect codes / scripts and resolve issues
+  * Help innovate standardize machine learning development practices.
+  * Experiment, innovate and share knowledge with the team.
+  * Lead by example in use of Paired Programming for cross training/upskilling, problem solving, and speed to delivery.
+  * Leverage latest ML / Gen AI / GCP / Kubernetes technologies
+
+* Skills Required:
+
+  * Basic Qualifications:
+
+    * A Bachelor’s degree in Computer Science / Computer Engineering or similar technical discipline.
+    * 3+ years of work experience as a backend software engineer in Python with exceptional software engineering knowledge.
+    * 2+ years of experience with Cloud Engineering / Services
+    * Experience with ML workflow orchestration tools: Airflow, Kubeflow etc.
+    * Advanced working knowledge of object-oriented/object function programming languages: Python, C/C++
+    * Experience/understanding in MLOPs and Gen AI
+    * Experience in DevOps: Jenkins/Tekton etc.
+    * Experience with cloud services, preferably GCP Services like Vertex AI, Cloud Function, BigQuery etc.
+    * Experience in container management solution: Kubernetes, Docker
+    * Experience in scripting language: Bash, PowerShell etc.
+    * Experience with Infrastructure as code: Terraform etc
+
+* Experience Required:
+
+  * 2+ years of work experience as a backend software engineer in Python with exceptional software engineering knowledge.
+  * 2+ years of experience with Cloud Engineering / Services
+
+* Nice to have: Experience and good understanding of GCP, DevOPs, AI/ML and GEN AI
+
+Thanks
+
+Adil Khan | Senior Recruiter
+
+> +1 972 -961 -2659
+
+> adil.khan@thecroxgroup.com
+
+> https://thecroxgroup.com
+
+***
+
+## Java technical lead - Cincinnati, OH
+`Date posted on this page: November 14, 2024`
+
+Hello,
+
+Hope you are doing great!
+Please have a look at below job description and let me know if your interest.
+My name is Neha Tyagi and I am a technical recruiter at iBridge TechSoft. I have an exciting job opportunity with one of our clients.
+
+* Position: Java technical lead
+* Location: Cincinnati, OH (Day 1 onsite)
+
+* JOB DESCRIPTION:
+
+  * As a member of an agile squad, responsible for implementing new features and enabling capabilities using modern software engineering tools and practices.
+  * Adheres to practices and standards, set by communities of practice, and contributes to a culture of continuous improvement.
+  * Shares responsibility and accountability for risk by openly exchanging ideas and opinions, elevating concerns, and personally following policies and procedures as defined.
+  * Doing the right thing for customers and colleagues ensures that actions and behaviors drive a positive customer experience.
+  * Responsible and accountable for risk by openly exchanging ideas and opinions, elevating concerns, and personally following policies and procedures as defined.
+  * Accountable for always doing the right thing for customers and colleagues, and ensures that actions and behaviors drive a positive customer experience.
+  * While operating within the Bank's risk appetite, achieves results by consistently identifying, assessing, managing, monitoring, and reporting risks of all types.
+
+* DUTIES AND RESPONSIBILITIES:
+
+  * Implement new features while maintaining overall quality of software
+  * Contribute to a culture of learning by documenting and sharing technical knowledge as a developer on an agile squad
+  * Participate in developer communities of practice by following best practices, participating in code reviews, and sharing knowledge
+  * Remain current on relevant technology trends
+  * Participate in researching and resolving customer issues
+  * Other duties as assigned
+
+* SUPERVISORY RESPONSIBILITIES: None
+
+* MINIMUM KNOWLEDGE, SKILLS AND ABILITIES REQUIRED:
+
+  * Bachelor's degree in Computer Science/Information Systems or comparable with 5+ years of software development experience.
+  * Knowledge of object-oriented design and development.
+  * Strong problem solving skills 
+  * Microservice design principles
+  * Java (8 or above)
+  * Spring Framework
+  * Spring Boot
+  * Experience with version control solutions, preferably Git/GitHub
+  * Docker
+  * Familiarity with relational databases and SQL
+  * Gradle
+
+*Experience with any of the following, a plus:
+
+  * AWS services
+  * Kafka
+  * Kubernetes
+  * Terraform
+  * Application Performance Monitoring / Logging software (Dynatrace / Splunk)
+
+Thanks and Regards,
+
+Neha Tyagi | iBridge TechSoft LLC
+
+> Email: nehatyagi@ibridgetechsoft.com 
+
+***
+
 ## C# .NET Developer - Irvine, CA
 `Date posted on this page: November 12, 2024`
 
@@ -10248,174 +10498,4 @@ Divyanshi Dwivedi
   * Functional system architecture knowledge
   * Understanding of business processes
   * Ability to identify impacts of changes to the application
-  * Cloud Security
-  * Integration and migration strategies
-  * Technical Documentation
-  * Problem Solving and Troubleshooting
-  * Must complete a hirevue at some point
-
-Adarsh Gupta| Technical Recruiter
-
-> KPG99,INC
-
-> MBE Certified Firm 
-
-> Direct:  609 357 9436 | adarsh@kpgtech.com  | www.kpgtech.com 
-
-> 3240 E State St EXT , Hamilton, NJ 08619
-
-***
-## Staff Engineer - Digital Analytics- Remote
-`Date posted on this page: July 10, 2024`
-
-Our  client is conducting a search for a Staff Engineer - Digital Analytics and I thought you might be interested.  I have included my contact information and a brief job description.  If you are interested in pursuing this opportunity please reply to this email with an up-to-date copy of your resume in WORD format. Thanks so much, I hope to hear from you soon!
-
-Staff Engineer - Digital Analytics - 24-08625
-
-* Location: Remote
-* Position Type: Right to Hire
-* Duration: 3 Months, Contract-to-Hire
-* Staff Engineer - Digital Analytics
-> Notes: Only W2
-
-Our Staff Engineer is a lead member of the engineering staff working across the organization to provide a friction-less experience to our customers and maintain the highest standards of protection and availability. Our team thrives and succeeds in delivering high-quality technology products and cost-effective platforms that's future proof in a hyper-growth environment where priorities shift quickly. The ideal candidate has broad and deep technical knowledge, typically ranging from Tag Management (Open-source, Tealium, Adobe Launch and Analytics, Google Analytics etc.), Experimentation (Open-source, Adobe Test and Target etc.), eCommerce architecture, to near real-time event and client side data capture, web/mobile data analytics and metrics. The candidate will lead solution architecture and the build of data capture, data analytics open-source solutions and services that helps GEICO strengthen our first part data collection, validation, experimentation, and better gain customer insights, effective Marketing measurement, and improvement digital experience. 
-
-* Position Responsibilities:  
-  * Focus on end to end digital analytics platform and first party data strategy from collection to validation, to analytics, optimization, and reporting, and provide leadership to the engineering teams
-  * Lead the design and implementation of open-source tag management capabilities and web/mobile integration in an event driven architecture framework to collect customer behavior data near real-time.
-  * Increased focus on quality of the solution. This includes architectural aspects related to performance, scalability, availability, security, and maintainability
-  * Utilize your passion for data exploration to produce high quality, accurate data that can be utilized in reports with visualizations to empower outstanding business decisions
-  * Own complete solution across its entire life cycle
-  * Define patterns and solutions for complex problems.
-  * Define, create, and support reusable application components/patterns from a business and technology perspective
-  * Influence and build vision with product managers, team members, customers, and other engineering teams to solve complex problems for building enterprise class business applications
-  * Accountable for the quality, usability, and performance of the solutions
-  * Lead in design sessions and code reviews to elevate the quality of engineering across the organization
-  * Spearhead new feature use (innovate within existing tooling)
-  * Spearhead new software acquisition and use (innovate with new tooling)
-  * Adopt streamlined testing and effective operation strategies and utilize tools such as Observepoint, debugger, Chrome Developer or Charles proxy.
-  * Familiar with OneTrust, Quantum Metric, Branch in relation to TMS and script execution
-  * Mentor more junior team members professionally to help them realize their full potential
-  * Consistently share best practices and improve processes within and across teams such as data layer specifications, TMS governance, and ways to reduce page complexity and improving performance
-
-* Qualifications:
-  * Fluency and specialization with modern languages such as Java, Golang including object-oriented design
-  * Experience in building products using a micro-services architecture and extensible REST and/or GraphQL APIs
-  * Experience building the architecture and design of new and current systems (architecture, design patterns, reliability, and scaling) 
-  * Experience with continuous delivery and infrastructure as code
-  * Fluency in DevOps Concepts, Cloud Architecture and Azure DevOps Operational Framework 
-  * Experience with application monitoring tools and performance assessments
-  * Strong understanding of cloud infrastructure concepts, platforms, and technologies
-  * Ability to excel in a fast-paced, startup-like environment
-  * Knowledge of developer tooling across the software development life cycle (task management, source code, building, deployment, operations, real-time communication)
-  * Experience in Architecture and Navigation Architecture components , provide architecture assessment and proposals
-  * Strong critical thinking, decision making, and problem-solving skills
-  * Excellent verbal/written communication skills, with the ability to effectively communicate to both senior leadership and highly technical personnel
-  * Understanding of data modeling and AI concepts is desired
-
-* Experience:
-  * 15+ years of professional software development experience within a Java framework (J2EE, web containers and Java)
-  * 5+ years of experience with architecture and design
-  * 5+ years of experience with AWS, GCP, Azure, or another cloud service 
-  * 4+ years of experience in open-source frameworks
-  * 4+ years of experience in tag management and digital data analytics
-
-* Education:
-  * Bachelor's degree in Computer Science, Information Systems, or equivalent education or work experience
-
-Best Regards,
-
-Harsh Jaiswal, Talent Advocate
-
-> Ph: (603) 610-6281 / Fax: 800-775-3135
-
-> hjaiswal@gttit.com / www.gttit.com
-
-> Global Technical Talent, Inc. - All current GTT Openings
-
-> 233 Vaughan St. Suite 102
-Portsmouth, NH 03801
-
-***
-## Software Engineer - Remote
-`Date posted on this page: July 10, 2024`
-
-Hope you are doing great !
-Please find the Job description given below and let me know if you are interested in the position. 
-
-* Job Title: Software Engineer
-* Location: 100% remote, off-site (initial on-site presence required in Annapolis, MD)
-* Duration: 12 months Contract
-* Client: CGC/AOC
-* Visa: USC
-
-Job Summary: Our client is looking for two (2) Remote Software Engineers to design, develop, and maintain key applications undergoing rewriting. This role focuses on event-driven design, Spring Boot, microservices architecture, Kubernetes, React, Elastic search, and either RabbitMQ or Kafka.
-
-* Qualifications:
-  * Bachelor’s degree in computer science or related field.
-  * Need degree certification, which is required for this role.
-  * 10 years of experience in software development preferred.
- 
-* Responsibilities:
-  * Design and Development:
-    * Collaborate with teams to design and implement software solutions.
-    * Apply event-driven design principles and develop microservices using Spring Boot.
-    * Create responsive UIs with React.
-
-  * Message Brokers:
-    * Utilize RabbitMQ or Kafka for message queuing and event streaming.
-    * Understand architectural differences between RabbitMQ and Kafka.
-    * Implement message producers and consumers.
-
-  * Deployment and Infrastructure:
-    * Deploy microservices to Kubernetes clusters via CI/CD pipelines.
-    * Monitor and troubleshoot production systems.
-    * Optimize application performance and scalability.
-
-  * Quality Assurance:
-    * Write unit tests achieving 85% coverage and participate in code reviews.
-    * Conduct system testing and debugging.
-
-  * Documentation and Communication:
-    * Document technical specifications and design decisions.
-    * Create sequence diagrams for major use cases.
-    * Collaborate with product managers and designers on requirements.
-
-  * Reporting:
-    * Provide weekly project progress reports.
-    * Complete weekly time reporting and additional reports as required.
-
-  * Skills and Experience:
-    * Proficiency in event-driven design, Spring Boot, and microservices.
-    * Experience with RabbitMQ or Kafka, Kubernetes, React, and Elastic search.
-    * Strong problem-solving abilities and communication skills.
-
-  * Place of Performance:
-    * 100% remote, with initial on-site presence required in Annapolis, MD.
-    * Flexible schedule including evenings, weekends, and on-call support as needed.
-
-Thanks and Regards
-
-NITISH KUMAR
-
-Technical Recruiter  
-
-> HireKeyz Inc
-
-> 10451 Mill Run Circle, Suite 710, Owings Mills, MD -21117
-
-> Number: (443) 832 -6082 | Ext: 156
-
-> Email:  Nitish.k@hirekeyz.com
-
-> LinkedIn: https://www.linkedin.com/in/nitish-singh-472524238/
-
-***
-
-## Java Lead Developer with GCP
-`Date posted on this page: July 10, 2024`
-
-* Job Description:
-
-  * Java Lead Developer with GCP experience
-  * Act as a subject matter expert 
+  * 
