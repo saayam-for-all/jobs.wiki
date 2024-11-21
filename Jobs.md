@@ -2,6 +2,72 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## JAVA AWS with Terraform - Chicago IL
+`Date posted on this page: November 20, 2024`
+
+Hello,
+
+I am Dhananjay Kumar, a recruiter with Pyramid Consulting, Inc. a leading staffing organization. Please review the job description below. If you are interested in this position, please forward your updated resume for immediate consideration and preferred time to discuss this opportunity further.
+
+* Title: JAVA AWS with Terraform
+* Location:  Chicago IL (Hybrid)
+* Duration: Contract
+* PR Range: $ 55 - 60 /hr. Employee benefits include, but are not limited to, health insurance (medical, dental, vision), 401(k) plan, and paid sick leave (depending on work location).
+
+* Job responsibilities:
+
+  * Your experience in public cloud migrations of complex systems, anticipating problems, and finding ways to mitigate risk, will be key in leading numerous public cloud initiatives
+  * Executes creative software solutions, design, development, and technical troubleshooting with ability to think beyond routine or conventional approaches to build solutions or break down technical problems
+  * Own end-to-end platform issues & help provide solutions to platform build and performance issues on the AWS Cloud & ensure the deliverables are bug free
+  * Drive, support, and deliver on a strategy to build broad use of Amazon's utility computing web services (e.g., AWS EC2, AWS S3, AWS RDS, AWS CloudFront, AWS EFS, AWS DynamoDB, CloudWatch, EKS, ECS, MFTS, ALB, NLB)
+  * Design resilient, secure, and high performing platforms in Public Cloud  
+  * Measure and optimize system performance, with an eye toward pushing our capabilities forward, getting ahead of customer needs, and innovating to continually improve
+  * Provide primary operational support and engineering for the public cloud platform and debug and optimize systems and automate routine tasks
+  * Collaborate with a cross-functional team to develop real-world solutions and positive user experiences at every interaction
+  * Drive Game days, Resiliency tests and Chaos engineering exercises
+  * Utilize programming languages like Java, Python, SQL, Node, Go, and Scala, Open Source RDBMS and NoSQL databases, Container Orchestration services including Docker and Kubernetes, and a variety of AWS tools and services
+
+* Required qualifications, capabilities, and skills:
+
+  * Formal training or certification on software engineering concepts and 10+ years applied experience
+  * Hands-on practical experience delivering system design, application development, testing, and operational stability
+  * Advanced in one or more programming language(s) - Java, Python, Go
+  * A strong understanding of business technology drivers and their impact on architecture design, performance and monitoring, best practices
+  * Design and building web environments on AWS, which includes working with services like EC2, ALB, NLB, Aurora Postgres, DynamoDB, EKS, ECS fargate, MFTS, SQS/SNS, S3 and Route53
+  * Advanced in modern technologies such as: Java version 8+, Spring Boot, Restful Microservices, AWS or Cloud Foundry, Kubernetes.
+  * Experience using DevOps tools in a cloud environment, such as Ansible, Artifactory, Docker, GitHub, Jenkins, Kubernetes, Maven, and Sonar Qube
+  * Experience and knowledge of writing Infrastructure-as-Code (IaC) and Environment-as-Code (EaC), using tools like CloudFormation or Terraform
+  * Experience with high volume, SLA critical applications, and building upon messaging and or event-driven architectures
+  * Deep understanding of financial industry and their IT systems
+
+* Preferred qualifications, capabilities, and skills:
+
+  * Expert in one or more programming language(s) preferably Java
+  * AWS Associate level certification in Developer, Solutions Architect or DevOps
+  * Experience in building the AWS infrastructure like EKS, EC2, ECS, S3, DynamoDB, RDS, MFTS, Route53, ALB, NLB
+  * Experience with high volume, mission critical applications, and building upon messaging and or event-driven architectures using Apache Kafka
+  * Experience with logging, observability and monitoring tools including Splunk, Datadog, Dynatrace. CloudWatch or Grafana
+  * Experience in automation and continuous delivery methods using Shell scripts, Gradle, Maven, Jenkins, Spinnaker
+  * Experience with microservices architecture, high volume, SLA critical applications and their interdependencies with other applications, microservices and databases
+  * Experience developing process, tooling and methods to help improve operational maturity
+
+Thanks and Regards,
+
+Dhananjay Kumar Jha | Recruiter
+
+> Pyramid Consulting, Inc
+
+> 3060 Kimball Bridge Rd. Suite 200
+> Alpharetta, GA
+
+> Email: Dhananjay.Jha@Pyramidci.com; Desk: (770) 255-7559 Ext.7559
+
+> Web: www.pyramidci.com
+
+> USA | Canada | UK | India | Singapore
+
+***
+
 ## Senior Devops Engineer - Pleasanton, CA
 `Date posted on this page: November 19, 2024`
 
@@ -10397,39 +10463,4 @@ Location: Onsite in SF Bay Area 2x a week.
 
 * Technology:
 
-  * Our technology team works fast and smart. With San Francisco as our home, we take bringing new tech to market seriously, developing the latest in mobile technologies, scalable architecture, and the coolest in-store client experience.
-  * We love what we do and we have fun doing it. The Technology group is comprised of motivated self-starters and true team players that are absolutely integral to the growth of Sephora and our future success. 
-
-* Responsibilities:
-
-  * Technical design, development and delivery of complex features and enhancement of the Omni Promotions Engine APIs
-  * Develop secure and high-quality production code, and actively participate in code review and test solutions to ensure it meets best practice specifications.
-  * Drive conversations with offshore team and able to assign the tasks and review the completeness of those tasks.
-  * Work across entire tech stack from enterprise applications services to data base.
-  * Conduct POCs related to promotions for omni channels.
-  * Contribute to the overall system design, architecture, security, scalability, reliability and performance of the omni promotions engine API’s.
-  * Serves as a subject matter expert on the projects related to Omni Promo Engine domain.
-  * Participate in sprint releases with close to zero tolerance on delivery slippages.
-  * Able to quickly understand the business domain of promotions for dotcom and retail channels.
-  * Proactively monitor, identify, isolate and resolve problems to avoid impact on the business.
-  * Ensure all teams related incident tickets are handled appropriately within the SLA’s.
-
-* We’re excited about you if you have:
-
-  * 6+ years of hands-on experience in planning, designing, developing and delivering enterprise solutions with excellent debug and troubleshooting skills.
-  * Strong experience with Java/J2EE, Spring, Spring Boot frameworks, JBoss and other web related technologies
-  * First-hand experience in designing, deploying and managing RESTful APIs using JSON message structures
-  * Hands-on experience with designing cloud-based applications using micro services architecture and best practices preferably on MS Azure cloud platform
-  * Highly preferred if you have experience with decomposing monolith application into micro services
-  * Hands-on experience with Istio service mesh, Feign client for third party calls, service discovery, Prometheus and Azure logging
-  * Implemented monitoring and alerts dashboards using Splunk, Nagios and App Dynamics
-  * Hands-on experience with queueing and streaming solutions such as Kafka, JMS, Coherence, etc
-  * Hands-on experience with My SQL, MS SQL and any other No SQL databases
-  * Preferred to have first-hand experience on the Talon.One promo engine tool
-  * Ability to identify performance bottlenecks and use good coding standards and design patterns to avoid them in the first place
-  * Working experience with GitHub, Jenkins and other dev ops related tools & applications
-  * Highly self-motivated, independent, efficient and work under pressure with a solid sense for setting priorities
-  * Ability to work in a fast-paced (startup like) agile development environment
-  * Friendly, articulate, and interested in working in a fun, small team environment
-  * Experience working in the retail industry with a large-scale enterprise organization, ecommerce, marketing and self-serviceable applications will be a plus
-  * BS or MS in C
+  * Our technology team works fast and smart. With San Francisco as our home, we take bringing new tech to market s
