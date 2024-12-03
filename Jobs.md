@@ -2,6 +2,267 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java Full Stack Lead  - Mount Laurel, NJ
+`Date posted on this page: December 2, 2024`
+
+Hello,
+
+My name is Deepika and I am a Staffing Specialist at Tekishub Consulting Services. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Position: Java Full Stack Lead
+* Location:  Mount Laurel, NJ (Onsite)
+* Job Type – Full Time
+
+* Description:
+
+  * Experience in java 12 + years
+  * Experience in Spring framework(Spring Core with Annotation, Spring Boot Spring Rest docs.)- 3 years.
+  * Good Understanding of Spring Security & Authorization.
+  * Experience with build tools Gradle/Maven & Git version control – 2+ years
+  * Experience with JBOSS application server – 2 + years
+  * Good understating of data serialization and JSON
+  * Experience with logging frameworks SLF4J & Log back. – 2+ years
+  * Strong communication skills.
+  * Experience in writing unit test cases with Junit 4. – 2 years
+  * Banking/ financial industry experience – 2 years.
+
+Warm Regards,
+
+Deepika Verma
+
+> TekisHub Consulting Services Pvt Ltd
+
+> 1000 N West St, Wilmington, DE 19801
+
+> Desk: 302 352 9461 EXT - 522
+
+> Email Id: deepika.v@tekishub.com
+
+> LinkedIn: https://www.linkedin.com/in/deepika-verma-0a3341214/
+
+***
+
+## Lead Python Developer - Hercules, CA
+`Date posted on this page: December 2, 2024`
+
+Hello,
+
+* Position: Lead Python Developer
+* Location: Hercules, CA, Day 1 Onsite
+* Duration: 1 Years
+* Phone & F2F
+* Client: Persistent
+* Immediate Interview
+
+* Position: Lead Developer
+
+* Key Skills: Must have
+
+  * Python - Very strong programming skills in Python. Competitive programming.
+  * AWS expertise:
+  * strong programming skills in AWS ecosystem
+  * knowledge on different AWS services (S3, EC2, SNS, Redshift, Glue etc.)
+  * efficient consumption of services to handle large and complex data, Design solutions
+  * DBMS & NoSQL DB – Good experience in both SQL and No SQL DB. When to  use which DB.
+  * Very strong communication skills. Should be able to think through and gather the requirements, provide the solutions by using best efficient AWS services and programming techniques in Python.
+
+* Skills: Good to Have
+
+  * Exposure to Angular/typescript
+  * Experience working in Medical Instrument related projects is a plus
+
+* Experience Level:
+
+  * 12+ years of experience in programming and solutioning.
+  * 5+ years of experience in Python and AWS
+  * Location: Hercules with 5-day work from office
+ 
+* Position: Python Developer
+* Key Skills: Must have
+
+  * Python - Very strong programming skills in Python. Competitive programming.
+  * DBMS & NoSQL DB – Good experience in both SQL and No SQL DB. When to  use which DB.
+  * Good exposure in building AWS Lambda and knowledge on S2, EC2 services.
+  * Very strong communication skills. Should be able to think through and gather the requirements, provide the solutions by using optimal programming techniques in Python.
+
+* Skills: Good to Have
+
+  * Knowledge on AWS services like SNS, Redshift, Glue etc.
+  * Experience working in Medical Instrument related projects is a plus
+
+* Experience Level:
+
+  * 6+ years of experience in Software Development.
+  * 4+ years of experience in Python & AWS Lambda
+  * Location: Hercules with 5-day work from office
+
+Thanks & Regards,
+
+Bhawna Singh |   Technical Recruiter
+
+> Inherent Technologies, Together
+
+> Chandler | AZ 85226
+
+> Desk: (480) 605-2820 |Email: Bhawna@inherenttech.com | www. inherenttechnologies.com
+
+***
+
+## Software Engineer/Data Engineer - Sunnyvale, CA
+`Date posted on this page: December 2, 2024`
+
+Hi,
+
+I count you're doing great; I work with RulesIQ leading staffing firm across USA, please let me know if you're best fit for this position, please send your resume @ lokendra.sharma@rulesiq.com
+
+* Tittle: Software Engineer/Data Engineer
+* Location: Sunnyvale, CA– (Hybrid 2 days a week)
+* Job Type: 6 Months Contract to Hire
+* Client: Walmart
+* Pay: 8 an hour on W2
+
+* Requirement:
+
+  * Looker
+  * GCP
+  * Data Engineering- Scala/Spark
+  * Software Engineering- Java/ spring
+  * Good Client background
+
+*  Key Responsibilities:
+
+  * Doing Data Engineering work for a Marketing Technology Platform. The resource will be pulling data from structured and unstructures data sources. Then ETL the data using Scala, Python, JAva, utilize Spark . Everything is done in a GCP/ AZure environment with usage of Hive tables. 50 percent of the work is on looker virtualization and 50 percent is straight data engineering
+
+Thanks, and Regards
+
+> Loki Sharma | Sr. Technical Recruiter
+
+> RulesIQ Inc.
+
+> Email: lokendra.sharma@rulesiq.com
+
+> Ph: 6309820046
+
+> LinkedIn: linkedin.com/in/lokendra-sharma-274182224
+
+***
+
+## DevOps engineer - New York, New York
+`Date posted on this page: December 2, 2024`
+
+Hello,
+
+Hope you are doing great!
+
+I am sending you this email regarding this urgent job opening. Please find the Job description given below and let me know if you are interested in the position.
+
+* Job Title - DevOps engineer
+* Location - New York, New York
+* Job Description: 
+* Role: DevOps engineer
+* Location – New York, NY
+* Job Type: Contract/Fulltime
+
+* Job Description:
+
+  * Who are we looking for?
+    * Looking for a DevOps engineer, with at least 6+ years’ experience in Configuration Management such as Jenkins, creating CI/CD pipeline setup, and Cloud exposure.
+
+* Technical Skills:
+
+  * Should be able to setup CI/CD pipeline from scratch built around GitLab that includes automated testing in temporary environments.
+  * Terraform scripting is a plus but understanding terraform concepts is a must.
+  * Expertise in GitLab.
+  * Advise and help implement branching strategy
+  * Knowledge and experience in Configuration Management such as Ansible
+  * Cloud exposure (OCI)
+  * Experience in docker, and containerization
+
+* Tasks to perform:
+
+  * Engineer and automate platform solutions to meet and exceed expectations
+  * Engineer tools and required infrastructure to create a seamless CI/CD release pipeline
+  * Proactively evolve and apply DevOps methodologies, standards, and leading practices 
+  * Work with cross functional teams to scale key processes and functions
+  * Automate and improve development and release process
+  * Expertise in Jira, Confluence, and GitLab
+  * Help prioritize production support issues and coordinate resolution efforts across functions
+  * Internal and external coordination and communication around releases
+  * Ability to participate, contribute and drive discussions with key stakeholders
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+  * Full Name:
+  * Email:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Any offers/interviews in pipeline:
+
+Best Regards,
+
+Badal Kumar
+
+* badal.k@hirekeyz.com
+
+***
+
+## Data Engineer - Chicago, Illinois
+`Date posted on this page: December 2, 2024`
+
+Hello,
+
+Our client is a global information technology, consulting and out sourcing company providing services to Financial, Manufacturing, healthcare, telecom and media industries. They are currently looking for a Data analyst for long term project in Chicago, Illinois below is the detail requirement.
+Responsibilities:  
+
+Our client is looking for a Data Engineer with a Long-Term Contract project in Chicago, Illinois below is the detailed requirement.
+
+* Position: Data Engineer
+* Location: Chicago, Illinois (Hybrid Remote) (CST Time Zone Candidates only)
+* Contract
+
+* Job description:
+
+  * Develop Data Visualization dashboards using data in AWS Data Lake.
+  * Partner with other developers within the team to source data.
+  * Find ways to join disparate data sources to produce content.
+  * Challenge how data is being rendered today and determine ways to provide meaningful insights to end-users.
+  * Create dashboards that adhere to strict security access and entitlement standards.
+  * Work on an Agile team to deliver Jira story requirements in sprints.
+  * Ability to work well with others, including non-technical associates, to understand business requirements and translate that into application functionality.
+  * Partner with developers to gauge report performance and optimize query return time.
+  * Support product owner in defining future stories and tech lead in defining technical designs.
+  * Participates in the design conversations; convey ideas within group, train, and outside of train.
+
+* Competencies – Knowledge, Skills, Abilities
+
+  * Candidate must have a can-do attitude and strong analytical skills.
+  * Must have excellent communication skills.
+  * Candidate must understand and have experience in all phases of the SDLC.
+  * Demonstrated expertise in PowerBI, with 5 or more years of experience.
+  * Possess a good knowledge of RDBMS and show proficiency in SQL.
+  * Hands-on experiences with JIRA, BitBucket (or similar source control tools), CI/CD tools such as Jenkins.
+  * Familiarity with Cloud Computing, preferably AWS, and the use of tools to transfer, maintain and extract data from AWS.
+  * Knowledge of ETL/ELT processes, both on-prem and cloud.
+  * Background in financial services functions strongly desirable.
+  * Knowledge of Tableau and AWS QuickSight a plus.?    
+
+With Regards
+
+Vijay Raja
+
+> Lorven Technologies, Inc.
+
+> 101 Morgan Lane | Suite 209 | Plainsboro | NJ 08536
+
+> Fax:609-918-4204
+
+> Email: vijayraja@lorventech.com |Web:  www.lorventech.com
+
+***
+
 ## JAVA AWS with Terraform - Chicago IL
 `Date posted on this page: November 20, 2024`
 
@@ -10339,128 +10600,4 @@ I have an urgent requirement as below, let me know your interest ASAP!
 
 * Job Description:
 
-  * Designing, developing, and testing robust, scalable APIs using REST or GraphQL.
-  * Building and maintaining efficient and reliable code, with a keen eye for detail and problem solving.
-  * Working with SQL and NoSQL databases, ensuring optimal performance and data integrity.
-  * Contributing to all phases of the development lifecycle, from concept and design to testing.
-  * Collaborating with frontend developers to integrate userfacing elements with server side logic.
-  * Implementing security and data protection measures.
-  * Identifying and resolving performance and scalability issues.
-  * Participating in code reviews to maintain highquality code.
-  * Coordinating with different teams for cross functional requirements.
-
-Thanks,
-
-Aman Sharma
-
-Talent Acquisition | Agama Solutions Inc
-
-> [aman@agamasolutions.com](aman@agamasolutions.com) | [www.agamasolutions.com](www.agilocity.ca) | [www.agilocity.ca](www.agilocity.ca)
-
-> Desk: +1(510) 556 0905 | Fax: +1 (510) 796-9303
-
-> Follow on [LinkedIn](https://www.linkedin.com/in/amanchugh9/)
-
-> Agama Solutions Inc. (USA) | Agilocity Staffing and IT Solutions Inc. (Canada)
-
-> USA Headquarters:
-39159 Paseo Padre Pkwy, Suite#215, Fremont, CA 94538,USA
-
-> Canada Office:
-1285 West Broadway, Suite 600,Vancouver BC V6H 3X8, Canada
-
-***
-
-## Software Engineer - Mountain View, CA
-`Date posted on this page: July 11, 2024`
-
-Greetings,
-
-Hope you are doing great!!
-This is Gurpreet Singh from EHUB Global. Please send me the updated resume with your salary expectation for this potential opportunity.
-
-* Position: Software Engineer
-* Location: Mountain View, CA (100% onsite from Day 1)
-* Type: Fulltime
-
-* C++ and python – hands-on 10/10 experience
-* Angular/React is nice to have (Not Mandatory)
-
-Will appreciate your reply or please do refer to friends or colleagues. If you would be looking for new opportunity in market please share me your interest I will search good job for you.
-
-Have a Great Day!!
-
-Best Regards
-
-Gurpreet Singh
-
-Account Coordinator
-
-> M: 214-751-8342
-
-> gurpreet.s@ehub.global
-
-> [Ehub Global]( www.ehub.global)
-
-> 17304 Preston Road Suite 800, Dallas, TX, 75252
-
-***
-
-## Java Developer/Lead with Cryptography - Dallas, TX; Austin, TX
-`Date posted on this page: July 11, 2024`
-
-* Role name: Java Developer/Lead with Cryptography
-
-* Role Description:
-
-  * 8+ years of experience.2. Must Have skills – Java, Cryptographic concepts, Cryptographic signing and encryption, Unix/Bash, Network Security, SSL.3. Nice to have skills – Networking and Communication Protocols (SFTP/HTTPS/SSL), Encryption / Decryption, Web Application Security and Cryptography, Splunk, Distributed Systems4. Strong ability to debugging java code, go code5. Creating documentation6. Identifying Anomalies and patterns7. Writing Scripts8. Strong Crypto Graphic concepts like PKI
-
-* Competencies: Core Java, Cryptography
-* Experience (Years): 8-10
-
-* Essential Skills:
-
- * 8+ years of experience.2. Must Have skills – Java, Cryptographic concepts, Cryptographic signing and encryption, Unix/Bash, Network Security, SSL.3. Nice to have skills – Networking and Communication Protocols (SFTP/HTTPS/SSL), Encryption / Decryption, Web Application Security and Cryptography, Splunk, Distributed Systems4. Strong ability to debugging java code, go code5. Creating documentation6. Identifying Anomalies and patterns7. Writing Scripts8. Strong Crypto Graphic concepts like PKI
-
-* Desirable Skills:
-
-  * 8+ years of experience.2. Must Have skills – Java, Cryptographic concepts, Cryptographic signing and encryption, Unix/Bash, Network Security, SSL.3. Nice to have skills – Networking and Communication Protocols (SFTP/HTTPS/SSL), Encryption / Decryption, Web Application Security and Cryptography, Splunk, Distributed Systems4. Strong ability to debugging java code, go code5. Creating documentation6. Identifying Anomalies and patterns7. Writing Scripts8. Strong Crypto Graphic concepts like PKI
-
-* Country: United States
-* Branch | City | Location: Dallas, TX; Austin, TX
-* Status: Open
-
-* Keywords:
-  * Java, Distributed Systems, Cryptography, Web Applicaiton Security, Unix, Bash, Network Security, Advanced Java
-
-
-With Regards,                                       
-
-Arbaz Qureshi
-
-Us It Recruiter
-
-> Phone: +17326391830
-
-> Email: Arbaz.qureshi@scalable-systems.com
-
-> LinkedIn: https://www.linkedin.com/in/arbaz-qureshi-10a600248/
-
-> Scalable Systems Inc
-
-> Corporate Place South Suite 222.
-Piscataway, NJ-08854, United States
-
-> Website: portal.office.com
-
-***
-
-## JAVA DEVELOPER - San Francisco
-`Date posted on this page: July 11, 2024`
-
-Position: JAVA DEVELOPER
-Location: Onsite in SF Bay Area 2x a week.
-
-* Technology:
-
-  * Our technology team works fast and smart. With San Francisco as our home, we take bringing new tech to market s
+  * Designing, de
