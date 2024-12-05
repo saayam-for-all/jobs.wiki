@@ -2,6 +2,59 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Lead Java Full Stack Developer- Remote
+`Date posted on this page: December 5, 2024`
+
+Hi,
+
+Hope you are doing good.
+
+Please review Lead Java Full Stack Developer and let me know if you are interested in this role.
+
+* Title: Lead Java Full Stack Developer
+* Position: Fulltime
+* Location: Remote
+
+* Required Skills:
+
+  * More than 5 years of strong hands-on programming experience in Java, spring boot.
+  * Must have expertise in React JS   JavaScript, html and CSS
+
+* Knowledge of Microservices and Rest Services:
+
+  * Very good Web based development experience
+  * Knowledge in Secure Software Development Life Cycle (SSDLC).
+  * Experience working on Agile methodology.
+  * Experience in either Maven, Ant or Gradle.
+  * Experience of Enzyme or Jest JavaScript Libraries, SCSS is good to have.
+  * Hands on experience in Oracle Database
+  * Hands-on experience on Static Analysis tools like Sonar cube, Checkmarks, etc, JMS – MQ/Solace.
+  * Familiar with DEVOPS process (CI/CD).
+  * Knowledge of user interface frameworks, Java, Application servers
+  * Knowledge of full software development lifecycle
+  * Strong analytical and problem-solving skills.
+  * Strong oral and written communication skills
+  * A positive goal orientated attitude with a focus on delivery.
+  * Understanding on cloud computing PCF, Docker containers is good to have
+  * Financial domain experience is good to have.
+
+Thanks & Regards,
+
+Narendra Pal | Team Lead
+
+> Veridian Tech Solutions, Inc
+
+> Certified by WOSB, WBENC, HUB					
+
+> narendra@veridiants.com
+
+> www.veridiants.com
+
+> 11931 Wick Chester Lane Suite 150
+Houston, TX, 77043
+
+***
+
 ## Java Full Stack Lead  - Mount Laurel, NJ
 `Date posted on this page: December 2, 2024`
 
@@ -10382,222 +10435,4 @@ I hope you are having a great day! My name is Lindsey and I am a recruiter at M
 
 From here, this can go two ways:
 
-* If you are interested in learning more about this role, please send me your most up-to-date resume in a Word document and times to give you a call. 
-* If you are not interested in receiving emails from Mondo, please use this link to unsubscribe at the bottom of this email. 
-
-* Job Title: Senior Software Engineer
-* Location-Type: On site-Denver, CO 80202 (relocation assistance provided)
-* Start Date Is: 2 weeks from offer
-* Duration: Direct Hire
-* Compensation Range: 50-200k
-
-* Job Description:
-  * Deeply learn the business to successfully take ownership of features from idea to production.
-  * Rapidly design, build and maintain APIs, services, and systems.
-  * Debug production issues across services and multiple levels of the stack.
-  * Follow best practices to write high-quality, secure, maintainable, scalable, testable, and efficient code.
-  * Collaborate with stakeholders to understand problems, automate, and report on status.
-  * Adhoc meetings as needed .
-  * Consistent problem solving.
-
-* Requirements:
-  * 5+ years of experience.
-  * Programming in Go, Postgres, deployed into Kubernetes and Docker on GCP Google Cloud.
-  * Angular OR Vue Or React experience.
-  * Desire to understand the business context for the solutions you are building.
-  * Hold yourself and others to a high standard when working with production systems.
-
-It’s important to note that at Mondo:  
-* We work under tight timelines (enforced by our clients), which is why you may have had multiple recruiters reaching out to you for this opportunity. We are eager to find the right fit and apologize if there is any confusion.
-* We specialize in sourcing niche roles quickly (placements within 3 to 10 days). This may mean that you may not receive a response from us within 48 hours, please know that your resume will be safely and securely stored for future opportunities.
-If this role is not a fit please CLICK HERE to see our other available opportunities.
-
-Thank you!
-
-Lindsey Hyde
-
-> Phone: (646) 693-8775    
-
-> Email: lindsey.hyde@mondo.com    
-
-> Website: mondo.com
-
-> Address: 102 Madison Ave Floor 7 New York NY 10016
-
-***
-
-## Data Engineer (GCP/SPARK/SCALA) - Bentonville, AR or Sunnyvale, CA
-`Date posted on this page: July 15, 2024`
-
-* Position: Data Engineer (GCP/SPARK/SCALA)
-* Location: Bentonville, AR or Sunnyvale, CA (Remote then Hybrid- willing to relocate after 3-6 Months in  Sunnyvale or Bentonville  converted in Fulltime)
-* Duration: 3-6 Months Contract to Hire C2C
-* Visa: USC and GC Only
- 
- 
-* Job Description:
-    * This role is looking for CODING (not scripting) in Python OR scala
-Candidates must be fluent in SQL and Spark for this position.
-    * Strong in real time & batch pipelines in big data technologies
-(i.e. Spark/Kafka/Cassandra/Hadoop/Hive/Elasticsearch)
-Proficient in RESTful Services, Java, Scala, Spring Boot/Play Framework, RDBMS, NoSql, Python
-    * Proficient in development of scalable cloud native microservices
-    * Proficient with Designing and building APIs
-    * Azure and or GCP exposure and experience
-
-Thanks & regards!
-
-Rachendra
-
-> [rachendra.s@xchangesoft.net](mailto:rachendra.s@xchangesoft.net)
-
-***
-
-## Full Stack Developer - Remote
-`Date posted on this page: July 12, 2024`
-
-The direct client is Netflix
-* Title: Full Stack Developer
-* Duration: 12+ Months
-* Location: Remote, United States PST HOURS
-* W2 only (no CTC or H1B Transfer)
-
-  * Needs a FullStack Developer to work in React/Typescript on FE and Java, Spring Boot BE.  They don’t have a UI team, so hence the need for Full Stack, though this will lean a little more backend they still need strong React.  
-  * Also, AWS deployment needs Rest APIs.  
-  * SOAP APIs would be great since the app they are building tools around (Workday) uses SOAP.
-  * The client has a live application that has been there for about 6-7 years
-  * Will work on backlog, and production enhancements – so doesn’t need someone with 25 years’ experience. At least 3-5 years is fine.
-  * Will work with Product Managers – gather requirements from Product Manager and make code changes. 
-  * 2-week sprints so should know Jira and AWS deploy.
-  * Most importantly wants someone who has experience with the new tech stack (React/TypeScript, Java, Spring Boot), web application development, and most importantly enterprise level Internal Facing applications
-
-* 3 interviews – 2 tech rounds and one discussion with HM.  Tech rounds could consist of coding questions on React, Java, and Spring Boot.
-* Have to work PST time zone but can live in any timezone.
-* Full Stack; 3-5 years min; Java, Spring Boot, React, Rest APIs, AWS deployment, Jira, Internal facing web applications, PST
-
-If you are interested in pursuing the engagement, please send us your updated resume along with the following details:
-
-  * Why look for a change?
-  * Currently a contractor or full-time?
-  * Why open for contract roles (in case past/recent employment is full-time):
-  * Any other interviews/offers in the pipeline:
-  * Any vacation plans for the next few months:
-  * Ready to share 3 references?
-  * Full Name:
-  * Present Location:
-  * Ready to relocate (Y/N):
-  * Work Authorization:
-  * LinkedIn:
-  * Preferred mode of contact / Phone #:
-  * Expected W2 rate (all-inclusive):
-  * Availability to start (date):
-  * Earliest availability for Phone + Online coding Interview (Date/preferred time slots):
-  * Earliest availability for Skype / WebEx + Online coding Interview (Date/preferred time slots):
-
-Stay safe!
-
-Thanks,
-
-Amita Aggarwal
-
-Team Manager Technical Recruitment
-
-> 510 695 2652
-
-> [amita@intelliswift.com](mailto:amita@intelliswift.com)
-
-> 39600 Balentine Dr., Suite 200 Newark, CA 94560
-
-> [www.intelliswift.com](http://www.intelliswift.com/)
-
-***
-
-## Kafka Admin - Houston, TX
-`Date posted on this page: July 12, 2024`
-
-We are looking for Kafka Admin – Houston, TX Hybrid (3 Days)-Contract with one of our Clients. If you are available and interested then please reply me with details below the Job Description along with your updated resume in Word format.
- 
-* Position: Kafka Admin
-* Location: Houston, TX Hybrid (3 Days)
-* Duration: Contract
- 
-* Job Description
-  * Installation configuration of Confluent Kafka Apache Kafka RMQ on environments like Linux EC2 Windows AIX along with Cloud Kafka Configurations like MSK Confluent Cloud
-  * Experience in using best practices design patterns of confluent Kafka
-  * Experience with Middleware Administration using Web SphereMQ Series 80
-  * Monitor and troubleshoot the issues related to the Kafka
-  * Worked on creating and configuring Local Queue Managers and Remote Queue Managers
-  * Familiar with implementing Distribution Communication and Clustering Communication over different platforms
-  * Experience in configuring and performing DR recovery scenarios
-  * Well versed in the various procedures and processes involved in resolving outages and providing production support for multiple projects
-  * Good experience in using MQSC commands
-  * Creating Kafka topics using control center and command lines and trouble shoot the user reported issue
-  * Has worked on ACL commands in creation providing access to users Onboarding new clients in Kafka environments and other Messaging Technologies
-  * Creating federations as per the client requirement to federate the messages from downstream to upstream
-
-Thanks & Regards,
-
-Manasa.N
-
-Senior Technical Recruiter
-
-> Softcom Systems, Inc.
-
-> Desk: 609-333-9000 EX: 64
-
-> Email: [manasa@softcomsystems.com](manasa@softcomsystems.com)
-
-> Website: [www.softcomsystems.com](www.softcomsystems.com)
-
-***
-## Senior Java Developer - Sunnyvale, CA
-`Date posted on this page: July 12, 2024`
-
-Hope you are doing well.
-One of my clients urgently hiring on below position, please share updated resume so that I can proceed to submit your profile.
-
-* Position: Senior Java Developer
-* Location: Sunnyvale, CA (Day One Onsite)
-* Duration: Full Time
-
-* Job Description:
-
-  * 8+ years of Java, J2EE & Spring Boot development experience Should have 2+ years of experience as a Technical Lead Proficient 
-  * experience with building Java Micro Services using Java 8/11, Spring & Spring boot Experienced in GIT, GitHub or other distributed version control system 
-  * Deep understanding & experience in Java (Collections & Threads), design concepts, patterns and coding standards 
-  * Proficient in Object Oriented programming and design patterns Back End Development including Relational Database Management Systems 
-  * Experience with No SQL database like Mongo Independent thinker that can identify problems and provide creative solutions 
-  * Strong analytical and problem-solving skills 
-  * Good communicator and team player 
-  * Experience and ability to lead the team by providing design and technical guidance and also proactively any remove blockers to help them progress efficiently Embody passion for new technology and open source and a believer in continuous improvement of skills
-
-Thanks & Regards,
-
-Chinu Kashyap     
-
-Sr. Technical Recruiter       
-
-> Synchrony Systems Inc|| 3 Ethel Rd, Suite # 313, Edison NJ 08817
-
-> Desk: 848-888-9571 || Mobile: 737-238-9544
-
-> Email: [chinu.kashyap@synchronycorp.com](mailto:chinu.kashyap@synchronycorp.com)
-
-***
-
-## Software Engineer (Scala, Java, SQL) - Sunnyvale CA
-`Date posted on this page: July 12, 2024`
-
-This is Aman from Agama
-
-Hope you are doing great!
-I have an urgent requirement as below, let me know your interest ASAP!
-
-* Role: Software Engineer (Scala, Java, SQL)
-* Location: Sunnyvale CA-Hybrid-2x/week
-* Pay: $50 W2/hr
-* Duration: 12 Months Contract
-
-* Job Description:
-
-  * Designing, de
+* If you are interested in learning more about this role, please send me your most up-to-date resume in a Word document and times to give you a
