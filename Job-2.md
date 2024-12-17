@@ -1,0 +1,269 @@
+The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
+
+***
+
+## Internal Solutions Engineer II - Menlo Park, CA
+`Date posted on this page: December 16, 2024`
+
+* Start/End Dates: 1/20/2025 - 1/19/2026
+* Tax Work Location: US - CA - Menlo Park (105201)
+* Job Title: Internal Solutions Engineer II
+* Rate: 55/hr on w2
+ 
+* Job Description: 
+
+  * The main function of an internal solutions engineer is to enable the sales and marketing teams to help customers grow their business through tools, automation and API integration.
+
+* Job Responsibilities:
+
+  * Use engineering skill sets in a business organization to drive meaningful business impact by looking through problems through and operational lens.
+  * Understand the business problem, the product offering and technical solution (<- add this one) Work directly with external clients and develop to solve their challenging in adopting our product and API (<- add this one) Partner in cross-functional product and analytics teams to lead or contribute to large scale strategic projects as well as solve ongoing operational problems at scale.
+  * Self-identify gaps, problems, needs, and come up with robust solutions with relative independence.
+
+* Skills:
+
+  * Knowledge in software engineering programs such as PHP, Hack, Python, Java, or similar  Proven background in at least one the following technical areas:
+  * Web services and API (SOAP and REST)
+  * JSON, XML and XSLT based data transformation SQL (scripting and data modelling) Ability to write self-documented code.
+  * Ability to translate and communicate technical concepts to non-technical audiences.
+  * Excellent communication skills both verbal and written.
+
+* Education/Experience:
+
+  * Bachelor’s degree in computer science.
+  * Ideally 2+ years of experience working on system and data integration projects preferably covering the following areas:
+  * Functional analysis and technical project documentation Application installation and technical configuration Advanced technical support - Technical consultancy 
+
+Regards
+
+Neetu Jha
+
+> neetu@westcoastllc.com
+
+> West Coast Consulting, LLC
+
+> Call/Text : 949 208 1355
+
+> Work – 949 751 6268 Ext - 233
+
+> linkedin.com/in/neetu-jha-677a9644
+
+***
+
+## Java Full Stack developer - Redwood City, CA
+`Date posted on this page: December 16, 2024`
+
+Hello,
+
+For one of our Direct client requirements, we are looking to fill a Product Software Arch and Eng Staff role based out of Redwood City, CA for a long-term contract.
+
+Here’s the Job Description & related details for the role.
+
+* Job Title: Java Full Stack developer
+* Duration: Long term contract
+* Location: Redwood City, CA
+
+* Job Description:
+
+  * Must have at least 4+ years of strong hands-on development experience with Java (8.0/11.0), J2EE and Spring.
+  * Must have hands on development experience with UI technologies such as HTML, CSS, jQuery, java scripting, ReactJS
+  * Must have strong hands-on development experience with frameworks and tools including Spring, Spring Boot, Spring Cloud, JPA, Eclipse, Junit & Apache* etc.
+  * Must have SQL knowledge
+  * Must have extensive hands-on experience with Web Services (SOAP/REST) and WS-* stack on micro services architecture(DevOps model).
+  * Must have strong understanding of design patterns and best practices in Java/J2EE platform including UI and application development.
+  * Must have strong Experience/Knowledge on Data modelling (RDBMS & XSD), Database/XML interaction, Stored Procedure such as PLSQL
+  * Must have experience developing like Eclipse, JDeveloper based tools.
+  * Must have experience with Tomcat application server.
+  * Must possess excellent Verbal and Written communication skills. Must be able to effectively communicate & work with fellow team members and other functional team members to coordinate & meet deliverables.
+  * Must be able to collaborate & work in a fast-paced team environment with minimal supervision and have the ability to escalate issues in a timely manner.
+  * Must have a strong passion for technology, attitude for learning and a commitment for excellence.
+
+If you are interested in applying for this opportunity, please send us your updated resume.
+Should you require any clarification about the position, please feel free to call/email us. We look forward to working with you.
+
+Thanks again.
+
+Arpit
+
+> (669) 842-3900
+
+> arpit.dandotia@amiseq.com
+
+***
+
+## Full Stack Dot Net Developer - Parsippany, NJ
+`Date posted on this page: December 16, 2024`
+
+Hi Greetings,
+
+Hope you are doing well.
+
+We are looking for Full Stack Dot Net Developer for a Contract with Parsippany, NJ (Onsite)- Opening. Can you please review the below requirement and let me know if you are interested?
+
+* Job Title: Full Stack Dot Net Developer
+* Hire Type: Contract
+* Location: Parsippany, NJ (Onsite)
+
+* Job Description: 
+  * Need a Well-rounded .net stack developer with restful API, SQL and PowerShell batch experience to support the Global Scanning Application
+
+* Skill/Experience/Education:
+
+  * Mandatory Skills Well rounded .net stack developer with restful API, SQL and PowerShell batch experience.
+
+Warm Regards,
+
+Shikha Mishra
+
+> Neural Strategic Solutions, Inc.
+
+> 5900 Fort Drive Suite 302 Centreville, VA 20121
+
+> Contact: (703)-952-9690
+
+> Email: Shikha@neuralssinc.com
+
+> Linkedin: https://www.linkedin.com/in/shikha-mishra-42a7a81ba/
+
+***
+
+## Cloud Solution Architect - Remote
+`Date posted on this page: December 16, 2024`
+
+Hello,
+
+My name is Ritika Pandey and I am a Staffing Specialist at Tekshapers Inc. I am reaching out to you on an
+exciting job opportunity with one of our clients.
+
+* Job Position: Cloud Solution Architect
+* Location- Remote
+* Duration- Contract
+
+* Key Responsibilities:
+
+  * Ability to drive CxO level conversations, present to senior leadership on Cloud and DevSecOps offering.
+  * Covert business requirements into technology solutions and forefront customers in technology and business requirements
+  * Present CXO level deliverables, presentation, and solutions at the leadership level
+  * In depth Understanding and ability to perform of Cloud Strategy assessment, Application portfolio Rationalization cloud landing zone build and cloud migrations.
+  * Understanding and ability to perform DevOps maturity assessment.
+  * Drive the adoption of infrastructure-as-code practices, utilizing tools like Terraform or CloudFormation to deploy and manage cloud services.
+  * Design, implement, and maintain scalable and reliable cloud infrastructure leveraging Kubernetes for container orchestration.
+  * CI/CD tool administration, installation, and maintenance
+  * Understanding of Containerization management platforms like Hashicorp , Palette , Rancher etc.
+  * Implement and maintain monitoring and alerting systems for Kubernetes clusters and applications, ensuring high availability and performance.
+  * Stay up to date with emerging technologies and industry trends related to Kubernetes and containerization, evaluating their potential impact on cloud infrastructure.
+  * Understanding of SRE practices and everything as-a-code
+  * Strong Knowledge of Cloud AWS/Azure/GCP CLI/PowerShell/SDK/Bash
+  * Strong understanding of Cloud native container technology AKS/EKS/GKE & PaaS Services ECS Fargate etc.
+  * Abilit to manage small team of 2-5 people
+
+* Qualifications and Skills:
+
+  * Total 15+ years and relevant 7+ years of experience in a DevOps or similar role, with a strong focus on Kubernetes and container orchestration.
+  * Ability to migrate as-is , containerize and modernize infra for medium-large scale transformations
+  * Deep understanding of DevOps , CI/CD , SRE concepts, including deployments, services, administration , DevOps assessment
+  * Proficiency in scripting and programming languages such as Terraform / ARM / JSON/ Python/ Bash, or Go.
+  * Experience with cloud platforms such as AWS, Azure, or Google Cloud Platform, including managing Kubernetes clusters on these platforms.
+  * Strong knowledge of CI/CD concepts and tools (e.g., Jenkins, Argo CD) and their integration with Kubernetes.
+  * Familiarity with infrastructure-as-code tools like Terraform for managing Kubernetes infrastructure.
+  * Experience with containerization technologies like Docker.
+  * Excellent troubleshooting and problem-solving skills, with a focus on automating repetitive tasks.
+  * Strong leadership and communication skills, with the ability to collaborate effectively with cross-functional teams
+
+* Certification advantages:
+
+  * Certified Kubernetes Administrator
+  * AWS/Azure/GCP Cloud architect certification
+  * AWS/Azure DevOps engineer/admin/professional certified
+  * Github actions, GitHub Admin certified
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Ritika  Pandey
+
+> 2485562411
+
+> ritika@tekshapers.com
+
+***
+
+## Solution Architect - Remote
+`Date posted on this page: December 16, 2024`
+
+Hello,
+
+Hope You’re Doing Well!!
+
+My name is Danish Iqbal and I am a Staffing Specialist at SIRI INFO. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job Title: Solution Architect
+* Job Location: Remote
+* Job Duration: Fulltime
+
+* Job Description:
+
+  * We are looking Java Solution Architecture with strong experience in Spring boot, Kafka, AWS, No SQL.
+
+> Website: www.siriinfo.com
+
+> Address: 3 Ethel Rd, Suite # 302 Edison NJ 08817
+
+> Danish Iqbal | Technical Recruiter
+
+> Contact :- (848) 8000 450  Ext : 3944
+
+> Email ID :- danish.iqbal@siriinfo.com
+
+> LinkedIn ID: linkedin.com/in/danish-iqbal-132950231
+
+***
+
+## Full Stack Developer - Redwood City, CA
+`Date posted on this page: December 16, 2024`
+
+Hello,
+
+This is Sai from Amiseq!
+
+Please go through the below job requirements. If interested, please let me know.
+
+* Role: Full Stack Developer
+* Location: Redwood City, CA (2 days WFO)
+* Duration: 12+ months contract Extendable
+* Only W2
+
+* Job Description:
+
+  * Must have at least 4+ years of strong hands-on development experience with Java (8.0/11.0), J2EE and Spring.
+  * Must have hands on development experience with UI technologies such as HTML, CSS, jQuery, java scripting, ReactJS
+  * Must have strong hands-on development experience with frameworks and tools including Spring, Spring Boot, Spring Cloud, JPA, Eclipse, Junit & Apache* etc.
+  * Must have SQL knowledge
+  * Must have extensive hands-on experience with Web Services (SOAP/REST) and WS-* stack on micro services architecture(DevOps model).
+  * Must have strong understanding of design patterns and best practices in Java/J2EE platform including UI and application development.
+  * Must have strong Experience/Knowledge on Data modelling (RDBMS & XSD), Database/XML interaction, Stored Procedure such as PLSQL
+  * Must have experience developing like Eclipse, JDeveloper based tools.
+  * Must have experience with Tomcat application server.
+  * Must possess excellent Verbal and Written communication skills. Must be able to effectively communicate & work with fellow team members and other functional team members to coordinate & meet deliverables.
+  * Must be able to collaborate & work in a fast-paced team environment with minimal supervision and could escalate issues in a timely manner.
+  * Must have a strong passion for technology, attitude for learning and a commitment for excellence.
+
+Regards,
+
+Sai Mallikarjun | Lead Technical Recruiter
+
+> Phone: (408) 503 6896| Text: 510 230 4313
+
+> Email: sai.mallikarjun@amiseq.com
+
+> AMISEQ Inc. , 1551 McCarthy Blvd Suite #207 Milpitas CA 95035
+https://amiseq.com/
