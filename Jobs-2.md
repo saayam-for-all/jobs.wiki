@@ -268,4 +268,5 @@ Sai Mallikarjun | Lead Technical Recruiter
 > Email: sai.mallikarjun@amiseq.com
 
 > AMISEQ Inc. , 1551 McCarthy Blvd Suite #207 Milpitas CA 95035
-https://amiseq.com/
+
+> https://amiseq.com/
