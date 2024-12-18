@@ -4,6 +4,33 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java Full Stack developer - Mclean, VA
+`Date posted on this page: December 17, 2024`
+
+Hi,
+
+I have Full time opening
+
+* Job Position: Java Full Stack developer
+* Location: Mclean, VA- Onsite
+* Job Type: Fulltime
+
+* Job requirement:
+
+  * Should be very good in AWS services - EC2, S3, EMR, Lambda, Cloud watch and more.
+  * Java with Microservice
+  * Mongo DB experience.
+
+Thanks,
+
+Sanjay Kumar
+
+> 848-999-0318
+
+> [sanjay.kumar@siriinfo.com](mailto:sanjay.kumar@siriinfo.com)
+
+***
+
 ## System Administrator with PostgreSQL - Las Vegas, NV
 `Date posted on this page: December 17, 2024`
 
