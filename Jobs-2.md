@@ -4,6 +4,114 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## System Administrator with PostgreSQL - Las Vegas, NV
+`Date posted on this page: December 17, 2024`
+
+Hi,
+
+* Job Title: System Administrator with PostgreSQL
+* Location: Las Vegas, NV -Onsite from Day 1’st
+* Duration: Fulltime
+
+> 8 - 10 years of experience
+
+* Summary Of Essential Job Functions:
+
+  * 10-12 years of experience in managing Postgres databases. 5 years of experience should be on
+  * the cloud version preferably AWS experience in managing databases as RDS services in AWS,
+  * security policy, user authentication, IAM, and database administration in AWS.
+  * Install, configure, patch, Migrate, Maintain, and upgrade Open-source Database platforms
+  * Databases like PostgreSQL, and AWS RDS
+  * Working Knowledge of EDB, Oracle, SQL Server and AWS Day to Day operation on S3 EC2 etc
+  * Should be able to implement effective and maintainable database coding practices that form an
+  * architectural foundation
+  * Experience in Postgres SQL performance improvement, indexing/other approaches
+
+* Good experience in partitioning database:
+
+  * Experience with message queuing, full-text indexing, and other high-performance data concepts
+  * Experience in AWS environment management and knowledge of different tools for the same
+  * Experience in Postgres SQL migration approach, estimating it, and technically managing it
+  * Advanced understanding of Linux OS, use SSH to connect to remote systems with password &
+  * public/private keys
+  * Ability to efficiently write database code without compromising data quality, privacy, or security.
+  * Hands-on Experience in Jira, GitHub, Ansible & Terraform.
+  * Good understanding of CI/CD using GitLab
+  * Good understanding of the Batch process and Job scheduling automation
+  * Knowledge of database design principles, query optimization, index management, integrity checks,
+  * statistics, and isolation levels
+  * Good troubleshooting skills, Ability to evaluate alternative solutions and/or workarounds 1 Strong
+  * analytical, and interpersonal communication skills
+  * Must possess good communication skills, both in verbal and in written form, and be Proficient in
+  * identifying, analyzing, and solving problems for Client facing experience
+  * Proficient in identifying, analyzing, and solving problems and Client facing experience
+
+* Position Requirements:
+
+  * AWS RDS hands-on experience
+  * Capacity planning, performance assessment of AWS RDSs
+  * Strong Postgres/SQL Server DB administration experience in production environments
+  * Configuration and support of complex RDS Databases in AWS environment, Configuring and managing
+  * high availability, resiliency solutions leveraging Aurora Read replicas & Global Database
+  * Experience in managing multiple RDS, database versions on large systems
+  * Practical experience in monitoring
+  * Knowledge of reporting and query tools and practices
+  * Experience in using Performance Insights, RDS KPI design and management.
+  * Working knowledge of Lambda, Python
+  * Strong technical and functional experience in PostgreSQL Admini stration and associated tools like
+  * PgBouncer, PgPool and other related binaries.
+
+* Physical Requirements:
+
+  * Sitting for extended periods of time
+  * Dexterity of hands and fingers to operate a computer keyboard and mouse
+  * Physically able to participate and lead training sessions, presentations and/or meetings.
+  * Reasoning and analyzing complex information
+  * Regularly required to talk and hear
+  * Overtime may be required to meet deadlines
+
+Best Regards,
+
+Sanjay Kumar
+
+> 848-999-0318
+
+> [sanjay.kumar@siriinfo.com](mailto:sanjay.kumar@siriinfo.com)
+
+***
+
+## Technical Manager - Mountain View, CA
+`Date posted on this page: December 17, 2024`
+
+Hello,
+
+My name is Rayees Alam and I am a Staffing Specialist at Nityo Infotech. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job Position: Technical Manager
+* Location: Mountain View, CA (Hybrid)
+* Job type: Contract
+
+* Job requirements:
+
+  * Java, Scala, Distributed Systems, Backend, Fullstack
+
+* If you qualify in the above opportunity,  please send me a copy of your resume along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2: Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Rayees Alam
+
+> rayees.a@nityo.com
+
+***
+
 ## Internal Solutions Engineer II - Menlo Park, CA
 `Date posted on this page: December 16, 2024`
 
