@@ -4,6 +4,55 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Senior Developer – Big Data & Java - Johnston - Rhode Island
+`Date posted on this page: December 18, 2024`
+
+Greetings!
+
+Hope you are doing well.
+I am open to the below role, kindly go through the Job description and let me know if interested.
+
+* Role: Senior Developer – Big Data & Java
+* Location: Johnston - Rhode Island
+* Employment type: Full Time
+
+* Job Description:
+
+  * Hadoop
+  * Spark
+  * SparkSQL
+
+* Technical Competencies:
+
+  * Hands on experience on Java and J2EEE MUST
+  * Hands on Java Spark
+  * Hands on experience on Springboot
+  * Hands on experience on REST API MUST
+  * Hands on experience on SQL MUST
+  * Analytical skills to analyze the SQL logic and expression
+  * Able to write technical documents
+  * Interpersonal Competencies
+  * Good in oral and written communication
+  * Able to manage and work with various technical stakeholders
+  * Need flexibility to work on larger program
+  * Need to work and coordinate with offshore team
+
+Thanks & Regards
+
+Akash Chaudhary
+
+> Talent Acquisition Lead – North America
+
+> Email:akash.chaudhary@tekishub.com
+
+> Phone: 3024016548 Ext -507
+
+> www.tekishub.com
+
+> linkedin.com/in/akash-chaudhary-26496915a
+
+***
+
 ## Java Full Stack developer - Mclean, VA
 `Date posted on this page: December 17, 2024`
 
