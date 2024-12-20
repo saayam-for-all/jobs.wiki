@@ -71,7 +71,7 @@ Nitish Kumar | Techical Recruiter
 
 > Phone: +1-904.577.8177
 
-> ZenOtis Group (Web| LinkedIn)
+> ZenOtis Group ([Web](https://www.zenotis.com/) | [LinkedIn](https://www.linkedin.com/company/zenotis-group/))
 
 ***
 
