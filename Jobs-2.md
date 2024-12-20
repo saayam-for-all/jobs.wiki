@@ -4,7 +4,78 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
-## Senior Developer – Big Data & Java - Johnston - Rhode Island
+## Full Stack Developer + GCP - Dearborn, MI
+`Date posted on this page: December 19, 2024`
+
+Hi,
+
+Hope you are doing good.
+
+This is Nitish from ZenOtis INC is a global staff augmentation firm providing a wide-range of talent on-demand and total workforce solutions. We are constantly on the lookout for professionals to fulfil staffing needs of our clients, and we currently have a job opening that may interest you. Below is a summary of the position.
+
+If you are interested in the opportunity listed below, please forward your updated resume along with current contact information, or perhaps you can recommend someone who would be interested in this position.
+ 
+* Job Position: Full Stack Developer + GCP
+* Location: Dearborn, MI
+* Job type: Long Term Contract
+
+* Position Overview:
+
+  * We are seeking a skilled Full Stack Developer with strong experience in Google Cloud Platform (GCP) to join our dynamic team.
+  * The ideal candidate will have a proven track record in developing scalable web applications and cloud-based solutions.
+  * Experience in the automotive domain is a plus but not mandatory.
+
+* Key Responsibilities:
+
+  * Design, develop, and maintain scalable, secure, and high-performance full-stack applications using modern web technologies.
+  * Collaborate with cross-functional teams to define, design, and deliver new features.
+  * Develop and deploy cloud-native applications on Google Cloud Platform (GCP) using services like App Engine, Compute Engine, Kubernetes Engine, BigQuery, and Pub/Sub.
+  * Build APIs and integrate them with front-end applications to enable seamless user experiences.
+  * Optimize application performance and scalability across the stack.
+  * Implement best practices for cloud security, monitoring, and compliance.
+  * Maintain and update existing applications, ensuring compatibility with the latest technologies and tools.
+  * Contribute to the overall system architecture and technical direction of the project.
+
+* Required Skills and Experience:
+
+  * Proven experience in front-end development using technologies like React, Angular, or Vue.js.
+  * Proficiency in back-end technologies such as Node.js, Python, Java, or similar languages.
+  * Strong experience with relational and non-relational databases (e.g., PostgreSQL, MySQL, MongoDB, Firestore).
+  * Hands-on experience with Google Cloud Platform (GCP), including deploying and managing applications in GCP environments.
+  * Proficiency in API design and development (RESTful or GraphQL).
+  * Familiarity with CI/CD pipelines and DevOps practices.
+  * Experience with version control systems (e.g., Git) and agile development practices.
+
+* Preferred Qualifications:
+
+  * Experience in the automotive industry or with connected vehicle platforms.
+  * Familiarity with automotive standards and protocols (e.g., CAN, LIN, or AUTOSAR).
+  * Knowledge of AI/ML tools and their integration within cloud platforms.
+  * Certification in Google Cloud Platform (e.g., Professional Cloud Developer).
+
+* Soft Skills:
+
+  * Strong problem-solving and analytical abilities.
+  * Excellent communication and teamwork skills.
+  * Ability to work in a fast-paced, dynamic environment.
+
+* Education:
+
+  * Bachelor’s degree in Computer Science, Engineering, or a related field (or equivalent experience).
+
+Regards,
+
+Nitish Kumar | Techical Recruiter
+
+> Email: nitish.kumar@zenotis.com
+
+> Phone: +1-904.577.8177
+
+> ZenOtis Group (Web| LinkedIn)
+
+***
+
+## Senior Developer – Big Data & Java - Johnston, Rhode Island
 `Date posted on this page: December 18, 2024`
 
 Greetings!
@@ -13,7 +84,7 @@ Hope you are doing well.
 I am open to the below role, kindly go through the Job description and let me know if interested.
 
 * Role: Senior Developer – Big Data & Java
-* Location: Johnston - Rhode Island
+* Location: Johnston, Rhode Island
 * Employment type: Full Time
 
 * Job Description:
