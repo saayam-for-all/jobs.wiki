@@ -65,7 +65,7 @@ Rajiv Pendyala
 
 > hr@infotechspectrum.com
 
-> [+1(408)3752964](+1(408)3752964)
+> +1(408)3752964
 
 ***
 
