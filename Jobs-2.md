@@ -4,6 +4,71 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Director Finance Systems - Rancho Cordova, CA
+`Date posted on this page: December 26, 2024`
+
+Infotech Spectrum Is looking to hire for one of its clients- Director Finance Systems - IT
+
+* Location: Rancho Cordova
+* Job Type: Full-time
+* Department: Information Technology
+
+* Job Description:
+
+  * The IT Applications Director - Finance is responsible for overseeing the organization's development, implementation, and maintenance of financial applications like SAP S/4 Hanna, OneSource, Blackline, Bloomberg, SAP SAC, etc.
+
+* Primary Responsibilities:
+
+  * Leadership, Collaborate and Build Relationships with Senior Business Leaders.
+  * Work closely with stakeholders to gather input and feedback, incorporating it into product strategy and roadmap decisions.
+  * Partner with IT Cross Domain Leaders and Architects to design and deliver Business Solutions.
+  * Proactively identify risks – anticipate issues and guide teams through complex situations.
+  * Build a high-performing Global team while fostering a culture of growth, continuous improvement, and strategic thinking.
+  * Demonstrated ability to lead Transformation Projects, navigate ambiguity, and deliver solutions in a rapidly changing business landscape
+
+* Technical:
+
+  * Deep Domain Expertise in One or more modules (Accounting, General Ledger, Accounts Payables, Accounts Receivables, Product Costing, Planning, Financial Consolidation & Close, Tax, and Treasury)
+  * Build financial systems to handle increased Business reporting requirements.
+  * Collaborate with internal controls and audit teams to ensure systems are SOX (Sarbanes-Oxley Act) compliant
+  * Strengthen the Finance IT team to handle the demands of being a public company
+  * Maintain compliance with SEC reporting requirements, including quarterly and annual reports.
+
+* Qualifications:
+
+  * BA/BS degree in a Business, Finance, Accounting, or quantitative field
+  * 15+ years of experience with implementing and managing the SAP S/4 platform in Global Organizations.
+  * 10+ years at the Director level or above with a proven track record of building and leading successful technology teams.
+
+* Preferred:
+
+  * Certified Public Accountant (CPA)
+  * Experience in the Manufacturing industry
+  * Strong understanding of Product Costing and Controlling Profitability Analysis (CO-PA)
+  * Experience at a high-growth technology start-up that has gone IPO
+  * Excellent Communication and Presentation skills
+
+* Additional Information:
+
+  * For California,- Need to be Local to Bay Are, CA / Sacramento, CA.
+  * The compensation range for this role is $156,950 to $274,730 + Dont let the Salary Stop you.
+  * All this can be negotiated with the cleint direct.
+  * Actual compensation is influenced by a variety of factors including but not limited to skills, experience, qualifications, and geographic location.
+
+> Please send your resumes to hr@infotechspectrum.com or DM me on WhatsApp.
+
+Thanks,
+
+Rajiv Pendyala
+
+> Infotech Spectrum Inc.
+
+> hr@infotechspectrum.com
+
+> [+1(408)3752964](+1(408)3752964)
+
+***
+
 ## Full Stack Developer + GCP - Dearborn, MI
 `Date posted on this page: December 19, 2024`
 
