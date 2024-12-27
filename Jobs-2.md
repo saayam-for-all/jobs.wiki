@@ -4,6 +4,94 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Spark + Java + AWS Developers - Columbus, OH
+`Date posted on this page: December 26, 2024`
+
+* Job: Spark + Java + AWS Developers
+* Location: Columbus, OH (Onsite)
+* Job type: Full Time With TCS
+* 125K Annually with Benefits and Bonus
+
+Please share me your updated Resume with your Work Authorization
+
+* Job Description:
+
+  * Skill: Spark + Java + AWS Developers
+  * Core Java, Spring boot, Microservices, RestAPIs, Design patterns, AWS Software.
+  * Primary skills will be Java, Spark, REST APIs, AWS cloud tech stack (S3, ECS/EKS, Dyanmo Db, step functions, Lambda).
+  * Good to have - Good to have skills Terraform Familiar with Databricks is highly desirable.
+  * Snowflake or AWS Data Lake formation would be beneficial (if not hands on with Databricks)Big Data engineering and processing, data lakes, and data warehouse ETL patterns are helpful.
+
+Best Regards,
+
+Dishant Choudhary
+
+> Dishant.choudhary@synchronycorp.com
+
+***
+
+## Full Stack Developer + GCP - Dearborn, MI
+`Date posted on this page: December 26, 2024`
+
+Hi,
+
+I hope you doing well. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Role: Full Stack Developer + GCP
+* Location: Dearborn, MI (Onsite)
+
+* Required Skills and Experience:
+
+  * Proven experience in front-end development using technologies like React, Angular, or Vue.js.
+  * Proficiency in back-end technologies such as Node.js, Python, Java, or similar languages.
+  * Strong experience with relational and non-relational databases (e.g., PostgreSQL, MySQL, MongoDB, Firestore).
+  * Hands-on experience with Google Cloud Platform (GCP), including deploying and managing applications in GCP environments.
+  * Proficiency in API design and development (RESTful or GraphQL).
+  * Familiarity with CI/CD pipelines and DevOps practices.
+  * Experience with version control systems (e.g., Git) and agile development practices.
+
+* Key Responsibilities:
+
+  * Design, develop, and maintain scalable, secure, and high-performance full-stack applications using modern web technologies.
+  * Collaborate with cross-functional teams to define, design, and deliver new features.
+  * Develop and deploy cloud-native applications on Google Cloud Platform (GCP) using services like App Engine, Compute Engine, Kubernetes Engine, BigQuery, and Pub/Sub.
+  * Build APIs and integrate them with front-end applications to enable seamless user experiences.
+  * Optimize application performance and scalability across the stack.
+  * Implement best practices for cloud security, monitoring, and compliance.
+  * Maintain and update existing applications, ensuring compatibility with the latest technologies and tools.
+  * Contribute to the overall system architecture and technical direction of the project.
+
+* Preferred Qualifications:
+
+  * Experience in the automotive industry or with connected vehicle platforms.
+  * Familiarity with automotive standards and protocols (e.g., CAN, LIN, or AUTOSAR).
+  * Knowledge of AI/ML tools and their integration within cloud platforms.
+  * Certification in Google Cloud Platform (e.g., Professional Cloud Developer).
+
+* Soft Skills:
+
+  * Strong problem-solving and analytical abilities.
+  * Excellent communication and teamwork skills.
+  * Ability to work in a fast-paced, dynamic environment.
+
+* Education:
+
+  * Bachelor’s degree in Computer Science, Engineering, or a related field (or equivalent experience).
+
+Regards,
+
+Ritansh Rana | Sr. Recruiter
+
+> Email: ritansh@zenotis.com
+
+> https://www.linkedin.com/in/ritansh-rana-b60b821b4/
+
+> ZenOtis Group (Web | LinkedIn)
+
+> Staffing|Consulting|Outsourcing
+
+***
+
 ## Director Finance Systems - Rancho Cordova, CA
 `Date posted on this page: December 26, 2024`
 
