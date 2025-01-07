@@ -4,6 +4,121 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Lead Java Developer - Remote
+`Date posted on this page: January 6, 2025`
+
+Hello,
+
+I am Aditya from Sumeru Inc. We are looking for Senior Java Developer for our client, please find the job description below and let me know if anyone is interested.
+
+* Role: Lead Java Developer
+* Location: Remote
+* skills: Senior Java Developer with expertise in Spring Boot, Microservices architecture, Python, and Neo4j Graph Database
+
+We are seeking an experienced Senior Java Developer with expertise in Spring Boot, Microservices architecture, Python, and Neo4j Graph Database to join our dynamic development team. As a key member of the team, you will be responsible for designing, developing, and deploying scalable and high-performance applications that leverage cutting-edge technologies. You will work on building microservices-based solutions, creating data-driven applications, and integrating complex data models using Neo4j for efficient graph processing.
+ 
+This role requires a highly skilled developer with deep knowledge of both Java and Python ecosystems, an understanding of modern architecture patterns, and a passion for building efficient, maintainable, and high-quality software.
+
+* Key Responsibilities:
+
+  * Microservices Development: Design, implement, and maintain microservices using Spring Boot. Ensure the scalability, reliability, and performance of services in a cloud-based environment.
+  * Backend Development: Develop backend applications in Java with a focus on building scalable APIs, integrating business logic, and ensuring the high availability of services.
+  * Graph Database Integration: Utilize Neo4j (or similar graph databases) for data modeling and optimization. Implement graph-based queries and integrate graph processing into backend services.
+  * Python Integration: Use Python to build data processing pipelines, automate workflows, and support analytics and integration tasks across the tech stack.
+  * API Design & Integration: Create RESTful APIs for integration with other services and third-party systems. Ensure that APIs are robust, secure, and follow industry best practices.
+  * Cloud Infrastructure: Work with cloud technologies (AWS, Azure, GCP) for deploying and managing applications. Experience with containerization (Docker) and orchestration (Kubernetes) is a plus.
+  * Collaboration & Mentorship: Collaborate closely with other developers, product managers, and architects. Provide mentorship to junior developers and share knowledge to elevate the team's overall skill set.
+  * Code Quality & Best Practices: Write clean, well-documented, and testable code. Participate in code reviews and enforce best practices related to design, development, and testing.
+  * Troubleshooting & Optimization: Diagnose and resolve performance issues, bugs, and bottlenecks. Continuously optimize application performance, scalability, and reliability.
+  * Agile Development: Work in an Agile development environment, participating in sprint planning, stand-ups, and retrospectives. Help the team deliver high-quality code iteratively.
+
+* Required Skills & Qualifications:
+
+  * Strong Java Development: 5+ years of hands-on experience with Java development, especially with Spring Boot framework for building microservices.
+  * Microservices Architecture: Solid experience designing and developing microservices-based architectures, including familiarity with distributed systems, messaging queues (e.g., Kafka, RabbitMQ), and service discovery.
+  * Python Expertise: Strong proficiency in Python, with experience using Python for backend development, data processing, and automation tasks.
+  * Graph Databases: Experience working with Neo4j or other graph databases, including data modeling, graph query optimization (Cypher), and integrating graph DBs into microservices or other backend systems.
+  * API Development: Proficient in developing RESTful APIs and knowledge of GraphQL or other modern API patterns.
+  * Cloud & Containerization: Hands-on experience with cloud platforms (AWS, Azure, GCP) and tools like Docker and Kubernetes for deploying and managing applications.
+  * Databases: Familiarity with relational databases (SQL) and NoSQL databases in addition to Neo4j (e.g., MongoDB, Cassandra).
+  * Software Development Best Practices: Strong knowledge of version control (Git), CI/CD pipelines, unit testing, integration testing, and test-driven development (TDD).
+  * Problem Solving & Analytical Skills: Excellent problem-solving skills, with the ability to understand complex systems and optimize solutions.
+  * Collaboration & Communication: Strong collaboration and communication skills to work effectively in a team environment, as well as experience mentoring and guiding junior developers.
+ 
+* Preferred Skills:
+
+  * Experience with Event-Driven Architecture and integration of systems using messaging platforms like Kafka.
+  * Knowledge of NoSQL databases other than Neo4j, such as MongoDB, Cassandra, or ElasticSearch.
+  * Familiarity with DevOps practices and infrastructure automation tools (Terraform, Ansible, etc.).
+  * Experience with GraphQL and building data fetching layers for modern web applications.
+
+Thanks,
+
+Aditya Thakur
+
+aditya.thakur@sumerusolutions.com
+
+***
+
+## Database Administrator V- San Francisco, CA
+`Date posted on this page: January 6, 2025`
+
+Hi,
+
+Hope you’re well!
+
+* Job Title: Database Administrator V
+* Salary: 65 - 70 hourly
+* Location: On-site 5 days per week in San Francisco, CA 
+* Skills: Kubernetes, java, MongoDB, python, java
+
+* Key Responsibilities:
+
+  * Support and maintain MongoDB clusters to ensure they meet client requirements for high performance and availability.
+  * Resolve security vulnerabilities, including MongoDB server and OS patching, and ensure compliance with security standards.
+  * Monitor MongoDB clusters to proactively identify and address potential issues.
+  * Assist in developing tools to migrate data from MongoDB to PostgreSQL.
+  * Collaborate with the application team to address incidents and resolve database-related issues.
+  * Participate in a rotating 24x7 on-call support schedule to ensure continuous service availability.
+  * Provide occasional off-hours support to collaborate with engineering teams in China.
+
+* Required Qualifications:
+
+  * Strong understanding of MongoDB architecture, including replica sets, sharded clusters, and data distribution.
+  * Proficiency in MongoDB database design, deployment, maintenance, monitoring, backup/restore, and patch management.
+  * Experience in MongoDB database performance tuning and optimization.
+  * Hands-on expertise with MongoDB security enhancements, including X509 and TLS authentication.
+  * Extensive experience designing, implementing, and maintaining applications on Kubernetes platforms.
+  * Familiarity with Kubernetes concepts, including pods, services, deployments, and stateful sets.
+  * Experience with container runtimes such as Docker.
+  * Administration experience with MySQL and SQLite.
+  * At least 3 years of experience with programming languages (Python, SQL, Perl, Shell).
+  * Ability to quickly learn and adapt to supporting large-scale distributed database platforms.
+  * Excellent communication and interpersonal skills.
+
+* Perks & Benefits:
+
+  * Medical, Dental, and Vision Insurance
+  * Life Insurance
+  * 401(k) Program
+  * Commuter Benefit
+  * eLearning & Education Reimbursement
+  * Ongoing Training & Development
+
+  > To qualify for our benefits package, candidates must work over 30 hours per week, and assignments must be a minimum of 10 weeks.    
+
+Thanks,
+
+Chris Obuck | Sr. Technical and Creative Recruiter Onward Search
+
+> P: 646.465.8697 E: cobuck@onwardsearch.com
+
+> Corporate HQ: 230 East Avenue, Suite 101 Norwalk, CT 06855
+
+> www.onwardsearch.com
+
+***
+
 ## Spark + Java + AWS Developers - Columbus, OH
 `Date posted on this page: December 26, 2024`
 
