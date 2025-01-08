@@ -4,6 +4,106 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Software Engineer Full Stack - Remote
+`Date posted on this page: January 7, 2025`
+
+Hello,
+
+* Job Title: Software Engineer Full Stack
+* Duration: 12+months
+* Location: Remote
+* EEDS TO BE A US CITIZEN
+
+* Description:
+
+  * Seeking a Software Engineer who strives for excellence and is passionate about building highly scalable applications. Looking for a Senior Full stack Software Engineer who can help build a new application or modernize existing applications. Will serve as an individual contributor and help meet client requirements.
+
+* Primary Responsibilities:
+
+  * Design and implement UI and micro-services, implement telemetry solutions, and build CI/CD pipelines
+  * Build product features in collaboration with business and IT stakeholders
+  * Create innovative solutions to meet the needs of the business and improve the overall health and reliability of the applications
+  * Define coding standards and best practices
+  * Coach and mentor other developers in the team
+
+* Skills:
+
+  * 7+ years of progressive experience in Software Engineering
+  * 2+ years of experience developing applications in React / Angular including component design and state management for specific use cases
+  * 5+ years of experience with Java
+  * 5+ years of experience with Node JS
+  * 2+ years of experience processing data using Kafka streams
+  * 2+ years of experience designing and implementing RESTful services
+  * 2+ years of Agile delivery experience
+  * 2+ years of experience in building microservices using Spring Boot
+  * 2+ years of experience working on an Agile team
+  * 2+ years of experience development/ maintaining CI/CD pipelines
+  * 2+ years of experience working with relational and/or NoSQL databases
+  * 2+ year of cloud experience with Azure, GCP, AWS
+  * Broad understanding of data pipelines
+  * Ability to develop architecture and manage small team
+
+* Desired skills:
+
+  * Strong communication and problem-solving skills
+  * Experience delivering software using Agile/Scrum methodology
+  * Experience in Kafka or other event streaming technologies
+  * Experience in Docker, Azure, Jenkins, Grafana, Splunk
+  * Experience working in a DevSecOps model
+  * Ability to work in a fast paced, fluid environment while maintaining adherence to standards and best practices
+  * Healthcare industry experience
+
+Thanks & Regards,
+
+Nandini Priya | Technical Recruiter
+
+> Cerebra Consulting Inc, 270 Lancaster Ave, Suite-D2, Malvern, PA 19355
+
+> E-Mail: nandini.gude@cerebra-consulting.com
+
+> Website| www.cerebra-consulting.com
+
+***
+
+## Conversational AI Engineer - Remote
+`Date posted on this page: January 7, 2025`
+
+Hello,
+
+Hope you are doing well
+
+My name is Arjun Singh and I'm a Technical Recruiter at Technocraft solutions. We provide IT Consulting Services to our customers’ immediate and long-term resource needs.
+
+* Role: Conversational AI Engineer
+* Location: Remote
+* Duration: 12+ months
+
+* Minimum Qualifications (Must-Haves):
+
+  * Bachelor’s degree or equivalent practical experience.
+  * Google Cloud expertise, preferably Google Cloud certified.
+  * 5 years of industry experience in architecting, developing or maintaining cloud solutions in public cloud environments.
+  * Hands-on experience with Dialogflow CX, Cloud Functions, Cloud Run, Cloud Build, Firestore, BigQuery, IAM, Load Balancing.
+  * Development experience on both front end (web) and back end. Comfortable with both JavaScript and Python.
+  * Hands-on experience with Generative AI, particularly prompt engineering and rapid prototyping of python code that consumes large language model APIs.
+  * Willingness to learn and an ability to provide clear, direct feedback. Committed to the team’s goals and direction.
+
+* Preferred qualifications:
+
+  * Google Cloud PCA certified.
+  * Familiarity with multiple Cloud providers, e.g. Azure, AWS
+  * Great communication and collaboration skills
+
+Thanks and Regards, 
+
+Arjun Singh | Technical Recruiter
+
+> Technocraft Solutions LLC
+
+> Email: arjun@technocraftsol.com
+
+***
+
 ## Lead Java Developer - Remote
 `Date posted on this page: January 6, 2025`
 
