@@ -27,7 +27,8 @@ Please go through the below job requirements. If interested, please let me know 
 
 > Note: This role is only on W2 and for locals to Bay area. 
 
-### Role: Full Stack Developer (Java + Reactjs)
+**____Role: Full Stack Developer (Java + Reactjs)____**
+
 * Location: Redwood City, CA (2 days WFO)
 * Duration: 12+ months contract Extendable
 * Only W2
@@ -59,7 +60,7 @@ Qualifications and Experience:
   * Hands-on experience with continuous integration and delivery using public cloud such as AWS, Azure, or GCP and container technologies such as Docker, Rancher, etc.
   * Experience in architecting and building large-scale systems using a scale-out architecture that requires high availability, performance, high scalability, and multi-tenancy
 
-### Role: Java Backend Developer
+**____Role: Java Backend Developer____**
 
 * Job Title: Java Backend Developer-W2
 * Duration: 12+months contract
