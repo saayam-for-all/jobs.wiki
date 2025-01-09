@@ -4,6 +4,111 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Full Stack Developer (Java + Reactjs) - Redwood City, CA
+## Java Backend Developer - Redwood City, CA
+`Date posted on this page: January 8, 2025`
+
+Hello,
+
+This is Satya from Amiseq!
+Please go through the below job requirements. If interested, please let me know and share below details.
+
+  * Full Legal name
+  * Work authorization :
+  * Current location   
+  * Willing to work Hybrid:
+  * LinkedIn ID:
+  * Reason for job change 
+  * Availability to join:
+  * Best time to take 1hour coding test:
+  * Expected rate on W2  
+  * Master's (Univ & Year):
+  * Bachelor's (Univ & Year):  
+
+> Note: This role is only on W2 and for locals to Bay area. 
+
+### Role: Full Stack Developer (Java + Reactjs)
+* Location: Redwood City, CA (2 days WFO)
+* Duration: 12+ months contract Extendable
+* Only W2
+* Client: Equinix
+
+* Job Description:
+
+  * As a key member of the Clients Product Engineering function, you will be involved in the software development life cycle with a focus on delivering solutions for Interconnection product systems.
+  * Work in a Globally Distributed Development team environment with minimal supervision.
+  * Hands-on Architecture, Design, Development, Automation Testing & Support of Software Products and Solutions
+  * Interact with stakeholder(s) to understand and document the product feature(s).
+  * Provides a level of effort (LOE) for the product backlog. Work with technical project managers and product management teams to define a schedule
+  * Integrate software product(s) with other systems, test interfaces, and manage version control
+  * Assist in the analysis & evaluation of new technologies to meet the demand for the product roadmap and technology platform goals
+  * Help in the evaluation and recommendation of appropriate technologies for product features and platform
+  * Advocate and follow best design and development practices adhering to Engineering standards.
+  * Participate in Design & Peer Code Review process
+  * Provides status reports and helps with release management planning
+  * Breaking down the big features and user stories into granular components and development tasks considering different geo-locations
+  * Prioritizing and parallelizing the tasks in hand and dealing with ad-hoc requests
+Qualifications and Experience:
+  * Bachelor's degree in computer science, Software Engineering, or related field with 7+ years of professional software development experience
+  * Minimum 5+ years of Full-stack expertise in application design & development with Java/Go technologies with knowledge of Spring, JPA/Hibernate, Message Queues & Workflow Engines with microservices architecture.
+  * Minimum of 5+ years of expertise in writing Test Automation scripts using Karate & Cypress
+  * DevOps mindset to improve CICD using GitHub Actions and review DORA metrics to improve processes.
+  * Strong programming foundation with knowledge of Data Structures, Algorithms, and Design Patterns.
+  * Nice to have 5+ years of experience with JavaScript, React, Angular, and HTML5/CSS3
+  * 3+ years of experience with database technologies (NoSQL, SQL, and Time-series Databases)
+  * Hands-on experience with continuous integration and delivery using public cloud such as AWS, Azure, or GCP and container technologies such as Docker, Rancher, etc.
+  * Experience in architecting and building large-scale systems using a scale-out architecture that requires high availability, performance, high scalability, and multi-tenancy
+
+### Role: Java Backend Developer
+
+* Job Title: Java Backend Developer-W2
+* Duration: 12+months contract
+* Location: Redwood City - Hybrid- Weekly 2 days onsite
+* Client: Equinix
+
+* Job Description:
+
+Client's Software Architecture & Engineering team is on a mission to help build Equinix's next-generation interconnection and SDN platform - Client's Cloud Exchange. We seek excellent software developers to join this team to build a next-generation SDN-based platform.
+
+* Job Responsibilities:
+
+  * As a key member of the Client's Product Engineering function, you will be involved in the software development life cycle with a focus on delivering solutions for Interconnection product systems.
+  * Work in a Globally Distributed Development team environment with minimal supervision.
+  * Hands-on Architecture, Design, Development, Automation Testing & Support of Software Products and Solutions
+  * Interact with stakeholder(s) to understand and document the product feature(s).
+  * Provides a level of effort (LOE) for the product backlog. Work with technical project managers and product management teams to define a schedule
+  * Integrate software product(s) with other systems, test interfaces, and manage version control
+  * Assist in the analysis & evaluation of new technologies to meet the demand for the product roadmap and technology platform goals
+  * Help in the evaluation and recommendation of appropriate technologies for product features and platform
+  * Advocate and follow best design and development practices adhering to Engineering standards.
+  * Participate in Design & Peer Code Review process
+  * Provides status reports and helps with release management planning
+  * Breaking down the big features and user stories into granular components and development tasks considering different geo-locations
+  * Prioritizing and parallelizing the tasks in hand and dealing with ad-hoc requests
+
+* Qualifications and Experience:
+
+  * Bachelor's degree in computer science, Software Engineering, or related field with 7+ years of professional software development experience
+  * Minimum 5+ years of Full-stack expertise in application design & development with Java/Go technologies with knowledge of Spring, JPA/Hibernate, Message Queues & Workflow Engines with microservices architecture. 
+  * DevOps mindset to improve CICD using GitHub Actions and review DORA metrics to improve processes.
+  * Strong programming foundation with knowledge of Data Structures, Algorithms, and Design Patterns.
+  * Nice to have experience with JavaScript, React, Angular, and HTML5/CSS3
+  * 3+ years of experience with database technologies (NoSQL, SQL, and Time-series Databases)
+  * Hands-on experience with continuous integration and delivery using public cloud such as AWS, Azure, or GCP and container technologies such as Docker, Rancher, etc.
+  * Experience in architecting and building large-scale systems using a scale-out architecture that requires high availability, performance, high scalability, and multi-tenancy 
+
+Thanks & Regards,
+
+Satya | Senior IT Recruiter
+
+> 669-842-3502 | satya@Amiseq.com  
+
+> Amiseq, Inc.
+
+> 1551 McCarthy Blvd Suite #207 Milpitas CA 95035
+
+***
+
 ## Software Engineer Full Stack - Remote
 `Date posted on this page: January 7, 2025`
 
