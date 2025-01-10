@@ -4,6 +4,139 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java Developer - San Jose, CA
+`Date posted on this page: January 9, 2025`
+
+Hello,
+
+Hope you are doing well,
+
+I came across your profile from Job Boards and wanted to reach out regarding a unique opportunity. 
+
+I work for Sibitalent Corp and we’re looking to hire an Java Developer I think your experience in Java Developer is a great fit for this role.
+
+* Role: Java Developer
+* Location: San Jose, CA (Hybrid)
+* Duration: Long-term contract (W2 Contract)
+* Interview: Webex/Video Interview
+* End Client: Cognologix
+
+* Reason for position: Cognologix needs these resources to help build a product for one of their clients. Without these they will not be able to deliver.
+
+* Team Overview: Working with entire SDLC team from PM’s, testing, security.
+
+* Project Description: Working on build out of product and integrating AI for ad-tech client.
+
+* Duties/Day to Day Overview	Day-2-Day: day starts with Stand up calls (10/15 min). then parking lot discussions after the stand ups. Connect with product manager. Development 60-70% hands on keyboard. 20% will be involved with producdt management and architects brainstorming desisngs and providing input on designs. This is a Safe and Agile team. 10% mentoring work. Documentation is a big piece – need to vet that out.  Specifically, technology documentation. Every design needs to be documented.
+
+* Top Requirements:
+(Must haves)
+
+  * Need Java (version 21) / SpringBoot / Microservices / GCP / Big Query / Spark
+  * Ability to provide strong technical documentation
+  * Other cloud platforms considered but GCP ideal
+  * Ability to balance hand on keyboarding along with mentoring team and collaborating cross functionally
+
+* Additional Qualifications:
+(Nice to Haves)
+
+  * Exposure to infrastructure-based skills like Docker, Istio, and Kubernetes is a plus
+  * Ability to work out the right strategies of deployment for BigData systems.
+  * Collaborate with DevOps and Test Automation teams to build favourable developer
+experience in both build and CI/CD.
+  * Experience in DMP or Identity Space DMP
+  * Front end frameworks like Angular, React
+  * Additional Notes: Experience in a product dev role is a plus
+
+Thanks,
+
+Dhruv Bohra | Sr. Technical Recruiter
+
+> Sibitalent Corp
+
+> Direct: :+19727378721
+
+> Email: dhruv@sibitalent.com
+
+> www.sibitalent.com
+
+> Add: 101 E. Park Blvd., Suite 600
+> Plano, TX - 75074
+
+***
+
+## Senior GCP Infrastructure Engineer (GCP/Terraform) - Westlake, TX
+`Date posted on this page: January 9, 2025`
+
+* Job Title: Senior GCP Infrastructure Engineer (GCP/Terraform)
+* Duration: 6+ month contract with extensions
+* Location: Westlake, TX 76262 (Hybrid 2 days onsite in a week)
+
+This exceptional opportunity is ideal for a Certified Senior GCP and Terraform Engineer who can showcase their expertise as a Subject Matter Expert (SME) in Google Cloud Platform and Terraform. The role requires a solid background in Infrastructure as Code (IaC) with a specialization in Terraform, focusing on designing, implementing, and maintaining scalable and reliable cloud infrastructure on GCP.
+
+Our client is undergoing a significant transition to the Google Cloud Platform (GCP), migrating their data and applications to the cloud. This large-scale initiative is accompanied by the maturation of their operational processes to align with cloud-based technologies. For the right candidate, this presents an exceptional opportunity to contribute to ongoing projects across multiple teams, with ample potential for growth and impact.
+
+* Job Responsibilities:
+
+  * Provision Services and resources on GCP
+  * Fix, and improve infrastructure continuously
+  * Troubleshoot operational issues related to infrastructure
+  * Monitor, fix, and improve infrastructure continuously
+  * Collaborate with internal teams and respective stakeholders to understand user requirements and implement technical solutions
+  * Develop self-service infrastructure provisioning, delivery pipelines, log and monitoring services.
+
+* Technical Skill Set:
+
+  * In-depth knowledge of GCP services including Compute Engine, Kubernetes Engine, Cloud Storage, Cloud SQL, Big Table, Big Query, Composer, etc.
+  * 3 to 5 years’ + experience on GCP with expertise in Terraform, including writing and maintaining Terraform configurations and modules
+  * 5+ years of experience in scripting languages (e.g. Python, Bash)
+  * Experience with CI/CD pipelines and tools (e.g. Jenkins, GitLab)
+  * Strong understanding of Cloud architecture principles, security best practices, and networking in GCP
+  * Knowledge of DevOps practices and Agile methodologies
+  * Skilled in system-level architecture, like Linux or Windows
+  * DevOps experience is required
+
+* GCP Platform Provisioning Skill set:
+
+  * GCP Services and Resource provisioning
+  * BigQuery
+  * Composer
+  * GCS Buckets
+  * Dataproc
+  * Vertex AI
+  * Cloud SQL
+  * Role Bindings
+  * Bind roles to AD Groups and service accounts for above services
+
+* Terraform scripting is REQUIRED:
+
+  * Terraform Enterprise experience is required
+  * Build Terraform scripts for Service provisioning and role bindings
+  * Build Terraform scripts for monitoring and Alerting
+  * Environment support
+  * Perform Service upgrades
+  * Resolve platform problems in lower environments
+  * Support Production Support team to troubleshoot issues in higher environments
+
+* REQUIRED EDUCATION & CERTIFICATIONS:
+
+  * Bachelors in Computer Science - REQUIRED
+  * HashiCorp Certification: Terraform Associate - REQUIRED
+  * Google Cloud Certification - REQUIRED
+
+* ADDITIONAL PREFERRED CERTIFICATIONS:
+
+  * HashiCorp Certification: Vault Associate preferred
+  * Professional DevOps certification preferred
+
+Thanks & Regards,
+
+Sonali Kumari
+
+> spandit@kpgtech.com
+
+***
+
 ## Full Stack Developer (Java + Reactjs) - Redwood City, CA
 ## Java Backend Developer - Redwood City, CA
 `Date posted on this page: January 8, 2025`
