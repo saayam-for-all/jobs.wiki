@@ -5,6 +5,88 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 
 ## Java Developer - San Jose, CA
+`Date posted on this page: January 13, 2025`
+
+Hello,
+
+Hope this e-mail finds you well.
+
+I am writing this email to express my interest in discussing a potential position with you.
+
+If you are interested in exploring this opportunity, I would like to request your updated resume.
+
+* Additionally, I would like to know your below details.
+
+  * Work Authorization and Expiry (If any)
+  * Current location (Zip Code)
+  * Reason for looking job change
+
+* Position: Java Developer
+* Location: San Jose, CA (Starting off at 2 days per week onsite, 3 days remote.  Eventually may become 5 days onsite)
+* Client: Confidential
+* Project Duration: Long term contract to hire
+* Pay Rate: $50/hour on W2
+
+* Required Skills:
+
+  * 5-7 years of experience
+  * Need Java (version 21) / SpringBoot / Microservices / GCP / Big Query / Spark
+    * Ability to work out the right strategies of deployment for BigData systems
+    * Collaborate with DevOps and Test Automation teams to build favourable developer
+  * Experience in both build and CI/CD
+    * Experience in DMP or Identity Space DMP
+    * Front end frameworks like Angular, React
+
+Kind Regards,
+
+Vaibhav Kumar | Technical Recruiter
+
+> 1Point System LLC
+
+> Vaibhav.k@1pointsys.com
+
+> 115 Stone Village Drive, Suite C, Fort Mill, SC 29708
+
+***
+
+## DevOps Engineer - Bentonville, AR
+`Date posted on this page: January 13, 2025`
+
+Dear,
+
+My name is Vandana and I'm an IT recruiter at BayOne Solutions.
+
+* Job Title: DevOps Engineer
+* Location: Bentonville, AR
+* Duration: 6 Month Contract
+* Pay Rate: 0-75/hr. on C2C
+* Visa requirement: Any Visa
+* Required Min 10 Years of experience
+
+* Job Requirement:
+
+  * Working understanding of Data Extraction, Transformation and Loading (ETL) technique and tools like Azure Data Factory, AWS Glue, Apache NiFi/CFM etc.
+  * Working understanding of Network Infrastructure, Concepts of operation and Protocols such as TCP/IP, DNS, DHCP, SNMP, Syslog etc.
+  * Strong knowledge of Azure cloud platform.
+  * Ability to automate CI/CD Pipelines.
+  * Customer facing engineering experience.
+  * Experience with Infrastructure as Code Tools (Terraform).
+
+If you are qualified, available, interested, planning to make a change, or know of a friend who might have the required qualifications and interest, please call me ASAP at (925) 399-7772 Ext.450, even if we have spoken recently about a different position. If you do respond via e-mail please include a daytime phone number so I can reach you. In considering candidates, time is of the essence, so please respond ASAP. Thank you.
+
+Sincerely yours,
+
+Vandana Sharma
+
+> BayOne Solutions
+
+> Direct: (925) 399-7772 Ext.450
+
+> vandana.sharma@bayonesolutions.com
+
+***
+
+## Java Developer - San Jose, CA
 `Date posted on this page: January 9, 2025`
 
 Hello,
