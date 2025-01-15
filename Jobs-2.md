@@ -4,6 +4,38 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java Developer - San Jose, Ca
+`Date posted on this page: January 14, 2025`
+
+Hope you are doing good.
+
+Our Client Is Looking For a Java Developer.
+Find below the Job Description. Kindly reply to me back with your updated resume, contact details, and the best time to reach you. 
+
+* Job Title: Java Developer
+* Duration: Initial 6-month duration +
+* Location: San Jose, Ca (2 day a week on site for now)
+* Work Authorization: Open to all candidates (NO H1B)
+
+* Top Requirements:
+(Must haves)
+
+  * Need Java (version 21) / SpringBoot / Microservices / GCP / Big Query / Spark
+  * Ability to provide strong technical documentation
+  * Other cloud platforms considered but GCP ideal
+  * Ability to balance hand on keyboarding along with mentoring team and collaborating cross functionally
+  * Backend java -Need Java (version 21 is a big nice to have, great if you find it) / SpringBoot / Microservices / GCP / Big Query / Spark
+
+Thanks & Regards,
+
+Kartikey Agrawal | Sr. Technical Recruiter
+
+> KPG99, INC
+
+> Direct: 609-934-5232
+
+***
+
 ## Java Developer - San Jose, CA
 `Date posted on this page: January 13, 2025`
 
