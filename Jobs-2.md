@@ -4,6 +4,166 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Full Stack Engineer - Remote
+`Date posted on this page: January 15, 2025`
+
+Hello,
+
+My name is Sanjay, and I am a Staffing Specialist at Tekishub Consulting Services. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Title: Full Stack Engineer
+* Location: Remote
+* Job Type: Full-Time Employment
+
+* Job Description:
+
+  * React (40%)
+    * Excellent knowledge of front-end development.
+    * OOP concepts
+    * Handling memory leaks in React.
+    * Working knowledge of lazy loading and optimizing large data loads.
+    * Strong CSS skills (e.g., flexbox).
+    * Understanding of child and parent component communication and callback handling.
+    * Managing API calls and lifecycle management effectively.
+    * Responsive design
+    * Batching strategies
+
+  * Java (40%):
+    * Good knowledge in backend development with Java.
+    * Deep understanding of memory allocation and exception handling.
+    * Familiarity with principles like SOLID.
+    * Hands-on experience with Kafka for real-time data processing.
+    * Understanding of concepts like static keywords and inheritance.
+    * Proficiency in Spring Boot microservices development.
+
+  * DevOps & Tooling (20%)
+    * Proficiency in Kubernetes and Terraform for infrastructure automation.
+    * Experience with Jenkins for CI/CD pipelines.
+    * Familiarity with Copilot for code generation and support.
+
+* Key Assessment Areas:
+
+  * Based on my understanding, here are the key areas the customer evaluates candidates on:
+  * Enterprise Development Experience: Familiarity with strong development lifecycles and deployment pipelines. Code review process, branching strategies, and general software development practices.
+  * Live Coding: Candidates should be prepared for a live coding round to showcase problem-solving skills.
+  * Modern Tools: Experience with AI-driven development tools like Copilot.
+  * Confidence: The customer places significant emphasis on candidates being confident in their skills. Candidates are asked to rate themselves in specific areas during the interview.
+  * Production Issue Handling: Exposure to handling production issues, memory analysis, code optimization, and log monitoring tools.
+  * System Design concepts
+
+Thanks & Regards,
+
+Sanjay Sharma | Sr talent acquisition specialist
+
+> Email ID: sanjay.s@tekishub.com
+
+> Phone: (+1) 302-488-0906 - Ext 521
+
+> TekisHub® Consulting Services Pvt Ltd
+
+***
+
+## Sr Software Engineer - Full Stack - Dublin, CA
+`Date posted on this page: January 15, 2025`
+
+Hi,
+
+If your profile match for this Sr Software Engineer - Full Stack role. Please submit a quick application if you have any interest.
+
+* Job Location: Sr Software Engineer - Full Stack
+* Company: Tailored Brands
+* Salary: $92,800 - $185,000 a year
+* Day shift
+* Location: Dublin, CA 94568 (Hybrid work)
+
+* Benefits:
+
+  * Health insurance
+  * Paid time off
+  * Dental insurance
+  * Vision insurance
+  * 401(k) matching
+  * + 5 more
+
+Thanks,
+
+> [Apply on Indeed](https://cts.indeed.com/v3/H4sIAAAAAAAA_02TR6-jWBCF_4ul8WroRw5PskbYmOQANtgYNtYFLibHS2z1f29avRlVSaX6ztlUSefnpt98b2KE6u7762scxx9JGUIY_giq4qsGHwjCryDP_ovaqtillZ-Q4L2OAqAgxloIApQMACVVicESe1hvWIAk36YtynYMFhQxga2VxHmQALKKAcx4nMBwAKDAQl_gOECTAbktql27BeEOY69u7kfZFZfsKkgY-jK8MzHXqYmO-15yvIwPSsxwm_FJtaMUofZ5mI-Lri6kKk9n72R04Z5purPUFMYEUi5Ro2EWXL0vhWVBAo5C0VpyVo8EvzcWz2sdNYhLkbp6H1e4Lf5e3Ct0wbmcJBNEmnOiU7Z-lbHHg2Of7M7G8KZ7cZrQ7Scga2pyHBa0r5-RIHTkh76dMiZW2erxKGRRzpkh6Ujh4xRF7A_H0DzVknI3-VIf5GoUwn6JvIGeOHbPhETGGO2lvS6W7oTvhzUv7Qsvm72rsZ-LLN2tt3oas7OuVXX_upStE6xvzl9h0ihFZ0wLMT-0-dDiH1q0HUWhFjOi5mxKXmf7qVClvtRxn1CLzxa8aN9OBHEzaxa_CUKUmlJ2QpeLbVQEZ3NAWYSab3lU8jyZ2GcJGAHKDavnacrNYGjcR18-DyKwHpisTp4-9eNS2Z-DbwaUEmbMpd9Ld_Y4B-95vCi6iZdBVrxuEv40aUvS8j6iagzwzPjk6A6obNTErqb4z9OZbOQDNg7g5PKRn8yw0c-afVLenVBcVTwobKFQY1bKGhIYUs9DC2H4PYHxJCM970kSEGz_GXCxLtseq7jEpciHaF9fR8wTH6k5mfh68tGpu64hzox6S4JXyr8hnBmXbAwoxzZWHY5-SpMeZJEesq7Sm0f9Vb9F50k64OKdHfVlYwrjitaQqOOBeGoZLwqdg6yHqiQ3L4CQPygZi0jtH0ratsWO2qYd2HEEjW8DUGQ7iGIN4h0ew4hEUW15KGDv4mpee_Pvpth8_9wEeRJkdtxW_Sdew4naHq7SXzrXcEWgrvN5ZTVoYYnsbEV_tqpDh_-5HtfT1XCuq4L-OP7GMGfwNEt9Hsc3v379Bk5Emx3-AwAA/KjoKbmknWk0l8hW7VFDkfrHbfZI_7cDeHKQNsl5GGwg)
+
+***
+
+## Front End Engineer (React) - Remote
+`Date posted on this page: January 15, 2025`
+
+Hello,
+
+My name is Manish Kumar Verma and I am a Staffing Specialist at Quantum World Technologies Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Title: Front End Engineer (React)
+* Location: Remote
+
+> Notes:  Candidate should have 4-5 years of experience in total; Looking to hire a Front End Developer with strong React, React Native, along with ASP.NET development skills.  The ideal candidate should also have C#, API & SQL Server on the back-end as well.
+
+Innova Solutions is seeking an experienced Frontend Engineer with a deep understanding of React and JavaScript to join our team. As a key player in our organization, you will play a pivotal role in developing disruptive products, directly impacting enterprise growth.
+
+* PRIMARY RESPONSIBILITIES:
+
+  * Develop features and improvements to the company products in a secure, well-tested, and performant way.
+  * Develop and maintain user-friendly and responsive interfaces for mobile and web applications.
+  * You’ll work with Product Management and other stakeholders (Backend, UX, etc.) to iterate on new features.
+  * Craft code that meets our internal standards for style, maintainability, and best practices for a high-scale web environment.
+  * Maintain and advocate for these standards through code review.
+  * Consistently ship small features and improvements with minimal guidance and support from other team members.
+  * Collaborate with the team on larger projects.
+  * You'll help improve the overall experience of our product through improving the quality of the Frontend features both in your group and features that benefit other groups.
+  * You’ll help identify areas of improvements in the code base, both specific to your group and outside your group (e.g.. component library) and help contribute to make it better.
+  * You’ll learn, collaborate, and teach other Frontend Engineers.
+  * Everyone can contribute something new to the team regardless of how long they’ve been in the industry.
+  * You’ll fix prioritized issues from the issue tracker.
+
+* QUALIFICATIONS
+
+  * Professional experience with Angular, React, React Native, ASP.NET.
+  * Working knowledge of Java, C# or NodeJS
+  * Understanding of Docker-based applications in a cloud environment
+  * Proficiency in utilizing AI assistant tools such as GitHub Copilot, or similar platforms.
+  * Experience using Git in a professional/workplace environment
+  * A solid understanding in core web and browser concepts (e.g.. how the browser parses and constructs a web page)
+  * A solid understanding of semantic HTML, CSS, and core JavaScript concepts.
+  * Proficiency in the English language, both written and verbal, sufficient for success in a remote and largely asynchronous work environment
+  * Demonstrated capacity to clearly and concisely communicate about complex technical, architectural, and/or organizational problems and propose thorough iterative solutions
+  * Experience with performance and optimization problems and a demonstrated ability to both diagnose and prevent these problems
+  * Comfort working in a highly agile, intensely iterative software development process
+  * Demonstrated ability to onboard and integrate with an organization long-term
+  * Positive and solution-oriented mindset
+  * Effective communication skills: Regularly achieve consensus with peers, and clear status updates
+  * An inclination towards communication, inclusion, and visibility
+  * Self-motivated and self-managing, with great organizational skills.
+  * Demonstrated ability to work closely with other parts of the organization
+  * Share our values, and work in accordance with those values
+
+* Education, Certifications and Prior Work-Related Experience:
+  * Degree Requirement: Bachelor's Degree or Equivalent Experience
+  * Degree Preferred: Master's Degree or Equivalent Experience
+
+* Certifications:
+ * Work Experience: 4 or more years of prior work related experience
+
+Thanks,
+
+Manish Verma | Senior Recruiter
+
+> E: manish.verma@quantumworldit.com
+
+> C: 805-505-0114
+
+> Quantum World Technologies Inc.
+
+> 4281 Katella Ave, Suite # 102 Los Alamitos, CA, 90720, USA
+
+> www.quantumworldit.com
+
+***
+
 ## Java Developer - San Jose, Ca
 `Date posted on this page: January 14, 2025`
 
