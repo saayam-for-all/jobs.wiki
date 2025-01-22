@@ -4,6 +4,67 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Rect.JS Developer - Sunnyvale, CA
+`Date posted on this page: January 21, 2025`
+
+Hello,
+
+For one of our Direct client requirements, we are looking to fill a Rect.JS Developer role based out of Sunnyvale, CA for a long term contract.
+
+Here’s the Job Description & related details for the role.
+
+* Job Title: Rect.JS Developer
+* Duration: Long term contract
+* Location: Sunnyvale, CA
+
+> "We have a manager looking for exWalmart REACT candidates local to Sunnyvale, CA.
+
+* Job Description:
+
+  * Hybrid 2x Sunnyvale, CA
+  * React.js strong UI Development (no JD provided)
+  * Will send Glider test
+
+  * Full Legal Name :
+  * Email :
+  * LinkedIn Profile:
+  * Rate :
+  * Work Authorizatio n + Expiration:
+  * Location :
+  * Availability to Interview:
+  * Availability to Start:
+  * Upcoming Vacations:
+  * Other Interviews:
+  * Past Walmart Manager:
+
+* Summary:
+
+  * 4+ years of proven experience as a React.js Developer, showcasing your expertise through successful project delivery.
+  * Advanced proficiency in React.js, React-router, Babel, NPM, Webpack, etc., and their core principles, including state management, functional components, hooks, and virtual DOM manipulation.
+  * Strong knowledge of Typescript, Jest, and Cypress.
+  * Ability to identify and rectify performance bottlenecks, ensuring an unparalleled user experience.
+  * Strong command of HTML5, CSS3, and JavaScript (ES6+), along with modern frontend build tools and workflows.
+  * Familiarity with RESTful APIs, GraphQL, or similar data communication protocols.
+  * Must have good knowledge of Agile/Scrum, continuous integration, and deployment.
+  * Working knowledge of CSS pre-processors like SASS/LESS. Flow/Typescript, Storybook is a bonus.
+  * Good understanding of advanced CSS3 concepts including Flex and CSS Grid and usage in large-scale enterprise applications.
+  * Good understanding of integrating with REST APIs and ensuring the quality of APIs by reporting bugs (if any) during integration.
+  * Nice to have strong skills in enterprise Java technology stack including Java, Spring, Maven, and JUnit.
+
+If you are interested in applying for this opportunity, please send us your updated resume.
+  
+Should you require any clarification about the position, please feel free to call/email us. We look forward to working with you.
+
+Thanks,
+
+Bhavin
+
+> (408) 503-6894
+
+> bhavin@amiseq.com
+
+***
+
 ## Full Stack Engineer - Remote
 `Date posted on this page: January 15, 2025`
 
