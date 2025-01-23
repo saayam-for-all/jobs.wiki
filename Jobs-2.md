@@ -4,6 +4,184 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## WebLogic Admin DevOps Lead - Oakland, CA
+`Date posted on this page: January 22, 2025`
+
+Immediate need WebLogic Admin DevOps Lead - Onsite from Day 1 in Oakland, CA
+
+* Job position: WebLogic Admin DevOps Lead - Onsite from Day 1
+* Location: Oakland, CA (Hybrid)
+* Long Term
+* Pay: $ 50 W2 and $ 60 C2C
+
+* Responsibilities:
+
+  * Manage CI/CD pipelines and automate deployment processes.
+  * Administer and troubleshoot WebLogic servers to ensure high availability and performance.
+  * Work on Azure cloud deployments, including resource management and scaling.
+  * Implement infrastructure monitoring and troubleshooting protocols.
+  * Collaborate with development teams to integrate and streamline DevOps practices effectively.
+
+* Key Skills Required:
+
+  * Proficiency in WebLogic administration, CI/CD tools, and Azure cloud services.
+  * Expertise in scripting languages (Bash, Python, or PowerShell).
+  * Familiarity with containerization tools (Docker, Kubernetes) and monitoring solutions
+
+Thanks & Regards:
+
+Mohd Ghouse | Recruitment Manager
+
+> SoftHQ Inc
+
+> Email: Ghouse@softhq.com
+
+***
+
+## Full stack Tech lead - Erlanger, KY
+`Date posted on this page: January 22, 2025`
+
+Hello,
+
+Look at the job description below and let me know if you are interested.
+
+My name is Neha Tyagi and I am a technical recruiter at iBridge TechSoft. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Position: Full stack Tech lead
+* Location: Erlanger, KY (Commute to office all 5 days a week/No remote)
+* Job Type: W2, FTE Only
+
+* Skill- Looking for a full stack developer with React (Frontend) Node JS (Backend)
+
+  * Look for 8+ yrs exp
+
+Thanks and Regards,
+
+Neha Tyagi
+
+> iBridge TechSoft LLC
+
+> Email: nehatyagi@ibridgetechsoft.com 
+
+> Website: www.ibridgetechsoft.com
+
+***
+
+## Java Developer - New Port Beach, CA
+`Date posted on this page: January 22, 2025`
+
+Hi,
+
+* Position: Java Developer 
+* Location: New Port Beach, CA (Onsite Role)
+* Duration: 12+Months Contract C2C(Self Corp)/W2/1099
+* Visa: USC and GC Only
+
+* Primary responsibilities will include:
+
+  * Work with project manager, technical leads, business owners to understand the requirements and develop the application according to the specifications
+  * Understand and support existing systems, including resolving operational issues
+  * Troubleshoot problems, whether due to data or software, and work to rapidly implement fixes
+  * Collaborate with cross-functional teams to define, design, and ship new features.
+  * Conduct code reviews to ensure code quality and adherence to coding standards.
+  * Mentor and guide junior developers, fostering a culture of continuous learning and improvement
+  * Proficiency in Java and related frameworks; i.e. Hibernate, Spring
+
+* Position Requirements:
+
+  * Bachelor’s degree in Computer Science and 8 years of related experience, or an equivalent combination of education and experience. Experience in the financial industry is a plus!
+  * 10 years of hands-on programming with 5+ years in Java development
+  * 5+ years of experience building cloud native applications with AWS.
+  * Spring and Apache libraries and other large open source libraries.
+  * Experience with Kafka and real-time messaging systems.
+  * Minimum of 2 years experience with Apache Flink.
+  * Expert SQL/Database Query experience required.
+  * Good interpersonal and communication skills are essential, as well as the ability to work well in a team environment.
+
+Thanks & Regards!!
+
+Rachendra | Lead  Technical Recruiter
+
+> Desk: 732.444.4718
+
+> rachendra.s@xchangesoft.net
+
+***
+
+## GCP Architect - Raritan, NJ
+`Date posted on this page: January 22, 2025`
+
+* Position: GCP Architect
+* Location: Raritan, NJ (Onsite)
+* Duration: 6+ Month
+
+* Job requirement:
+
+  * Should have strong Google Cloud Platform (GCP) experience with all the different components implementation experience like Data Flow, Vertex AI
+  * Strong implementation experience in Micro Services Architecture
+  * Excellent knowledge of cloud computing technologies and current computing trends in GCP & AWS
+  * Develop and maintain data management standards, policies, and guidelines.
+  * Assist in the development of overall project plans and timetables, analysis and identification of intermediate deliverables.
+  * Designing and implementing integration solutions that meet business needs
+  * Provide thought leadership; identify and analyze technical innovations and concepts supporting business objectives.
+  * Ability to write technical and design documents for proposed solution
+  * Should have good understanding on the Cloud Infrastructure implementations and API integrations across the business program
+  * Be informed on current and emerging technological trends and communicate them with business to drive new opportunities
+  * Facilitate the establishment and execution of the roadmap and vision for information delivery and data management for analytics programs
+  * Provide advice, guidance, direction, and authorization to carry out major business program plans
+  * Should be a Computer Science Technical Graduate (B.E / B.Tech) or Masters in Computer Sciences.
+
+Thanks,
+
+Sandeep
+
+> sandeep.j@vitsus.com
+
+***
+
+## Lead Java Developer - New York, NY
+`Date posted on this page: January 22, 2025`
+
+Hi,
+
+I have an urgent requirement below, please go through JD and let me know if you are comfortable or have any profile.
+Kindly revert me back with your updated resume as well.
+
+* Job Title - Lead Java Developer (15Years)
+* Location - New York, NY
+* Contract Position- US citizenship or GC
+
+Job requirement:
+
+  * Fifteen (15) years experience with Java technologies including Spring, SpringBoot, SpringCloud.
+  * Two (2) years? experience in Kafka and Spark.
+  * Excellent understanding of multi-threading & concurrency in java is required.
+  * Experience leading all tasks in the development cycle such as business process definition, configuration and unit testing, assistance and follow-up with user testing, co-ordination of transports, production, training, post-live support and fixes, etc.
+  * Experience with RESTful, JSON, XML, SOAP web service
+  * Familiarity with backend architectures, Micro services patterns, Object oriented design patterns, and Messaging architecture? Available for moderate overnight local travel (35%)
+  * Able to work flexible hours and be available for emergency response on short noticeGood to have skills
+  * Experience with RESTful, JSON, XML, SOAP web service
+  * J2EE, SpringBoot, SpringCloud framework, Spring MVC, Streams and API
+  * Experience in Kafka and SparkKey responsibilities*? Lead the design, code, debug and documentation of applications in Java technologies like J2EE, SpringBoot, SpringCloud framework, Spring MVC, Streams and API
+  * Lead the proof of concept work to move existing real time ingestion stack to more modern tech stack.
+  * Build Micro services that connect to Relational, NoSQL & Graph databases
+  * Build software components that integrate with a workflow engine and/or ESB to execute asynchronous business processes
+  * Collaborate with stakeholders to define specifications and delivery project timelines.
+  * Perform code reviews to ensure high quality and consistent coding practices
+  * Support and troubleshoot issues (process & system), identify root cause, and proactively recommend sustainable corrective actions
+  * Ensure that IT and business standards and procedures are maintained in accordance with Company policies and all audit, security and regulatory requirements
+  * Partner with other IT Managers and architects to ensure alignment, drive efficiencies and ensure continued accountability for product and services delivery within assigned business units and across IT 
+  * Other duties as assigned  * Must have updated LinkedIn profiles, visa sponsorship not available, prefer candidates with US citizenship/permanent residencyResume must include work authorization status
+  * Able to lead technical team for product development
+
+Thanks,
+
+Sachin Noulakha
+
+> Email-sachin.noulakha@scalable-systems.com
+
+***
+
 ## Rect.JS Developer - Sunnyvale, CA
 `Date posted on this page: January 21, 2025`
 
