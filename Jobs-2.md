@@ -4,6 +4,37 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Lead Java Developer - Remote
+`Date posted on this page: January 31, 2025`
+
+Hi,
+
+This is Sudheer from United Software Group Inc. I Hope you’re doing great today.
+I have an opening for the below requirement. If you’re interested please let me know.
+
+* Job Title: Lead Java Developer
+* Location: BETHESDA, MD/Remote
+* Duration: 12+ Months
+* W2 only (No C2C)
+
+* Job Requirement:
+
+  * AWS Java
+  * Microservices
+  * Agile
+  * MongoDB
+  * Experience with Kafka and Webflux (HANDS -ON),
+
+Thanks & Regards
+
+Sudheer | Senior US IT Recruiter
+
+> Ph. Direct: 614.495.9222 Ext 292/ 1 614 683 0955
+
+> Email: sudheer.v@usgrpinc.com
+
+***
+
 ## WebLogic Admin DevOps Lead - Oakland, CA
 `Date posted on this page: January 22, 2025`
 
