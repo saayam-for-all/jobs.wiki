@@ -4,6 +4,54 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Software Dev Engineer II - Seattle, WA
+`Date posted on this page: February 12, 2025`
+
+Hello,
+
+I hope you are doing well. I am a recruiter for Harvey Nash USA and have a job opportunity for you to check out.
+
+* Position: Software Dev Engineer II
+* Location: Seattle, WA
+* Status: Contract (W2 contractors only)
+* Estimated Duration: 6 Months contract
+* Starts: Ready to Hire
+
+The client, is looking for a talented Software Development Engineer to join client team. In this role, you will be responsible for building services and infrastructure to support data-driven insights across the organization. As a Software Development Engineer on the client team, your role will revolve around designing and building robust infrastructure to drive data-driven insights. Core responsibilities include architecting scalable and fault-tolerant services to ingest data from various sources into data warehouses or lakes. Leveraging cutting-edge tools and technologies, you'll implement ingestion, transformation, and integration processes, ensuring stringent data quality through validation, cleansing, and deduplication.
+
+* Job Description:
+
+  * You'll design and implement high-performance, scalable, and cost-efficient data storage solutions.
+  * Utilizing CI/CD principles, you'll automate infrastructure deployment and maintenance processes, ensuring a streamlined data ecosystem.
+  * Data modeling and engineering will be crucial, involving designing and implementing optimized data models, developing and maintaining ETL processes, and collaborating with analysts and functional managers to understand data needs and provide tailored data structures.
+  * Continuous improvement and automation will be woven into your daily activities, continuously evaluating and optimizing processes, pipelines, and infrastructure, implementing automation and monitoring tools.
+
+* Job Requirement:
+
+  * Bachelor's or Master's degree in Computer Science, Software Engineering, or a related field.
+  * Familiarity with data ingestion techniques, data processing frameworks, and data lake architectures.
+  * Experience with data standardization, cleansing, and transformation techniques.
+  * Strong proficiency in programming languages such as Python, Java, or Scala, and experience with big data technologies like Apache Spark, Hadoop, and AWS services (e.g., S3, Athena, Glue).
+  * Knowledge of professional software engineering & best practices for full software development life cycle, including coding standards, software architectures, code reviews, source control management, continuous deployments, testing, and operational excellence
+  * Strong problem-solving and analytical skills, with the ability to translate business requirements into technical solutions.
+  * Excellent communication and collaboration skills, with the ability to work effectively with cross-functional teams.
+  * Experience with agile software development methodologies, version control systems (e.g., Git), and continuous integration/continuous deployment (CI/CD) practices.
+
+* Top 3 must have skills:
+  * CI/CD
+  * AWS Services
+  * Java, Hadoop and Python
+
+Let me know if you would be interested in this position. If yes, please respond with your resume in Microsoft word version (.docx). 
+
+Thanks,
+
+Anil Reddy
+
+> anil.reddy@harveynash.com
+
+***
+
 ## Lead Java Developer - Remote
 `Date posted on this page: January 31, 2025`
 
