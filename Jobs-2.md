@@ -4,6 +4,41 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java Full Stack Developer - NY City, NY / Jersey City, NJ
+
+
+Hi,
+
+Please share your interest and resume at satyaprakash@centraprise.com
+
+* Job title: Java Full Stack Developer
+* Job type: Fulltime (Permanent)
+* Location: NY City, NY / Jersey City, NJ (Onsite)
+
+* Job Description:
+
+  * Skill: Angular, Java FS
+  * Strong AG Grid or any other Grid Experience.
+  * Angular 2 and above experience.
+  * Java, J2EE experience.
+  * Spring, Spring MVC, Spring boot.
+  * Angular Upgrade/Migration Experience.
+  * Oracle or any Relational DB experience.
+
+Thanks & Regards,
+
+Satya Prakash P | Technical Recruiter
+
+> Centraprise Corp | 3 Ethel Rd, # 304 Edison, New Jersey – 08817
+
+> Desk: +1 (469)-491-1912, Ext: 419
+
+> Email: satyaprakash@centraprise.com
+
+> www.centraprise.com (E-Verify)
+
+***
+
 ## Backend Developer - Pleasanton, CA
 `Date posted on this page: February 12, 2025`
 
