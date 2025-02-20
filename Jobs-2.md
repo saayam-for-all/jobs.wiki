@@ -4,6 +4,198 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Principal Software Engineer - Generative AI and Cloud Solution - Dallas, TX or Seattle, WA
+`Date posted on this page: February 19, 2025`
+
+Hi,
+
+Hope you are doing well. Are you comfortable and interested in below position? If yes, please share your updated resume to discuss and submit.
+
+* Job Title: Principal Software Engineer - Generative AI and Cloud Solution
+* Location: Dallas, TX or Seattle, WA (Onsite)
+* Job Type: FullTime
+
+* Job Description:
+
+  * Experience improving enterprise productivity and employee experience leveraging Generative AI based solutions. 
+  * Background with leading the technology roadmap for multiple products and influencing product roadmap based of technology evolution. 
+  * Experience with Cloud Platforms, experience with Kubernetes and Docker. 
+  * Passion to collaborate and build supporting development infrastructures like CI/CD and DevOps. 
+  * Excellent programming, debugging, performance analysis, and test design skills is a plus. Minimum Qualification and Skills 
+  * Bachelor’s or master’s Degree program in Computer Science, Computer Engineering, or a related field (or equivalent experience). 
+  * 10+ years of proven experience building sophisticated applications and APIs in Cloud and hybrid cloud environments at large scale preferably in Java and React JS. 
+  * Experience building applications using Generative AI, LLMs & Copilots. 
+  * Technical leadership designing products as well as mentoring and developing high preforming teams. 
+  * 4+ years of experience developing applications utilizing relational databases and / or no SQL databases as part of the overall application architecture. 
+  * Extremely motivated, highly passionate, and curious about new technologies. Take pride in your work and strive to achieve incredible results and possess superb communication and planning skills. 
+  * Ability to work successfully with multi-functional teams, principals, and architects. Coordinates optimally across organizational boundaries and geographies. 
+  * 4+ year of experience in developing a software in a cloud context and is familiar with the patterns and process of managing cloud infrastructure. 
+  * 5+ years of experience with React JS. 
+  * 8+ years of strong background of object-oriented design principles and design patterns. 
+  * Expert knowledge and experience working with asynchronous message processing, stream processing and event driven computing. 
+  * Comfortable working in a fast-paced, highly collaborative environment 
+ 
+* Technical Skills:
+
+  * React.js, Node.js, Next JS, Micro Front-End architecture, Typescript, Graph QL, Bootstrap.js, HTML5, XML, CSS3, JavaScript, Java, REST services, NoSql technologies (Cassandra/Mongo DB), Spring boot, Kafka/MQ, Redis, Splunk, Azure / AWS, Prometheus/Grafana, Git, Jira, Jenkins, Docker, Kubernetes
+
+Warm Regards,
+
+Aravind Kashaboina
+
+> Technical Recruiter
+
+> Mail: Akashaboina@sageitinc.net
+
+> W: www.sageitinc.com
+
+***
+
+## Senior Engineer - San Jose, CA
+`Date posted on this page: February 19, 2025`
+
+Hi,
+
+Hope you are doing good.
+
+This is Satheesh from Fisec Global Inc Staffing Team. We have an immediate role with one our major client. Please find the detailed job description below.
+
+* Job Title: Data Engineer
+* Location: San Jose, CA
+* Duration: Long Term
+
+* About Position Scala Databricks Requirement:
+
+  * What You'll Do Understand the current Apache Spark platform code and nuances related to the same Optimize and fine-tune Spark jobs for performance and efficiency.
+  * Work with large-scale distributed systems for processing and analysing big data.
+  * Implement best practices for data processing, storage, and retrieval.
+  * Develop and maintain data pipelines using ETL processes.
+  * Take responsibility for Apache Hadoop development and implementation.
+  * Work closely with data science team to implement data analytics pipelines.
+  * Help define data governance policies and support data-versioning processes.
+  * Maintain security and data privacy, working closely with data protection officer.
+  * Analyze vast number of data stores to uncover insights.
+  * Experience with Python, Spark, and Hive Implementation with streaming frameworks such as Kafka Expertise
+ 
+* Must have: Spark / Spark Streaming hands-on, Bigdata
+
+* Good to have:
+  * Python, AWS (S3, EC2, EMR, IAM, Athena, Lambda), Kafka, Hive. Benefits Competitive salary and benefits package.
+
+Thanks & Regards,
+
+MOGULLA SATHEESH
+
+> Sr. US IT Recruiter
+
+> 925-597-6037, Ext: 537
+
+> fisecglobal.net
+
+> Satheesh@fisecglobal.net
+
+***
+
+## Senior Engineer
+`Date posted on this page: February 19, 2025`
+
+* Job Description:
+
+  * Senior Engineer with strong Front end experience and a proven track record of building high-quality scalable web applications, and solid leadership abilities. Responsible for implementing pixel-perfect designs that balance challenging customer needs with application performance.
+
+* Requirements:
+
+  * BS in Computer Science or related technical field required.
+  * Qualified Full Stack Engineer with a strong emphasis on Front End Experience with proven experience with React JS or equivalent, Node.js, and JavaScript and Typescript.
+  * Experience in HTML5, JavaScript, CSS3, AJAX, Responsive Design, and general Web 2.0 techniques in the context of interactive Web Applications
+  * Experience with building fast and efficient web applications with pixel perfect design - Experience with deployment technologies like Capistrano or equivalent
+  * Experience with Source Code Management Tools (GitHUB)
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Siddharth Bhardwaj
+
+> siddharthb@caspex.com
+
+***
+
+## Python Full Stack Developer - Remote
+`Date posted on this page: February 19, 2025`
+
+Hello,
+
+Greetings!
+
+Hope you are doing well.
+
+Please find below the details & let me know if you are Interested in this position.
+
+* Job Title: Python Full Stack Developer
+* Location: US, Remote
+* Mandatory Skill: React, Python, AWS, and Terraform
+ 
+The ideal candidate will have expertise in both front-end and back-end technologies and will be responsible for designing, developing, and maintaining scalable applications.
+The candidate will work on a range of projects involving technologies such as React, Python, AWS, and Terraform, while ensuring robust security and seamless integration with identity management and content management systems.
+
+* Key Responsibilities:
+
+  * Frontend Development:
+
+    * Develop and maintain responsive web applications using React.
+    * Integrate with Microsoft Active Directory to manage authentication and user access.
+
+  * Backend Development:
+
+    * Design and build backend systems using Python.
+    * Implement and manage the Strapi content management system.
+    * Integrate and configure identity management tools such as Okta.
+    * Develop, secure, and manage APIs through an API gateway.
+    * Work with AWS DynamoDB for data storage and retrieval.
+
+  * Infrastructure & DevOps Requirements:
+
+    * Utilize AWS services to deploy and manage scalable infrastructure.
+    * Write and maintain Terraform scripts to set up and manage cloud infrastructure
+
+  * Integration & Collaboration:
+
+    * Collaborate with cross-functional teams to define, design, and ship new features.
+    * Work on integrating backend systems with third-party platforms, such as Salesforce (good to have).
+    * Ensure code quality through code reviews, automated testing, and continuous integration/continuous deployment (CI/CD) practices.
+
+  * General:
+
+    * Troubleshoot and resolve technical issues and bugs.
+    * Maintain comprehensive documentation for all projects and technical decisions.
+
+Best Regards,
+
+Deepak | Lead Talent Acquisition
+
+> Jconnect Infotech Inc.
+
+> Cell: 856-569-1752
+
+> deepak@jconnectinc.com
+
+> Address: 168 Barclay Center Ste. 347,|Cherry Hill, NJ 08034
+
+> URL: http://jconnectinc.com/
+
+> Linkedin:- www.linkedin.com/in/deepak-kumar-singh-8a915222a
+
+***
+
 ## Java Full Stack Developer - NY City, NY / Jersey City, NJ
 `Date posted on this page: February 18, 2025`
 
