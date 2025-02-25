@@ -4,6 +4,133 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## C++ app development with Docker/OpenShift deployment - Pennington, NJ / Charlotte, NC / Plano, TX / Atlanta, GA
+`Date posted on this page: February 24, 2025`
+
+Hello,
+
+I hope you’re doing well!!
+
+My name is Anshul kumar and I'm a Talent Acquisition Lead, kindly go through the job description below and let me know your interest. I apologize if the job is not of your interest, however I will highly appreciate if you can refer somebody suitable for this position. If you are interested, kindly share with me your resume, Visa status and salary expectation.
+
+* Role: C++ app development with Docker/OpenShift deployment
+* Location: Pennington, NJ / Charlotte, NC / Plano, TX / Atlanta, GA (Onsite from Day 1)
+* Position: Fulltime
+* Visa: USC, GC, GC-EAD
+
+* Job Description:
+
+* Skill:
+
+  * C++ app development with Docker/OpenShift deployment
+  * Strong experience in C++ development and system architecture.
+  * Expertise in Docker or OpenShift, and containerized deployments.
+  * Experience with serverless architectures and scaling strategies.
+  * Knowledge of cloud platforms.
+  * Familiarity with Kubernetes and orchestration tools.
+  * Strong understanding of CI/CD, DevOps, and Infrastructure as Code (IaC).
+  * Experience in performance tuning and scalability for cloud applications.
+  * Excellent problem-solving skills and the ability to work in a fast-paced environment.
+
+Regards,
+
+Anshul kumar | Talent Acquisition Lead
+
+> Desk: +1 469-378-5785, Ext. 409
+
+> Email: anshul.k@centraprise.com
+
+***
+
+## Principal Java Engineer - Dallas TX
+`Date posted on this page: February 24, 2025`
+
+* Job Title: Principal Java Engineer (multiple roles)
+* Location: Onsite 5 days per week in Dallas, TX (some relocation assistance provided)
+* True Principal Engineers. We need people that are making the decisions and take ownership building system.  
+* Working 100% onsite in Dallas (near DFW Airport).
+
+* Client is looking for Engineers who are THINKERS and who have OWNED the design of robust systems.   Someone strong, confident, energetic, positive, has a “presence” about them. “Thinkers” not just “doers”. People who will make business decisions for GameStop.
+
+* The company is under new leadership. Exciting, fast paced, startup-like.  
+ 
+* What you’ll do:
+
+  * Help envision and set up a modern technology stack (cloud infrastructure, Kubernetes, service-oriented architecture, etc.) to lay the foundation for robust system development
+  * Architect, design, and build critical back-end systems, such as payments and transaction technologies
+  * Work with a modern technology stack (cloud infrastructure, Kubernetes, service-oriented architecture, etc.)
+  * Be an advocate for engineering best practices
+  * Mentor and coach other engineers
+
+* What you’ll need:
+
+  * 10+ years of software development experience, with 4+ years cloud experience
+  * History of progression from Software Engineer up through technical leadership levels
+  * Strong experience as an owner of major technical projects
+  * Eagerness to solve complex technical problems
+  * Strong interpersonal and communication skills
+
+* You’ll stand out if you have:
+
+  * Desire to work in a fast-paced environment
+  * AWS, Kubernetes, CI/CD experience
+  * Deep expertise in Java/Spring - Backend Spring Boot Microservices.
+  * Solid e-Commerce and/or Retail technology experience
+
+* Interview Prep:
+
+  (GameStop sizzle)
+  * Candidate need to come prepared with knowledge.
+  * They are in a very transformative stage.
+  * Getting back to profitability w/$5B in cash.
+  * They are doing NEW stuff.  Getting off of old platforms and building new.
+  * They run lean and fast.
+  * Start up pace/mentality.
+  * New product line - trading cards, graded and non-graded.
+
+Regards,
+
+Madhukant singh | KPG99,INC
+
+> Direct: (609-686-4413)
+
+> madhukant@kpgtech.com | https://www.kpg99.com/
+
+> Linkedin ID: https://www.linkedin.com/in/madhukant-singh-999579272/
+
+***
+
+## UI Developer - Remote
+`Date posted on this page: February 24, 2025`
+
+Hi,
+
+Please share your interest and resume at satyaprakash@centraprise.com
+
+* Job Title: UI Developer
+* DurationL 12 + Months Contract
+* Location: 100% Remote
+
+> Note: Prefer Ex Microsoft Employee.
+
+* Job Description:
+
+  * Must Have: React, NextJS, TypeScript with  C# experience
+
+Thanks & Regards,
+
+Satya Prakash P | Technical Recruiter
+
+> Centraprise Corp | 3 Ethel Rd, # 304 Edison, New Jersey – 08817
+
+> Desk: +1 (469)-491-1912, Ext : 419
+
+> Email: satyaprakash@centraprise.com
+
+> www.centraprise.com (E-Verify)
+
+***
+
 ## Principal Software Engineer - Generative AI and Cloud Solution - Dallas, TX or Seattle, WA
 `Date posted on this page: February 19, 2025`
 
