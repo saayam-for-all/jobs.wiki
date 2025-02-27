@@ -4,6 +4,164 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## DevOps Engineer - Richmond, VA / Plano, TX
+`Date posted on this page: February 26, 2025`
+
+Hello! I hope you’re doing well!!
+
+My name is Anshul kumar and I'm a Talent Acquisition Lead, kindly go through the job description below and let me know your interest. I apologize if the job is not of your interest, however I will highly appreciate if you can refer somebody suitable for this position.   If you are interested, kindly share with me your resume, Visa status and salary expectation.
+
+* Role: DevOps Engineer
+* Location: Richmond, VA / Plano, TX (Onsite from Day 1)
+* Position: Fulltime
+* Visa- USC, GC, GC-EAD
+
+* Job Description:
+
+  * Sitting within the Data Management Technology organization, the Horizon Support Team will have responsibility for leading a portfolio of applications through the Continuous Integration Onboarding and DevOps processes
+  * Must have an in-depth understanding of complex application architecture to support the setup of Release Orchestration Toolsets. Must be able to partner across application development, Agile, quality assurance, and technology partners
+  * Ability to understand various / complex application architecture to support setting up Continuous Integration (CI), Continuous Deployment (CD) and Continuous Testing
+  * Self-motivated, independent, detail oriented and responsible team player
+  * Agile work management using JIRA and Kanban/Scrum.
+  * Ability to work cooperatively and communicate effectively across various business and technical groups.
+  * Hands-on DevOps experience for following functions (tools): Version Control (GIT/Bitbucket), Build Orchestration (Jenkins), Code Quality (SonarQube and Unit Testing frameworks), Artifact Management (Artifactory) and Deployment (Ansible).
+  * Experience with Database Build  Deployment using Datical and Release Orchestration using XLRelease would be an added advantage.
+
+Regards,
+
+Anshul kumar | Talent Acquisition Lead
+
+> Desk: +1 469-378-5785, Ext. 409
+
+> Email: anshul.k@centraprise.com
+
+***
+
+## Senior Java developer
+`Date posted on this page: February 26, 2025`
+
+Hello,
+
+My name is Arjun Mishra and I am a Staffing Specialist at Caspex Inc. We have an exciting job opportunity with one of our clients.
+
+* Job Title - Senior Java developer
+
+* Requirements:
+ 
+  * Experience building applications with popular Java frameworks and libraries (Spring, Hibernate.).
+  * Solid understanding of object-oriented design and programming concepts, core Java concepts, multi-threading, MVC, and common design patterns, SQL/NoSQL Databases
+  * Experience with NoSQL technologies such as Apache Solr, Cassandra, Elasticsearch and In-Memory NoSQL
+  * Able to navigate full stack development easily
+  * Experience in leading projects with dependency - including design and execution and improving processes in the team
+  * Experience working with large scale applications, production rollouts, monitoring and debugging live issues
+  * Have a passion for quality and writing clean, solid, readable code that scales and performs well.
+  * Strong desire to learn, push the envelope, and share knowledge with others.
+  * Strong debugging and problem-solving skills across the whole tech stack - language, databases, web servers and system environment
+  * Proven interpersonal communication skills
+  * Extra credit if you have Stack Overflow profile or open source contribution
+  * Experience with Kafka/RabbitMQ (or any message broker)
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Arjun Mishra
+
+> arjunm@caspex.com
+
+***
+
+## Devops Engineer - Richmond, VA / Plano, TX
+`Date posted on this page: February 26, 2025`
+
+Hi,
+
+Please share your interest and resume at satyaprakash@centraprise.com
+
+* Job Position: Devops Engineer
+* Job Type: Fulltime (Permanent)   
+* Location: Richmond, VA / Plano, TX (Onsite)
+
+* Devops Engineer:
+
+  * Sitting within the Data Management Technology organization, the Horizon Support Team will have responsibility for leading a portfolio of applications through the Continuous Integration Onboarding and DevOps processes.
+  * Must have an in-depth understanding of complex application architecture to support the setup of Release Orchestration Toolsets.
+  * Must be able to partner across application development, Agile, quality assurance, and technology partners.
+  * Ability to understand various / complex application architecture to support setting up Continuous Integration (CI), Continuous Deployment (CD) and Continuous Testing.
+  * Self-motivated, independent, detail oriented and responsible team player
+  * Agile work management using JIRA and Kanban/Scrum.
+  * Ability to work cooperatively and communicate effectively across various business and technical groups.
+  * Hands-on DevOps experience for following functions (tools): Version Control (GIT/Bitbucket), Build Orchestration (Jenkins), Code Quality (SonarQube and Unit Testing frameworks), Artifact Management (Artifactory) and Deployment (Ansible).
+  * Experience with Database Build  Deployment using Datical and Release Orchestration using XLRelease would be an added advantage.
+
+Thanks & Regards,
+
+Satya Prakash P | Technical Recruiter
+
+> Centraprise Corp | 3 Ethel Rd, # 304 Edison, New Jersey – 08817
+
+> Desk: +1 (469)-491-1912, Ext : 419
+
+> Email: satyaprakash@centraprise.com
+
+> www.centraprise.com (E-Verify)
+
+***
+
+## Senior Software Engineer/React Developer - San Leandro, CA
+`Date posted on this page: February 26, 2025`
+
+Hi,  
+ 
+My Name is Nihit Mendiratta from ASK IT Consulting and I am a recruiter. I am having a job opening for the position of Senior Software Engineer/React Developer :: San Leandro, CA (Hybrid).
+
+* Position: Senior Software Engineer/React Developer
+* Location: San Leandro, CA (Hybrid)
+* Duration: 24 Months
+
+* Day-to-Day:
+  * Mostly writing code.
+  * Attending meetings.
+
+* Must Have:
+  * 5 plus years of software development.
+  * 3 years: React JS UI development. (90%)
+  * Java development (10%).
+  * 3 ½ years of PCF cloud experience.
+  * Strong Microservices experience.
+  * Knowledge of Oracle database.
+  * Kafka.
+  * Agile experience.
+  * Experience with Mongo DB.
+  * Experience with SOAP restful services.
+  * Great communication skills - wants someone who is afraid to ask questions or share ideas.
+
+* N2H:
+  * Financial experience.
+  * ATM experience.
+* Training:
+  * Need Lead level should come in and hit the ground running.
+
+Regards,
+
+Nihit Mendiratta | Senior Technical Recruiter
+
+> ASK IT Consulting Inc. | 33 Peachtree Ct. | Holtsville, NY 11742
+
+> Phone: +1 631-649-1313 Ext No : 7652
+
+> Email:  nihit.mendiratta@askitc.com | Website: http://www.askitc.com/
+
+***
+
 ## C++ app development with Docker/OpenShift deployment - Pennington, NJ / Charlotte, NC / Plano, TX / Atlanta, GA
 `Date posted on this page: February 24, 2025`
 
