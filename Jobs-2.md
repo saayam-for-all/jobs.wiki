@@ -4,6 +4,182 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Senior Java Developer (With AWS) - San Jose, CA/ Dallas, TX/ Costa Mesa, CA
+`Date posted on this page: February 27, 2025`
+
+Hello,
+
+My name is Arjun Mishra and I am a Staffing Specialist at Caspex Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+ 
+currently, I am looking for a Senior Java Developer for our direct client. Please see the job details below and let me know if you would be interested in this role. If interested, please send me a copy of your resume, your contact details, your availability and a good time to connect with you.
+
+* Job Title: Senior Java Developer (With AWS)
+* Location: San Jose, CA/ Dallas, TX/ Costa Mesa, CA
+* Contract: 6-12 Months
+
+* Job Description:
+
+  * Minimum 10 years of relevant experience in Java related technologies.
+  * Minimum 1 year of work experience in AWS for web technologies.
+  * Working knowledge in data intensive web application, preferably on AWS Cloud.
+  * Should be from Development background since the beginning of IT career.
+  * Should have knowledge on containerization technologies like Docker, and concepts like CI/CD pipelines.
+
+  * Project experience:
+
+    * Should have working background from Java based web development including Spring boot, and related libraries.
+    * Should have fair understanding of other web development frameworks in Java.
+    * Should have worked on at least 2 web-based application development involving HA, Scaling, Resilience, Micro-services, OIDC, REST APIs & Test Automation.
+    * Should have worked on at least 1 project that is Agile based with full DevOps activities, including CI/CD pipelines using Jenkins or similar tools and Terraform for infrastructure management.
+
+  * Key Skills:
+
+    * Java: Strong knowledge in Java Springboot, Spring JPA, Hibernate, Microservices architecture patterns, Logging, Tracing, Performance engineering for data heavy applications.
+    * AWS: EC2, ECS, EKS, S3, KMS, Secrets Manager, ECR, CloudFront, Cloud Map, RDS, Aurora, Lambda.
+ 
+Preferred:
+AWS Cloud Certification in Architecture, Working knowledge on Data heavy web applications, Work experience on Cloud migration projects, IaaC tools like Terraform.
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Arjun Mishra
+
+> arjunm@caspex.com
+
+***
+
+## Hadoop Developer - Charlotte, NC/Dallas, TX / Newark, DE / Plano, TX / Pennigton, NJ
+`Date posted on this page: February 27, 2025`
+
+Hi,
+
+Please share your interest and resume at satyaprakash@centraprise.com
+
+* Position: Hadoop Developer
+* Type: Fulltime (Permanent)   
+* Location: Charlotte, NC/Dallas, TX / Newark, DE / Plano, TX / Pennigton, NJ
+* Complete Onsite Job
+  
+* Job Description
+
+  * Skill: Hadoop Developer
+
+  * Previous experience as a Hadoop developer or big data engineer.
+  * Advanced knowledge of the Hadoop ecosystem and its components.
+  * In-depth knowledge of Hive, HBase, and Pig.
+  * Familiarity with MapReduce and Pig Latin Scripts.
+  * Knowledge of back-end programming languages including JavaScript, Node.js, and OOAD.
+  * Familiarity with data loading tools including Squoop and Flume.
+  * High-level analytical and problem-solving skills.
+  * Good project management and communication skills.
+
+Thanks & Regards,
+
+Satya Prakash P | Technical Recruiter
+
+> Centraprise Corp | 3 Ethel Rd, # 304 Edison, New Jersey – 08817
+
+> Desk: +1 (469)-491-1912, Ext : 419
+
+> Email: satyaprakash@centraprise.com
+
+> www.centraprise.com (E-Verify)
+
+***
+
+## Java Developer - Issaquah, WA
+`Date posted on this page: February 27, 2025`
+
+Hi,
+
+Hope you are doing well today.
+
+Please review the below job description and let me know if you would like to apply for this position.
+Also provide me the best time and best number to reach you so that we can discuss the position and I may be able to submit your profile.
+
+* Title: Java Developer
+* Location: Issaquah, WA
+* Duration: 12+ months contract
+* W2 only
+
+* Lead Experience
+  * 5+ years of experience with Spring
+  * 5+ years of experience with CI/CD
+  * 5+ years of experience with Devops
+  * 2+ years of experience with GCP
+  * 3+ years of experience with ReactJS
+
+* Skills matrix:
+
+  * Experiance: years
+  * Spring	
+  * experience with CI/CD	
+  * experience with Devops	
+  * experience with GCP	
+  * experience with ReactJS	
+
+Thank You,
+
+Ankit Kumar | Technical Recruiter
+
+> E: ankit.k@worknovas.com | P: +1 (512) 325 0117
+
+> WorkNovas Technologies, 701, Tilery Street Unit 12, Austin, TX 78702
+
+***
+
+## Sr Frontend Engineer - New Jersey, NY, LA, Seattle, Orlando, Bay area
+`Date posted on this page: February 27, 2025`
+
+Hello,
+
+I’m Aman Dixit from Talent Junction.
+I am looking for a Sr Frontend Engineer
+You can give me email me at dixit@talent-junction.com
+
+* Job Title: Sr Frontend Engineer
+* Job Location: New Jersey, NY, LA, Seattle, Orlando, Bay area
+* Job Type: Full Time
+* Experience Required: 8 - 14 Years
+
+* Job Description:
+
+  * Strong React, NextJS and Page and component building experience
+(Must-Haves)
+  * Minimum 5 years experience required - Strong React, NextJS and Page and component building experience
+  * Candidate  must be from New Jersey , NY, LA, Seattle, Orlando, Bay area
+  * No gaps in education/organization
+  * Strictly Do not share Job hoppers (job stability is important)
+
+* Nice to haves:
+  * Media Domain experience
+
+Thanks and Regards,
+
+Aman Dixit | Technical Recruiter
+
+> Talent Junction LLC
+
+> Mobile: +14083296204 Ext - 104
+
+> Email: dixit@talent-junction. com
+
+> Talent Junction is a Certified MBE, SBE and WBE
+
+> 2060 Walsh Avenue, Suite 122,Santa Clara, CA 95050
+
+***
+
 ## DevOps Engineer - Richmond, VA / Plano, TX
 `Date posted on this page: February 26, 2025`
 
