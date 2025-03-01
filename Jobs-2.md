@@ -4,6 +4,51 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java Developer (Onsite Coordinator) - Issaquah, WA
+`Date posted on this page: February 28, 2025`
+
+Hi,
+
+Hope You’re Doing Well!!
+I am Girish Kumar, a Recruiter with E-Solutions Inc., a diversity-inclusive Global Workforce Solutions staffing agency headquartered in San Jose, California.
+
+* Title: Java Developer (Onsite Coordinator)
+* Location: Issaquah, WA (Hybrid model three days onsite per week)
+* Duration: 6-12 Months
+
+* Responsibilities:
+
+  * Responsible for design and development of next generation Java-based external and in-house travel booking applications.
+  * Develop and implement enhancements to make the sales floor more efficient.
+  * Efficiently work within the defined development processes and SDLC.
+  * Take part in the design discussions and update data models.
+  * Make changes to the framework files on a need-basis.
+
+* Skills:
+
+  * Experience of working in onsite-offshore model is required.
+  * 6+ years of current commercial experience developing with core Java technologies and libraries.
+  * 3+ years of current commercial experience with design and development of web-based applications.
+  * 2+ years of experience with Springboot, Spring Cloud, Microservice, Rest API.
+  * 2+ years of experience with Java EE technologies (Servlet & JSP).
+  * 2+ years of experience with JDBC or equivalent data-tier framework, database design & development.
+  * 2+ years of experience with HTML/CSS/JS/JSP/jQuery.
+  * 3+ years of current commercial experience with relational databases (preferably MS-SQL Server and T-SQL).
+
+Sincerely,
+
+Girish Kumar | Technical Recruiter
+
+> m: +1 (408)-459 -7176
+
+> w: [www.e-solutionsinc.com](http://www.e-solutionsinc.com/)
+
+> e: [girish.k@e-solutionsinc.com](mailto:girish.k@e-solutionsinc.com)
+
+> Linkedin: [linkedin.com/in/girish-k-7922ba270](https://www.linkedin.com/in/girish-k-7922ba270)
+
+***
+
 ## Senior Java Developer (With AWS) - San Jose, CA/ Dallas, TX/ Costa Mesa, CA
 `Date posted on this page: February 27, 2025`
 
