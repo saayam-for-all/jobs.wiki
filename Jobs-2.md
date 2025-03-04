@@ -4,6 +4,47 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## JBoss Fuse Senior Developer - Seattle, WA
+`Date posted on this page: March 3, 2025`
+
+Hi,
+
+Please share your interest and resume at satyaprakash@centraprise.com
+
+* Job Title: JBoss Fuse Senior Developer
+* Job type: Fulltime (Permanent)
+* Location: Seattle, WA (Complete Onsite Job)
+
+* Job Description:
+
+  * Strong development experience with JBoss Fuse, Apache Camel
+  * Strong development experience in Core Java, Spring
+  * Strong experience with Messaging platforms such as ActiveMQ, IBM WMQ, Oracle AQ, etc
+  * Deep knowledge and experience on DevOps, Integration Patterns, SOA, and Data Transformation.
+  * Hands-on experience with IBM ESB middleware tools is an Add-on
+  * SOAP/RESTful web service development experience
+  * Strong in troubleshooting and resolving issues of business-critical apps
+  * Good knowledge of the latest development tools & technologies
+  * Strong background of GIT, branching/merging strategies, Test Driven Development
+  * Ability to work in a fast paced and with teams located globally
+  * Good knowledge of RDBMS such as Oracle, SQL Server; skilled in development and tuning of SQL queries
+  * Excellent communication and teamwork skills
+  * Good to have experience in Microservices, Java spring boot
+
+Thanks & Regards,
+
+Satya Prakash P | Technical Recruiter
+
+> Centraprise Corp | 3 Ethel Rd, # 304 Edison, New Jersey – 08817
+
+> Desk: +1 (469)-491-1912, Ext : 419
+
+> Email: satyaprakash@centraprise.com
+
+> www.centraprise.com (E-Verify)
+
+***
+
 ## Java Developer (Onsite Coordinator) - Issaquah, WA
 `Date posted on this page: February 28, 2025`
 
