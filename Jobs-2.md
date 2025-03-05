@@ -4,6 +4,63 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Software Engineer 3 - San Jose, CA
+`Date posted on this page: March 4, 2025`
+
+Hi,
+
+I hope you are doing well
+
+I am Rahul Yenurkar, a Sr.Technical Recruiter at Akraya, an award-winning staffing firm. We are currently working with one of our top clients to fill the position of  Software Engineer 3: 35701101  hybrid role in San Jose-CA, only on W2.
+
+Alternatively, feel free to contact me directly at (408) 907-6415 Ext.6415 if you have any questions.
+
+* Job Title: Software Engineer 3: 35701101
+* Primary Skills: Go (Expert), Python (Advanced), Java (Advanced),  RESTful API (Expert), Agile (Proficient), CI/CD (Proficient) 
+* Contract Type:  W2
+* Duration:  6+ Months
+* Location: San Jose, CA (hybrid)
+* Pay Range: 5 - 78 per hour
+
+* Job Summary:
+
+  * We are looking for a Senior Software Engineer to enhance our engineering team's capabilities in delivering high-quality software solutions.
+  * The ideal candidate will demonstrate deep knowledge in software engineering practices, able to work with high-availability data streams and RESTful APIs, and follow Agile methodologies.
+  * This role involves ensuring code quality, writing comprehensive tests, and maintaining up-to-date documentation for deployments and APIs.
+
+* Key Responsibilities:
+
+  * Ensure all code meets high standards and is thoroughly unit tested.
+  * Work with RESTful APIs and high-availability data streams to deliver production-ready code.
+  * Follow Agile methodologies and use CI/CD practices for development.
+  * Write unit and integration tests, debug, and optimize code to handle scalable workloads.
+  * Maintain detailed documentation for all work, including design decisions and deployments.
+
+* Must-Have Skills:
+
+  * Proficiency in multiple programming languages, especially Go and Python.
+  * Expertise in RESTful web services and design principles.
+  * Strong experience with APM and monitoring tools (e.g., Splunk, New Relic).
+  * Experience with Typescript/Javascript, Component Building & Organizing, and Separation of Concerns. (Preferred)
+  * Strong programming skills with extensive experience in Java or Scala (Preferred)
+  * The Hiring Manager is looking for a candidate with 5 to 9 years of experience.  
+
+* Industry Experience:
+
+  * Prior experience in cloud and web technologies is crucial for this role.
+
+Thank you,
+
+Best regards,
+
+> Rahul Yenurkar | Sr. Technical Recruiter
+
+> (408) 907-6415
+
+> Akraya, Inc. | Trusted Talent
+
+***
+
 ## JBoss Fuse Senior Developer - Seattle, WA
 `Date posted on this page: March 3, 2025`
 
