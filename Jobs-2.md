@@ -4,6 +4,134 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Golang Developer - Mountain View, CA
+`Date posted on this page: March 6, 2025`
+
+Hello,
+
+My name is Ubaid and I am a Staffing Specialist at Crox Consulting Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+ 
+We have an immediate opening for a Golang Developer with Google in Mountain View, CA. If you're an experienced software engineer with a strong background in Golang, microservices, and cloud technologies (GCP), this could be a great fit for you.
+
+* Job Position: Golang Developer
+* Location: Mountain View, CA
+* Salary: 120K - 140K
+* Work Authorization: Only U.S. Citizens and Green Card holders can apply (OPT EADs will not be accepted). Limited submissions allowed, so apply soon.
+
+* Role Overview:
+
+  * In this role, you will develop and maintain high-performance, scalable backend services using Golang with a strong focus on microservices architecture.
+
+* Required Qualifications:
+
+  * 12+ years of experience in software development, with a strong focus on Golang
+  * Expert-level knowledge of Golang and its ecosystem
+  * Deep understanding of distributed systems, microservices, and cloud-native technologies
+  * Extensive experience with Google Cloud Platform (GCP) and associated services
+  * Strong experience with containerization and orchestration
+  * Expertise in designing and implementing RESTful and gRPC APIs
+  * Deep understanding of network protocols and concepts
+  * Experience with Infrastructure-as-Code (IaC) tools
+  * Proven ability to lead and mentor engineering teams
+  * Excellent problem-solving, debugging, and analytical skills
+  * Strong communication and collaboration skills
+
+* Preferred Skills:
+
+  * Experience with service mesh technologies (e.g., Istio, Linkerd)
+  * Experience with message queues (e.g., Kafka, RabbitMQ)
+  * Experience with observability tools (e.g., Prometheus, Grafana, Jaeger)
+  * Contributions to open-source projects
+  * Experience with database administration and performance tuning
+
+If you are interested or know someone who might be a great fit, please reply with your updated resume and the best time to connect. Looking forward to hearing from you.
+
+Best regards,
+
+Ubaid Hafiz
+
+> Crox Group Staffing
+
+> ubaid.hafiz@thecroxgroup.com
+
+***
+
+## Java Developer (CI/CD) - Issaquah, WA
+`Date posted on this page: March 6, 2025`
+
+Hello,
+
+Hope you are doing well today.
+Please review the below job description and let me know if you would like to apply for this position.
+Also provide me the best time and best number to reach you so that we can discuss the position and I may be able to submit your profile.
+
+* Title: Java Developer (CI/CD)
+* Location: Issaquah, WA (Hybrid)
+* Duration: 12+ Months Contract (W2 only)
+
+* Job Description:
+
+  * 7+ Years of total experience required
+  * 5+ years of experience with Spring
+  * 5+ years of experience with CI/CD
+  * 5+ years of experience with Devops
+  * 2+ years of experience with GCP
+  * 3+ years of experience with ReactJS
+
+Thanks & Regards
+
+Raj Kumar | Sr.Technical Recruiter
+
+> T: 512-631-0026
+
+> E: raj.k@worknovas.com
+
+***
+
+## Java Developer with React - Pleasanton, CA
+`Date posted on this page: March 6, 2025`
+
+* Role: Java Developer with React
+* Location: Pleasanton, CA (hybrid)
+* Duration: 12+ Months
+* Retail mandatory
+
+* Must have:
+
+  * Proficient in RESTful API design and development.
+  * Experience with relational databases (e.g., MySQL, PostgreSQL) and NoSQL databases (e.g., MongoDB).
+  * Familiarity with cloud platforms (e.g., AWS, Azure) and containerization technologies (e.g., Docker, Kubernetes) is a plus.
+  * Strong understanding of microservices architecture and design patterns.
+  * Excellent problem-solving skills and attention to detail.
+
+* Requirements:
+
+  * 8+ years of experience in Design, develop, and maintain robust, scalable, and high-performance applications using Java and Spring Boot.
+  * Collaborate with cross-functional teams to gather requirements and translate them into technical specifications.
+  * Optimize existing applications for maximum speed and scalability. Implement best practices for software development, including coding standards, testing, and documentation.
+  * Conduct code reviews and mentor junior developers, fostering a culture of continuous learning and improvement.
+  * Troubleshoot and resolve production issues, ensuring minimal downtime and impact on users.
+  * Stay updated with emerging technologies and industry trends, and integrate them into development practices as appropriate.
+  * Participate in architecture discussions and contribute to the design of system components.
+
+Thanks,
+
+Arjun
+
+Technical Recruiter| Empower Professionals
+
+> arjun@empowerprofessionals.com | Office: 732-356-8008 Ext 334
+
+> LinkedIn: https://www.linkedin.com/in/arjun-singh-shekhawat-681bb3238/
+
+> 100 Franklin Square Drive – Suite 104 | Somerset, NJ 08873
+
+> www.empowerprofessionals.com
+
+> Certified NJ and NY Minority Business Enterprise (NMSDC)
+
+***
+
 ## Software Engineer 3 - San Jose, CA
 `Date posted on this page: March 4, 2025`
 
