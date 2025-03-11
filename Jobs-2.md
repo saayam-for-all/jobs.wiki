@@ -4,6 +4,178 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Golang Developer - Remote
+`Date posted on this page: March 10, 2025`
+
+Hi,
+
+Let me know if you are interested.
+
+* Role: Golang Developer
+* Location: 100% Remote
+* Duration: 12+ Month
+* W2 Only
+
+* Must Haves:
+
+  * Senior level Golang Developer (5+ years total, 3+ with Golang)
+  * AWS (Lambda Functions, Cloud Formation, EKS)
+  * Microservices
+  * Docker or Kubernetes
+
+* Additional Skills:
+
+  * React -Healthcare Experience
+
+* Requirements:
+
+  * 5+ years of development experience- 3+ with Golang
+  * Experience leading design or modernization efforts for applications using modern approaches (e.g., APIs, microservices, etc.)
+  * WS serverless solutions preferred with services such as Lambda, step functions, sqs, sns, API Gateway, etc.
+  * Collaborative – strong communication, self motivated
+  * Experience with DevOps platforms (e.g., GitLab, GitHub, etc.)
+
+* Nice to Have requirements:
+
+  * Experience with member orchestration and communications as a service to healthcare members or healthcare experience in general
+  * Experience with containerization (e.g., Docker, Podman, etc.) and container orchestration tools (e.g., Kubernetes, Rancher, etc.)
+  * Experience with infrastructure-as-code tools (e.g., Terraform, Cloud Formation, AWS CDK, etc.)
+  * Experience with other programming languages (e.g., Python, Java, C#, etc.)
+
+Thanks,
+
+Nivesh Yadav
+
+> Empower Professionals
+
+> 100 Franklin Square Drive ­­– Suite 104, Somerset, NJ 08873
+
+> Office: 732-356-8008 x 362| Cell: 201-204-3470
+
+> Nivesh@empowerprofessionals.com| www.empowerprofessionals.com
+
+> Certified NJ and NY Minority Business Enterprise (NMSDC)
+
+***
+
+## JAVA Spring Boot - React Developer - Chicago, IL
+`Date posted on this page: March 10, 2025`
+
+Hello,
+
+Our client is a global information technology, consulting and out sourcing company providing services to Financial, Manufacturing, healthcare, telecom and media industries. They are currently looking for a JAVA Spring Boot - React Developer for long term project in Chicago, Illinois below is the detail requirement.
+ 
+
+Hi,
+
+Our client is looking for a  JAVA Spring Boot - React Developer with a Long-Term Contract project in Chicago, IL (Hybrid) below is the detailed requirement.
+
+* Position:  JAVA Spring Boot - React Developer
+* Location: Chicago, IL | Hybrid
+* Contract
+
+* Job description:
+
+  * 5-8 years of hands-on experience in developing web-based software applications.
+  * Collaborate with product managers and your peers to execute on a broad range of projects for the digital products.
+  * Good Knowledge in DevOps, Cloud Platform ( OCP, Kubernetes ) and will be equipped with modern CI/CD developer tool kit (STS/IntelliJ, GitHub, Jenkins, and Nexus), JWT, OAUTH, etc. JAVA , React experience is mandatory so person can help team to troubleshoot and do deployment in OCP.
+  * Responsible for future enhancements to designing and building technical solutions.
+  * Work closely within a cross-functional Agile delivery team to understand requirements, create development story design documents, and implement stories.
+  * Break down a product vision into workable technical solutions to solve business problems
+  * Build high quality software for large scale and highly available systems
+  * Provide strong technical and team leadership
+  * Talk about your work with both technical and non-technical team members
+  * Promote a risk-aware culture, ensure efficient and effective risk and compliance management practices by adhering to require standards and processes
+ 
+* Qualification:
+
+  * Bachelor's degree or equivalent,with minimum of 10 Yearsyears of experience in Java,Devops,react,Springboot,API,OCP.
+  * Demonstrate excellent communication skills including the ability to effectively communicate with internal and external customers.
+  * Ability to use strong industry knowledge to relate to customer needs and dissolve customer concerns and high level of focus and attention to detail.
+  * Strong work ethic with good time management with ability to work with diverse teams and lead meetings.
+
+Thanks,
+
+Giridharan
+
+> giridharan@lorventech.com
+
+***
+
+## Integration Developer - Watsonville, CA
+`Date posted on this page: March 10, 2025`
+
+Hello,
+
+My name is Agam Sharma and I am a Staffing Specialist at Agama Solutions. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Title: Integration Developer
+* Location: Watsonville, CA ( Hybrid )
+* Duration: 6+ Months
+
+* Skills Required:
+
+  * Experience developing OIC Integrations with Fusion cloud ERP and third-party integrations is a plus.
+  * Experience developing Real-time/ Enterprise scale applications using SQL, Rest API’s, Oracle Fusion and Cutover Scripts.
+  * Develop and integrate complex application modules using multi-tier architecture, XML/JSON-based web services and application development tools such as Microsoft Visual Studio Code and MySQL Workbench
+  * Solid understanding of Api architecture and other integration technologies
+  * Strong experience in integrating with integration software such as OIC, SQL Scripting, and data conversion.
+  * Experience with relational database concepts, PLSQL, SQL queries, NoSQL,
+  * Build secure applications with authentication and role-based access control.
+  * Strong focus on testing during development and knowledge of CI/CD
+  * Experience with JIRA, Rally, or some comparable tool
+
+Best Regards,
+
+Agam  Sharma
+
+> 510-916-5259
+
+> agam.sharma@agamasolutions.com
+
+***
+
+## Software Dev Engineer II - Sunnyvale, CA
+`Date posted on this page: March 10, 2025`
+
+Hello,
+
+I hope you are doing well. I am a recruiter for Harvey Nash USA and have an job opportunity for you to check out. 
+
+Here is the new opportunity: 
+ 
+* Position:  Software Dev Engineer II
+* Location: Sunnyvale, CA
+* Status: Contract
+* Estimated Duration: 6 months contract(There May be extension/Conversion)
+* Starts: Ready to Hire
+
+* Qualifications:
+
+  * The ideal candidate is interested in a career in software development and is looking to utilize and expand their coding skills and gain exposure to a wide variety of software applications.
+  * They must be detail oriented, have superior verbal and written communication skills, strong organizational skills, are able to work independently and can maintain professionalism under pressure.
+  * Proficiency in at least one of the high level programming languages (Python, Rust, Java).
+  * Other desired technical skills include AWS CDK, experience working in Linux environment, and experience with AWS services.
+  * A Computer Science or equivalent technical degree and 3-5 years of relevant experience is required.
+
+* Years of Experience: 6 Years 
+
+* Top 3 must have required skills:
+
+  * Python, Rust/Java
+  * Good scripting and AWS experience
+  * communication skills
+
+Let me know if you would be interested in this position. If yes, please respond with your resume in Microsoft word version (.docx). 
+
+Thanks,
+
+Anil Reddy
+
+anil.reddy@harveynash.com
+
+***
+
 ## Golang Developer - Mountain View, CA
 `Date posted on this page: March 6, 2025`
 
