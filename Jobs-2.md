@@ -4,6 +4,149 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java Engineer/ Developer - San Bruno, CA/ Sunnyvale, CA
+`Date posted on this page: March 25, 2025`
+
+* Job Title: Java Engineer/ Developer
+* Location: San Bruno, CA/Sunnyvale, CA-Onsite
+* Duration: Long term Contract
+
+* Minimum Qualifications:
+
+  * Strong core Java and J2EE knowledge
+  * In-depth understanding of Java Spring, Spring Boot applications
+  * Hands-on knowledge of building large-scale microservices for highly scalable and robust platforms
+  * In-depth understanding of NoSQL database implementations, like Cosmos, MongoDB, etc.
+  * Strong knowledge of messaging systems like Kafka
+  * Hands-on knowledge and experience with cloud systems like Azure, GCP
+  * Clear understanding of design principles for building large-scale, robust platforms
+
+* Job Description:
+
+  * Leads and participates in medium- to large-scale projects by reviewing project requirements, translating requirements into technical solutions, gathering requested information (e.g., design documents, product requirements, wireframes), writing and developing code, conducting unit testing, communicating status and issues to team members and stakeholders, collaborating with project and cross-functional teams, troubleshooting open issues and bug fixes, ensuring on-time delivery and hand-offs, interacting with the project manager to provide input on the project plan, and providing leadership to the project team.
+  * Leads the work of small groups of four to six engineers, including offshore associates, for assigned engineering projects by providing pertinent documents, direction, and examples; identifying short- and long-term solutions and timelines; reviewing and providing feedback for proposed solutions; and performing design and code reviews of changes.
+  * Troubleshoots business and production issues by gathering information (e.g., issue, impact, criticality, possible root cause); engaging support teams to assist in the resolution of issues; formulating an action plan; performing actions as designated in the plan; interpreting the results to determine further action; performing root cause analysis to prevent future occurrences of issues; and completing online documentation.
+  * Provides support to the business by responding to users' questions, concerns, and issues (e.g., technical feasibility, implementation strategies); identifying short- and long-term solutions; facilitating resolutions; and leading cross-functional partnerships.
+  * Leads the discovery phase of medium- to large-scale projects to develop high-level designs by partnering with product management, project management, business, and user experience teams, and obtaining cross-functional approvals.
+* Demonstrates up-to-date expertise and applies this to the development, execution, and improvement of action plans by providing expert advice and guidance to others in the application of information and best practices; supporting and aligning efforts to meet customer and business needs; and building commitment for perspectives and rationales.
+  * Provides and supports the implementation of business solutions by building relationships and partnerships with key stakeholders; identifying business needs; determining and carrying out necessary processes and practices; monitoring progress and results; recognizing and capitalizing on improvement opportunities; and adapting to competing demands, organizational changes, and new responsibilities.
+  * Models compliance with company policies and procedures and supports the company mission, values, and standards of ethics and integrity by incorporating these into the development and implementation of business plans; using the Open Door Policy; and demonstrating and assisting others in applying these when executing business processes and practices.
+
+Thanks,
+
+Rajesh Kumar | Sr.IT Recruiter Saxon Global
+
+> Office: 972-550-9346 Extn- 370
+
+> 1320 Greenway Drive, Suite #660, Irving, TX
+
+> w: www.saxonglobal.com 
+
+> Email: rajesh.k@saxonglobal.com
+
+***
+
+## Scala Developer - Pennington, NJ
+`Date posted on this page: March 25, 2025`
+
+Hello,
+
+This is Rajendra from Centraprise Global working as Talent Acquisition Specialist
+I wanted to reach out regarding a Job opportunity. If interested please reply with your updated resume, contact details, and best time to discuss regarding the opportunity.
+ 
+* Looking forward with you please find the below Job description and let me know basic details below and attach your updated resume.
+
+  * Full Legal Name :
+  * Current Location:
+  * (Work Authorization USC/GC/GC-EAD): 
+  * Expected Salary:
+  * Best time to reach Monday to Friday:  
+  * How soon can relocate at client location?:
+  * Have you ever worked with TCS Globally?
+
+* Job Title: Scala Developer
+* Job Location: Pennington, NJ (Onsite)
+* Job Type: Full-Time
+
+* Job Description:
+
+  * Skill: Scala Developer
+  * The tech skills we require are not that common, so actual hands-on experience with something like RDF or Scala is less important than demonstrated willingness and ability to learn and strong hold on data structures it's application in real world environment (financial banking experience would be a plus).
+  * At least 5 years of heavy, hands-on, software development in Scala and/or Java is a requirement and also have experience in building distributed, scalable applications with heavy data processing in realtime or batch using multi-threading and parallel processing architecture.
+  * Test driven methodologies, working in automation of unit and regression tests, CI/CD is a plus.
+  * We also require the candidates to be capable of basic data analysis and requirements gathering.
+  * Experience in working with Agile development environment.
+  * 5+ years of Java (or similar) programming, Scala is a big plus.
+  * Strong problem-solving and communication skills and enjoys a collaborative environment.
+  * Flexible, self-starter, fast-learner - willing and able to quickly learn new technologies and skills.
+  * Experience with functional programming like Scala is a big plus.
+  * Experience with graph technologies is a plus, Familiarity with Semantic Web (RDF) and SPAROL is a big-big.
+  * Experience with distributed computing is a plus. Familiarity with AMPS, Kafka, Zookeeper/Storm/Spark/HDFS is a plus.
+  * Experience with lange data processing & distribution in real time using AMPS, Kafka, MarReduce or similar framework is a plus.
+  * Experience with Selenium, Cucumber, big plus.
+  * Experience with enhancing and maintaining mission-critical software in a fast-paced environment is a plus.
+
+* Responsibilities:
+
+  * Looking for top-tier engineers who have a strong and successful track record of solving hard problems and out of the box thinking.
+  * We work in a dynamic environment and expect new joiners to be flexible, self-sufficient and learn our business, our data and our technology stack with minimal supervision.
+  * They will lead the push for horizontally scalable, high performance applications.
+
+* Some Key points:
+
+  * As per the description, we place heavy emphasis on the candidates ability to learn, adapt and work with minimal direct supervision.
+  * Candidate will be working on hybrid stack Scala/Java/Python based applications along with mix of other technologies like JavaScript, ReactS, Angular, Database (Graph/RDF and Relational DBs), SPAROL, AMPS, Kafka, IBM MQ etc.
+  * Relevant hands-on programming experience in these technologies will be a plus.
+
+Thanks & Regards,
+
+Rajendra Prasad | Talent Acquisition Specialist
+
+> Email: Rajendra.p@centraprise.com
+
+***
+
+## Senior Engineer/Lead - Chicago IL/ Seattle WA/ San Francisco CA/ New York City
+`Date posted on this page: March 25, 2025`
+
+Hi ,
+ 
+Hope you doing well ,
+Please find the attached Job description. If you have any interest please share me your updated resume.
+
+* Position: Senior Engineer/Lead
+* Location: Hybrid at Chicago IL or Seattle WA, or San Francisco CA, New York City
+* Duration: 6 Months Contract
+
+* Job Description:
+
+  * Must fit all requirements
+  * Key Technical Skills:
+  * Strong expertise in Java Spring, React, AWS, and PostgreSQL
+  * Experience across FrontEnd, BackEnd, and DevOps (60% back end, 40% front end)
+  * Hands-on with Spring Security, Microservices, Spring Boot, Java 11
+  * Terraform within AWS is needed
+  * GraphQL is preferred
+
+* Leadership & Experience:
+
+  * 10+ years of software engineering experience
+  * Takes ownership of releases when needed
+  * Can lead architecture or feature development as required
+  * Not a people manager but will assign work to junior developers
+  * Strong perspective on best practices across the stack
+  * financial services experience
+
+Thanks and Regards,
+
+Priya Giri | Resource Specialist
+
+> Email: pgiri@greattechglobal.com
+
+> linkedin.com/in/priya-goswamii
+
+***
+
 ## Golang Developer - Remote
 `Date posted on this page: March 10, 2025`
 
