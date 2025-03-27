@@ -4,6 +4,139 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## AI ENGINEER - REMOTE
+`Date posted on this page: March 26, 2025`
+
+Hi,
+
+I hope this email finds you well! My name is Julianna Spicer with ALTA IT Services. We have an opening for an AI Engineer role with one of our top clients. If this position interests you, please reply and I will reach out to you.
+
+* Description:
+  * Experience with Azure Cognitive Services - CLU (Conversational Language Understanding)
+  * Experience continuously improving chatbot performance via analysis to improve experience and model accuracy
+  * Prior experience with voice channel and transcription that is fed into a chatbot
+  * Collaborative and ability to work in a team environment
+
+* We are looking for a Conversational AI Engineer to design, build, and optimize AI-powered chatbots and voice assistants using Azure Bot Framework and Conversational Language Understanding (CLU). This role will focus on training, tuning, and analyzing AI models for voice-based interactions, ensuring seamless and intelligent user experiences. The primary focus of this role will be post-transcription. The voice to text side will be handled by another team.
+
+* Key Responsibilities of a Conversational AI Engineer
+
+  * Conversational Model Development:
+    * Builds and fine-tunes Conversational Language Understanding (CLU) models in platforms like Azure Language Studio.
+    * Trains intents, entities, and utterances for better chatbot comprehension.
+    * Implements context handling to maintain conversation flow across multiple turns.
+
+  * Speech & Voice AI Integration (for Voice Bots):
+    * Integrates speech-to-text (STT) and text-to-speech (TTS) services for voice-based interactions.
+    * Only responsible for the post-transcription side of tuning, experience on the voice side would be helpful but not necessary for this role
+    * Optimization & Tuning
+    * Continuously improves chatbot performance by analyzing user interactions and model accuracy.
+
+Thanks,
+
+Julianna Spicer
+
+> Technical Recruiter | Talent Acquisition | IT Staffing Support
+
+> Washington DC-Baltimore Area
+
+***
+
+## Java Full Stack Developer with Angular - TX, NJ, RI
+`Date posted on this page: March 26, 2025`
+
+Hello,
+
+My name is Rayees Alam and I am a Staffing Specialist at Nityo Infotech. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Title: Java Full Stack Developer with Angular
+* Location: TX, NJ, RI
+
+* enterprise data frameworks/processing data engine for ingesting data into a data lake
+
+* If you are qualifying in the above opportunity,  please send me a copy of your resume along with following details ASAP.
+
+  * Full Name:
+  * Current Location
+  * Hourly rate on C2C/W2
+  * Work Authorization
+  * Earliest Available date to start
+  * Date and times available to interview
+  * Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Rayees Alam
+
+rayees.a@nityo.com
+
+***
+
+## Senior Full Stack Java Microservices Developer - San Francisco Bay Area
+`Date posted on this page: March 26, 2025`
+
+Hi,
+
+Hope you are doing good! This side is Shamshad from IMCS Group. Please go through the below Job Description and I would humbly request you to apply with your latest resume.
+
+* Job Title: Senior Full Stack Java Microservices Developer
+* Location: San Francisco, Bay Area / One day onsite per week
+* Employment Type: Contract- W2 Only
+
+We are seeking an experienced Senior Full Stack Java Microservices Developer to join our dynamic team in the San Francisco Bay Area. The ideal candidate will have a strong background in building scalable, high-performance applications using microservices architecture.   
+
+* Responsibilities:
+
+  * Design, develop, and maintain microservices-based applications using Java and Spring Boot
+  * Create and integrate RESTful APIs for seamless communication between services
+  * Implement event-driven architectures using Apache Kafka for messaging and stream processing
+  * Develop responsive and interactive front-end applications using React
+  * Work with relational databases such as MySQL, PostgreSQL, and Oracle
+  * Ensure high performance, scalability, and reliability of the systems
+  * Collaborate with cross-functional teams to gather requirements and create solutions
+  * Participate in code reviews and maintain best practices in coding
+  * Troubleshoot, debug, and upgrade existing systems
+  * Write unit and integration tests to ensure software quality
+
+* Qualifications:
+
+  * Bachelor’s degree in computer science, Information Technology, or a related field
+  * 8+ years of experience in Java development with a focus on microservices
+  * Strong proficiency in Java, Spring Boot, and microservices architecture
+  * Extensive experience with React for front-end development
+  * Hands-on experience with Apache Kafka for messaging and stream processing
+  * Solid understanding of RESTful API design and development - Proficiency in working with relational databases (MySQL, PostgreSQL, Oracle)
+  * Experience with containerization tools like Docker and orchestration with Kubernetes
+  * Familiarity with CI/CD pipelines and DevOps practices
+  * Strong problem-solving and analytical skills
+  * Proficiency in deploying and managing microservices on cloud infrastructure
+
+* Technical Skills:
+
+  * Java, Spring Boot, Microservices
+  * React, HTML5, CSS3, JavaScript
+  * Apache Kafka - RESTful APIs
+  * MySQL, PostgreSQL, Oracle
+  * Docker, Kubernetes
+  * Cloud Platforms (Azure Preferred)
+  * Git version control
+  * CI/CD tools (e.g., Jenkins, Bamboo)
+  * Agile methodologies
+
+Thanks & Regards,
+
+Shamshad Ahamad
+
+> P: +1 682-285-2473
+
+> E:shamshad.ahamad@imcsgroup.net
+
+> 9901 East Valley Ranch Parkway > Suite 3020 Irving, Texas – 75063
+
+> https://www.linkedin.com/in/shamshad-ahamad-39b3b8184/
+
+***
+
 ## Java Engineer/ Developer - San Bruno, CA/ Sunnyvale, CA
 `Date posted on this page: March 25, 2025`
 
