@@ -4,6 +4,46 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Technical Lead - New Castle, DE
+`Date posted on this page: March 28, 2025`
+
+Hello,
+
+Hope you are doing great.
+Please go through the Job description and do let me know if you are interested.
+ 
+Please attach your Updated Resume.
+
+* Job Title: Technical Lead
+* Location: New Castle, DE (Onsite)
+* Employment type: Contract position
+
+Job Description:
+
+  * Good Big Data resource with the below Skillset:
+  * Spark
+  * Scala
+  * Hive/HDFS/HQL
+  * Linux Based Hadoop Ecosystem (HDFS, Impala, Hive, HBase, etc.)
+  * Experience in Big data technologies , real time data processing platform(Spark Streaming) experience would be an advantage.
+  * Consistently demonstrates clear and concise written and verbal communication
+  * A history of delivering against agreed objectives
+  * Ability to multi-task and work under pressure
+  * Demonstrated problem solving and decision-making skills
+  * Excellent analytical and process-based skills, i.e. process flow diagrams, business modelling, and functional design.
+
+Thanks,
+
+Simran Priyadarshy
+
+> Direct:  732-743-7015 Ext :- 247
+
+> Email: simran.p@msrtechnologies.com /simran.p@i3infotek.com
+
+> www.i3infotek.com
+
+***
+
 ## AI ENGINEER - REMOTE
 `Date posted on this page: March 26, 2025`
 
