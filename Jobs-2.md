@@ -4,6 +4,97 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java FSD ( Backend Developer) with React - Austin, TX / Sunnyvale, CA
+`Date posted on this page: April 2, 2025`
+
+Hi,
+
+I hope you doing well. I wanted to reach out to you about an exciting job opportunity with one of our clients.
+
+* Job Title: Java FSD ( Backend Developer) with React
+* Location: Austin, TX and Sunnyvale, CA(Onsite)
+ 
+* Must have: Old LinkedIn minimum 5-6 years old
+ 
+* Technical Requirements:
+
+  * Java 11
+  * React
+  * Spring 4
+  * Spring Boot
+  * Spring Data
+  * Spring JDBC
+  * Spring JPA
+  * Advanced Java
+  * Full Stack Java
+
+Regards,
+
+Ritansh Rana | Sr. Recruiter
+
+> Email: ritansh@zenotis.com
+
+> https://www.linkedin.com/in/ritansh-rana-b60b821b4/
+
+> ZenOtis Group (Web | LinkedIn)
+
+> Staffing|Consulting|Outsourcing
+
+***
+
+## Lead Data Engineer - San Francisco, CA
+`Date posted on this page: April 2, 2025`
+
+* Job position: Lead Data Engineer
+* Company: Sephora
+* Duration: 12-24 month contract ongoing extension
+* Location: 1 day a week- San Francisco, Office, 94111
+* Project: Measure the effectiveness of personalization efforts on the website by analyzing analytics such as clicks and impressions.
+
+* Must Have Skills:
+  * Python and PySpark.
+  * Kafka and Kafka streams.
+  * MySQL and MySQL Heat.
+  * Azure Delta Lake.
+  * ETL processes.
+  * Kafka integrations using Spring Boot Java.
+  * Data streaming with Spark. 
+  * Preferred Skills:
+  * Experience with Delta Lake on Azure
+  * Tableau or similar data visualization tools
+  * Unity Catalog in Databricks
+  * Airflow for pipeline management
+  * Responsibilities
+  * Development Tasks:
+  * Collect metrics based on user interactions.
+  * Visualize data for business teams.
+  * Develop and redesign data pipelines using Kafka streams.
+  * Implement solutions using Spring Boot Java and Databricks Spark streaming.
+
+* Leadership Duties:
+
+  * Lead the measurement processes from requirements gathering to production delivery.
+  * Collaborate with other team leads, business partners, and product managers.
+  * Balance between hands-on engineering (50%) and team leadership (50%).
+
+Thanks & Regards,
+
+Ramya Sri | US IT Recruiter
+
+> Thoughtwave Software and Solutions
+
+> 314 N. Lake St, Suite 6, Aurora IL 60506
+
+> Desk:6303660074 EXTN: 131
+
+> Email:ramya@thoughtwavesoft.com
+
+> Website:www.thoughtwavesoft.com
+
+> Linkedin: https://www.linkedin.com/in/ramya-pasupuleti-3a7315260/
+
+***
+
 ## Technical Lead - New Castle, DE
 `Date posted on this page: March 28, 2025`
 
