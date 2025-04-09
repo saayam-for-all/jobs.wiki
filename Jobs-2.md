@@ -4,6 +4,143 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Backend Developer - Alpharetta, GA/ Menlo Park, CA
+`Date posted on this page: April 8, 2025`
+
+Hello,
+
+This is Rajesh Kumar from Pinnacle99Inc, I am reaching out regarding this job opportunity below. Please look at the job description below if you are still available in the job market, reply on the same email if you find it suitable for you.
+
+* Need java developer with
+  * Solid Node exp
+  * Springboot
+  * Java
+* Should be coming from the banking/financial industry.
+* locations: Alpharetta, GA AND Menlo Park, CA (need someone to work 3 days onsite/week at any of these two location).
+
+* Pure BACKEND Developer using Node.JS (with JavaScript and TypeScript programming) and core Java, Spring Boot
+* Hybrid work mode:  3 days in the office
+* Location:  Alpharetta, GA   (so look for local residents to Atlanta, GA) or  Menlo Park, CA (need to be local to CA)
+* Interview:  2 video interviews. The first is just talking about background the second round is 1.5 hours of coding with JavaScript
+
+* Having experience NodeJS Java Script and TypeScript and Java and Spring boot * Must have Financial Industry experience.
+* Good Communications skills * CICD and SLDC process
+* They are doing Unified Distilled Platforms – unified experience to merge all the applications together and build a new application.
+* This is all back-end work UDP and UP The “sell” is that they are going to combine all the applications to build a new platform
+
+* INTERIVEW PROCESS:
+
+  * 2 rounds – * with tech team on Video 30 min first round
+  * focusing on knowledge and experience * 2 nd round = purely coding program, they will send out a hacker rank with some number of tasks and they will do the coding 1-1/2 hour.
+  * Hacker Rank will be Java Script and Typescript * Hacker Rank will be on video and the team will walk thru with them  * Back end only – 70% Javascript or TypeScript and Node Js and 30% is Java Spring Boot
+  * You will need to be equally strong in Java spring / Typescript is priority 1 and Java with Spring is priority 2 <-- Equally strong.
+  * You will be writing APIs in NodeJs application server * Programming Javascript and Typescript. Node Js is an application server * Java is programming and Spring boot is the application server * Express Js. Is important too.
+  * Financial industry is strong plus, but not mandatory. But will look at people from big enterprise companies this is more important technology 
+
+* TITLE: (Full Stack Application Development) Java Spring Boot Developer with Spring / Kafka Active MQ with UI technologies (JavaScript, Typescript, etc)
+
+* Wealth Management Technology * Position Details * The candidate will work as a member of application development team responsible for project delivery in Electronic Trading technology.
+* This team build and support APIs for client applications.
+* This role provides an exciting opportunity for motivated individuals in application development.
+* Required Skills RECRUITERS MUST RUN BOTH CHECKLISTs, KEYWORDS UNDERLINED
+* 7-15 years of experience primarily with d esigning and building large-scale systems with relevant architecture and design experience.
+* Experience designing and building applications, taking into consideration performance, usability, user experience, and security.
+* Excellent programming skills in JAVA, SPRING BOOT, KAFKA, ACTIVEMQ - 30% THEY ARE USING Kafka and active MQ both
+* Excellent knowledge in AWS, AZURE, KUBERNETES, DOCKER * * Excellent programming skills in TypeScript, Java Script, Java, EXPRESS JS, NODE JS - 70%
+* Good to have knowledge in MySQL, NOSQL, MONGO, CASSANDRA etc.
+* Experience in GIT and Bitbucket.
+* Self-motivated and flexible, with an ability to work both independently as well as part of a team.
+* Excellent analytical, troubleshooting and problem-solving skills, with out-of-the-box thinking.
+* Excellent verbal and written communication skills with ability to explain ideas very clearly.
+* BS/MS degree in Computer Science or equivalent. * Desired Skills
+* Understanding of build services using NODEJS, JAVA, TYPE SCRIPT, JAVA, SPRING BOOT. * Background in financial technology and data
+
+Thanks and Regards,
+
+Rajesh Kumar Sah| Sr. Recruiter
+
+> Pinnacle99 INC  Direct: 609-644-4915 ext. 113
+
+> Email: Rajeshk@pinnacle99inc.com
+
+***
+
+## AI Java Developer - Remote
+`Date posted on this page: April 8, 2025`
+
+Hi,
+Hope this email finds you well.
+
+I am reaching out to discuss a potential opportunity that aligns with your experience. We are currently seeking a talented individual for the AI Java Developer Role.
+
+To proceed with exploring this opportunity, I kindly request your updated resume along with the details below:
+
+* Required Details:
+
+  * Work Authorization and Expiry (If any)
+  * Current Location
+  * LinkedIn Profile URL
+  * Reason for job change/Are you currently on Project?
+
+Complete JD:
+
+* Job Title: AI Java Developer
+* Location: Remote
+* Client: Confidential
+* Type of Hire: 6 months, potential to extend or FTE
+* Pay Rate: $50/hour on W2
+
+* Interview Process: 1st round 30-minute initial interview with short coding interview 2nd round 1-hour deep dive interview then technical screening May do a 3rd round screening/coding exercise
+
+* About the Role:
+
+  * We’re seeking a highly skilled AI Java Developer with expertise in building AI driven applications using vector databases, AI services, and ETL data pipelines, and other modern frameworks. You’ll play a key role in building highly performant, analytics-driven, and visualization-focused applications that empower decision-makers with actionable insights.
+
+* Key Responsibilities:
+
+  * Design, develop, and maintain AI-driven applications and services using Java. 
+  * Implement and manage vector databases to support AI models and data retrieval. 
+  * Develop search capabilities and data orchestration using vector databases. 
+  * Develop and optimize ETL (Extract, Transform, Load) data pipelines to ensure efficient data processing and integration. 
+  * Collaborate with data scientists to integrate AI models into production environments. 
+  * Collaborate with cross-functional teams to understand and implement complex product requirements. 
+  * Ensure the scalability, performance, and reliability of AI services and applications. 
+  * Implement data preprocessing and feature engineering techniques to enhance model performance. 
+  * Monitor and troubleshoot AI systems to ensure optimal performance and accuracy. 
+  * Stay up to date with the latest advancements in AI, machine learning, and data engineering technologies. 
+  * Responsible for reporting progress against schedule for all assigned tasks on a regular basis.  
+
+* Required Qualifications:
+
+  * Bachelor’s degree in computer science or related degree
+  * 5+ years of Java (preferred) or Python, with a focus on AI and data engineering projects.
+  * Prefer experience with Java (11+) and Spring Boot 3+ and Spring AI framework
+  * Experience in designing and working with SQL (SQL Server, MySQL) & NoSQL Databases (Mongo DB, Elasticsearch).
+  * Experience in building vector databases (Azure AI Service, Elasticsearch, Neo4J)
+  * Experience with RAG retrieval methods and best practices.
+  * Experience in designing and implementing AI ETL data pipelines
+  * Strong understanding of data structures, algorithms, and software design principles.
+  * Expertise with developing testing automation including unit and integration testing using frameworks and tools such as JUnit, Mockito and Postman, SOAP UI
+  * Expertise with development and build tools such as Gradle (preferred) or Maven and Git
+  * Experience with version control systems like Git, DevOps practices and CI/CD pipelines
+  * Strong background with Linux operating systems
+  * Experience with Docker building images and Kubernetes deployments, services, ingress, config maps and secrets
+  * Experience with Cloud providers Microsoft Azure or AWS
+  * Knowledge of cybersecurity best practices
+  * Excellent problem-solving skills and attention to detail
+  * Familiarity with Agile development methodologies
+  * Strong communication and teamwork abilities
+
+Kind Regards,
+
+Vaibhav Kumar | Technical Recruiter
+
+> 1Point System LLC, 115 Stone Village Drive, Suite C, Fort Mill, SC, 29708
+
+> Vaibhav.k@1pointsys.com
+
+***
+
 ## Java FSD ( Backend Developer) with React - Austin, TX / Sunnyvale, CA
 `Date posted on this page: April 2, 2025`
 
