@@ -4,6 +4,172 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Software Engineer (Mobile Development) - Remote
+`Date posted on this page: April 9, 2025`
+
+Hello,
+ 
+My name is Monu Singh and I am a Staffing Specialist at 1 Point System LLC. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+To proceed with exploring this potential fit, I kindly request your updated resume for review.
+
+* Job Title: Software Engineer (Mobile Development)
+* Location: 100% Remote
+* Pay Rate: 8/hr. On W2
+* Location: Remote, preference is EST or CST to align with Team. If Mountain or West Coast, the expectation is that they work EST hours.
+ 
+* Top 3 must have skills:
+
+  * React Native/React JS Development – Designing and maintaining mobile applications.
+  * Experience with .NET or Java Backends – Working with backend technologies to support mobile and web applications.
+  * API Design and Microservices – Developing scalable, secure APIs and working with microservices architecture.
+
+* Job Description:
+
+  * As a Senior Software Engineer, you will play a crucial role in designing, developing, and maintaining our mobile applications and web services.
+  * You will work closely with cross-functional teams to ensure the successful delivery of high-quality software products.
+
+* Key Responsibilities:
+
+  * Design, develop, and maintain mobile apps using React Native and React JS.
+  * Manage the full software development lifecycle, including release management.
+  * Develop and maintain RESTful services for mobile and web apps.
+  * Collaborate with cross-functional teams to deliver high-quality solutions.
+  * Ensure app scalability, performance, and security.
+  * Experience working with .NET or Java backends.
+  * Mentor junior engineers and promote continuous learning.
+  * Experience with API design, database management, and microservices.
+  * Hands-on experience with Electron for cross-platform desktop apps using web technologies.
+
+* Qualifications:
+
+  * Bachelor's or Master's degree in Computer Science, Engineering, or a related field.
+  * 10+ years of experience in software development, with a strong focus on mobile development.
+  * Proficiency in React Native and React JS.
+  * Extensive experience with RESTful services and API design.
+  * Strong understanding of cloud platforms and services (e.g., AWS, Azure, Google Cloud).
+  * Proven experience in release management and the software development lifecycle.
+  * Excellent problem-solving skills and attention to detail.
+  * Strong communication and collaboration skills.
+
+* Preferred Qualifications:
+
+  * Experience with CI/CD pipelines and automated testing.
+  * Knowledge of containerization technologies (e.g., Docker, Kubernetes).
+  * Familiarity with Agile development methodologies.
+
+Thanks and Regards,
+
+Monu Singh Chauhan | 1Point System LLC Technical Recruiter
+
+> monu.singh@1pointsys.com
+
+> LinkedIn: linkedin.com/in/monu-singh-chauhan-610857204
+
+> 115 Stone Village Drive • Suite C • Fort Mill, SC • 29708
+
+***
+
+## Full Stack Java Developer - Pleasanton CA
+`Date posted on this page: April 9, 2025`
+ 
+Hello,
+
+* Job position: Full Stack Java Developer (Java / Angular)
+* Place: Pleasanton, CA- Hybrid
+* Client: DXC
+
+* Need H1B Visa Holder 
+
+* We seek a highly motivated professional with extensive hands-on Java development experience and well-developed organizational, analytical, and problem-solving skills.
+
+* Profile:
+
+  * BS/MS in Computer Science or related fields with at least 8+ years of professional experience developing and maintaining high-performing Java applications.
+  * Excellent design and programming skills with expertise in Java.
+  * Experience in Microservices and knowledge of container orchestration tools such as Docker and Kubernetes (K8s) is a plus.
+  * Expertise in Microservice / SOA-based architecture and service integration.
+  * Expertise in designing & developing UI web applications using Angular, TypeScript, and client-side MV* frameworks.
+  * Experience with relational database design and development with MS SQL Server is a plus.
+  * Ability to understand token-based security and implement it using OAuth2.
+  * Experience in converting monolithic applications into container-based services.
+  * Strong expertise in version control tools like Git.
+  * Experience in working with CI/CD framework is a plus.
+  * Knowledgeable in Unix, Linux, Unix or Linux shell scripting, Windows PowerShell scripting.
+  * Analytical mindset with strong problem-solving skills, excellent written and verbal communication.
+  * Multitasking skills with the ability to prioritize projects under pressure.
+  * Very strong documentation skills are a must.
+
+* Responsibilities:
+
+  * Design, develop, implement & support web applications & other technology solutions.
+  * Work with infrastructure and support teams to achieve smooth handoff of responsibility running production system.
+  * Adhere to development and security standards.
+  * Able to work equally well independently or as part of a team.
+  * Should be able to design and develop the UML diagrams from the existing code base
+
+* Education:
+
+  * BS or equivalent in engineering or related technical area.
+  * Master’s degree preferred.
+
+Thanks & Regards,
+
+Kiran Bingi | Talent Acquisition Lead
+
+> 609-755-4820 Ext 9029
+
+> bkiran@futransolutions.com
+
+> 1235 US Highway 1 STE 2100, Edison, NJ, 08837,United States
+
+***
+
+## Senior Full Stack Engineer - Remote
+`Date posted on this page: April 9, 2025`
+
+Hello,  
+
+My name is Ankit, working as an Assistant Manager at ASK Consulting. Our Client is looking for the below-mentioned position.
+
+* Title: Senior Full Stack Engineer
+* Location: Remote
+* Duration: 3-6 months 
+* Pay Rate: 0/hr
+
+* Position Summary:
+
+* Job Description: 
+
+  * The client is looking for a Senior Full Stack Engineer for a 3 to 6 month contract to support mobile and web development efforts.
+  * This role requires deep expertise in React, React Native, and GoLang, with a focus on delivering high-quality, customer-facing applications.
+  * You'll operate in a Kanban environment and collaborate with cross-functional teams to ship meaningful product improvements.
+
+* Responsibilities:
+
+  * Deliver full stack solutions across web and mobile platforms supporting applications Design and implement scalable, maintainable, and well-tested features Partner with product and design to define and execute technical solutions Lead code reviews and uphold engineering best practices Own technical documentation and reduce tech debt Quickly triage and resolve production issues
+  * Optionally leverage GenAI tools to accelerate development Apply software development best practices including coding standards, peer reviews, source control, CI/CD processes, testing, and operational readiness
+
+* Requirements:
+
+  * 7 to 10 years of professional software development experience
+
+* Proficient:
+
+  * React, React Native, GoLang Familiar: AWS, GitLab Pipelines, DevOps best practices Comfortable working in a fast-paced Kanban environment Strong communicator with the ability to work across teams Solid understanding of software architecture and development fundamentals Relevant Computer Science or IT-related qualifications
+
+Regards,
+
+Ankit Singla | Associate Client Service Manager
+
+> Askconsulting.com
+
+> ankits@askconsulting.com
+
+> (678) 730-2433
+
+***
+
 ## Backend Developer - Alpharetta, GA/ Menlo Park, CA
 `Date posted on this page: April 8, 2025`
 
