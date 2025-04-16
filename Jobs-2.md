@@ -4,6 +4,184 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## DevOps Engineers - Remote
+`Date posted on this page: April 15, 2025`
+
+Hello,
+
+My name is Anusha Chennamraju and I am a Staffing Specialist at Tekgence Private Ltd. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job title: DevOps Engineers
+* Location: Remote
+* Minimum 3-5+ years of experience with a mix of a software engineering and DevOps background
+
+* Requirements:
+
+  * Minimum of 3-5+ years of experience coding with Python or .Go Combination
+  * Minimum of 2-3+ years of experience working with AWS
+  * Minimum of 2-3+ years of experience working with Kubernetes
+  * Must be proficient with coding regardless of background
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+ 
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references)
+
+Warm Regards.
+
+Anusha Chennamraju | Tekgence Inc | Technical Recruiter- Talent Acquisition
+
+> Office: 4694215940*206
+
+> Fax: 469-533- 5954
+
+> www.tekgence.com
+
+> Anusha.c@tekgence.com
+
+> linkedin.com/in/anusha-chennamraju-39b295242 6655 Deseo Dr • Suite 104 • Irving, TX • 75039
+
+***
+
+## Backend Java Developer - Sunnyvale, CA
+`Date posted on this page: April 15, 2025`
+
+Hello,
+
+ 
+My name is Arjun Mishra and I am a Staffing Specialist at Caspex Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job Title: Backend Java Developer
+* Location: Sunnyvale, CA
+* Job Title: Backend Engineer * Duration- 6-12+ months
+
+* Requirements:
+
+  * Top-notch programming skills, with an interest in functional programming languages.
+  * Solid Coding skills in Java/J2EE technologies with Spring Boot experience
+  * Solid understanding of designing, developing and supporting large scale, cloud based distributed systems.
+  * Experience with REST based API Development
+  * SOA Architecture experience is needed to develop scalable APIs
+  * Exposure to event based and asynchronous processing (preferred kafka).
+  * Strong operational excellence and testing skills.
+  * Someone who values automation. We don’t like solving the same problem manually over and over.
+  * Experience working with distributed nosql databases (Cassanda/cosmos )
+  * Candidate should be able to work from Sunnyvale office on designated days in a week.
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+> Arjun Mishra
+
+> arjunm@caspex.com
+
+***
+
+## Machine Learning Algorithm Developer - Santa Clara, CA/ Hillsboro, OR/ TX/ AZ
+`Date posted on this page: April 15, 2025`
+
+Hi,
+
+Hope you’re doing well.
+
+My name is, and I am a Technical Recruiter from Empower Professionals Inc. We are sourcing for a “Machine Learning Algorithm Developer” role located at “Santa Clara, CA, Hillsboro, OR, TX, AZ” and it’s a long-term contract with possible extensions.
+ 
+If you have any suitable profiles, please share their updated resumes with the candidate’s location, work authorization and expected rate so that we can proceed.
+
+* Role: Machine Learning Algorithm Developer
+* Location: Santa Clara, CA, Hillsboro, OR, TX, AZ
+* Duration: 12+ Months
+
+* Job description:
+
+  * We are seeking a talented and innovative Machine Learning Algorithm Developer to design, develop, and optimize ML algorithms for real-world applications.
+  * In this role, you will work closely with data scientists, software engineers, and product teams to build scalable and efficient machine-learning models that power intelligent systems and drive data-driven decision-making.
+  * Design and implement machine learning and deep learning algorithms tailored to specific business problems
+  * Develop scalable models using frameworks such as TensorFlow, PyTorch, scikit-learn, or similar
+  * Collaborate with data engineers to preprocess, clean, and transform large datasets for model training and evaluation
+  * Research and prototype new algorithms, especially in areas such as NLP, computer vision, time series analysis, or recommendation systems
+  * Conduct A/B testing, model validation, and performance tuning to ensure optimal deployment in production environments
+  * Strong programming skills in Python, and familiarity with ML libraries (e.g., TensorFlow, Keras, PyTorch, XGBoost)
+  * Solid understanding of supervised and unsupervised learning techniques
+  * Experience with algorithms related to classification, regression, clustering, optimization, and/or reinforcement learning
+  * Knowledge of data structures, algorithmic complexity, and software engineering best practices
+
+Thanks
+
+Chandan,
+
+Manager | Empower Professionals
+
+> chandan@empowerprofessionals.com |  Phone: 732-356-8008 x 321 | Fax: 732-356-8009
+
+> 100 Franklin Square Drive – Suite 104 | Somerset, NJ 08873
+
+> www.empowerprofessionals.com
+
+***
+
+## Java Developer - Boston, MA or Jersey City, NJ
+`Date posted on this page: April 15, 2025`
+
+Hello,
+
+ 
+* Our Direct Client has an urgent opening Java Developer for their Long-term Project in Boston, MA or Jersey City, NJ (Hybrid)
+Please review the details & share your updated resume along with your contact details, expected bill rate & date of availability. If you are not interested in this position, please let me know if you have any friends who would be interested.....
+
+Here are the job details:
+
+* Role: Java Developer
+* Location: Boston, MA or Jersey City, NJ (Hybrid)
+* Duration: 12+ Months
+
+* Job Description:
+
+  * 10+ years of Java development with deep understanding of core Java, and standard frameworks such as Spring
+  * Strong full stack java developer experience with technologies like java, relational databases, including RESTful Webservices, Spring Boot, etc.
+  * Experience with RESTful API development, integrating with external services and databases.
+  * Strong knowledge of SQL and experience working with large data volumes
+  * Hands-on experience coding and building enterprise level applications.
+  * Experience with CI/CD practices including automated unit/integration/regression tests, Jenkins, Maven, etc.
+  * Good hands-on experience in Shell scripting.
+  * Strong understanding of agile development methodologies.
+  * The candidate is expected to have a strong knowledge of design patterns with excellent problem-solving skills and best practices for building scalable and maintainable code.
+  * Strong understanding of software engineering principles and design patterns.
+  * Experience with AWS is a big plus.
+  * Working experience in Snowflake is a plus.
+  * Eagerness and willingness to learn new technologies.
+  * Good communication skills
+
+Warm Regards,
+
+Manesh Jha
+
+> FSTONE Technologies
+
+> 2003 S Easton Rd, Suite 308, Doylestown, PA | 18901 | > Phone # (732) 328-2285 || Fax: (732) 398-0506
+
+> Email ID # manesh@fstonetechnologies.com
+
+> LinkedIn Id # https://www.linkedin.com/in/manesh-jha-714271a9/
+
+> www.fstonetechnologies.com |www.hirees.com
+
+***
+
 ## Software Engineer (Mobile Development) - Remote
 `Date posted on this page: April 9, 2025`
 
