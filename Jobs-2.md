@@ -4,6 +4,157 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java Technical Lead - San Diego, CA
+`Date posted on this page: April 16, 2025`
+
+Hi,
+
+Please share your interest and resume at satyaprakash@centraprise.com.
+
+* Job title: Java Technical Lead
+* Job type: Fulltime (Permanent)   
+* Location: San Diego, CA- Complete Onsite
+
+> Note: We are looking for USC, GC, GC EAD, H1-B Transfer.
+
+* Job Description:
+
+  * Leadership – 50%
+  * Lead the design, development, and maintenance of web applications, ensuring alignment with organizational objectives and customer needs.
+  * Provide hands-on technical leadership to the development team, including code reviews, architecture guidance, triage and problem-solving.
+  * Mentor and guide team members to deliver high-quality, scalable, and reliable software.
+  * Implement and enforce best practices for security, performance, and code quality.
+  * Proactive ownership, assignment and delegation of critical and time-sensitive delivery of issue resolution and project tasks throughout the agile delivery life cycle.
+  * Highly experienced with Customer-First focus when collaboration with commercial and business operation teams.
+  * Advanced level experience with microservices architectures, development frameworks, internal and external 3rd party API integrations with Cloud-based SAAS technologies
+
+  * Application Performance & Security – 30%
+  * Monitor and optimize application performance, ensuring applications are running efficiently and reliably.
+  * Conduct regular security assessments and performance checks to identify and resolve potential issues.
+  * Oversee the application lifecycle, ensuring timely updates, releases, and enhancements.
+Innovation, Collaboration and Continuous Improvement– 20%
+  * Stay current with emerging technologies and industry trends, integrating relevant advancements into the development process.
+  * Collaborate with cross-functional teams, including product managers and designers, to deliver solutions that meet customer needs.
+  * Enhance the application development process and drive innovation within the team.
+
+* Required / Desired Knowledge, Experiences, and Skills:
+
+* Technical Expertise:
+
+  * Strong hands-on experience with Java development (JDK 1.7 and 1.8), including Java frameworks.
+  * Extensive experience with AWS native services including EC2, API Gateway, S3, SQS, SNS, ECS, CloudWatch, and Docker.
+  * Proven experience with event-driven architectures and managing applications that rely on such paradigms.
+  * Expertise in code repository management, including merging and unmerging with Git or Bitbucket, and managing code versions effectively.
+  * Strong experience with third-party collaboration and communication, ensuring seamless integration and coordination with external partners.
+  * Proficient in container management with Kubernetes, EKS, or similar frameworks, including cluster management.
+  * Extensive DevOps CI/CD experience, including hands-on with CI/CD pipelines and tools like Jenkins and Nexus Repository Manager.
+  * Strong troubleshooting and analysis skills, with a demonstrated ability to diagnose and resolve complex issues.
+  * Experience with local setup and debugging, ensuring efficient development environments and resolving issues swiftly.
+
+* Methodologies and Practices:
+
+  * Experience with Agile methodology.
+  * Excellent communication and client interpersonal skills.
+  * Experience with Atlassian apps (Jira, Bitbucket, Confluence) and IDEs such as IntelliJ.
+  * Experience with monitoring tools like Datadog.
+
+* Additional Experience:
+
+  * Core Java knowledge and experience with Hibernate, JPA.
+  * Experience with the insurance domain (optional).
+  * Basic knowledge of Python is a plus.
+  * Insurance policy lifecycle expertise includes understanding the end-to-end process of policy issuance, processing, and compliance.
+  * Payment experience covers integrating payment gateways and adhering to security standards to ensure secure transaction handling.
+
+* Specific to WSI Tower:
+
+  * In-depth knowledge of frameworks such as Struts / Spring (Core, IOC, MVC, DAO, ORM modules) and JSP
+  * Struts Framework:
+  * Expertise in Struts architecture, Action classes, and Form beans.
+  * Proficiency in configuring struts-config.xml and implementing the validation framework.
+  * Spring Framework:
+  * Deep understanding of Spring Core (DI, IoC), AOP, and MVC.
+  * Experience with DAO support for data access and ORM modules like Hibernate or JPA.
+  * JavaServer Pages (JSP):
+  * Proficient in JSP syntax, tag libraries (JSTL), and integrating JSP with servlets.
+  * Skilled in error handling and optimizing JSP performance.
+
+* Specific to GCP/MOR Tower:
+* Strong experience with AWS services and Docker
+  * Amazon S3: Configuring buckets, managing data, and setting security policies.
+  * Amazon EC2: Launching, configuring instances, and managing auto-scaling and load balancing.
+  * Amazon SQS: Setting up and managing queues for asynchronous processing.
+  * Amazon SNS: Configuring topics and subscriptions for notifications and messages.
+  * Amazon ECS: Deploying and managing containerized apps with task definitions and services.
+  * Amazon Fargate: Using Fargate for serverless container deployments.
+  * Amazon DynamoDB: Managing NoSQL databases, including table creation and querying.
+  * Amazon CloudWatch: Monitoring resources with metrics, alarms, and logs.
+  * AWS Lambda: Creating serverless functions and managing triggers.
+  * Amazon API Gateway: Designing and deploying APIs, managing keys, and security.
+  * Docker:Creating and managing containers, using Docker Compose and orchestration tools.
+ 
+* Core Java knowledge and understanding of the Spring Framework
+  * Core Java: Strong grasp of OOP principles, collections, exception handling, and concurrency.
+  * Spring Framework: Understanding of Dependency Injection, Spring MVC, and Spring Boot for application development.
+
+* Specific to TIPS Tower:
+  * Hands-on experience with thick client applications includes expertise in creating and managing UIs using Java Swing components, handling events, and optimizing performance. This also covers understanding Java applets, including their lifecycle methods and integration with web pages.
+  * Strong SQL skills and core Java knowledge involve proficiency in writing complex SQL queries, designing and optimizing databases, and a solid understanding of core Java fundamentals such as concurrency and I/O handling.
+  * Event-driven architecture knowledge encompasses familiarity with event-driven design patterns and experience using message brokers for managing events and decoupling components.
+  * AWS services and integration experience includes working with services like S3, RDS, Lambda, and CloudFormation, along with implementing security practices and CI/CD pipelines using AWS CodePipeline.
+  * Java Batch skills involve using batch processing frameworks to manage large-scale jobs effectively, including job configuration and error handling.
+
+Thanks & Regards,
+
+Satya Prakash P | Technical Recruiter
+
+> Centraprise Corp | 3 Ethel Rd, # 304 Edison, New Jersey – 08817
+
+> Desk: +1 (469)-491-1912, Ext : 419
+
+> Email: [satyaprakash@centraprise.com](mailto:satyaprakash@centraprise.com)
+
+> [www.centraprise.com](http://www.centraprise.com/) (E-Verify)
+
+***
+
+## Full Stack Developer - Palo Alto, CA
+`Date posted on this page: April 16, 2025`
+
+Greetings,
+
+My name is Rajat Sharma from Compunnel Inc. Please review the job description below. If you are interested in this position, please forward your update resume for immediate consideration.
+
+* Title: Full Stack Developer
+* Location: Palo Alto, CA (5 days a week onsite)
+* Duration: Contract
+
+* JOB DESCRIPTION:
+ 
+  * Need good hands-on full-stack developers with strong UI (React), Java along with AWS experience. Interview on weekend.
+
+> Note : 1st round video call, Final Round Face to Face
+
+* Job Description:
+
+  * We are looking for a talented Full Stack Developer to join our dynamic development team. The ideal candidate will have strong experience with both front-end and back-end technologies, particularly in Java, React, and AWS.
+  * Strong knowledge of Java and related frameworks (Spring Boot, Hibernate, etc.).
+  * Proficiency in building dynamic, responsive user interfaces using React.js and related front-end technologies.
+  * Hands-on experience with AWS services (EC2, S3, RDS, Lambda, API Gateway, CloudFormation, etc.).
+  * Solid understanding of HTML, CSS, JavaScript, and front-end build tools (Webpack, Babel, etc.).
+  * Experience with server-side technologies, including Java-based frameworks (Spring, Spring Boot) and building RESTful APIs.
+  * Strong experience with relational databases (MySQL, PostgreSQL) and NoSQL databases (DynamoDB, MongoDB).
+  * Familiarity with testing frameworks (JUnit, Jest, Cypress, etc.) and test-driven development (TDD).
+  * Knowledge of CI/CD pipelines and tools (Jenkins, GitLab CI, AWS CodePipeline)
+
+Thanks,
+
+Raj Sharma
+
+[raj.sharma@compunnel.com](mailto:raj.sharma@compunnel.com)
+
+***
+
 ## DevOps Engineers - Remote
 `Date posted on this page: April 15, 2025`
 
