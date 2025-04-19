@@ -4,6 +4,186 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Principal Java Engineer with GenAI- Charlotte, NC
+`Date posted on this page: April 18, 2025`
+
+Hi,
+
+My name is Cody Hawk and I'm a Sr. Recruiter with NTT DATA Services. We are currently seeking a Principal Java Engineer with GenAI for one of our clients. Please see the job details below and if you are available and interested feel free to contact me anytime.
+
+* Title: Principal Java Engineer with GenAI
+* Location: Charlotte, NC (hybrid)
+* Duration: 12+ months  
+
+* Job Description:
+
+* Job Duties and Responsibilities:
+
+  * Lead the design of scalable, resilient, and secure microservices architectures, event-driven systems, and cloud-native applications.
+  * Improve system performance, reliability, and scalability through profiling and tuning techniques.
+  * Work closely with engineering teams, product managers, and business stakeholders while mentoring junior developers.
+  * Ensure adherence to security best practices, compliance standards, and industry regulations.
+  * Stay updated on Java ecosystem advancements and recommend improvements.
+  * 10-15+ years of experience in Java software development, with 5+ years in technical leadership roles.
+  * Hands-on experience with microservices architecture, event-driven systems (Kafka, RabbitMQ), and API gateways.
+  * Strong knowledge of SQL (PostgreSQL, MySQL) and NoSQL (MongoDB, Cassandra) databases.
+  * Experience with conversational agents such as Google Dialog Flow, Haptix.ai, Kore.ai or Amazon Lex is preferred.
+  * Understanding of generative models such as GANs, VAEs, or autoregressive models.
+  * Excellent problem-solving skills and ability to work in an agile environment.
+
+* Basic Qualifications:
+
+  * 7+ years of expertise in in Java 11+, Spring Boot, Spring Cloud, and RESTful services.
+  * 5+ years of experience in Microservices
+
+Thanks,
+
+Cody Hawk | Technical Recruiter, Intra-Company Staffing Team
+
+> cody.hawk@nttdata.com | o. (469) 682-7570 | nttdataservices.com | @nttdataservices
+
+> NTT DATA Americas Inc.
+
+> 7950 Legacy Dr., Plano, TX 75024
+
+> Consulting | Industry Solutions | Digital | Cloud | Application, Infrastructure & BPO Services
+
+***
+
+## Java Microservices, Kafka , Mongodb Developer - Charlotte, NC/ Minneapolis, MN/ SFO, CA
+`Date posted on this page: April 18, 2025`
+
+Hi,
+
+Hope you are doing well.
+Please let me know if you are interested in below opportunity.
+
+* Role: Java Microservices, Kafka , Mongodb Developer
+* Location: Charlotte, NC or Minneapolis, MN or SFO, CA
+
+* JD:
+
+* Skill Overview:
+
+  * As a Java Microservices Developer, you will be developing, maintaining microservice-based architectures.
+  * You will work with cutting-edge technologies to build scalable, high-performance applications.
+  * The ideal candidate will have hands-on experience with Java 17, Collections, RESTful APIs, Kafka, MongoDB, Spring WebFlux, JUnit5, agile environment.
+
+* Responsibilities:
+
+  * Design, develop, and maintain Java-based microservices using Spring Boot and Spring WebFlux.
+  * Integrate real-time messaging and data streaming solutions using Apache Kafka.
+  * Develop and manage MongoDB-based databases and ensure high availability, scalability, and performance.
+  * Write unit and integration tests using JUnit5 to ensure code quality and reliability.
+  * Collaborate with cross-functional teams to define and implement RESTful APIs.
+  * Participate in code reviews and provide constructive feedback.
+  * Troubleshoot and resolve application performance issues and bugs.
+  * Optimize microservices for scalability and fault tolerance.
+  * Ensure that applications adhere to security and compliance standards.
+  * Contribute to the design and architecture of high-performing and scalable systems.
+  * Stay up-to-date with emerging technologies and industry trends.
+
+* Required Skills and Qualifications:
+
+  * Strong experience with Java and building RESTFul APIs, microservices using Spring Boot.
+  * Hands-on experience with Spring WebFlux for reactive programming.
+  * Proficient in Apache Kafka for messaging and event streaming.
+  * Solid experience working with MongoDB, including database design and performance optimization.
+  * Strong understanding of RESTful API development and design.
+  * Proficient in writing unit tests and integration tests with JUnit5.
+  * Experience with version control tools like Git.
+  * Understanding of agile methodologies and experience working in an agile team.
+  * Excellent communication and collaboration skills.
+
+* Preferred / Good to have Qualifications:
+
+  * Experience with cloud platforms (Azure, Google Cloud).
+  * Knowledge of reactive systems and distributed architectures.
+  * Sound working experience with other Java frameworks such as Spring Cloud or Spring Security.
+  * Experience with logging tools such as Splunk, Elastic Search.
+  * Experience with CI/CD pipelines and DevOps tools.
+
+Thanks,
+
+Abhishek Kumar Sharma | Technical Recruiter
+
+> m: +1 (669) 842-1978
+
+> w: www.e-solutionsinc.com
+
+> e: abhishek.kumar@e-solutionsinc.com
+
+***
+
+## Java Backend Developer, Remote
+`Date posted on this page: April 18, 2025`
+
+Hi,
+
+Hope you are doing good.
+
+This is  David from  Eros Technologies. I have some urgent requirements with one of my client. Please go through the Job Description and let me know your interest. In case you are not interested, it will be nice to let your friends/colleagues know of this position who may be a potential. Please share me your updated Resume ASAP.
+
+* Title: Java Backend Developer
+* Location: US Remote (PST Time Zone)
+* Duration: Full Time
+
+* Job Description:
+
+  * We are seeking a Senior Software Engineer to play a pivotal role in our Money product architecture transformation. This includes evolving our banking core, implementing enhanced account structures, and preparing for new financial products like CDs.
+  * You will be responsible for maturing central member-facing services, focusing on entitlements, permissions, and data management to support integrated product offerings.
+  * You’ll work in a highly collaborative environment, where planning and execution require a unified, cross-functional approach due to the complexity and interdependencies of these initiatives. As a Senior Software Engineer, you’ll engage with stakeholders, architect solutions, develop features, and continuously improve our systems.
+  * We seek a candidate who is forward-thinking, hands-on, and has a strong sense of ownership. If you thrive in a fast-paced environment, enjoy mentoring, and are passionate about building scalable and mission-critical financial systems, we’d love to hear from you.
+
+* What You’ll Do:
+
+  * Lead the development and testing of key systems and services.
+  * Design and shape the technical architecture of our evolving banking core.
+  * Translate product requirements into user stories and scalable technical solutions.
+  * Develop and maintain highly available, scalable services in a production environment.
+  * Mentor and support other engineers, fostering a strong technical culture.
+  * Identify and propose new initiatives and technologies to enhance the product ecosystem.
+  * Collaborate with cross-functional teams including Product, Design, and Engineering.
+  * Support live services and participate in periodic on-call rotations.
+
+* What You’ll Need:
+
+  * Bachelor’s Degree in Computer Science or a related field.
+  * 7+ years of software development experience, ideally on a modern tech stack.
+  * Strong backend development experience with Java or Scala (2+ years minimum; Kotlin preferred).
+  * Experience with relational databases and ORMs (PostgreSQL preferred).
+  * Expertise in microservices or service-oriented architecture (SOA).
+  * Hands-on experience in cloud-native environments, preferably Kubernetes.
+  * Ability to work in a collaborative coding environment, engaging in code reviews, pull request management, and design discussions.
+  * A problem-solving mindset, prioritizing impactful features over perfect code.
+  * Proactive ownership, driving projects from inception to completion.
+
+* Nice to Have:
+
+  * Interest in personal finance and fintech innovations.
+  * Experience scaling highly available, mission-critical systems.
+  * Full-stack development experience, including:
+  * Backend systems: Kafka, Docker, POSIX.
+  * Databases: PostgreSQL.
+  * Frontend: JavaScript/TypeScript, React.
+  * Previous experience in fintech or financial services.
+
+Thanks & Regard
+
+David
+
+> Eros Technologies Inc.
+
+> Email-: david@erostechnologies.com
+
+> Ph-: : (408) 459-7172
+
+> 530 Lytton Avenue 2nd Floor-#120 Palo Alto, California 94301
+
+> https://www.erostechnologies.com
+
+***
+
 ## Java Technical Lead - San Diego, CA
 `Date posted on this page: April 16, 2025`
 
