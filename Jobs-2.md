@@ -4,6 +4,59 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java Full Stack React JS Developer - Remote
+`Date posted on this page: April 21, 2025`
+
+Hi,
+
+I hope this email finds you well.  My name is Shubham, and I am a Technical Recruiter from Empower Professionals Inc. We are sourcing “Java Full Stack React JS Developer” role with one of our clients at location “Chicago IL (Hybrid 3 days)” Please let me know if you are available in the job market and interested in this role (see the job description below) - if so, we can connect and speak further.
+
+Please share your updated resume with the current location and work authorization.
+
+* Role: Java Full Stack React JS Developer
+* Location: Remote
+* Duration: 12 Months
+* Must have- Recent hands-on experience with Oracle Fusion Cloud for around 5 years.
+
+* Job Description:
+
+  * We are seeking a highly skilled Java Full Stack React JS, Unix and Oracle Fusion Cloud Developer with 10 years of experience to join our dynamic team. Tech 
+
+* Skills:
+
+  * React JS, Spring boot, Spring boot REST API, Spring batch, Spring Data JPA, Node JS, SQL, Oracle DB, JUNIT5
+  * Unix Scripting, Windows batch Scripting, CyberArk AIM, Gradle, Docker, Jenkins, SonaQube, Nexus IQ, Trident, OCP
+  * Oracle Fusion Cloud (OIC, Procurement, Accounting Hub, Contracts, Cash Management, Fixed Assets)
+  * Development & Deployment: Design, develop, deploy, and test Java-based solutions using REST APIs, ReactJS, JPA, JavaEE, Spring/Spring Boot (Core, MVC), and Hibernate.
+  * Maintenance: Maintain and update all existing Spring Boot applications.
+  * Web Services: Provide expertise in REST and SOAP web services.
+  * Languages & Frameworks: Proficient in Java, Spring/Spring Boot, ReactJS, REST APIs.
+  * CI/CD Tools: Experience with Harness, Trident, Jenkins.
+  * Web Technologies: Strong knowledge of HTML, CSS, SWT, JavaScript ES6.
+  * Version Control: Familiarity with SCM tools such as Git and SVN.
+  * Front-End: Hands-on experience with HTML, JavaScript ES6, CSS, Bootstrap, ReactJS.
+  * Product Delivery: Capable of delivering large-scale Java/Spring Boot-based products.
+  * Environment: Good understanding of Git, Jenkins, OCP, PCF, and Linux environments.
+  * Team Collaboration: Work as a development team member within Scrum teams.
+  * Activities: Participate in software and architectural development activities.
+  * Lifecycle: Implement the application lifecycle: design, development, quality, deployment, and maintenance.
+  * Preferred Knowledge: OCP knowledge preferable.
+  * Process Improvement: Recommend changes to improve established Java application processes.
+  * Technical Design: Develop technical designs for application development.
+  * Agile: Good understanding of Agile SAFe.
+
+Thanks
+
+Shubham | Technical Recruiter | Empower Professionals
+
+> shubham@empowerprofessionals.com
+
+> Fax: 732-356-8009 | 100 Franklin Square Drive – Suite 104 | Somerset, NJ 08873
+
+> www.empowerprofessionals.com
+
+***
+
 ## Principal Java Engineer with GenAI- Charlotte, NC
 `Date posted on this page: April 18, 2025`
 
