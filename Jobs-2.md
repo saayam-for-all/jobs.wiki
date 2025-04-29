@@ -4,6 +4,72 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Sr. Java Engineer - Bentonville, AR
+`Date posted on this page: April 28, 2025`
+
+Hi,
+
+Hope you’re doing well. My name is Chandan, and I am a Recruitment Manager from Empower Professionals Inc. We are sourcing for a “Sr. Java Engineer (18782-1)” role located at “ Bentonville, AR (Hybrid)” and it is a long term contract for at least 12 months and can be extended further as well. If you’re skills match the job description, please share your updated resume along with your location and expected rate so that I can get in touch with you for further process.
+
+* Rate: $70/hr c2c
+* Client: UST/Walmart
+* Role: Sr. Java Engineer (18782-1)
+* Location: Bentonville, AR (Hybrid)
+* Duration: 12+ Months
+
+* Must have:
+
+  * Java, Springboot,C++
+  * Micro services
+  * Kafka
+  * Atlassian products – BitBucket, JIRA, Confluence etc.
+  * Continuous Integration tools such as Bamboo, Jenkins, or TFS
+
+* Responsibilities:
+
+  * As a Senior Java Engineer, you will Designing and implementing Java-based applications.
+  * Analyzing user requirements to inform application design.
+  * Defining application objectives and functionality.
+  * Aligning application design with business goals.
+  * Developing and testing software.
+  * Debugging and resolving technical problems that arise.
+  * Producing detailed design documentation.
+  * Recommending changes to existing Java infrastructure. o Developing multimedia applications.
+  * Developing documentation to assist users.
+  * Ensuring continuous professional self-development
+
+* Requirements:
+
+  * 10+ years of hands-on experience with Java, Springboot,C++
+  * 5+ years of hands-on experience with Kafka
+  * Exposure to miro services.
+  * Background in Scrum/Agile development methodologies.
+  * Capable of delivering on multiple competing priorities with little supervision.
+  * Excellent verbal and written communication skills.
+  * Bachelor's Degree in computer science or equivalent experience.
+
+* The most successful candidates will also have experience in the following:
+
+  * Gitflow
+  * Atlassian products – BitBucket, JIRA, Confluence etc.
+  * Continuous Integration tools such as Bamboo, Jenkins, or TFS
+
+Thanks
+
+Chandan | Manager | Empower Professionals
+
+> chandan@empowerprofessionals.com
+
+> Phone: 732-356-8008 x 321
+
+> Fax: 732-356-8009
+
+> 100 Franklin Square Drive – Suite 104 | Somerset, NJ 08873
+
+> www.empowerprofessionals.com
+
+***
+
 ## Java Full Stack React JS Developer - Remote
 `Date posted on this page: April 21, 2025`
 
