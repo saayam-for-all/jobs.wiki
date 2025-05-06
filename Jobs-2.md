@@ -4,6 +4,32 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java developer with Kubernetes - Sunnyvale, CA
+`Date posted on this page: May 5, 2025`
+
+
+Hello,
+
+My name is Nidhi Rawat and I am a Staffing Specialist at Nityo Infotech. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job Title: Java developer with Kubernetes
+* Location: Sunnyvale, CA
+* only W2 contracting/Fulltime
+
+  * Hands-on expertise in Spring Boot microservices and Java-based applications.
+  * Proven experience as a Kubernetes Administrator.
+  * Strong knowledge of Docker, Helm, and Kubernetes Operators.
+  * Strong scripting skills (Bash, Python, or Go).
+  * CKA/CKS certifications would be a plus.
+
+Thanks,
+
+Nidhi
+
+> [nidhi.r@nityo.com](mailto:nidhi.r@nityo.com)
+
+***
+
 ## Data Engineer role - Sunnyvale, CA
 `Date posted on this page: April 30, 2025`
 
