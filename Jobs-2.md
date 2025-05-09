@@ -4,6 +4,98 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Spark Scala Python Data Engineer - San Francisco, CA
+`Date posted on this page: May 8, 2025`
+
+* Role: Spark Scala Python Data Engineer
+* Location: San Francisco, CA 94105 (100% Onsite) 
+
+* Job Description:
+
+  * Overall 10+ years of experience with strong expertise on Apache Spark
+  * True Hands-On Developer in Programming Languages like Scala or Java.
+  * Strong experience in Python 
+  * Database modelling and working with any of the SQL (Oracle, Postgres) Database is must.
+  * Experience of working with Cloudera is Preferred
+  * Orchestration tools like Airflow or Oozie would be a value addition.
+  * Working experience of Version controls like Git, build tools like Maven is recommended.
+  * Having software development experience is good to have along with Data Engineering experience
+
+Thanks,
+
+> Akash
+
+> akash.pathak@nityo.com
+
+***
+
+## Machine Learning engineer - Philadelphia
+`Date posted on this page: May 8, 2025`
+
+Hello,
+
+My name is Abhay Singh and I am a Staffing Specialist at ITMC Systems, Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Role: Machine Learning engineer
+* Location:  Philadelphia (Onsite) 
+
+* Job Description:
+
+  * Visa Conditions:
+
+    * No H1Bs on C2C( Only direct w2 H1Bs)
+    * No OPTs on C2C( only on TEL w2)
+
+  * Required Skill Set:
+
+    * Golang,Python with Cassandra experience 
+    * 2-yrs of ML/AI experience
+
+Thanks & Regards,
+
+Abhay Singh Lead Recruiter - Engineering Recruitment
+
+> ITMC Systems Locations: USA | Canada | India | LATAM 
+
+> Abhay@itmcsystems.com
+
+> +1 973 772 5574
+
+> www.itmcsystems.com
+
+***
+
+## ML Engineer - Remote
+`Date posted on this page: May 8, 2025`
+
+Hello,
+
+My name is Shikha Singh and I am a Staffing Specialist at ConvexTech Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Role: ML Engineer
+* Location: Remote
+* Type: Contract
+* 6 months
+
+* Job Description:
+
+  * Python programming  (very strong to advanced
+  * Experience with data engineering and ML work (Google LLMs, Google Vector Search, Hybrid Search) (Intermediate to Advance)
+  * Frameworks and tooling like Django, Flask, Docker, AWS (Basic to Intermediate)
+  * Communication and problem solving  <= very critical in order to successfully engage in distributed team
+
+Thanks & Regards
+
+Shikha Singh | Sr Technical Recruiter
+
+> Direct: 469-673-3981
+
+> Phone:- 469-321-1999; Ext 122
+
+> Email: - Shikha@convextech.com
+
+***
+
 ## Java developer with Kubernetes - Sunnyvale, CA
 `Date posted on this page: May 5, 2025`
 
