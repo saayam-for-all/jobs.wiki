@@ -4,6 +4,52 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Sr Software Engineer – Platform - Remote
+`Date posted on this page: May 9, 2025`
+
+Hi,
+
+Greetings from Team Thoughtwave Software and Solutions,
+
+Please find below the exciting Job opening with our esteem client with details Job description and if you are looking for a new Job opening here is the position and you respond with the latest/updated resume to email enclosed or feel free call us.
+
+* Role: Sr Software Engineer – Platform
+* Location: Remote position
+> however, must reside within 30 miles of one of the following locations: Portland, ME; Boston, MA; Chicago, IL; and San Francisco Bay Area, CA.
+* Fulltime: Direct Hire
+
+* Responsibilities:
+
+  * Knowledge of design and architecture concepts
+  * Build IaC using Terraform
+  * Responsible for automating various processes
+  * Will be working as a Platform Engineer, using Python and Go
+  * Scripting in Powershell and Bash
+  * Build CI/CD pipelines using ADO
+
+* Requirements:
+
+  * 10+ years of Platform Engineering/DevOps
+  * Proficient in Python and Go
+  * Azure DevOps
+  * Azure Cloud
+  * Terraform,Docker and Kubernetes
+
+* Nice to have:
+  * Experience with Health Data, benefits, etc.
+
+Thanks & Regards,
+
+Bhargavi Ankam
+
+> Thoughtwave Software and Solutions
+
+> Email: bhargavi@thoughtwavesoft.com
+
+> Phone: 630-689-1366	
+
+***
+
 ## Spark Scala Python Data Engineer - San Francisco, CA
 `Date posted on this page: May 8, 2025`
 
