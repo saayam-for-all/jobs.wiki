@@ -216,8 +216,6 @@ Shireen Siddique| US IT Recruiter | Cerebra Consulting Inc
 
 > https://cerebra-consulting.com/
 
-> PARTNERS| Oracle | Amazon | Salesforce | Hortonworks | Cloudera | MapR
-
 > AWARDS| Philadelphia 100 | INC5000 | CIO Top 10 Oracle Providers 2018
 
 ***
