@@ -4,6 +4,259 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Sr./Lead Backend Developer - Remote
+`Date posted on this page: May 12, 2025`
+
+* Job Position: Sr./Lead Backend Developer
+* Location- US Remote (Seattle)
+
+* What You’ll Do:
+
+  * Lead the development and testing of key systems and services.
+  * Design and shape the technical architecture of our evolving banking core.
+  * Translate product requirements into user stories and scalable technical solutions.
+  * Develop and maintain highly available, scalable services in a production environment.
+  * Mentor and support other engineers, fostering a strong technical culture.
+  * Identify and propose new initiatives and technologies to enhance the product ecosystem.
+  * Collaborate with cross-functional teams including Product, Design, and Engineering.
+  * Support live services and participate in periodic on-call rotations.
+
+* What You’ll Need:
+
+  * Bachelor’s Degree in Computer Science or a related field.
+  * 7+ years of software development experience, ideally on a modern tech stack.
+  * Strong backend development experience with Java or Scala (2+ years minimum; Kotlin preferred).
+  * Experience with relational databases and ORMs (PostgreSQL preferred).
+  * Expertise in microservices or service-oriented architecture (SOA).
+  * Hands-on experience in cloud-native environments, preferably Kubernetes.
+  * Ability to work in a collaborative coding environment, engaging in code reviews, pull request management, and design discussions.
+  * A problem-solving mindset, prioritizing impactful features over perfect code.
+  * Proactive ownership, driving projects from inception to completion.
+
+* Nice to Have:
+
+  * Interest in personal finance and fintech innovations.
+  * Experience scaling highly available, mission-critical systems.
+  * Full-stack development experience, including:
+  * Backend systems: Kafka, Docker, POSIX.
+  * Databases: PostgreSQL.
+  * Frontend: JavaScript/TypeScript, React.
+  * Previous experience in fintech or financial services.
+
+Thanks and Regards
+
+Manisha Soy | Technical Recruiter
+
+> Email: manisha@convextech.com
+
+***
+
+## Java Solutions Architect - Durham, NC
+`Date posted on this page: May 12, 2025`
+
+Hello,
+
+Greetings of the day!!
+
+We have an excellent job opportunity with one of our clients. Please go through the job description below and if you are interested, please share your updated resume to proceed further. Thank you!
+
+* Job title: Java Solutions Architect (with development)
+* Location: Durham, NC (must work onsite 1x a week)
+* Duration: 1-year contract +
+* Only on W2
+
+* About the Role:
+
+  * Apex is seeking a skilled Software Engineering Architect to join our Corporate IT team. In this role, you will leverage your extensive technology expertise to develop innovative solutions in the healthcare industry. As a key member of our team, you will contribute to the creation and implementation of enterprise solutions and standards for our AWS cloud IaaS platform.
+
+* Key Responsibilities:
+
+  * Lead technical design, planning, and management of back-end services and UI development
+  * Document and present architectural decisions to team members, peers, and management
+  * Provide architectural guidance to the development team
+  * Collaborate with cross-functional teams to create agile, intuitive, and user-friendly software
+  * Deliver prototypes, reusable microservice components, and advanced solutions
+  * Develop complex RESTful services in an Agile development environment
+  * Perform code and design reviews, ensuring adherence to best practices
+  * Design and implement functional/system integration tests and automation
+  * Foster a DevOps culture around automation of builds, testing, deployments, and scaling
+  * Contribute to SOA standards and conduct impact analysis
+  * Mentor and train developers, helping to solve technical challenges
+  * Drive innovation and creative thinking in solution development
+
+* Required Qualifications:
+
+  * Bachelor's degree in Computer Science or equivalent
+  * 10+ years of experience as an Architect, Technical Lead, or Software Engineer
+  * Expert knowledge of Java (7+) enterprise development and integration middleware
+  * 3+ years of hands-on application architecture experience for large enterprise solutions
+  * 7+ years of experience with Java, Spring Core, Spring Integration, Spring Boot, Spring MVC, and Spring Security
+  * Strong understanding of Java concurrency and concurrency patterns
+  * Extensive web application development experience for high-scale applications
+  * Advanced skills in implementing Service APIs (SOAP, REST) with market-leading API Management tools
+  * Extensive experience delivering microservice-based architecture using APIs, containers, and automation
+  * Advanced knowledge of RDBMS SQL (e.g., DB2, Oracle) and Java integration using Spring Data, JPA, Hibernate
+  * Experience with NoSQL implementations (e.g., MongoDB, AWS DynamoDB)
+  * Experience with cloud-based technologies (preferably AWS or Kubernetes with OpenShift)
+  * Expert knowledge of data integration solutions in multi-user, multi-platform, multi-tier environments
+  * Experience with Continuous Integration/Continuous Deployment (CI/CD) tools
+  * Hands-on experience with Test-Driven Development (TDD) and expertise in Junit5 / Mockito
+  * Strong analytical, communication, and team collaboration skills
+  * Proficiency in Agile/SCRUM methodology
+
+* Preferred Skills:
+
+  * Experience with Python and NodeJS
+  * Knowledge of front-end technologies: Angular, HTML5, CSS3, and JavaScript
+  * Hands-on experience with AWS technologies (Lambda, SQS, EC2, ECS)
+  * Experience with messaging products like IBM MQ, RabbitMQ, Kafka, or ActiveMQ
+
+Thanks,
+
+Prasanna | Sr. Technical Recruiter
+
+> Phone: 972-525-1442 x EXT : | 227
+
+> Email:	prasanna.s@saxonglobal.com
+
+> Address: Saxon Global, 1320 Greenway Drive, Suite #660 Irving Texas, 75038, USA
+
+***
+
+## IAM Integration Analyst - Jersey city, NJ
+`Date posted on this page: May 12, 2025`
+
+Hello,
+
+My name is Arvind Singh, and I am a Staffing Specialist at I3Infotek. I am contacting you about an exciting job opportunity with one of our clients.
+
+* Job Title: IAM Integration Analyst
+* Work Location: Jersey city, NJ
+
+* Must Have Technical/Functional Skills:
+
+  * 5 + years of working experience with security frameworks and compliance regulations.
+  * Knowledge of IAM, PAM, and information security best practices.
+  * Experience in onboarding applications to IAM Tools.
+  * Understanding of security concepts User Access Certifications, Segregation of Duties, Secure by
+  * Design, Human, Non-Human, Top Tier Account compliances and so on
+  * Audit mindset.
+  * Familiarity with regulatory compliance (SOX, GDPR etc.)
+  * Strong analytical and problem-solving skills.
+  * Strong communication and Interpersonal skills.
+  * Familiarity with IT service management frameworks, such as ITIL
+
+* Roles & Responsibilities:
+
+  * Analyze security requirements and technical specifications for IAM integration projects
+  * Design and implement integration solutions using various tools like CyberArk, Aveksa, ServiceNow etc.
+  * Integrate IAM systems with various applications, services, and infrastructure components
+  * Troubleshoot and resolve issues related to IAM integrations
+  * Collaborate with cross-functional teams, including security, development, and operations
+  * Develop and maintain documentation for IAM integration solutions
+  * Provide the Subject Matter Expertise and analytical services to aide System and Business Owners enforce Access Controls.
+  * Help mitigate the violations and risks owned by these systems.
+  * Assess, integrate & validate the access control implementation.
+  * Set up and configure access request tools with pre-defined patterns.
+  * Integrate end-point data to IAM certification engine to enable access certification controls.
+  * Assess privilege access including non-human accounts and validate if controls are enabled
+
+Regards,
+
+Arvind Singh
+
+> Technical Recruiter
+
+> Phone: +1-7329297092
+
+> Email : arvind.s@msrtechnologies.com
+
+> MSR Technology Group LLC (Doing Business as I3infotek)
+
+> www.msrcosmosgroup.com
+
+***
+
+## Data Engineer - Bentonville, AR
+`Date posted on this page: May 12, 2025`
+
+* Role: Data Engineer (mid level)
+* Onsite: Bentonville, AR – Hybrid work fashion
+* Contract: 6 months (looking to hire on FT eventually)
+
+* Programming languages: Python (most important), Scala/ Spark
+* Cloud: GCP- required
+* Message Q: Kafka- required   
+* Databases: Big Query, SQL, Hive, Map Reduce
+* At least 4 years of experience
+* Interview process: 30 minutes
+
+* Job Duties:
+
+  * Designing and building ETL pipeline using Sqoop, Hive, Map Reduce and Spark on on-prem and cloud environments;
+  * Functional programming using Python and Scala for complex data transformations and in-memory computations;
+  * Using Erwin for Logical/Physical data modeling and Dimensional Data Modeling;
+  * Designing and developing UNIX/Linux scripts for handing complex file formats and structures
+  * Orchestration of workflows and jobs using Airflow and Automic;
+  * Creating multiple Kafka producers and consumers for data transferring;
+  * Performing Continuous Integration and deployment (CI/CD) using tools like Git, Jenkin to run test cases and build applications with code coverage using Scala test;
+  * Analyzing data using SQL, Big Query
+  * Monitoring the cluster performance, setting up alerts, documenting the designs, workflow.
+  * Providing production support, troubleshooting, and fixing the issues by tracking the status of running applications to perform System administrator tasks.
+
+Thanks,
+
+Shireen Siddique| US IT Recruiter | Cerebra Consulting Inc
+
+> 270 Lancaster Ave, Suite-D2, Malvern, PA 19355
+
+> Office - 14842490002|Fax - 215-933-6897
+
+> Shireen.siddique@cerebra-consulting.com
+
+> https://cerebra-consulting.com/
+
+> PARTNERS| Oracle | Amazon | Salesforce | Hortonworks | Cloudera | MapR
+
+> AWARDS| Philadelphia 100 | INC5000 | CIO Top 10 Oracle Providers 2018
+
+***
+
+## Java Developer with Kubernetes - Sunnyvale, CA
+`Date posted on this page: May 12, 2025`
+
+Hello,
+
+Greetings for the day!
+
+My name is Sharat Chandra, and I am a Technical Recruiter at TechIntelli Solutions. I am reaching out to you on an exciting job opportunity with one of our clients, please let me know your interest and a good time to connect with you to take it forward?
+
+* Position: Java Developer with Kubernetes
+* Location: Sunnyvale, CA – Day 1 On-Site (3 Days Onsite)
+* Duration: W2 Contract/Fulltime
+
+* Job Description:
+
+  * Hands-on expertise in Spring Boot microservices and Java-based applications.
+  * Proven experience as a Kubernetes Administrator.
+  * Strong knowledge of Docker, Helm, and Kubernetes Operators.
+  * Strong scripting skills (Bash, Python, or Go).
+  * CKA/CKS certifications would be a plus
+
+Best Regards,
+
+Sharat Chandra| IT Account Manager
+
+> TechIntelli Solutions, Inc
+
+> 6565 N MacArthur Blvd, Suite 225 Irving, TX  75039
+
+> Phone: (469) 217-3679 EXT: 301 Direct: (214) 556-8316
+
+> sharat.c@techintelli.com | www.techintelli.com
+
+***
+
 ## Sr Software Engineer – Platform - Remote
 `Date posted on this page: May 9, 2025`
 
