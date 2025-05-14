@@ -4,6 +4,48 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Big  Data Engineer - St. Louis
+`Date posted on this page: May 13, 2025`
+
+Hello,
+
+* Job Position: Big  Data Engineer
+* Location: St. Louis(Onsite)
+* Job type: Only on W2
+
+* Job Description:
+
+  * Will act as a lead to 2 people on the team by reviewing their code
+  * Manage CI/CD
+  * Speak to customers and upstream people
+  * Build/maintain data pipelines
+  * Will specialize in testing, validating, and deploying data systems ensure that big data solutions are robust, reliable, and ready for production
+  * Proof of concept - demonstrate the feasibility and functionality of a proposed solution (validate key aspects of architecture, technology, or workflows)
+
+* Requirements:
+
+  * 5+ years of experience as a senior Data engineer. Lead experience would be a plus
+  * Experience with Big Data Ecosystem (Spark and Scala)
+  * Apache Hive experience because they use it for their Data warehouse
+  * Experience with SQL
+  * AWS experience is a plus (recently migrated)
+
+Thanks & Regard
+
+SHASHI SRI
+
+> Saxon Global Inc.
+
+> 1320 Greenway Drive, Suite 660 Irving, TX-75038
+
+> Email: Shashi.s@saxonglobal.com
+
+> Website: www.saxonglobal.com
+
+> LinkedIN: linkedin.com/in/shashi-racha-252785292
+
+***
+
 ## Sr./Lead Backend Developer - Remote
 `Date posted on this page: May 12, 2025`
 
