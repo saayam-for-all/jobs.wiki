@@ -4,6 +4,456 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Full Stack Developer - Napa, CA
+`Date posted on this page: May 26, 2025`
+
+Hello,
+
+My name is Khayal Abbas and I am a Staffing Specialist at Scalable Systems. I am reaching out to you on an exciting job opportunity with one of our clients.
+ 
+
+* Job Title: Full Stack Developer
+* Location: Napa, CA
+* Job Type: Contract
+* Client: TCS
+
+* Position Overview:
+
+  * We are seeking a talented and versatile Full Stack Developer with strong backend experience in Ruby on Rails and Node.js/NestJS, and frontend expertise in React.js and Next.js. This role will involve designing, developing, and maintaining robust web applications that are scalable, efficient, and user-friendly.
+
+* Key Responsibilities:
+
+  * Design and develop RESTful APIs and backend services using Ruby on Rails and NestJS.
+  * Build responsive and interactive frontend applications using React.js and Next.js.
+  * Work closely with designers, product owners, and other developers to deliver end-to-end solutions.
+  * Optimize applications for maximum performance, scalability, and security.
+  * Troubleshoot and debug complex technical issues across the full stack.
+  * Write clean, modular, and well-documented code.
+  * Participate in code reviews and ensure best practices are followed.
+  * Contribute to CI/CD pipeline processes and version control using Git.
+
+* Required Skills:
+
+  * Proficient in Ruby on Rails, Node.js, and NestJS for backend development.
+  * Strong experience with React.js and Next.js for building modern web UIs.
+  * Good understanding of RESTful API design and integration.
+  * Familiarity with relational databases such as PostgreSQL or MySQL.
+  * Experience with Git, GitHub/GitLab, and working in Agile/Scrum environments.
+  * Excellent problem-solving and analytical skills.
+  * Strong communication and collaboration abilities.
+
+* If you’re interested, Please share available slots for next three working days,
+
+  * Please fill in the basic details : 
+    * Required Details	
+    * Ever Work with TCS before(Yes/No) if yes, please share BAID	
+    * Vaccination Status	
+    * Candidate's Full Legal Name	
+    * Contact Number	
+    * Email ID	
+    * Skype ID (Linkedin )	
+    * Location (City & State)	
+    * Work Authorization and Validity	
+    * Relocation  (Yes / No)	
+    * Availability to join the project	
+    * Total Experience	
+
+Thanks,
+
+Khayal Abbas | Sr. Technical Recruiter
+
+> M: Whatsapp: +1 (732) 788-3687 | P: +1 (732) 724-2346 | E: khayal.abbas@scalable-systems.com
+
+> A: Scalable System Inc, 15 Corporate Place South Suite 222, Piscataway, NJ-08854, United States
+
+> www.scalable-systems.com
+
+***
+
+## Full Stack Engineer - Remote
+`Date posted on this page: May 26, 2025`
+
+Hello,
+
+Hope you doing good.
+
+This side is Ayushi , Senior Technical Recruiter ,I am looking for a good consultant for this job role with our clients.
+
+* Role: Full Stack Engineer
+* Music Tech Company: Splash
+* Employment Type: Full-time/Contract
+* Location: Brisbane/ East Coast Australia - Remote
+* Pay Rate: 45-50/hr. W2 MAX
+* Australian time zone. Please check with all you consultant before submitting if they are willing to work in Aus. time zone.
+
+> Example: Our 4PM PST is their 9AM Australian time.
+
+* MUST NEED PRODUCT DOMAIN EXPERIENCE.
+
+* The Role:
+
+  * We are hiring a Full Stack Engineer to work alongside our CTO, Head of Music and team of Engineers to contribute to existing music creation tools and new features for our web app music remix tool.
+  * Our small team brings together cutting-edge research on music tooling, speech synthesis and generative modelling to create powerful tools for young creators and music enthusiasts.
+  * This is a fantastic opportunity to join a growing team and help create new and innovative ways for users to create music.
+
+* Responsibilities:
+
+  * Architect, build, and scale full-stack applications, ensuring seamless integration between frontend, backend, and cloud services.
+  * Lead AWS best practices within the team, helping improve infrastructure, security, and scalability while mentoring others on AWS capabilities.
+  * Design and develop cloud-native architectures using AWS services (EC2, S3, Lambda, RDS, API Gateway, etc.), ensuring high availability, performance, and security.
+  * Leverage AWS tooling (CloudFormation, Terraform, CDK, AWS Code Pipeline, CloudWatch, etc.) to automate infrastructure management, deployment, and monitoring.
+  * Work closely with our small team of engineers to ensure smooth communication between backend services and client-facing applications, taking on front-end tickets where applicable.
+  * Support and enhance ML-driven applications, deploying and managing ML models in production using AWS services such as SageMaker, Bedrock, or other ML-related tooling.
+  * Implement DevOps practices, optimizing CI/CD pipelines, monitoring, and deployment automation for a smooth development lifecycle.
+  * Enhance security and compliance, ensuring best practices in access control, encryption, and data protection across AWS services.
+  * Optimize application performance, debugging, refactoring, and improving system efficiency at both the application and infrastructure levels.
+  * Foster a culture of learning and knowledge-sharing, guiding teammates on AWS tools, services, and architecture decisions.
+  * Actively participate in code reviews, providing guidance on code quality, maintainability, and best practices.
+
+* About you:
+
+  * 5+ years of experience as a Full Stack Engineer, with expertise in both backend and frontend development.
+  * Expert in AWS cloud services and tooling, including EC2, S3, Lambda, RDS, API Gateway, CloudFormation, Terraform, AWS CDK, and AWS monitoring tools. With the ability to share knowledge and set best practice within our team.
+  * Strong experience with microservices architectures, designing scalable, maintainable, and secure applications.
+  * Skilled in Python, JavaScript, or similar languages, with a solid understanding of modern frameworks and tools.
+  * Experience with frontend technologies such as React, TypeScript, or similar, with the ability and willingness to contribute when needed.
+  * Experience deploying and maintaining ML-powered applications, with exposure to AWS ML services like SageMaker, Bedrock, or integrating ML models into cloud architectures.
+  * Experience with DevOps and automation, including CI/CD pipelines, infrastructure as code (Terraform, CloudFormation), and containerization (Docker, Kubernetes).
+  * A passion for mentoring and knowledge sharing, helping the team level up their AWS and ML expertise.
+  * Interest in ML and AI-driven applications, with a curiosity for how off the shelf ML models can be tailored, deployed and integrated into scalable systems.
+  * Comfortable working in fast-paced environments, with an iterative mindset and a willingness to adapt to changing requirements.
+  * Deep understanding of software engineering best practices, including performance optimization, security, and testing strategies.
+  * Excellent communication skills, able to explain technical concepts to both technical and non-technical audiences.
+  * A self-driven, proactive mindset, comfortable working in distributed teams with a strong sense of ownership.
+
+* Nice to have:
+
+  * A background in music, play an instrument, or have a passion for all things music
+  * A passion for/understanding of gaming is a bonus - our team are a mix of music lovers, creatives and gamers
+  * If you are based in Brisbane that's fantastic, but we have several remote team members across Australia and internationally. For this position we strongly prefer Aussie East Coast time zone
+
+* What to expect:
+
+  * Work alongside our CEO and CTO who together bring a wealth of knowledge from previous roles at Soundcloud, Spotify, Twitch and YouTube!
+  * We may be small, but we're backed by leading investors including Amazon’s Alexa Fund, Khosla Ventures, BITKRAFT Ventures and King River Capital
+  * Be part of a talented and highly dynamic team that values initiative and imagination - we also love music.
+  * We offer a competitive salary and remote/flexible work options. Remote opportunities available or work flexibly from our office hub in Fortitude Valley.
+
+Best Regards,
+ 
+Ayushi Gupta | Technical Recruiter
+
+> Agama Solutions Inc
+
+> ayushi.gupta@agamasolutions.com | www.agamasolutions.com| www.agilocity.ca
+
+> Cell: 510-698-5468
+
+> Linkedin: linkedin.com/in/ayushi-gupta07
+
+***
+
+## Sr Backend Java Developer - San Francisco, CA
+`Date posted on this page: May 26, 2025`
+
+Hello,
+ 
+My name is Jogeshwari T and I am a Staffing Specialist at Cays Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Role: Sr Backend Java Developer
+* Location: San Francisco, CA (Hybrid)
+* Duration: 12 Months +
+* Job Type: Only w2
+
+
+* Must have:
+
+  * Strong and hands on in Spring framework, Java 17, microservices development, Kafka, Mongo DB. Mainly backend developer.
+
+* Looking for hands on developer with the tech skills:
+
+  * 10+ years experience
+  * Java 17, Spring framework, Springboot, Microservices, REST web services, Mongo DB, Kafka, Postman, Performance testing using tools such as JMeter, Python Locust
+  * Familiarity/experience with Apace POI for Excel file geneation
+  * Familiarity/experience with iText for PDF file geneation
+  * Experience/exposure to Front End tools such as React framework
+  * Experience/Familiarity with any one cloud env.
+  * Experience with CICD Pipeline
+  * Writing JUnit test cases for unit testing
+  * Understanding and experience with secure coding practices such as cross site scripting, parameter tampering, sql injection
+  * Team player, individual contributor, self-motivated
+
+* Additional details:
+
+  * In this contingent resource assignment, you may: Consult on complex initiatives with broad impact and large-scale planning for Software Engineering. Review and analyze complex multi-faceted, larger scale or longer-term Software Engineering challenges that require in-depth evaluation of multiple factors including intangibles or unprecedented factors. 
+  * Contribute to the resolution of complex and multi-faceted situations requiring solid understanding of the function, policies, procedures, and compliance requirements that meet deliverables. 
+  * Strategically collaborate and consult with client personnel. 
+  * Software Engineering experience, or equivalent demonstrated through one or a combination of the following: work or consulting experience, training, military experience, education.
+
+Best Regards,
+
+Jogeshwari T
+
+> (310) 868-1422
+
+> jogeshwari@cayscorp.com
+
+> www.cayscorp.com
+
+***
+
+## Sr. SWE – API Integrations - Remote
+`Date posted on this page: May 26, 2025`
+
+Hi,
+
+* Job Title: Sr. SWE – API Integrations
+* Work Location: Remote
+* Job Type: Contract
+* Pay: $98.05 - $102.84 per hour
+* Expected hours: 40 per week
+* Job Type: 1099 contract
+* Schedule: Monday to Friday
+* Application Question(s): Do you have experience designing and developing API Integrations for Enterprise systems like ERP, PLM, MES, SCM?
+
+* Full job description:
+
+  * Reusable launch systems are the key to seamlessly connecting Earth and space. An instrumental ingredient to making reusable launch vehicles is the ability to move fast. That is our goal for us, our commercial software platform that helps advanced hardware manufacturing teams integrate, track, iterate, build, and test efficiently.
+
+* As a Software Engineer
+
+  * API Integrations you will join a lean, cross functional squad of software engineers as the person responsible for designing and developing external API connectors between the application and key enterprise systems, including Enterprise Resource Planning (ERP) and Product Lifecycle Management (PLM) platforms.
+  * Your work will ensure seamless data flow between systems, enabling engineering and manufacturing teams to work with confidence and efficiency.
+  * The ideal candidate has experience designing, developing, and maintaining scalable API integrations, along with a strong understanding of enterprise software systems, data models, and security best practices.
+
+* Responsibilities:
+
+  * Design, build, and maintain custom and reusable integration components between Fusion and enterprise systems (e.g., ERP, PLM, MES, SCM).
+  * Develop and maintain secure, scalable, and efficient RESTful and GraphQL APIs.
+  * Collaborate with internal and external teams to understand data models and workflows, with a special focus on fault-tolerance to ensure accurate and efficient system communication.
+  * Implement and manage data synchronization strategies, ensuring consistency and reliability
+across integrated systems.
+  * Write maintainable, well-documented code with unit, integration, and end-to-end tests. • Optimize API performance and scalability, ensuring seamless real-time and batch data
+exchange.
+  * Assist in troubleshooting and resolving integration issues across connected systems.
+  * Stay up to date with emerging integration technologies, industry best practices, and security standards.
+
+* Qualifications:
+
+  * Bachelor’s or Master’s degree in Computer Science, Software Engineering, or a related field.
+  * 2+ years of experience in software development and API integration.
+  * Proficiency in Typescript, Node.js, one or more major statically-typed languages (Java, C#, Kotlin, etc.), GraphQL, REST APIs, and Postgres
+  * Experience integrating with enterprise software (e.g., SAP, Oracle, Dassault, Siemens Teamcenter, PTC Windchill).
+  * Advanced understanding of distributed systems principles, including consistency models, fault tolerance, and scalability patterns
+  * Strong understanding of authentication (OAuth 2, OIDC, JWT, SAML) and data security best practices.
+  * Familiarity with event-driven architectures, webhooks, and messaging systems (including basic SQL-based implementations as well as specialized tools like Temporal, Kafka, RabbitMQ).
+  * Ability to interpret product requirements and iterate on technical design.
+  * Excellent communication and interpersonal skills, especially around authoring documentation and technical specifications.
+
+* Nice-to-Have Skills:
+
+  * Experience with containerized deployment orchestration (AWS ECS, AWS Fargate, docker, etc).
+  * Experience with serverless computing (AWS Lambda, Azure Functions).
+  * Knowledge of ETL processes and data transformation.
+  * Familiarity with AWS-native development and infrastructure-as-code tools (Pulumi, Terraform, etc.)
+  * Understanding of enterprise business processes and workflows in manufacturing and supply chain environments.
+
+* If you're passionate about building seamless integrations that accelerate innovation in hardware development and manufacturing, we'd love to hear from you!
+
+Thanks,
+
+[Link to apply on Indeed](https://cts.indeed.com/v3/H4sIAAAAAAAA_02TW6-iSBSF_4vJ-DT0AeTmScxERcQLKKCgvJACCoprYVFctNP_vemZl8neyc7-1sp6Wz9n3ex7hiht2u-vr2EYfmR1DGH8I8LVVwNSCOKvqCz-SQiuVjkOMx4E06kAjRBDIIho1gOa4ZqBNXN3AliBrJznhBYrkYkqxDHTZKSBTbskeVnGCpswIYBJyMqQF6AQQkGZV3hF5iBeMZL5LMOkMFn11IfrhmKvXmosdc98YLFiIKFqG4fXYXv2kz4UcolzlPZ6d06oG5Xbu6COlPcZG2jp_cMRHHJZ2O8kzJV03wwvWJFFDB-dF96daNMM932VudtL_fT4dWyJ5XsMQ5tTAi_agXt71U7YeRgS4d2lpl9swuZXtUVHc_AR6nq13uFhUEMoT-lv8RN0S-VxwtetfjPXem1lyr3AV2a8-Bvx_VGu6_37BBHyDNlPG5MVRuhfxiMOLhZfa7g8hPn16I98E3QxHm1Xa7BcwJtLO84L6y46y0ab8LrMtEm8A9xrgzClyN4gumhZo11uKr3Bd_1pHQHdtGLyVG6GCtMnC3zjnW45F40dF-fR-eGErDXg21JSc2Rpeh9p3rBGXPASafFwD-ywbLjN2rBfH3mxT_E4bO_yi5ph9RlgW-ULs6mZz9uN1wdL5UKcB0LiKfayS8hT2eRlymJeaDF6sSR-8FZMs4wbky6zD_3SdVkhr6te5Lg0GyQtYoCCd_Viw54Cp-FV41Oc6XjIbvJoQudBmYipaqhTpZbY3RV02FP9pxUqeQ1ccuJPx7MaOv5H7qz9RZS6hnlcFo1RkNjytUAYxER_wBNyVH70sqSzqaIuhJbYvVF8JMZWKHmlzmh0o39exnFn7KxbP5aV9tiSTfPm2u356DJCuDY7UICxxvItATtcCe1RJ1T0etQf-t63yuZAHv3r6cn2xjJUW4-xpBl_LdQ5qVb8PG_BaiHL8jwCVbGCFB0g27IIJkfhEgX65Ro16WSedvb3rJp9_5xFZRYVN0Rwl6KpnJR0cJL-o-8GTqjP4DC1cKINILCmt2KCfz7c0u3_fHfzZF48c1LoH8e_RXwBviv5hCosnP369Rse_KcUAAQAAA/fVdfMJUt8g6FzYip3DbyxV8Cd0rYrYwlM5sS4WXS4m4)
+
+***
+
+## Front end Engineer - Cupertino CA
+`Date posted on this page: May 26, 2025`
+
+Hi,
+
+Hope you are doing well !!
+
+We have a job opportunity open with our client. I was wondering if you are available in job market for new roles. Let me know your view on below role and share your resume ,if interested.
+
+* Job Title: Front end Engineer
+* Location: Cupertino CA
+* Job type: Contract
+
+* Summary:
+
+  * The vision for the AI/ML Data organization is to improve products by using data as the voice of our customers.
+  * Within this organization the mission of the ML & Data Application team is to develop algorithms to help improve Foundational Models, as well as building apps to collect valuable data to improve model capabilities.
+  * As a Senior front-end Engineer on the team, you will develop apps.
+
+* Description:
+
+  * You will partner closely with Foundation Model team and Intelligence product teams to develop front-end applications for understanding complex aspects of the user experiences.
+  * You will guide best practices on the visual presentation of information and information architecture of data products.
+  * You will perform exploratory analyses to enrich our mental models about LLM capabilities and identify new questions to pursue.
+  * We are looking for people with a track record in building front-end products and relationships to affect decisions.
+  * Join us, and impact future iterations of Foundation Model and FM powered Intelligence product features over many locales and many interfaces!
+
+* Minium Qualifications:
+
+  * Have experience building front-end applications using React and other UI frameworks.
+  * Have expertise in modern Javascript and data visualization libraries (e.g. D3, VisX, Vega). Data visualization skills are a plus.
+  * Familiarity with API development using web frameworks (e.g., Express).
+  * Experience with testing frameworks (e.g. Jest, Mocha).
+  * Have familiarity with at least one backend programming language (e.g. Python) and are comfortable developing tools in a team environment (e.g. git, documentation, testing).
+  * Are self-motivated and curious with demonstrated creative and critical thinking capabilities and an innate drive to improve how things work.
+
+* Preferred Qualifications:
+
+  * Familiarity with LLM applications, especially agentic workflows
+  * Have good judgment for balancing art and science when visually communicating information.
+  * You have a high tolerance for ambiguity. You find a way through. You anticipate. You connect and synthesize.
+  * You have excellent verbal and written communications skills and experience in influencing decisions with information.
+
+Thanks & Regards
+
+Pooja Talan | Technical Recruiter
+
+> pooja.talan@experis.com 
+
+> Experis
+  
+> 100 Manpower Place, Milwaukee, WI, 53212, USA  
+
+> T: +1 414 446 3178  
+
+> www.experis.com  
+
+***
+
+## Oracle Project Manager - Remote
+`Date posted on this page: May 26, 2025`
+
+Hi,
+
+Hope you are doing great.            
+I'm Bhavesh from KPG99 Inc. I have an opportunity with me you might be interested, please review the Job specifications below and let me know if you may be interested in this opening or may refer someone to me for this.
+
+* Role: Oracle Project Manager
+* Location: remote
+* Duration: 6-12 months
+
+* Key Requirements:
+
+  * Must have a strong Oracle technology background (ideally started as an Oracle developer/technical consultant before transitioning to project management).
+  * Proven experience leading Oracle-related projects (e.g., ERP, EBS, Cloud, Fusion).
+  * Minimum 2–3 years tenure at previous companies – Longevity and stability in past roles are critical.
+  * Strong project management skills: planning, execution, stakeholder management, and reporting.
+  * Experience working with large enterprise clients or in the banking/financial sector is a plus.
+  * PMP or similar certification is preferred but not required.
+
+> Additional Notes:
+  * Looking for candidates who understand Oracle implementations from a technical and functional perspective.
+  * Excellent communication and leadership skills are essential.
+
+Thanks and Regards,
+
+Bhavesh Kumar Jha
+
+> bhavesh@kpg99.in
+
+***
+
+## Staff Software Engineer - Sunnyvale, CA
+`Date posted on this page: May 26, 2025`
+
+Hi,
+
+Hope you are doing well!
+My name is Himanshu. I have a very urgent positions that we are exclusively recruiting for one of our Fortune Client. We are looking to fill this requirement urgently. Please connect on Himanshu.S@empowerprofessionals.com for further discuss
+
+* Title: Staff Software Engineer
+* Location: Hybrid in Sunnyvale, CA
+* Biggest thing is that the resource need JAVA/SCALA/SPARK Pipeline development, Pyspark/Python are not going to work here.
+
+* Needs:
+
+  * Java
+  * Spring Boot
+  * Kafka
+  * Hive
+  * Spark
+  * Scala
+  * Python
+  * Airflow
+  * GCP
+  * Looker- or a comparable visualization tool
+
+* Job Description:
+
+  * Will be doing Data Engineering work for a Marketing Technology Platform. Position is 60 percent data engineering and 40 percent data modelling. Will be building large scale data pipelines.
+  * Need to be proficient in SQL, data, analysis, and reporting. The resource will be pulling data from structured and unstructured data sources.
+  * Then ETL the data using Scala, , Java, utilize Spark . Everything is done in a GCP/ Azure environment with usage of Hive tables	
+
+> If you are qualified, available, interested, planning to make a change, or know of a friend who might have the required qualifications and interest, please call me ASAP at (732) 356-8008, even if we have spoken recently about a different position. If you do respond via e-mail please include a daytime phone number so I can reach you. In considering candidates, time is of the essence, so please respond ASAP. Thank you.
+
+> If you are not currently seeking employment, or if you would prefer I contact you at some later date, please indicate your date of availability so that I may honor your request. In any event, I respectfully recommend you continue to avail yourself to the employment options and job market information we provide with our e-mail notices.
+
+Thanks,
+
+Himanshu
+
+> Empower Professionals
+
+> 100 Franklin Square Drive ­­– Suite 104, Somerset, NJ 08873
+
+> Himanshu.S @empowerprofessionals.com| www.empowerprofessionals.com
+
+***
+
+## Java Developer - Issaquah, WA
+`Date posted on this page: May 26, 2025`
+
+Hi,
+
+Hope you are doing well today.
+Please review the below job description and let me know if you would like to apply for this position.
+Also provide me the best time and best number to reach you so that we can discuss the position and I may be able to submit your profile.
+
+* Title: Java Developer
+* Location: Issaquah, WA (Hybrid model onsite for 3 days per week)
+* Duration: 12+ Months contract
+* Job Type: W2 ONLY
+
+* Responsibilities:
+
+  * Build and maintain reactive microservices using Java, Spring Boot (Web Flux), and GCP Pub/Sub.
+  * Design high-performance data models using Google Cloud Spanner and SQL.
+  * Write reliable tests with JUnit and ensure high code quality.
+  * Monitor and tune system performance using Prometheus, JMeter, or Locust.
+  * Collaborate with cross-functional teams and own end-to-end feature delivery.
+  * Support production systems and contribute to technical design decisions.
+
+* Tech Stack:
+
+  * Java, Spring Boot, Web Flux, SQL, JUnit, Maven
+  * Google Cloud (Spanner, Pub/Sub), Prometheus, JMeter, Locus
+  * Microservices, Reactive Programming
+
+* Requirements:
+
+  * 8+ years of backend development experience.
+  * Strong knowledge of Java, Spring Boot, and microservices architecture.
+  * Experience with GCP or any major cloud platform.
+  * Good understanding of reactive systems and distributed architectures.
+  * Solid debugging, testing, and problem-solving skills.
+
+Thank You,
+
+Bhupender Singh | Senior Technical Recruiter
+
+> E: bhupender.s@worknovas.com | P: +1 (512) 325 0113
+
+> WorkNovas Technologies
+
+> 701, Tilery Street Unit 12, Austin, TX. 78702
+
+***
+
 ## Big  Data Engineer - St. Louis
 `Date posted on this page: May 13, 2025`
 
