@@ -4,6 +4,165 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## AI Chatbot Developer - Pennington, NJ / Jersey City, NJ
+`Date posted on this page: May 27, 2025`
+
+Hi,
+
+Please share your interest and resume at satyaprakash@centraprise.com
+
+* Job Title: AI Chatbot Developer
+* Job Type: Fulltime (Permanent)   
+* Location: Pennington, NJ / Jersey City, NJ
+* Complete Onsite
+
+* Job Description:
+
+  * Skill: AI Chatbot Developer
+  * Must Have Technical/Functional Skills:
+  * Languages: Python (required), JavaScript/Node.js (preferred).
+  * Frameworks: Flask, FastAPI (or Django).
+  * AI Tools: Strong experience with OpenAI’s ChatGPT or GPT APIs.
+  * Skilled in prompt engineering and managing conversational context.
+  * Coding Assistants: Practical use of GitHub Copilot to accelerate development.
+  * Frontend (Optional): React, HTML/CSS/Bootstrap.
+  * Version Control: Git/GitHub.
+  * DevOps/Deployment: Basic experience with deployment on cloud platforms like AWS, Heroku, or Render.
+  * Testing & Debugging: Strong debugging and validation skills for chatbot logic and responses.
+
+* Roles & Responsibilities:
+
+  * Design, build, and maintain intelligent chatbots powered by ChatGPT (OpenAI GPT-4+).
+  * Use GitHub Copilot to streamline code development, generate scaffolds, and accelerate feature delivery.
+  * Create and integrate REST APIs for chatbot communication and backend logic.
+  * Engineer prompts, personas, and system/user roles to ensure chatbot quality and tone.
+  * Develop backend applications using Python with frameworks like Flask or FastAPI.
+  * (Optional) Build or collaborate on front-end interfaces using HTML/CSS/React.
+  * Deploy chatbot solutions to cloud platforms (AWS, Render, Heroku, etc.).
+  * Debug, monitor, and improve chatbot performance based on real-time feedback.
+  * Document technical implementations and review Copilot-generated code for accuracy and security.
+  * Collaborate with cross-functional teams (UX/UI, Product, Content) to deliver effective AI interactions.
+
+Thanks & Regards,
+
+Satya Prakash P | Technical Recruiter
+
+> Centraprise Corp | 3 Ethel Rd, # 304 Edison, New Jersey – 08817
+
+> Desk: +1 (469)-491-1912, Ext : 419
+
+> Email: satyaprakash@centraprise.com
+
+> www.centraprise.com (E-Verify)
+ 
+***
+
+## Java Developer - Issaquah, WA
+`Date posted on this page: May 27, 2025`
+
+Hi,
+
+* Hope you are doing well today.
+
+* Please review the job description below and let me know if you would like to apply for this position.
+Also, provide me with the best time and best number to reach you so that we can discuss the position and I may be able to submit your profile.
+
+* Title: Java Developer
+* Location: Issaquah, WA (Hybrid model onsite for 3 days per week)
+* Duration: 12+ Months contract
+* W2 ONLY
+
+* Responsibilities:
+
+  * Build and maintain reactive microservices using Java, Spring Boot (Web Flux), and GCP Pub/Sub.
+  * Design high-performance data models using Google Cloud Spanner and SQL.
+  * Write reliable tests with JUnit and ensure high code quality.
+  * Monitor and tune system performance using Prometheus, JMeter, or Locust.
+  * Collaborate with cross-functional teams and own end-to-end feature delivery.
+  * Support production systems and contribute to technical design decisions.
+
+* Tech Stack:
+
+  * Java, Spring Boot, Web Flux, SQL, JUnit, Maven
+  * Google Cloud (Spanner, Pub/Sub), Prometheus, JMeter, Locus
+  * Microservices, Reactive Programming
+
+* Requirements:
+
+  * 8+ years of backend development experience.
+  * Strong knowledge of Java, Spring Boot, and microservices architecture.
+  * Experience with GCP or any major cloud platform.
+  * Good understanding of reactive systems and distributed architectures.
+  * Solid debugging, testing, and problem-solving skills.
+
+Thank You,
+
+Bhupender Singh | Senior Technical Recruiter
+
+> E: bhupender.s@worknovas.com | P: +1 (512) 325 0113
+
+> WorkNovas Technologies
+
+> 701, Tilery Street Unit 12, Austin, TX.78702
+
+***
+
+## Software Engineer IV - San Jose, CA
+`Date posted on this page: May 27, 2025`
+
+Hi, 
+
+New Role with my direct client "Ecommerce", Please review the JD and please share your updated resume at aawasthi@bayonesolutions.com
+
+* Job Title: Software Engineer IV
+* Locations: San Jose, CA (Onsite/Hybrid)
+* Pay Rate: 0 to 5hr w2.
+* Contract: 06 to 12months + Possible Multiple ext.
+
+* Collaborate with the team, Product teams, extended Engineering team, DevOps team, and Customer Services for support issues.
+* Operate in an agile format, utilizing Scrum methodology and working within sprints.
+* Principal Engineer to lead the design and architecture.
+* Independently design and develop key features.
+* 70% development (new system) and the rest focused on bug fixes.
+
+* Project Status:
+
+  * One migration project is nearing completion but not yet in production. Another project is in the design stage.
+Money movement – Seller Payments & Fee Processing platforms.
+
+* Must Have:
+
+  * Bachelor’s degree in computer science, information technology or a related field, or a combination of education and experience
+  * 7+ years of software development experience, with C# (ASP.Net/.Net Core)
+  * Experience with high-volume systems involving many concurrent transactions.
+  * Expertise in scalability.
+  * Focused back-end financial services role
+  * C# exp 5 to 7 yrs experience
+  * SQL background
+  * Debugging exp (building new services)
+  * Team work
+
+* Preferred Skills:
+
+  * Working with Kubernetes, general CICD,
+  * Experience working in payments or financial transactions,
+  * Kafka
+  * Background: E-commerce, Marketplace or any high scalability
+
+Sincerely yours,
+
+Akshay Awasthi
+
+> BayOne Solutions
+
+> Pleasanton, CA 94103
+
+> Direct: 925-399-0589
+
+> aawasthi@bayonesolutions.com
+
+***
+
 ## Full Stack Developer - Napa, CA
 `Date posted on this page: May 26, 2025`
 
