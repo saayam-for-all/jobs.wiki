@@ -4,6 +4,184 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Software Engineer - Mountain View, CA
+`Date posted on this page: May 28, 2025`
+
+Hello
+
+Hope you doing good.
+
+This side is Ayushi, Senior Technical Recruiter,I am looking for a good consultant for this job role with our clients. Please let me know if you are looking for a job change.
+
+* Job Title: Software Engineer
+* Location: Mountain View, CA
+* Pay Rate: $50-55/hr. W2 MAX
+
+* Key Responsibilities:
+
+  * Collaborate with research teams and other stakeholders to gather requirements for and define technical solutions across evaluation infrastructure.
+  * Build automation and tooling within the environment to address common pain points for using evaluation tools and infrastructure. 
+  * Implement data pipelines along existing patterns to handle specific cases of interest from research and feature teams.
+  * Deliver Colab notebooks for working with evaluation data and infrastructure systems.
+  * Customize and extend existing evaluation infrastructure platform based on research and feature team needs.
+  * Design and develop new functionality within the evaluation infrastructure to address or partially supported functionality. Develop and maintain APIs, data pipelines, and backend services. Assist in solution prototyping, proof of concepts (PoCs), and technical demos.
+  * Provide technical support and troubleshooting for deployed solutions.
+  * Document solutions and workflows for internal and client use. Continuously identify ways to improve existing solutions for performance, scalability, and usability.
+  * Minimum qualifications: Bachelor's degree or equivalent practical experience. Experience in cross-functional collaboration and working across boundaries.
+  * Experience working with Flume / Beam or other data pipelines technologies. Experience working with Python, with Java / C++ experience a plus.
+  * Experience working with Colab or Jupyter notebooks for research and analysis purposes.
+  * 5+ years of experience in software development, and with data structures/algorithms.
+
+Best Regards,
+
+Ayushi Gupta
+
+> Technical Recruiter
+
+> Agama Solutions Inc
+
+> ayushi.gupta@agamasolutions.com | www.agamasolutions.com| www.agilocity.ca
+
+> Cell: 510-698-5468
+
+> Linkedin: linkedin.com/in/ayushi-gupta07
+
+***
+
+## Senior Full Stack Developer - Morgan Hill, CA
+`Date posted on this page: May 28, 2025`
+
+* Job Title: Senior Full Stack Developer
+* Location: Morgan Hill, CA
+
+
+* Job Duties and Responsibilities:
+
+  * Works with product teams in an Agile environment to develop application solutions to help achieve business objectives.
+  * Creates effort level estimates for project and change requests using functional specification standard currently set by application development team.
+  * Develops unit and functional test plans, carry out unit test plans, and aid in the use of functional test plans and the verification of test results.
+  * Ensuring the availability of an application or product for end users consistent with Service Level Agreements.
+  * Provide support for Restoration of Service. This includes investigation of outage cause, business impact, and quick response for problem remediation.
+  * Monitor Applications in Production Environment through manual and automated means.
+  * Facilitate deployment of application code enhancements to the production environment.
+  * Communicate status of application production changes and outages. 
+  * Ongoing maintenance, as assigned, of operational documentation for core business systems.
+  * Respond to inquiries from users for assistance in diagnosing production system operation, data, and business process support.
+  * Make ongoing recommendations for operational improvements of production applications.
+  * On-call support off business hours will be required.
+  * Additional duties and projects as required. 
+
+* Technical Components 
+﻿
+  * Java on the back end
+  * React on the front end
+  * Unix/Linux scripting tools
+  * Writes complex queries using MySQL Oracle, SQL Server, or NoSQL.
+  * Software development experience in a professional environment.
+  * Hands-on with application design, software development and automated testing.
+  * Solid hands-on experience with Java/J2EE, XML, XPath, Web Services, REST services
+  * Development IDE: JBoss Studio, IntelliJ, Eclipse, Sublime, Bracket.
+  * Java/J2EE, XML, MaXPath, Web Services, REST services.
+
+* Qualifications:
+﻿
+  * Bachelor’s degree (BA/BS) from a four-year college or university in Computer Science, Information Systems, Software Engineering, or a related discipline
+  * Additional 4+ years in software development
+
+Thanks,
+
+Bangi Akhil
+
+> bangi.akhil@cerebra-consulting.com
+
+***
+
+## Full Stack Developer - Morgan Hill, CA
+`Date posted on this page: May 28, 2025`
+
+Greetings,
+
+Hope you are doing great, I wanted to let you know about this great job opportunity Full Stack Developer here in Morgan Hill, CA On a Contract If this position interests, you then please forward updated resume with the expected hourly rate enabling me to call you for the next step in the process.
+ 
+* Title: Full Stack Developer
+* Location: 745 Jarvis Dr, Morgan Hill, California 95037 (hybrid, 3 days’ on-site)
+* Duration: Long-Term Contract (potential for hire)
+* Need Someone on W2
+
+* Job Duties and Responsibilities:
+  * Works with product teams in an Agile environment to develop application solutions to help achieve business objectives.
+  * Creates effort level estimates for project and change requests using functional specification standard currently set by application development team.
+  * Develops unit and functional test plans, carry out unit test plans, and aid in the use of functional test plans and the verification of test results.
+  * Ensuring the availability of an application or product for end users consistent with Service Level Agreements.
+  * Provide support for Restoration of Service. This includes investigation of outage cause, business impact, and quick response for problem remediation.
+  * Monitor Applications in Production Environment through manual and automated means.
+  * Facilitate deployment of application code enhancements to the production environment.
+  * Communicate status of application production changes and outages. 
+  * Ongoing maintenance, as assigned, of operational documentation for core business systems.
+  * Respond to inquiries from users for assistance in diagnosing production system operation, data, and business process support.
+  * Make ongoing recommendations for operational improvements of production applications.
+  * On-call support off business hours will be required.
+  * Additional duties and projects as required. 
+
+* Technical Components 
+  * Java on the back end
+  * React on the front end
+  * Unix/Linux scripting tools
+  * Writes complex queries using MySQL Oracle, SQL Server, or NoSQL.
+  * Software development experience in a professional environment.
+  * Hands-on with application design, software development and automated testing.
+  * Solid hands-on experience with Java/J2EE, XML, XPath, Web Services, REST services
+  * Development IDE: JBoss Studio, IntelliJ, Eclipse, Sublime, Bracket.
+  * Java/J2EE, XML, MaXPath, Web Services, REST services.
+
+* Qualifications:
+  * Bachelor’s degree (BA/BS) from a four-year college or university in Computer Science, Information Systems, Software Engineering, or a related discipline
+  * Additional 4+ years in software development
+
+Thanks & Regards
+
+Shirisha Vadde
+
+> Saxon Global Inc.
+
+> 1320 Greenway Drive, Suite 660 Irving, TX-75038
+
+> Email: shirisha.v@saxonglobal.com
+
+> Phone: 972 550 9346 x 233
+
+> Website: www.saxonglobal.com
+
+***
+
+## Java Runtime Software
+`Date posted on this page: May 28, 2025`
+
+> Paid Consulting Opportunity – Coleman Research – Java Runtime Software
+
+
+Hi,
+
+* Hope you've had a nice week so far! I’m reaching out about a short-term paid consulting project.
+
+* One of our clients is hoping to speak with experts who have previously worked at providers of Java Runtime Software and can speak to product positioning, market share dynamics, win/loss patterns, and pricing.
+
+* Of course, as a matter of corporate policy you would never be asked to disclose confidential information. Our consultations are 45-60 min. discussions via phone, scheduled at your convenience, to provide firsthand insight on the topics of interest to our client. Our current industry experts find this as a great exposure to consulting work. Additionally, we look to compensate you at a rate that is suitable for your time and expertise.
+
+* I’d love to hear your thoughts on this opportunity – let me know if you’re interested in signing up as a consultant. It is free to sign up, takes less than 5 minutes, you choose your own hourly rate, and is low-commitment!
+
+(If interested please provide email address for more information and custom registration link)
+
+Best,
+
+Paul VerSteeg III
+
+> [Associate Client Manager](https://www.linkedin.com/in/paul-versteeg-iii-bb0221143/?midToken=AQE2NYoFHgoVNg&midSig=2RJ3FUCOdNGrM1&trk=eml-email_hire_inmail_initial_single_01-ProfileCard-0-profile_name&trkEmail=eml-email_hire_inmail_initial_single_01-ProfileCard-0-profile_name-null-wbb8~mb8otu0s~yu-null-null&eid=wbb8-mb8otu0s-yu)
+
+> Santa Barbara County, California, United States
+
+***
+
 ## AI Chatbot Developer - Pennington, NJ / Jersey City, NJ
 `Date posted on this page: May 27, 2025`
 
