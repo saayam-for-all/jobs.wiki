@@ -5,6 +5,219 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 
 ## Software Engineer - Mountain View, CA
+`Date posted on this page: May 29, 2025`
+
+Hello,
+
+My name is Neha Lamba and I am a Staffing Specialist at Agama Solutions. I am reaching out for an exciting job opportunity with one of our clients.
+
+* Job Title: Software Engineer
+* Job Location: Mountain View, CA
+
+* Key Responsibilities:
+
+  * Collaborate with research teams and other stakeholders to gather requirements for and define technical solutions across evaluation infrastructure.
+  * Build automation and tooling within the environment to address common pain points for using evaluation tools and infrastructure.
+  * Implement data pipelines along existing patterns to handle specific cases of interest from research and feature teams.
+  * Deliver Colab notebooks for working with evaluation data and infrastructure systems.
+  * Customize and extend existing evaluation infrastructure platform based on research and feature team needs.
+  * Design and develop new functionality within the evaluation infrastructure to address or partially supported functionality.
+  * Develop and maintain APIs, data pipelines, and backend services.
+  * Assist in solution prototyping, proof of concepts (PoCs), and technical demos.
+  * Provide technical support and troubleshooting for deployed solutions.
+  * Document solutions and workflows for internal and client use.
+  * Continuously identify ways to improve existing solutions for performance, scalability, and usability.
+
+* Minimum qualifications:
+
+  * Bachelor's degree or equivalent practical experience.
+  * Experience in cross-functional collaboration and working across boundaries.
+  * Experience working with Flume / Beam or other data pipelines technologies.
+  * Experience working with Python, with Java / C++ experience a plus.
+  * Experience working with Colab or Jupyter notebooks for research and analysis purposes.
+  * 5+ years of experience in software development, and with data structures/algorithms.
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Thanks & Regards
+
+Neha Lamba
+
+> Team Lead at Agama Solutions
+
+> 2183775126
+
+***
+
+## AI/ML Engineer - Charlotte, NC OR Kennesaw, GA
+`Date posted on this page: May 29, 2025`
+
+Hi,
+
+Greetings from Team Thoughtwave Software and Solutions,
+
+Please find below the exciting Job opening with our esteem client with details Job description and if you are looking for a new Job opening here is the position and you respond with the latest/updated resume to email enclosed or feel free call us.
+
+You can also review the requirement in detail and apply directly here on our website.
+
+* Job Title: AI/ML Engineer
+* Job Location: 3 days a week on site in either Charlotte, NC OR Kennesaw, GA
+* Duration: 6+ months
+* Work Authorization: US Citizen, GC, GCEAD
+* Contract Type: W2
+* Rate: open   
+* Interview Mode: One and Done interview
+
+* Job Description:
+  * Top 3 requirements: 
+  * AI/ML experience – 75% of the job is building LLMs
+  * Java Springboot – 25% of the job working on existing applications
+  * Agile
+
+Thanks & Regards,
+
+Kiran Tumuluri | IT-Recruiter
+
+> Staffing | Thought wave Software and Solutions Limited
+
+> www.thoughtwavesoft.com
+
+> 314 N. Lake St, Suite 6, Aurora IL 60506
+
+> Email: kiran@thoughtwavesoft.com | Phone: 630-812-5139
+
+***
+
+## Sr NodeJS Developer with Dialogflow exp - Irving, TX
+`Date posted on this page: May 29, 2025`
+
+Hi,
+ 
+Our client is looking for Senior NodeJS Developer position in Irving, TX (Onsite). Below is the detailed requirements. Kindly reply with your updated resume and best reachable contact number
+ 
+* Job Title: Sr NodeJS Developer with Dialogflow exp
+* Location: Irving, TX - (Onsite)
+* Duration: Long Term Contract - W2
+
+* Job Summary:
+
+  * We are looking for a skilled Node.js Developer with hands-on experience in Dialogflow to design, develop, and maintain conversational AI applications. The ideal candidate should have strong backend development skills and expertise in integrating Dialogflow (ES/CX) with Node.js applications to build chatbots, voice assistants, and other NLP-driven solutions.
+ 
+* Key Responsibilities:
+
+  * Develop and maintain Node.js backend services for conversational AI applications.
+  * Design and implement Dialogflow agents (ES/CX) for chatbots, voice assistants, and customer support automation.
+  * Integrate Dialogflow with Node.js APIs and external services (e.g., databases, CRM, third-party APIs).
+  * Implement webhook fulfillment in Node.js to process Dialogflow intents and responses dynamically.
+  * Optimize Natural Language Processing (NLP) models and improve intent recognition accuracy.
+  * Work with Google Cloud Platform (GCP) services related to Dialogflow (e.g., Cloud Functions, Firebase).
+  * Collaborate with frontend developers to ensure seamless integration with web/mobile apps.
+  * Debug and troubleshoot issues in Dialogflow-NLP pipelines and backend services.
+  * Write clean, scalable, and well-documented code following best practices.
+
+* Required Skills & Qualifications:
+
+  * 3+ years of experience in Node.js development.
+  * Hands-on experience with Dialogflow (ES or CX) for building chatbots/voice assistants.
+  * Strong knowledge of JavaScript/TypeScript, Express.js, and RESTful APIs.
+  * Experience with webhook fulfillment and Dialogflow API integrations.
+  * Familiarity with Google Cloud Platform (GCP) services (Cloud Functions, Firebase, etc.).
+  * Understanding of NLP concepts (intents, entities, contexts, session management).
+  * Experience with databases (Firestore, MongoDB, PostgreSQL).
+  * Knowledge of authentication methods (OAuth, JWT) and API security.
+  * Familiarity with version control (Git) and CI/CD pipelines.
+
+* Preferred Skills (Bonus):
+
+  * Experience with AWS Lex, Rasa, or other NLP platforms.
+  * Knowledge of socket.io for real-time chatbot interactions.
+  * Familiarity with Docker and containerized deployments.
+  * Experience in serverless architectures (AWS Lambda, GCP Cloud Functions).
+
+* Education & Certifications:
+
+  * Bachelor’s degree in Computer Science, Engineering, or related field (or equivalent experience).
+  * Google Dialogflow Certification (preferred but not mandatory).
+
+Thanks & Regards
+
+Gopinath, S
+
+> Lorven Technologies, Inc.
+
+> 101 Morgan Lane | Suite 209 | Plainsboro | NJ 08536
+
+> Email: gopi@lorventech.com| Web:  www.lorventech.com
+
+> Hangout:gopi@lorventech.com
+
+***
+
+## Data Engineer - San Francisco, California
+`Date posted on this page: May 29, 2025`
+
+Hello,
+
+My name is Komal Dhavan and I am a Staffing Specialist at Cays Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job Title: Data Engineer
+* Location: San Francisco, California
+* Job Title: Data Engineer
+* Location: San Francisco, California (Hyrbid - 3 days a week in office)
+* Duration: Long Term
+
+* Job Description:
+
+  * Design, develop, test, deploy, and maintain scalable Big Data solutions.
+  * Manage project priorities, deadlines, and deliverables across multiple initiatives.
+  * Build and optimize data pipelines using Spark and other distributed processing frameworks.
+  * Develop software using modern programming languages such as Java or Scala.
+  * Work with both relational (e.g., MySQL, Postgres) and NoSQL databases.
+  * Integrate and manage data workflows using tools like Hive, Impala, OOZIE, Airflow, NIFI, and Kafka.
+  * Write shell scripts and manage deployments in Linux/Unix environments.
+  * Collaborate with cross-functional teams in agile ceremonies including daily stand-ups, story pointing, and retrospectives.
+  * Mentor junior engineers and foster a culture of continuous improvement and technical excellence.
+  * Extensive experience as a Big Data engineer, with expertise in cloud or on-premise data platforms.
+  * Proficient in at least one modern programming language (Java, Scala, or Python).
+  * Strong foundation in computer science principles including object-oriented design, data structures, algorithms, and complexity analysis.
+  * Deep experience with Spark and distributed data processing.
+  * Hands-on experience with both SQL and NoSQL databases.
+  * Familiarity with data orchestration and streaming tools (Kafka, Airflow, NIFI, etc.).
+  * Comfortable working in Linux/Unix environments with basic shell scripting skills.
+  * Proven ability to design and develop software systems at scale.
+   Strong understanding of Agile methodologies, with the ability to drive iterative delivery and cross-team collaboration.
+  * Strong communicator with the ability to explain complex concepts to both technical and non-technical audiences, and to influence stakeholders across product, engineering, and acquisition teams.
+  * Bachelor’s degree in Computer Science, Data Analytics, Mathematics, Software Engineering, or a related field or equivalent practical experience
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Komal Dhavan
+
+> (310) 862-4041
+
+> komal@cayscorp.com
+
+***
+
+## Software Engineer - Mountain View, CA
 `Date posted on this page: May 28, 2025`
 
 Hello
