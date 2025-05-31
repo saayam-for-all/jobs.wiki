@@ -4,6 +4,201 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Solution Architect - NYC
+`Date posted on this page: May 30, 2025`
+
+Hi,
+
+Hope You’re Doing Well!!
+
+This is Manisha Singh and I’m a Recruiter with E-Solutions Inc., a diversity-inclusive Global Workforce Solutions staffing agency headquartered in San Jose, California.
+
+* Role: Solution Architect
+* Location: Onsite to WTC. NYC
+
+* Experience:
+
+  * 12+ years of solutioning, design & development if cloud-native web applications using React, Vite, FastAPI, and Python
+
+* Technical skills:
+
+    * Strong proficiency in Python and the FastAPI web framework.
+    * Proven experience designing cloud-native web applications (preferably on AWS, Azure, or GCP).
+    * Expertise in data engineering tools such as Apache Airflow, Spark, SQL, and cloud data warehouses (e.g., Snowflake, BigQuery).
+    * Experience implementing systems compliant with SEC regulations or other financial services compliance frameworks.
+    * Deep understanding of RESTful APIs, microservices, CI/CD, containerization (Docker/Kubernetes), and version control (Git).
+    * Strong knowledge of security best practices, especially in handling PII and financial data.
+
+* Solution Architecture:
+
+    * Design end-to-end web application and data platform architectures tailored to meet business and regulatory requirements.
+    * Make architectural decisions on API design, service orchestration, data flow, and performance optimization.
+    * Ensure system designs are scalable, secure, and maintainable.
+
+* Technical Leadership:
+
+    * Act as the primary technical liaison for business stakeholders and clients.
+    * Translate business requirements into scalable technical solutions.
+    * Lead and mentor a team of developers and data engineers.
+    * Provide technical direction and decision-making
+    * Ensure adherence to coding standards, code reviews, and DevOps practices.
+
+* Web Development & API Engineering:
+
+    * Design and implement high-performance, secure APIs using Python and FastAPI.
+    * Drive the implementation of microservices-based architectures.
+    * Optimize backend systems for speed, efficiency, and scalability.
+
+* Data Engineering:
+
+    * Architect and implement robust ETL pipelines, data lakes, and warehouse systems.
+    * Ensure secure and efficient handling of sensitive financial data.
+    * Integrate third-party data sources and real-time data feeds into the application stack.
+
+* Compliance & Security:
+
+    * Design and implement solutions that comply with SEC regulations and data protection standards (e.g., SOX, GDPR, FINRA, etc.).
+    * Collaborate with legal and compliance teams to maintain secure data governance protocols.
+    * Participate in audits, reviews, and documentation processes to ensure traceability and regulatory alignment.
+
+* Preferred Skills:
+
+    * Familiarity with financial industry standards like FIX, XBRL, or EDGAR filings.
+    * Knowledge of additional Python frameworks (e.g., Django, Flask).
+    * Experience with infrastructure-as-code tools (Terraform, CloudFormation).
+    * Prior experience in regulated environments such as fintech, banking, or trading platforms.
+
+Thanks,
+
+Manisha Singh
+
+> Sr. Talent Acquisition Specialist
+
+> m: +1 408-381-2728
+
+> e: manisha.s@e-solutionsinc.com
+
+> w: www.e-solutionsinc.com
+
+> linkedin.com/in/manisha-singh-417808229
+
+***
+
+## Java Cloud Architect (AWS) - Arlington, VA
+`Date posted on this page: May 30, 2025`
+
+* Position: Java Cloud Architect (AWS)
+* Location: Arlington, VA (Hybrid)
+* Duration: Contract/Full Time
+
+* Job Description:
+
+  * We are seeking a Java Cloud Architect with a minimum of 15+ years of experience in hands-on architecture design and stakeholder management. The ideal candidate should possess expertise in the following skills outlined below.
+  * In-depth knowledge of key AWS services like EC2, S3, etc.
+  * Proven experience assessing client's workloads and technology landscape for Cloud suitability, developing a business case and Cloud adoption roadmap. 
+  * Proven knowledge of AWS platforms and tools. 
+  * Experience in defining new architectures and ability to drive projects from an architecture standpoint. 
+  * Knowledge of best practices and market trends pertaining to Cloud and overall industry to provide thought leadership (seminars, whitepapers, etc.,) and mentor team to build necessary competency. 
+  * Ability to quickly establish credibility and trustworthiness with key stakeholders in the client organizations. 
+  * Experience provisioning and spinning up AWS Clusters Experience to build scalable production systems (load balancers, Memcached, master/slave architectures). 
+  * Excellent verbal, written, and presentation skills. 
+  * Presentation skills with a high degree of comfort speaking with CTOs, Enterprise Architects, IT Management, and developers. 
+  * Certification on AWS architecture desirable. 
+  * Security specific Experience: 
+  * Hands-on technical expertise in Security Architecture, automation, integration, and deployment (DevOps) 
+  * Familiarity with compliance & security standards across the enterprise IT landscape · Proven experience building security reference architecture for all-in cloud deployments and hybrid scenarios
+
+Thanks,
+
+Sandeep
+
+> sandeep.j@vitsus.com
+
+***
+
+## Software Development Engineer - Sunnyvale CA
+`Date posted on this page: May 30, 2025`
+
+Hello,
+
+My name is Harshitha Pappala, and I am a Staffing Specialist at Rang Technologies. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Role: Software Development Engineer 2
+* Duration: 12+ Months
+* Location: Sunnyvale CA
+
+* Job description:
+
+  * Onsite in Sunnyvale – 5 days a week. 3-5 years of experience in C#, testing and knowledge of manufacturing line.
+  * Ability to travel to Mexico 35%. Good communication and execution skills. Education: Min Bachelors with 3 years of experience or master’s with atleast 1 year of experience.
+  * Architect, design and develop software systems that control machines to streamline manufacturing process Builds and maintain software infrastructures that enable value extraction from the data generated Design, document, and qualify software for use in manufacturing new instruments and accessories
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+Best Regards,
+
+Harshitha
+
+> 732-797-9706
+
+> harshitha.pappala1@rangtech.com
+
+***
+
+## Solution Architect - Remote
+`Date posted on this page: May 30, 2025`
+
+Hello,
+
+Hope you are doing well!!
+We at Cerebra Consulting, Inc. have an exciting job opening with one of our clients. Please review the job description below and, if you are interested, share your updated resume with your contact details.
+
+* Job Title: Solution Architect
+* Location: 100% Remote 
+* Duration: Long-term Contract
+
+* Overview:
+
+  * We are seeking a senior-level Solutions Architect to support the development of a new Risk Rating Web Application for a major financial institution.
+  * This role is part of a broader initiative to modernize risk analytics platforms and bring quantitative modeling capabilities into alignment with enterprise cloud standards.
+  * The ideal candidate will bring deep technical expertise, strong communication skills, and the ability to lead in ambiguity while aligning with enterprise policies and practices.
+﻿
+* Key Responsibilities:
+
+  * Architect scalable, cost-optimized application frameworks on GCP, with a focus on avoiding over-engineering while meeting business needs.
+  * Support the infrastructure and deployment strategy for a new risk rating application, ensuring alignment with enterprise architecture and cloud standards.
+  * Collaborate with the client’s infrastructure team to implement Infrastructure as Code (IaC) using Terraform, adhering to internal standards for naming, tagging, and service account scopes.
+  * Guide the design and deployment of containerized services using Docker, Helm, and Kubernetes.
+  * Partner with a technical lead on the client side to align architecture decisions with enterprise policies and long-term platform strategy.
+  * Translate complex quantitative modeling and risk analytics requirements into technical solutions that are understandable to both technical and non-technical stakeholders.
+  * Contribute to the development of a modular, microservices-based architecture that separates frontend, backend, and modeling services to accelerate model deployment and flexibility.
+  * Success in this role requires the ability to lead through ambiguity, communicate across technical and non-technical teams, and influence architecture decisions in a collaborative environment.
+﻿
+* Required Skills & Experience:
+
+  * Proven experience designing and implementing scalable, cost-effective architectures on GCP.
+  * Hands-on expertise with Terraform and IaC practices in enterprise environments.
+  * Strong background in containerization and orchestration using Docker, Helm, and Kubernetes.
+  * Experience with Python in the context of quantitative modeling, risk analytics, or financial applications.
+  * Familiarity with FastAPI or similar frameworks for building backend services.
+  * Ability to lead in ambiguous environments and communicate effectively across technical and business teams.
+  * Financial services experience, particularly in risk management or analytics, is highly preferred.
+﻿
+* Nice to Have:
+
+  * Experience modernizing legacy applications and integrating with existing .NET systems.
+  * Familiarity with frontend frameworks such as Vue or React.
+
+Thanks & Regards
+
+Prabhakar Singh | Account Coordinator | Cerebra Consulting Inc.
+
+> 270 Lancaster Ave STE D2, Malvern, PA 19355
+
+> Prabhakar.singh@cerebra-consulting.com | www.cerebra-consulting.com
+
+***
+
 ## Software Engineer - Mountain View, CA
 `Date posted on this page: May 29, 2025`
 
