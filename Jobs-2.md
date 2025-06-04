@@ -4,6 +4,28 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Big Data - Sunnyvale , CA
+`Date posted on this page: June 3, 2025`
+
+Hello,
+
+Please find Job description below.
+
+* Job Title: Big Data
+* Job Location: Sunnyvale , CA Onsite 5 days
+* MOI: Skype
+* Rate: 50/hr on w2
+* Duration: 12 Months
+* big data: hive, spark, scala, SQL
+
+Thanks,
+
+Suraj
+
+> sauraj@1pointsys.com
+
+***
+
 ## Solution Architect - NYC
 `Date posted on this page: May 30, 2025`
 
