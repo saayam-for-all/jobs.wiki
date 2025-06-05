@@ -51,7 +51,7 @@ Hi
 Greetings!!
 
 Hope you are doing great
-                                       
+
 My client is looking for an AWS Architect – Application Development & CI/CD Deployment for a contract role in Boston, MA (Hybrid)
 Please take a look at the description below and suggest a few time slots that work best for you to talk more about the role.
 
