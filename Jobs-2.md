@@ -4,6 +4,141 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java Technical Architect - Alpharetta, GA
+`Date posted on this page: June 4, 2025`
+
+Hello,
+
+My name is Debasis Giri and I am a Staffing Specialist at I3Infotek. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job Title: Java Technical Architect
+* Location: Alpharetta, GA (5 Days onsite mandatory) (Only Local)
+* Job Type: Contract position 
+
+* Job Description:
+
+  * Extensive experience  in front-end development using React.js.
+  * Proficient in java/j2ee technologies such as jsp, servlets, jpa, hibernate, etc.
+  * Strong experience in developing restful apis and microservices using spring boot framework.
+   Handson expertise in designing and implementing scalable architecture solutions.
+  * Good understanding of databases (sql and nosql) and orm frameworks.
+  * Familiarity with devops practices and tools for continuous integration and deployment.
+  * Excellent problem-solving and analytical skills with attention to detail.
+  * Effective communication skills and ability to work in a collaborative environment
+  * AWS – AWS Lambda, ECS, EKS, RDS, EMR and other relevant services
+  * Experience with Agile development methodologies (e.g., Scrum, Kanban)
+  * Experience with back end Springboot is a plus
+  * Educational Qualification
+  * B.E/B.TECH
+  * M.SC(in CS),M.C.A
+  * Relevant certifications in Java/J2EE or AWS related technologies are a plus
+
+Best Regards,
+
+Debasis  Giri
+
+> 7328448958
+
+> Debasis.g@i3infotek.com
+
+***
+
+## AWS Architect – Application Development & CI/CD Deployment - Boston, MA
+`Date posted on this page: June 4, 2025`
+
+Hi
+
+Greetings!!
+
+Hope you are doing great
+                                       
+My client is looking for an AWS Architect – Application Development & CI/CD Deployment for a contract role in Boston, MA (Hybrid)
+Please take a look at the description below and suggest a few time slots that work best for you to talk more about the role.
+
+* Job Title: AWS Architect – Application Development & CI/CD Deployment
+* Job Location: Boston, MA (Hybrid)
+* Duration: Contract
+
+Need to be strong in Any Programming language (Python, Java, OR C #. Net)
+ 
+* Job Description:
+
+ * We are seeking an experienced AWS Architect with a strong background in Python development and hands-on expertise in CI/CD pipeline design and deployment. This role will be key in driving cloud architecture decisions, guiding development best practices, and implementing robust, scalable, and secure cloud solutions on AWS.
+
+* Key Responsibilities:
+  * Design and implement cloud-native architectures leveraging AWS services for high availability, scalability, and performance.
+  * Collaborate with development teams to build and deploy applications using Python on AWS platforms (Lambda, ECS, EC2, etc.).
+  * Define and implement CI/CD pipelines using tools like GitHub Actions, Jenkins, GitLab CI/CD, or AWS CodePipeline.
+  * Lead infrastructure automation using Terraform, AWS CloudFormation, or similar IaC tools.
+  * Architect secure solutions using VPCs, IAM, KMS, Security Groups, and WAF in compliance with best practices.
+  * Optimize cloud resources and deployments for cost, performance, and reliability.
+  * Guide and mentor teams on DevOps practices, deployment strategies, and AWS service usage.
+  * Monitor application and infrastructure health using CloudWatch, X-Ray, and third-party APM tools.
+  * Stay current with evolving AWS services and recommend innovations to improve system efficiency.
+
+* Required Skills & Qualifications:
+
+  * Experience in software architecture and development.
+  * Deep AWS cloud architecture experience with production-grade systems.
+  * Strong Python development skills, including experience with APIs, scripting, and automation.
+  * Proven experience designing and managing CI/CD pipelines and DevOps automation.
+  * Expertise in containerization and orchestration using Docker and ECS/EKS.
+  * Experience with Terraform, CloudFormation, or similar IaC tools.
+  * Solid understanding of networking, security, and IAM within AWS.
+  * Strong problem-solving skills and experience troubleshooting complex cloud systems.
+  * Excellent verbal and written communication skills for both technical and non-technical audiences.
+
+* Preferred Qualifications:
+
+  * AWS Certified Solutions Architect (Associate or Professional).
+  * Experience with serverless frameworks, Step Functions, and event-driven architecture.
+  * Familiarity with multi-account AWS organizations, landing zones, and control towers.
+  * Experience with agile methodologies and cloud-native SDLC processes.
+
+* Skill Matrix:
+
+  * Skills
+  * Years of Experience
+  * Candidate Rating (Out of 10)
+  * Overall experience
+  * Architect
+  * AWS
+  * (Java/Python/.Net) Development
+  * CI/CD Deployment
+
+* Please Fill in the below details & send me your updated resume ASAP with below details:
+
+  * Full Name as per legal documents :       
+  * Current Location (City, State) : 
+  * Contact Number :         
+  * E-Mail Id :        
+  * Visa/Work Permit Status :         
+  * Availability to join after the Offer rollout/Notice Period :      
+  * Are you open to relocate/ open to work from office:
+  * Salary Expected :         
+  * Are you presently on any project (specify FTE/Contract with employer name) :   
+  * Interview Availability:   
+  * Overall Experience :                   
+  * Education Details (Degree/Passing Year/Name of University):    
+  * Any upcoming vacation plans:                      
+   * LinkedIn URL:  
+
+Thanks and Regards,
+
+Avinash Srivastava
+
+> Jconnect Infotech Inc.
+
+> 168 Barclay Center Ste. 34
+
+> Cherry Hill, NJ 0803
+
+> Phone: 856-569-1886
+
+> Email: avinash@jconnectinc.com
+
+***
+
 ## Big Data - Sunnyvale , CA
 `Date posted on this page: June 3, 2025`
 
