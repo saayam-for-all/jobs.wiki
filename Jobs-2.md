@@ -4,6 +4,150 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Gen AI Developer - Deerfield, IL
+`Date posted on this page: June 5, 2025`
+
+Hello,
+
+* My name is Akram and I represent US Tech Solutions. US Tech Solutions is a global staff augmentation firm providing a wide-range of talent on-demand and total workforce solutions. To know more about US Tech Solutions, please visit our website www.ustechsolutionsinc.com.
+We are constantly on the lookout for professionals to fulfill the staffing needs of our clients, and we currently have a job opening that may interest you. Below is a summary of the position.
+If you are interested in the opportunity listed below, please forward your updated resume along with current contact information, or perhaps you can recommend someone who would be interested in this position.
+
+* Job Title: Gen AI Developer – W2/C2C Role
+* Duration: Contract 12 Months With Extension
+* Location: Onsite in Deerfield, IL
+* Need a 10+Years of experience.
+
+* Requried Skills:
+  * 10+ years of design, implementation, or consulting in applications and infrastructures experience.
+  * Strong familiarity with AWS cloud services.
+  * 5+ years of experience in various phases of Machine Learning, Artificial Intelligence and Deep Learning solutions using AWS technologies.
+  * Experience in implementing AI/Generative AI solutions using AWS Sagemaker, AWS Bedrock and other AI services like AWS Transcribe, AWS Textract, AWS Kendra, AWS Translate and AWS Rekognition, etc.
+  * Demonstrated understanding of prompt engineering and application of it to mentioned use cases
+  * Evaluate LLM outputs for hallucination, toxicity, bias, and factual correctness
+  * Implement context caching and memory management patterns to implement well performing applications
+  * Coding experience in implementing solutions using various AWS Services.
+  * Proficiency in programming languages such as Python and NodeJS preferred
+  * Proficiency in creating and using REST APIs.
+
+Thank you for your time.
+
+Akram Khan
+
+> USTECH Solutions, Inc.
+
+> 10 Exchange Place, 17th Floor, Suite#1710, Jersey City, New Jersey 07302
+
+> Email: akram@ustechsolutionsinc.com
+
+> Phone: (412) 385-4147 Ext.7239
+
+> www.ustechsolutionsinc.com
+
+***
+
+## Azure DevOps Tech Lead - Raleigh, NC
+`Date posted on this page: June 5, 2025`
+
+Hi,
+
+Please share your interest and resume at satyaprakash@centraprise.com
+
+* Job Title: Azure DevOps Tech Lead (GitLab mandatory)
+* Job Type: Full-time (Permanent)   
+* Location: Raleigh, NC
+* Complete Onsite Job
+
+* Job Description:
+
+  * DEVOPS Technical Lead
+  * Must Have Technical/Functional Skills
+  * Azure expertise in Designing, implementing, and managing DevOps processes.
+  * Very strong person in GITLAB who can build Infrastructure, azure resources using GITLAB terraforms.
+  * Expert in implementing infrastructure using terraform scripts
+  * Building CI/CD pipelines, automating infrastructure, and ensuring seamless software delivery and deployment.
+  * Working experience with Azure firewalls and other infrastructure activities
+  * Experience with Azure AKS, Kubernetes, manage SQL
+  * Expertise in writing simple/complex SQL queries
+  * Expertise in .NET is a plus
+
+* Roles & Responsibilities:
+
+  * Build Infrastructure using terraforms
+  * Build pipelines using GITLAB
+  * Very strong person in GITLAB who can build Infrastructure, azure resources using GITLAB terraforms.
+  * Manage project end to end
+  * Automate deployments and pipelines
+
+Thanks & Regards,
+
+Satya Prakash P | Technical Recruiter
+
+> Centraprise Corp | 3 Ethel Rd, # 304 Edison, New Jersey – 08817
+
+> Desk: +1 (469)-491-1912, Ext : 419
+
+> Email: satyaprakash@centraprise.com
+
+> www.centraprise.com (E-Verify)
+
+> Please Note: Centraprise is an equal opportunity employer. Applicants must be authorized to work in the U.S.
+> U.S. Citizens and Green Card holders are strongly encouraged to apply.
+
+***
+
+## Architect (Java) - Charlotte, NC
+`Date posted on this page: June 5, 2025`
+
+Hi,
+
+This is Peter and I'm an IT recruiter at Trident Consulting, one of the fastest-growing IT staffing and services firms in the nation. We are currently seeking a Architect (Java) in Charlotte, NC (Hybrid)  for one of our industry leading clients.
+
+* Title: Architect (Java)
+* Location: Charlotte, NC (Hybrid)
+* Type: Contract (C2C/W2)
+* Exp: 15+ Years
+
+> Note: Local Profiles are highly preferred. 
+
+* Top 3 Skills Required:
+  * Java Spring Boot, Advanced Java (10+ years)
+  * AWS Cloud Services (8+ years)
+  * Angular and DocumentDB (5+ years)
+* Should possess a strong lead developer/architect mindset and work collaboratively with stakeholders and offshore teams.
+* Team size, direct reports, key deliverables, unique selling points, additional qualifications, and team culture will be discussed during the interview process.
+
+* Job Description/Responsibilities:
+
+  * Design and implement scalable and efficient software solutions using Advanced Java, AWS Cloud, Spring Boot, Document DB, and Angular 9-12.
+  * Provide technical guidance and support to development teams, ensuring best practices are followed.
+  * SME knowledge in Spring Boot, AWS, and DocumentDB.
+  * Hands-on development and design experience in Spring Boot, AWS, and DocumentDB.
+  * Analyze business requirements and translate them into technical specifications for implementation.
+  * Oversee the development and deployment of applications, ensuring high performance and reliability.
+  * Conduct regular code reviews to maintain code quality and adherence to architectural standards.
+  * Identify and mitigate potential risks in the architecture design and implementation process.
+  * Stay updated with the latest industry trends and technologies to continuously improve our solutions.
+  * Optimize existing systems and processes to enhance efficiency and reduce operational costs.
+  * Ensure compliance with industry regulations and standards in all architectural designs.
+  * Collaborate with stakeholders to gather feedback and make necessary adjustments to the architecture.
+  * Drive innovation by exploring new technologies and methodologies to improve our offerings.
+  * Contribute to the company's strategic goals by delivering high-quality architectural solutions.
+
+> Learn more: tridentconsultinginc.com
+
+Thanks & Regards,
+
+Peter | IT Recruiter
+
+> M: (925) 967 9996  EXT: 483
+
+> peter@tridentconsultinginc.com – WBE | MBE | SBE | WOSB
+
+> 6101 Bollinger Canyon Road Suite 330,San Ramon, CA 94583
+
+***
+
 ## Java Technical Architect - Alpharetta, GA
 `Date posted on this page: June 4, 2025`
 
