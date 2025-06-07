@@ -4,6 +4,198 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Senior Azure DevOps Engineer - Seattle, WA
+`Date posted on this page: June 6, 2025`
+
+Hi,
+
+If interested please reply with your updated resume, contact details, and best time to discuss regarding the opportunity.
+
+* Role: Senior Azure DevOps Engineer
+* Location: Seattle, WA (Onsite)
+* Duration: Full Time Only
+
+* If you are interested, kindly share details below
+  * Work Authorization :
+  * Annual Salary Expectation :
+  * Open to relocate anywhere in USA :
+  * Interview Time :
+
+* Job Description:
+
+  * Experience automating and troubleshooting application deployments using CI/CD pipelines (AzureDevOps Tool Suites along with Azure Pipelines and Portal).
+  * Experience with Microsoft Azure DevOps (ADO)
+  * Experience with Nginx, App Gateway, DevSecOps, Logging, Monitoring, Alerting.
+  * Experience with Bash, PowerShell
+  * Experience with CI/CD (GitLab, Ansible, Travis, Cloud Build, Jenkins)
+  * Experience with Cloud providers such as Azure or AWS
+  * Experience with complex SQL databases (preferably PostgreSQL), MySQL
+  * Excellent working knowledge of the entire software development life-cycle
+
+Regards,
+
+Paritosh Pandey | Talent Acquisition Lead
+
+> Desk: +1 469-848-1828
+
+> Email: paritosh.p@centraprise.com
+
+***
+
+## Java Developer- Sunnyvale, CA
+`Date posted on this page: June 6, 2025`
+
+Hi,
+
+I hope this message finds you well. I'm sharing a Java Developer opportunity that seems like a great fit for your skills and experience. The attached job description outlines the responsibilities and qualifications. Let me know if you have any questions or if you're interested.
+
+* Role: Java Developer
+* Location: Sunnyvale, CA (Local candidates only)
+* Job Term: 6+ Months Contract
+
+* Job description:
+
+* Needs: Java Spring Boot Cloud Kafka Good Firm Experience
+  * No formatted resumes
+
+* Job Description:
+
+  * Develops innovation strategies, processes, and best practices.
+  * Drives the execution of multiple business plans and projects.
+  * Supports and ensures business objectives being met.
+  * Leads the discovery phase of medium to large projects to come up with high level design.- Leads the work of other small group of 3 to 4 engineers for assigned Engineering projects
+  * Leads and participates in end to end service implementations, data feeds ingestion, and orchestration.
+  * Designs and implements low latency services.
+  * Promotes and supports company policies, procedures, mission, values, and standards of ethics and integrity.
+  * Troubleshoots business and production issues.
+  * Backend Java Developer who also has experience with Redis, Azure SQl, Kafka, Cloud technologies, and has functional understanding of AI Platforms.
+  * What skills and/or experience would separate the top candidate? Experience in building distributed systems, knowledge of or experience with chatbot platforms.
+  * What makes a candidate profile stand out to you?- Good coding and systems knowledge
+  * Will a Walmart badge be needed at onset or in the future? Yes o Please note that candidates who will be working in Bentonville, AR, Reston, VA or some Texas locations must have a VendorSAFE background check completed.
+  * Does this contract have the opportunity to extend or convert to an FTE? might extend but contract only position. (No Value) Interview
+  * Attire: Dress is business professional
+
+Thanks and Regards,
+
+Shivani Bharti | 1Point System LLC   Sr. Technical Recruiter
+
+> Direct: (803)-875-5312
+
+> Shivani.b@1pointsys.com
+
+> 115 Stone Village Drive • Suite C • Fort Mill, SC • 29708
+
+***
+
+## Software Architect – Java & GCP - Remote
+`Date posted on this page: June 6, 2025`
+
+Hello,
+
+I hope you're doing well.
+
+Please find the job description below for your review. If this role interests you, I’d appreciate it if you could share the following details at your earliest convenience: Updated Resume, Hourly Rate (C2C/W2), Work Authorization Status, Current Location. Please don’t hesitate to reach out if you have any questions regarding the role.
+
+* Job Title : Software Architect – Java & GCP
+* Location : Remote ( EST and PST only)
+* Duration : Full-Time
+
+* Job description:
+
+  * We are looking for a highly experienced and hands-on Software Architect with around 15 years of industry experience to lead the design and development of scalable, robust, and cloud-native systems. The ideal candidate will be an expert in Java, well-versed in modern architectural patterns, and have extensive working knowledge of GCP cloud services.
+
+* Key Responsibilities:
+
+  * Lead the architecture, design, and development of large-scale, distributed systems.
+  * Work closely with product and engineering teams to define architecture blueprints and technology roadmaps.
+  * Develop high-level and low-level design documents.
+  * Be hands-on with coding in Java (latest versions) and guide teams on best practices.
+  * Drive adoption of modern architecture principles like Microservices, Event-Driven Architecture, CQRS, and SAGA patterns.
+  * Define and enforce coding standards, performance tuning, and best practices.
+  * Select appropriate GCP services and design cloud-native architectures with cost, scalability, and security in mind.
+  * Conduct design and code reviews to ensure quality and performance.
+  * Mentor and guide engineering teams on architectural decisions and technical challenges.
+  * Stay updated with new Java features, GCP services, and emerging architectural trends.
+
+* Required Skills & Qualifications:
+
+  * 15 years of software development experience with at least 5 years in a software architect role.
+  * Strong expertise in Java, including recent versions (Java 17/21+), with hands-on coding ability.
+  * In-depth experience in designing and implementing microservices-based systems.
+  * Strong understanding of architectural patterns like CQRS, Event Sourcing, SAGA, and Domain-Driven Design (DDD).
+  * Extensive experience with GCP cloud ecosystem 
+  * Familiarity with containerization and orchestration (Docker, Kubernetes, ECS/EKS).
+  * Strong system design and problem-solving skills.
+  * Proficiency in CI/CD tools and DevOps practices.
+  * Strong communication and stakeholder management skills.
+  * Experience in leading technical teams and mentoring developers.
+
+* Preferred Qualifications:
+
+  * GCP Certification (Solutions Architect – Associate/Professional) is a plus.
+  * Experience with Infrastructure as Code (IaC) using Terraform or GCP CDK.
+  * Exposure to data streaming platforms like Kafka is a bonus.
+  * Background in performance optimization, scalability, and security best practices.
+
+* Knowledge of AI and Emerging Technologies (Good to have):
+
+  * Understanding of how AI capabilities can be integrated into enterprise applications to enhance user experience, decision-making, and automation.
+  * Exposure to modern AI application patterns such as:
+  * Retrieval-Augmented Generation (RAG) for augmenting LLMs with domain-specific knowledge.
+  * Prompt engineering and fine-tuning for tailoring model behavior to business-specific contexts.
+  * Use of embedding stores and vector databases (e.g., Pinecone, Redis, Azure AI Search) to support semantic search and recommendation systems.
+  * Building intelligent features like AI-powered chatbots, assistants, and question-answering systems using LLMs and conversational agents.
+  * Awareness of agentic AI concepts — orchestrating multiple agents with specific tasks/goals in a collaborative, dynamic environment.
+  * Familiarity with tools and frameworks that enable LLM-based integrations such as LangChain, Semantic Kernel, or Azure OpenAI.
+  * Appreciation for ethical AI considerations including data privacy, security, and bias mitigation.
+  * Eagerness to explore emerging technologies and collaborate with AI/ML teams to bring intelligence into real-world business workflows.
+
+Thanks Regards,
+
+Pushpendra Sharma
+
+> Cell: +1- 805-330-3736
+
+> Sr. Technical Recruiter
+
+> Quantum World Technologies Inc.
+
+***
+
+## Java Developer - Sunnyvale, CA
+`Date posted on this page: June 6, 2025`
+
+Hello,
+
+Greetings of the day!!
+
+we have an excellent job opportunity with one of our clients. Please go through the below job description and if you are interested, please share your updated resume to proceed further.
+
+* Job role: Java Developer
+* Location: Need local candidates to Sunnyvale
+* Duration: 12 months
+* Only on W2
+
+* Needs:
+  * Java
+  * Spring Boot
+  * Cloud
+  * Kafka
+  * Good Firm Experience
+  * No formatted resumes
+
+Thanks,
+
+Prasanna | Sr. Technical Recruiter
+	
+> Phone: 72-525-1442 x EXT : | 227
+
+> Email:prasanna.s@saxonglobal.com
+
+> Address: Saxon Global, 1320 Greenway Drive, Suite #660 Irving Texas, 75038, USA
+
+***
+
 ## Gen AI Developer - Deerfield, IL
 `Date posted on this page: June 5, 2025`
 
