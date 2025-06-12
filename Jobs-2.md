@@ -4,6 +4,77 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Frontend Engineer, React Native Expertise - Sunnyvale, CA
+`Date posted on this page: June 11, 2025`
+
+Hello,
+
+My name is Istihaqkhan Pathan and I am a Staffing Specialist at NextGen Technologies Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job Title: Frontend Engineer - React Native Expertise
+* Location: Sunnyvale, CA
+
+* Job Description:
+
+  * Proven experience in React Native development with a strong understanding of its core principles and libraries.
+  * Experience in building and maintaining mobile applications for both iOS and Android using React Native.
+  * Solid understanding of JavaScript, ES6+, HTML5, and CSS.
+  * Experience integrating third-party libraries and APIs.
+  * Knowledge of mobile app architectures and patterns such as Redux or Context API.
+  * Strong experience with Git, version control, and collaborative development workflows.
+  * Familiarity with tools such as Jest, Detox, or other testing libraries for unit testing and automation.
+  * Familiarity with agile development methodologies and tools like Jira, Trello, or Asana.
+  * Ability to work in a fast-paced environment and manage multiple tasks simultaneously.
+  * Excellent communication skills and ability to collaborate effectively with team members and stakeholders.
+
+Thanks,
+
+Istihaqkhan Pathan
+
+> istihaq@nextgentechinc.com
+
+> NextGen Technologies Inc
+
+***
+
+## Backend Engineer - Sunnyvale, CA
+`Date posted on this page: June 11, 2025`
+
+Hello,
+
+My name is Istihaqkhan Pathan and I am a Staffing Specialist at NextGen Technologies Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Position: Backend Engineer
+* Location: Sunnyvale, CA (Hybrid)
+* Duration: Contract
+
+* Responsibilities:
+  * Design and develop reliable, scalable, and maintainable services and tools.
+  * Write clean and performant code.
+   * Collaborate with teammates, designers, and stakeholders to deliver features and solutions that add business value and delight customers.
+  * Implement controls in AWS infrastructure.
+  * Write test cases for unit, integration, and functional use cases.
+
+* Required Skills:
+  * 8+ years of experience designing and working on complex distributed systems, management products, or business applications.
+  * 8+ years of coding experience in Java, JavaScript, or equivalent.
+  * A passion for well-written code, test-driven development, and engineering best practices.
+  * A "win-together" mindset; you cherish opportunities to help customers and teammates succeed.
+  * Good communication skills and the ability to explain complex technical issues to both technical and non-technical audiences.
+
+* Education:
+  * A bachelor’s degree in computer science or equivalent work experience.
+
+Thanks,
+
+Istihaqkhan Pathan
+
+> istihaq@nextgentechinc.com
+
+> NextGen Technologies Inc
+
+***
+
 ## Senior Azure DevOps Engineer - Seattle, WA
 `Date posted on this page: June 6, 2025`
 
