@@ -4,6 +4,400 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Oracle FMW Developer - Remote
+`Date posted on this page: June 14, 2025`
+
+Hello,
+
+Hope you’re doing well!!
+
+Please find the requirement below. If you find yourself comfortable with the requirement please reply back with your updated resume or call me back at 781 656 8811 
+
+* Position: Oracle FMW Developer
+* Location: Remote (PST Consultant Only)
+* Duration: 6+ Months
+
+* Expert Level:
+
+  * recent Spring Boot 2.7 or later experience
+  * WebLogic Server 12c and 14c
+  * OHS 12c and 14c
+  * Oracle SOA Suite (BPEL, Mediator, Human Workflow, OSB)
+  * OIM, OAM integration with LDAP/Active Directory,
+  * SSO Integration
+  * ADF Architecture and programming experience
+  * Advanced core JAVA knowledge (Java 8-21) with Spring version 5.3.10 +
+  * Deployment automation with Maven, SVN, Scripting and tools (Jenkins) for CI/CD
+  * OEM Monitoring
+  * Maven,SVN,Jenkins Deployments and configuration
+  * Weblogic Security Policies and Performance tuning
+  * Log Analysis skills
+  * Admin activities for Weblogic server
+  * Admin Patching activities for OPatch and PSU updates
+  * JDeveloper, Eclipse, SQLDeveloper, TOAD, Microsoft SQL Server 2022
+
+* Bonus/Advanced Skills:
+
+  * Cloud Knowledge: Oracle Cloud Infrastructure (OCI), especially when deploying middleware services on OCI.
+  * DevOps Integration: Using Git, Maven, Jenkins for middleware-based applications.
+
+Thanks & Regards
+
+Amar Pratap
+
+> Senior Technical Recruiter
+
+> VISION INFOTECH INC
+
+> Phone: 781-656-8811 ext 531
+
+> Direct: 781 656 8811
+
+> Email: amar.s@vision-us.com
+
+> 368 Main Street, st #3, Melrose MA 02176
+
+***
+
+## Azure Data Engineer - Los Angeles, CA/San Francisco, CA
+`Date posted on this page: June 14, 2025`
+
+Dear,
+
+Please share your updated resume and let me know your interest
+
+* Job Title: Azure Data Engineer
+* Location: Los Angeles, CA/San Francisco, CA(Onsite)
+* Duration- 6+ Months Contract
+* Only W2- No C2C or H1b
+
+* Job Description:
+
+* Azure Data Engineer with 5-10+ years of experience to support the implementation modernizing data infrastructure for a contract position.  Must be local in Los Angeles or San Francisco to work hybrid remote / onsite.
+
+* What you will be doing:
+
+  * Building scalable , automated data pipelines using Azure Data Factory , Synapse Analytics , Data Lake , Logic Apps
+  * Streamline data processes
+  * Ensure data quality
+  * Contribute to the design and governance of a secure, reusable, and scalable data platform
+  * Design , develop , and maintain scalable data pipelines using Azure Data Factory , Synapse Analytics , and Data Lake Storage
+  * Automate end-to-end workflows using Azure Logic Apps
+  * Conduct data modeling and transformation
+  * Gather data requirements
+  * Support and enhancement of the Azure-based data architecture
+  * Implement and uphold data governance standards
+  * Optimize datasets for Power BI
+  * Monitor , troubleshoot , and tune pipeline performance
+  * Provide documentation
+
+* What you will need:
+
+  * 5-10+ years building scalable data pipelines using Azure Data Factory , Synapse Analytics , Azure Data Lake , and Logic Apps
+  * Strong SQL in data transformation , validation , and optimization
+  * D imensional modeling
+  * Modern data platform design
+  * Data quality frameworks
+  * Metadata management , data cataloging , and governance tools using Azure Purview
+  * CI / CD practices
+  * Git
+  * Ability to translate business needs into technical requirements
+  * Strong communication and documentation skills
+
+* Other areas:
+
+  * Python
+  * Data security best practices such as encryption , data masking
+  * Data visualization tool Power BI
+
+Thanks,
+
+Suyog Shukla
+
+> Technical Recruiter
+
+> 510-370-4494
+
+> suyog.shukla@intelliswift.com
+
+***
+
+## AI/ML Architect - Reston, VA
+`Date posted on this page: June 14, 2025`
+
+Hello,
+
+* Position: AI/ML Architect
+* Location: Reston, VA (Onsite from day one)
+* Duration: Contract/Full Time
+
+Job Description:
+
+  * As an Applied AI/ML Architect, you will be responsible for leading architectural decisions for the Cloud, and Data Enterprise Portfolios. You must have a deep understanding of technical architecture and have implemented AI/ML solutions in a cloud environment. Knowledge of industry best practices around enterprise AI/ML adoption, security, architectures, and patterns. Experience with micro-services architectures and cloud migration for data is a plus. Technical experience with multi cloud environments (AWS, Azure, GCP) is a plus. Strong interpersonal communications skill is required.
+  * Position yourself as a trusted advisor to business teams and partner with them to understand their requirements for cloud  implementations
+  * Provide recommendations to clients with respect to AI/ML implementations and prepare technical implementation roadmaps for adoption
+  * Create application architecture, data architecture, deployment architectures, functional design specifications and assist with other project deliverables as needed.
+  * Design state-of-the-art AI/ML solutions that address customers’ requirements for function, scalability, reliability, security, and performance
+  * Collaborate with other project teams and other laterals such as Information Security, Compliance, Controls etc. on architectural solutions
+
+* Qualifications:
+
+  * Should have a bachelor’s degree in Computer Science or related field. Master’s degree is preferred or equivalent Desired Experiences
+  * 10+ years of progressive hands-on experience in application development with 5-6 years of solution architecture, systems architecture and engineering, analysis and applications
+  * programming in AI related discipline. Technical team leadership role is preferred
+  * A minimum of 5 years’ experience in working with a cloud provider (AWS or Azure)
+  * Experience with Architecture principles and TOGAF framework is a plus
+  * AI/ML relevant AWS Professional Certification is preferred
+
+* Required Skills:
+
+  * Proven track record of implementing machine learning solutions, AI services and statistical analysis related projects in production
+  * Technical leadership with analytical, problem solving and communication skills
+  * Familiarity with cloud AI/ML platform offerings, features
+  * Understanding of AI services for speech, vision and text.
+  * Machine learning background with algorithms
+  * Expertise in MLOps and dataops lifecycles and engineering implementation in enterprise
+  * Ability to code in Python, Spark or R as a programming language
+
+* Soft skills:
+
+  * Strong ability in communicating in writing or verbally, copywriting, planning and distributing communication, etc.
+  * Skilled in creating visual concepts, creating content, and editing content by hand or with the help with computer software to communicate ideas.
+  * Working with people with different functional expertise respectfully and cooperatively to work towards a common goal.
+  * Influencing including negotiating, persuading others, facilitating meetings, and resolving conflict.
+  * Skilled in presenting information and/or ideas to an audience in a way that is engaging and easy to understand.
+  * Experience identifying and selecting strategic options, and identifying resources to meet the defined objectives Tools
+  * Relationship Management including managing and engaging stakeholders, customers, and vendors, building relationships.    
+
+Thanks,
+
+Sandeep
+
+> sandeep.j@vitsus.com
+
+***
+
+## AI Architect - Carlsbad CA
+`Date posted on this page: June 14, 2025`
+
+Hi
+
+This is Love Kr from United Software Group. Hope you are doing well. Please have a look at the job, you may reply to this e-mail directly with resume to get in touch with me.
+
+* Job Title: AI Architect
+* Location: Carlsbad CA (Local Required)
+* Contract Rate: 75/c2c or 64/w2
+
+* Description:
+
+  * 10+ Yrs of IT Experience We are seeking a seasoned AI Architect with strong experience in Generative AI and Large Language Models (LLMs)—including OpenAI, Claude, and Gemini—to lead the design, orchestration, and deployment of intelligent solutions across complex use cases. You will architect conversational systems, feedback loops, and LLM pipelines with robust data governance, leveraging the Databricks platform and Unity Catalog for enterprise-scale scalability, lineage, and compliance.
+
+* Role Scope / Deliverables: Key Responsibilities:
+
+  * Architect end-to-end LLM solutions for chatbot applications, semantic search, summarization, and domain-specific assistants.
+  * Design modular, scalable LLM workflows including prompt orchestration, RAG (retrieval-augmented generation), vector store integration, and real-time inference pipelines.
+  * Leverage Databricks Unity Catalog for:
+  * Centralized governance of AI training and inference datasets
+  * Managing metadata, lineage, access controls, and audit trails
+  * Cataloging feature tables, vector embeddings, and model artifacts
+  * Collaborate with data engineers and platform teams to ingest, transform, and catalog datasets used for fine-tuning and prompt optimization.
+  * Integrate feedback loop systems (e.g., user input, signal-driven reinforcement, RLHF) to continuously refine LLM performance.
+  * Optimize model performance, latency, and cost using a combination of fine-tuning, prompt engineering, model selection, and token usage management.
+  * Oversee secure deployment of models in production, including access control, auditability, and compliance alignment via Unity Catalog.
+  * Guide teams on data quality, discoverability, and responsible AI practices in LLM usage.
+
+* Key Skills:
+
+  * 7+ years in AI/ML solution architecture, with 2+ years focused on LLMs and Generative AI.
+  * Strong experience working with OpenAI (GPT-4/o), Claude, Gemini, and integrating LLM APIs into enterprise systems.
+  * Proficiency in Databricks, including Unity Catalog, Delta Lake, MLflow, and cluster orchestration.
+  * Deep understanding of data governance, metadata management, and data lineage in large-scale environments.
+  * Hands-on experience with chatbot frameworks, LLM orchestration tools (LangChain, LlamaIndex), and vector databases (e.g., FAISS, Weaviate, Pinecone).
+  * Strong Python development skills, including notebooks, REST APIs, and LLM orchestration pipelines.
+  * Ability to map business problems to AI solutions, with strong architectural thinking and stakeholder communication.
+  * Familiarity with feedback loops and continuous learning patterns (e.g., RLHF, user scoring, prompt iteration).
+  * Experience deploying models in cloud-native and hybrid environments (AWS, Azure, or GCP).
+ 
+* Preferred Qualifications:
+
+  * Experience fine-tuning or optimizing open-source LLMs (e.g., LLaMA, Mistral) with tools like LoRA/QLoRA.
+  * Knowledge of compliance requirements (HIPAA, GDPR, SOC2) in AI systems.
+  * Prior work building secure, governed LLM applications in highly regulated industries.
+  * Background in data cataloging, enterprise metadata management, or ML model registries
+
+Thanks & Regards
+
+Love Kumar | Technical Recruiter
+
+> United Software Group Inc.
+
+> 6000 Venture Dr, Suite C & D, Dublin, Ohio 43017, USA
+
+> Lovekumar@usgrpinc.com
+
+***
+
+## Sr AI Data Engineer - Remote
+`Date posted on this page: June 14, 2025`
+
+Hi
+
+This is Love Kr from United Software Group. Hope you are doing well. Please have a look at the job, you may reply to this e-mail directly with resume to get in touch with me.
+
+* Job Title: Sr AI Data Engineer
+* Location: Remote
+* Duration: 6+ Months contract
+* Experiance: 15+ yrs of experience of IT Exp
+
+* Description:
+
+* We are seeking a highly skilled AI Data Engineer to join our team for Project Acuity. The ideal candidate will have a strong background in AI and data engineering, with the ability to provide solution architecture for AI use cases. This is a contract position with strict timelines, and we are looking for someone who can join the project immediately.
+
+* Key Responsibilities:
+
+  * Design and implement solution architecture for AI use cases in Project Acuity.
+  * Develop algorithms to calculate scores based on previous clinical trial performance history and engagement.
+  * Categorize medical diagnoses into body systems, medications, treatments, diagnoses, and high-level therapeutic areas.
+  * Collaborate with cross-functional teams to ensure seamless integration of AI solutions.
+  * Ensure data integrity, security, and compliance with relevant regulations.
+  * Optimize data processing workflows for efficiency and scalability.
+  * Provide technical leadership and mentorship to junior team members.
+
+* Qualifications:
+
+  * Bachelor's or Master's degree in Computer Science, Data Science, AI, or a related field.
+  * Minimum of 5 years of experience as an AI Data Engineer or similar role.
+  * Strong knowledge of AI, machine learning, and data engineering principles.
+  * Proficiency in programming languages such as Python, R, or Java.
+  * Experience with cloud platforms (AWS, Azure, GCP) and big data technologies (Hadoop, Spark).
+  * Familiarity with healthcare data standards and regulations (e.g., HIPAA).
+  * Excellent problem-solving skills and attention to detail.
+  * Strong communication and collaboration skills.
+
+* Preferred Qualifications:
+
+  * Experience in the healthcare or clinical trials industry.
+  * Knowledge of natural language processing (NLP) techniques.
+  * Certification in AI or data engineering.
+
+Thanks & Regards
+
+Love Kumar | Technical Recruiter
+
+* United Software Group Inc.
+
+* 6000 Venture Dr, Suite C & D, Dublin, Ohio 43017, USA
+
+* Lovekumar@usgrpinc.com
+
+***
+
+## Product Manager - Bellevue, WA
+`Date posted on this page: June 14, 2025`
+
+Hi,
+
+* Role: Product Manager
+* Location: Bellevue, WA
+* Contract: 12+ Month
+
+* We’re seeking an 8+ yrs experienced Product Owner to help lead the Container Platform Team. We need someone who has an Container experience (either managing Containers in Public Cloud or On-premise) mindset for distilling business value and goals into roadmaps and refined product backlogs. Most important, we need a product manager who can help us build better products that people love to use.
+
+* Objectives of this role:
+
+  * Lead team scrums to define product vision, roadmap, and growth opportunities, and communicate with stakeholders throughout the project
+  * Collaborate with internal and external contacts to analyze needs and align product roadmap to strategic goals
+  * Work closely with product managers and business teams to create and maintain product backlog according to business value or ROI
+  * Remain up to date on trends and best practices for agile project management
+
+* Responsibilities:
+
+  * Design software and business processes, including process modeling and user story grooming, in industrial verticals including the heavy platforms Cloud foundry and Kubernetes.
+  * Interpret business requirements and create capabilities in Jira Align, breaking them into features and functional/technical user stories in Jira.
+  * Refine the functional and technical user stories with the offshore and onshore Devops including the review of the test cases with SDETs and Manual testing team.
+  * Partner with multiple businesses enterprise-wide, MTS, and various stakeholders to define the current customer experience, identify areas of improvement, and use the inputs to create and drive product vision and Roadmap.
+  * Design and develop integration scripts and procedures using Enterprise Application Integration (EAI) tools and integrate with backend services.
+  * Define and resolve impediments in the Kubernetes platform impacting the customers, including the internal Gen 3 to Gen 4 migrations and the various component upgrades.
+
+* Knowledge, Skills, and Abilities:
+
+  * Experience with Public Cloud platforms like AWS, Azure and GCP
+  * Experience with Container Technologies like EKS, AKS, OpenShift, Kubernetes on On-premises
+  * Familiar with automation tools and frameworks (Ansible, Terraform, Crossplane)
+  * Familiar with coding and scripting languages (eg, Python, GO, Bash)
+  * Designing and building the Customer Journey for application or Kubernetes platform team using Grafana Dashboards;
+  * Converting high level business requirements into features/user stories using Agile tools, Jira, and Jira Align;
+  * Collaborating with business teams/customer teams to identify the pain points in the customer journey, and work on providing resolutions by creating and driving the vision and roadmap using Roadmunk
+  * Verifying and validating data in the Facility Pricing tool to assess customer risk, collateral, profitability, and fees through SQL Queries using Oracle SQL Developer tool.
+
+Thanks
+
+Manish Kumar
+
+> 732-907-8132
+
+> Email: Manish.k@i3infotek.com
+
+> https://www.linkedin.com/in/manish-thakur-99ab6521a/
+
+***
+
+## Software Engineer III - Remote
+`Date posted on this page: June 14, 2025`
+
+Hello,
+
+Hope you are doing great!
+
+I am Deep from IMCS Group. IMCS Group – (https://imcsgroup.net/) We provide high quality contingent workforce to bridge the gap in the employment market. Get Customer oriented and process-based staffing solutions. we specialise in embracing the best talent in the quickest possible time to grow your company’s productivity seamlessly.   We have a below position available that might catch your interest.   If not, do you know anyone who might be? Please feel free to share my information and the job description with anyone you feel would be a good fit. 
+Provided you are interested, please do send me your most recent resume at deep.varia@imcsgroup.net
+
+* Job Title : Software Engineer III
+* Duration : 4 Months
+* Location : 1170 Kifer Road, Sunnyvale, CA 94086 - Remote
+* Job Type : Contract   
+
+* Required Skills:
+
+  * Overall Years of Experience: 5+ years
+  * 3 years’ experience in Python
+  * 3-5 years’ experience with Kubernetes
+  * 3-5 years’ experience in Database administration: Postgres, RDS (e.g., Aurora)
+  * Experience in efficiency-focused cloud infrastructure projects: monitoring, reporting, consolidation, and right-sizing
+  * Operational Experience with cloud-based service infrastructure (DNS, load balancing, ingress, telemetry, and logging)
+  * The MLPT Polymer group supports a range of Machine Learning platform products including Bolt, Hub, Lightning, and many Data Platform systems.
+  * These are all internal production tools supported via multiple Polymer offerings, including authentication (Notary), authorization (Directory), and collaboration (Squad) services. The ML ecosystem at client has
+  * increasingly adopted Polymer services over the previous 3 years.
+  * The team is lean, building and operating multiple services to internal customers. Critical objectives within the team are related to each service: high uptime/zero downtime (availability), efficiently scaled (up to 1000 requests per second) and performance (sub-second latency) for our customers.
+
+* We would like to hire a contractor to:
+* Perform Database administration tasks such as database migration, instrumenting of telemetry, performance monitoring, cost monitoring and consolidation.
+* Drive several efficiency-related tasks including providing detailed telemetry / monitoring, reporting, and evaluation of cloud infrastructure.
+* Perform cloud infrastructure operational tasks, including managing Kubernetes clusters and performing improvements and regular maintenance.
+
+* Top 2-3 skills you will be looking for when you review resumes.
+* Kubernetes (configuration, operations, build applications on top of)
+* Cost/Resource efficiency for AWS cloud infrastructure
+* Database administration
+* Anything that would automatically disqualify a candidate?
+* Does not regularly report status, request guidance or otherwise drive to goal
+* Poor organization, communication, focus
+* Poor coding ability
+
+Thanks & Regards
+
+Deep Varia | Associate Recruiter
+
+> P: (682) 273-0696
+
+> E: deep.varia@imcsgroup.net
+
+> 9901 East Valley Ranch Parkway
+
+> Suite 3020 Irving, Texas – 75063
+
+***
+
 ## Frontend Engineer, React Native Expertise - Sunnyvale, CA
 `Date posted on this page: June 11, 2025`
 
