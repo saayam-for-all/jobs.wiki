@@ -4,6 +4,61 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Security Engineer/Developer - Charlotte, NC, Jersey City, NJ, and Richmond, VA Hybrid
+`Date posted on this page: June 17, 2025`
+
+Hello,
+
+My name is Sonu Kumar and I am a Staffing Specialist at Agama Solutions. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job Title: Security Engineer/Developer on W2
+* Location: Charlotte, NC, Jersey City, NJ, and Richmond, VA Hybrid
+* Duration: Long term
+
+* Requirements:
+
+  * Bachelor’s degree in computer science, Information Security, or relevant experience
+  * Minimum of 5-10 years of experience in key management, cryptographic security, or a related field
+  * Proficiency in key management systems and tools (e.g., HSMs, KMS, PKI)
+  * Strong understanding of cryptographic algorithms and protocols
+  * Experience with security standards and frameworks (e.g., NIST, ISO 27001, PCI DSS)
+  * Familiarity with cloud-based key management services (e.g., AWS KMS, Azure Key Vault)
+  * Proficiency in Linux and Windows operating systems
+  * Strong experience with automation using Perl, Python or PowerShell
+  * Familiarity with cloud-based key management services (e.g., AWS KMS, Azure Key Vault)
+  * Use of monitoring tools i.e. Splunk, Elastic, Prometheus/Grafana stack, ELK, etc.
+  * Proficiency in at least one programming language (e.g., Java, Go) and experience with orchestration tools (e.g., Ansible, Terraform)
+  * Experience using Utimaco, Thales, Entrust, etc. products for HSM and other Key Management components like legacy Client, Vormetric or CipherTrust Manager
+  * Working knowledge of JIRA and Agile Scrum routines
+  * Familiarity with DevOps practices and tools (e.g., CI/CD pipelines)
+  * Ability to produce detailed architectural diagrams and technical documentation from business/technical requirements
+  * Familiarity of Incident and Problem Management systems like Remedy or ServiceNow
+Kindly fill below Details:
+
+* Full Name
+* Email id:
+* Contact no#
+* Visa:
+* Current Location:
+* Willing to relocate
+* Rate:
+* LinkedIn (Must)
+* DOB (mm/dd)
+* Any interview in pipeline
+* Notice period
+
+Thanks & Regards,
+
+Sonu Kumar | Talent Acquisition Specialist
+
+> sonu.kumar@agamasolutions.com
+
+> [http://www.agamasolutions.com|/]www.agamasolutions.com| www.agilocity.ca
+
+> Direct/Desk: +1(510) 916-5260 
+
+***
+
 ## AI/ML Architect - Reston, VA
 `Date posted on this page: June 16, 2025`
 
