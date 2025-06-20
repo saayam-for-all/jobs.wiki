@@ -4,6 +4,176 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Rust, AI Platform Engineer, Director - New York, NY
+`Date posted on this page: June 20, 2025`
+
+Greetings!!!
+
+* Job Details:
+
+* Title: Rust, AI Platform Engineer, Director
+* Location: New York, NY
+* Duration: Permanent/Full-time
+* Shift Timings: Monday to Friday    
+* Only W2, Relocation Expenses Provided
+
+* Key Responsibilities:
+
+  * Design, develop, and maintain the next generation of scalable AI platform for the world's best investment management technology platform. 
+  * Implement and manage Kubernetes clusters for deploying AI models. 
+  * Build platform abstractions to manage cloud-native infrastructure across AWS, GCP, or Azure environments. 
+  * Build and maintain automated pipelines for continuous training, testing, and deployment of machine learning models, with integrated enterprise concerns. 
+  * Ensure the security and compliance of the platform. 
+  * Troubleshoot and resolve issues related to platform performance and reliability. 
+  * Refine business and functional requirements and translate them into scalable technical designs. 
+  * Apply quality software engineering practices throughout the software development lifecycle. 
+  * Work with team members in a multi-office, multi-country environment. 
+  * Stay updated with the latest trends and technologies in AI and cloud engineering. 
+
+* Requirements:
+
+  * B.S./M.S. degree in Computer Science, Engineering, or a related subject area. 
+  * 10+ years of experience in software and platform engineering. 
+  * Proficiency in designing and building scalable APIs and microservices. 
+  * Strong proficiency in Kubernetes, including Helm charts, Kustomize, and custom resource definitions (CRDs). 
+  * Hands-on experience with cloud platforms such as AWS, GCP, or Azure. 
+  * Expertise in containerization technologies (Docker, containerd). 
+  * Experience in CI/CD tools (Jenkins, GitHub Actions, ArgoCD). 
+  * Knowledge of infrastructure such as code (IaC) tools like Terraform or CloudFormation. 
+  * Solid understanding of networking concepts, security policies, and API gateways in cloud environments. 
+  * Proficiency in production-grade programming languages such as Rust and C++. 
+  * Decent understanding of distributed systems, cluster orchestration and management. 
+  * Good knowledge of data science tools (e.g PyTorch, Jax, Numpy) and programming languages such as Python. 
+  * Experience with monitoring tools (Prometheus, Grafana). 
+  * Experience working in Agile development teams with excellent collaboration skills. 
+  * Grit in the face of technical obstacles. 
+
+* Nice to have:
+
+  * Building SDKs or client libraries to support API consumption. 
+  * Knowledge of distributed data processing frameworks (Spark, Dask). 
+  * Understanding of GPU orchestration and optimization in Kubernetes. 
+  * Familiarity with MLOps and ML model lifecycle pipelines. 
+  * Experience with AI model training and fine-tuning. 
+  * Familiarity with event-driven architecture and messaging frameworks like Kafka. 
+  * Experience with NoSQL datastores like Cassandra. 
+
+* What are the 3-4 non-negotiable requirements of this position?
+  * Rust, k8's, cloud infra, CI/CD tools, API and Microservices design/dev
+
+* What are the nice-to-have skills?
+  * SDK documentation, AI infra
+
+Thanks and Regards,
+
+Lalith Chandra | IT Recruiter
+
+> Email: Lalith.c@softpath.net
+
+> Work: 678 573 2905
+
+> Softpath System LLC | 3985 Steve Reynolds BIvd | BIdg C | Norcross GA 30093
+
+> www.softpath.net
+
+***
+
+## Lead ML Engineer - Edison, NJ
+`Date posted on this page: June 20, 2025`
+
+Hi,
+
+* Job Title: Lead ML Engineer
+* Work Location: Edison, NJ (Remote)
+* Duration: Contract
+
+* Job Description : 
+  * Specialization below Machine Learning EngineeringComputer Vision and Algorithm
+  * Custom classificationdetectionrecognition Models across stills and videos
+  * Custom embeddings models
+  * Metricsdriven Model selection and evaluations
+  * Internal Benchmark establishment with curated dataset
+  * Drive dataset curation workstreams including data engineering with existing data and human labeling operations
+  * Implement papers on State Of The Art methodologies on video segmentation video classification object face detection
+  * Strong command of pytorch or tensorflowkeras
+  * Incorporation of Multimodal processing including audio and text
+  * Work with stakeholders directly to translate business problems to ML problems
+  * Work with legal teams on model compliance
+
+* Mandatory Skills : MLOPS,GenAI - LLMOps,Python - Data Science,Machine Learning - AIOPS,Deep Learning - AIOPS
+
+Thanks & Regards,
+
+Srinivas G
+
+> Account Manager
+
+> Softcom Systems, Inc.
+
+> Email: srinivas.g@softcomsystems.com
+
+***
+
+## Java Developer - Woodland Hills, CA
+`Date posted on this page: June 20, 2025`
+
+Hi,
+
+Hope you’re doing well. My name is Shiksha, and I am a Technical Recruiter from Empower Professionals Inc. We are sourcing for a “Java Developer ” role located at “” and it is a long-term contract for at least 12 months and can be extended further as well.
+
+* Role: Java Developer (19272-1)
+* Location: Woodland Hills, CA (Hybrid, locals only)
+* Duration: 12+ Months
+
+* Must have:
+
+  * Java-based microservices spring Boot, Spring Cloud, and Hibernate (Java Software Developer)
+  * Natural Language Systems (NLS), integrating with NLP APIs, LLMs, and AI models
+  * Relational database (PostgreSQL, MySQL) and NoSQL databases (MongoDB, Elasticsearch)
+  * Message brokers (Kafka, RabbitMQ)
+  * Performance testing using JUnit, Mockito, and TestContainers.
+
+* Requirements:
+
+  * We are seeking an experienced Java Software Developer with a strong background in Spring Boot and Natural Language Systems (NLS) to join our dynamic team.
+  * The ideal candidate will design, develop, and optimize scalable Java applications while integrating advanced NLP, AI, and machine learning models into our platform.
+  * Understanding of DevOps practices, including CI/CD, monitoring, and cloud deployments (AWS, GCP, or Azure)
+  * 5+ years of hands-on experience in Java development with Spring Boot framework.
+  * Proficiency in Natural Language Systems (NLS), including NLP processing and AI model integration.
+  * Experience in building scalable, distributed systems and microservices architecture.
+  * Strong knowledge of RESTful APIs, GraphQL, WebSockets, and API security protocols (OAuth, JWT, SAML).
+  * Familiarity with AI/ML frameworks like TensorFlow, PyTorch, or OpenAI APIs is a plus.
+  * Experience working with containerized applications (Docker, Kubernetes, Helm charts).
+  * Understanding of DevOps practices, including CI/CD, monitoring, and cloud deployments (AWS, GCP, or Azure).
+  * Knowledge of text analytics, entity recognition, speech processing, and chatbot development is a strong advantage.
+  * Strong problem-solving skills and ability to work in Agile/Scrum teams
+
+*.Key Responsibilities:
+
+  * Develop and maintain Java-based microservices using Spring Boot, Spring Cloud, and Hibernate.
+  * Implement and optimize Natural Language Systems (NLS), integrating with NLP APIs, LLMs, and AI models.
+  * Design RESTful APIs and ensure seamless system communication using GraphQL, gRPC, or WebSockets.
+  * Collaborate with AI/ML engineers to enhance text processing, speech-to-text, and chatbot applications.
+  * Work with relational (PostgreSQL, MySQL) and NoSQL databases (MongoDB, Elasticsearch) for efficient data storage and retrieval.
+  * Utilize message brokers (Kafka, RabbitMQ) for event-driven architectures.
+  * Optimize code for high performance, scalability, and security following best practices.
+  * Conduct unit, integration, and performance testing using JUnit, Mockito, and TestContainers.
+  * Troubleshoot, debug, and enhance system reliability in a CI/CD pipeline (Jenkins, GitHub Actions, Docker, Kubernetes).
+
+Thanks
+
+Shiksha Sharma
+
+> Technical Recruiter  | Empower Professionals
+
+> Shiksha@empowerprofessionals.com|  Phone: 732-356-8008 x 382 | Fax: 732-356-8009
+
+> 100 Franklin Square Drive – Suite 104 | Somerset, NJ 08873
+
+> www.empowerprofessionals.com
+
+***
+
 ## Security Engineer/Developer - Charlotte, NC, Jersey City, NJ, and Richmond, VA Hybrid
 `Date posted on this page: June 17, 2025`
 
