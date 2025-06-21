@@ -4,6 +4,52 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## AI Project Manager - Woodland Hills, CA
+`Date posted on this page: June 20, 2025`
+
+Hi,
+
+This is Mahendra from Empower Professionals. We have an AI Project Manager position for one of my clients, so please share your updated resume if you are interested in the below role.
+
+* Role: AI Project Manager
+* Location: Hybrid (Woodland Hills, CA Office)
+* Only W2
+* Department- 10X Engineering – AI Benefits Search Product Delivery
+
+* Required Qualifications:
+
+  * Bachelor’s degree in project management, Computer Science, Engineering, Business, or a related field (Master’s degree preferred).
+  * Minimum 7+ years of hands-on project management experience, preferably in delivering complex software or AI/ML products.
+  * Strong communication and stakeholder management skills across technical and executive levels.
+  * Proven experience managing Agile/Scrum teams, particularly in AI/ML or cloud-native environments.
+  * Highly organized with strong attention to detail and ability to drive multiple projects under tight timelines.
+  * Comfortable navigating ambiguous, fast-paced, matrixed environments.
+
+* Key Responsibilities:
+  * Own and manage the entire project lifecycle from initiation through delivery across multiple concurrent AI product development workstreams.
+  * Develop and maintain detailed project plans, timelines, status reports, and manage risks, blockers, and delivery constraints   proactively.
+  * Serve as the primary liaison among Elevance Health leadership, engineering teams, UST stakeholders, and third-party vendors to ensure transparent and timely communication.
+  * Lead Agile ceremonies (sprint planning, daily stand-ups, retrospectives) to drive disciplined execution across global, cross-functional teams.
+  * Translate complex technical progress into executive-level updates, product roadmaps, and KPI-aligned summaries.
+  * Track and coordinate deliverables across data science, NLP/LLM engineering, ML Ops, and DevOps to ensure alignment and timely delivery.
+  * Promote a culture of collaboration, accountability, and transparency within a multi-vendor ecosystem supporting Elevance Health’s AI initiatives.
+
+Thanks,
+
+Mahendra Bisht
+
+> Empower Professionals
+
+> 100 Franklin Square Drive ­­– Suite 104, Somerset, NJ 08873
+
+> Office: 732-356-8008 x345
+
+> Mahendra@empowerprofessionals.com
+
+> www.empowerprofessionals.com
+
+***
+
 ## Rust, AI Platform Engineer, Director - New York, NY
 `Date posted on this page: June 20, 2025`
 
