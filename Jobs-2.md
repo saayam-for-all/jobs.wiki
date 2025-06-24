@@ -4,6 +4,38 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Senior Software Developer - San Jose, CA
+`Date posted on this page: June 23, 2025`
+
+Hello,
+
+My name is Manjeet, and I am a recruiter with Xchange Software Inc.
+
+* Title: Senior Software Developer
+* Location: San Jose, CA (Onsite)
+* Duration:12+Months
+
+* Responsibilities & Requirements:
+
+  * Design and develop scalable APIs and microservices.
+  * Proficiency in Python, Java, SpringBoot and SQL/No-SQL systems.
+  * Strong experience with CI/CD practices and cloud tools (AWS, GCP, Azure, Kubernetes, etc.).
+  * 5+ years of software development experience
+
+Thanks,
+
+Manjeet Kumar | Senior Technical Recruiter
+
+> Xchange Software Inc
+
+> 10 Austin Avenue, Iselin, NJ - 08830
+
+> Direct: 732-807-8336
+
+> Manjeet.kumar@xchangesoft.net
+
+***
+
 ## AI Project Manager - Woodland Hills, CA
 `Date posted on this page: June 20, 2025`
 
