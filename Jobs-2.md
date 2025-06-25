@@ -4,6 +4,161 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java Developer
+`Date posted on this page: June 24, 2025`
+
+Hello,
+
+Greetings of the day!!
+We have an excellent job opportunity with one of our clients. Please go through the below job description and if you are interested, please share your updated resume to proceed further.
+
+* Position: Java Developer
+* Location: Onsite (3 Days a week)
+* Length: 12 Month+ Contract
+
+* Job Duties and Responsibilities:
+
+  * Works with product teams in an Agile environment to develop application solutions to help achieve business objectives.
+  * Creates effort level estimates for project and change requests using functional specification standard currently set by application development team.
+  * Develops unit and functional test plans, carry out unit test plans, and aid in the use of functional test plans and the verification of test results.
+  * Ensuring the availability of an application or product for end users consistent with Service Level Agreements.
+  * Provide support for Restoration of Service. This includes investigation of outage cause, business impact, and quick response for problem remediation.
+  * Monitor Applications in Production Environment through manual and automated means.
+  * Facilitate deployment of application code enhancements to the production environment.
+  * Communicate status of application production changes and outages. 
+  * Ongoing maintenance, as assigned, of operational documentation for core business systems.
+  * Respond to inquiries from users for assistance in diagnosing production system operation, data, and business process support.
+  * Make ongoing recommendations for operational improvements of production applications.
+  * On-call support off business hours will be required.
+  * Additional duties and projects as required. 
+
+* Technical Components:
+  * 4+ years of experience using Java development
+  * 4+ years of front-end development experience with ReactJS
+  * Experience with Microservices (Spring, Spring boot preferred)
+  * RESTful Web Services
+  * Unix/Linux scripting tools
+  * Writes complex queries using MySQL Oracle, SQL Server, or NoSQL.
+  * Hands-on with application design, software development and automated testing.
+  * Solid hands-on experience with Java/J2EE, XML, XPath, Web Services, REST services
+  * Development IDE: JBoss Studio, IntelliJ, Eclipse, Sublime, Bracket.
+
+* Qualifications:
+  * Bachelor’s degree (BA/BS) from a four-year college or university in Computer Science, Information Systems, Software Engineering, or a related discipline
+  * Additional 4+ years in software development
+﻿. * Java, Spring Boot/Microservices, Kafka, GCP, React  GCP and React are nice to haves - position is backend heavy, but exposure to GCP and Kafka will make candidates stand out and likely put them ahead of the back with the interviewers 
+* Any Supply Chain ERP experience is a plus
+
+Thanks & Regards
+
+Shirisha Vadde
+
+> Saxon Global Inc.
+
+> 1320 Greenway Drive, Suite 660 Irving, TX-75038
+
+> Email: shirisha.v@saxonglobal.com
+
+> Phone: 972 550 9346 x 233
+
+> Website: www.saxonglobal.com
+
+***
+
+##  Lead Java Engineer- Seattle,  WA
+`Date posted on this page: June 24, 2025`
+
+Hi,
+
+Hope you are doing good.
+This is Vikash. I am a Technical Recruiter from Zenotis Group, Wanted to follow regarding the Job Opportunity, Please feel free to reach if you are available and interested at 904-690-3530 or Vikash.patel@zenotis.com . Please forward your updated resume along with current contact information or perhaps you can recommend someone who would be interested in this position. 
+
+* Job Title: Lead Java Engineer
+* Duration: Multi year Engagement Project
+* Location: Seattle,  WA (Hybrid)
+
+The project is development of data management console, which manages the store location master data for Client. This internal tool helps the store and district managers, they are adding new features.
+
+* Backend Engineer skills:
+
+  * Experience building distributed systems
+  * Java, Junit
+  * TDD and BDD testing experience. E.g. Cucumber-JVM
+  * Spring FX and Spring boot
+  * Document DB e.g. MongoDB or DynamoDB
+  * REST API
+  * Kafka and Event driven services
+  * JWT and OAuth
+  * Docker and Kubernetes
+  * Cloud Experience
+
+* Required background/Skills:
+
+* Summary of Experience         
+  * Requires 3+ years experience as a Lead the IT industry.
+  * Requires 7+ years hands-on experience development experience in Java, Spring, Spring boot.
+  * Experience with using kafka, event hub or any messaging broker a plus.
+  * Experiece in working with Linux environment.
+  * Experience in using IDE for scala, java like eclipse, intellij etc.
+  * Strong experience in core java, multi threaded programming, data structures and collections.
+  * Basic understanding in SDLC and scrum methodologies.
+  * Bachelors in Computer Science or equivalent work experience
+
+* Required Knowledge, Skills and Abilities
+  * Strong analytical and problem-solving skills
+  * Proficiency in programming languages
+  * Ability to quickly learn new application systems and technologies       
+  * Knowledge of basic project management framework and methodology
+  * Ability to accurately break down complex application designs into component deliverables and estimate design and development timelines       
+  * Requires Strong Systems Life Cycle methodology experience
+  * Requires excellent oral, written, and presentation skills
+
+* Java Skills:
+  * Expertise in Java, J2EE application development.
+  * Expertise in using Spring Boot.
+  * Experience in developing scalable reactive application with 12 factor app values.
+  * Experience in docker (and kubernetes a plus)
+  * Experience in working with cloud tech.
+  * Experience in configuring, deploying applications in AWS or AZURE using maven.
+  * Experience in using configuration management tools like github.
+  * Certification is Spring Boot a plus.
+
+* General IT Skills:
+  * Experience in Application support – Problem diagnosis and resolution
+  * Expert in interpretation of functional requirements
+  *  Development of technical design specifications for complex projects
+  * Expert in industry standard development methodologies
+  * A good understanding of industry standards and best practices to be able to conduct code reviews
+
+* Core Competencies Customer Focus
+  * Delivers legendary service that meets and exceeds all customers' expectations
+  * Ethics and Integrity
+  * Adheres to Starbucks values, beliefs and principles during good and bad times
+  * Composure
+  * Remains calm, maintains perspective and responds in a professional manner when faced with tough situations
+  * Personal Learning
+  * Takes personal responsibility for the continuous learning of new knowledge, skills and experiences
+  * Dealing with Ambiguity
+  * Able to successfully function during times of uncertainty and changing priorities
+  * Decision-Making
+  * Makes timely and quality decisions based on a mixture of analysis, wisdom, experience and judgment
+  * Interpersonal Savvy
+  * Builds effective relationships with all people; up, down and sideways, inside and outside of Starbucks
+  * Results Oriented
+  * Gets results and achieves goals
+
+Best Regards,
+
+Vikash Kumar Patel | Technical Recruiter
+
+> Email: vikash.patel@zenotis.com
+
+> Phone: (+1) 904-690-3530
+
+> Headquarter: St. Petersburg, FL, USA 33702
+
+***
+
 ## Senior Software Developer - San Jose, CA
 `Date posted on this page: June 23, 2025`
 
