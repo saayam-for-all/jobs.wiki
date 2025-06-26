@@ -4,6 +4,41 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Software Dev Engineer III - San Francisco, CA
+`Date posted on this page: June 26, 2025`
+
+Hi,
+
+My Name is Lokesh, I am a recruiter for Harvey Nash USA and have a job opportunity for you to check out.
+
+* Position: Software Dev Engineer III
+* Location: San Francisco, CA (Onsite Work)
+* Status: Open
+* Estimated Duration: 05 Months Contract
+* Client: Amazon
+* Pay: DOE
+
+* Job Qualifications:
+
+  * The ideal candidate is interested in a career in software development and is looking to utilize and expand their coding skills and gain exposure to a wide variety of software applications.
+  * They must be detail oriented, have superior verbal and written communication skills, strong organizational skills, are able to work independently and can maintain professionalism under pressure.
+  * Preferred coding skills: Java, Python, Perl, C/C++. Other desired technical skills include Mason, Perl CGI, Oracle SQL, HTML, UNIX/LINUX.
+  * A Computer Science or equivalent technical degree and 2-5 years of relevant experience is required.
+
+* Top 3 Skills:
+
+  * Java Programing Experience (5+ Years)
+  * AWS Technologies Experience (3+ Years)
+  * System Design Experience (3 years)
+
+Thanks,
+
+Lokesh
+
+lokesh.kumar@harveynash.com
+
+***
+
 ## Java Developer
 `Date posted on this page: June 24, 2025`
 
