@@ -4,6 +4,55 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## AWS Cloud Business Analyst/AWS Engineer - Remote
+`Date posted on this page: June 27, 2025`
+
+* Role: AWS Cloud Business Analyst/AWS Engineer
+* Location: Remote
+* Duration: 6+ Months
+* Rate: 53/hr on W2
+
+> No OPT or H1B is acceptable for this role.
+
+> The hiring manager is now open to an AWS Engineer who is open to doing BA work (requirements gathering/agile). Make sure they're thoroughly screened out and are open to doing BA work (requirements gathering, standups etc)
+
+* Job Description:
+
+  * These candidates need to be a senior Business Analyst with strong requirements gathering, experience being a member of scrum teams/daily standups as well as have extensive AWS.
+  * We cannot accept candidates with AWS exposure or candidates who have expired AWS certifications.
+  * This interview is extensively on the AWS.
+  * Manager is requiring at least 5 years of AWS and need to have at least one active AWS certification(s).
+  * This candidate will be working with engineers and developers so them being able to speak the AWS terminology is required.
+  * Interview involves asking: how do you deploy AWS applications?, What have you done with lambda?, What are the different types of AWS platforms? How do you gather requirements?
+  * Will participate in the daily standup, gather requirements and other initiatives from other product teams as well
+  * This team does more backend work and works with technical SME's.
+  * Deliver robust solutions to meet complex business requirements involving cloud and infrastructure changes.
+  * Facilitate effective communication among team members to collaboratively develop comprehensive technical requirements.
+  * Ensure project alignment with overarching organizational goals and business benefits, thereby enhancing strategic coherence and value delivery.
+  * Demonstrate strong leadership by managing, delivering, and communicating cross-functional initiatives across multiple product teams.
+  * Elicit and evaluate information from multiple sources, reconcile conflicts, and decompose high-level information into detailed insights.
+  * Distinguish user requests from underlying needs and solution ideas from requests.
+  * Understand the impact of policies, systems, and processes on requests/projects.
+  * Exhibit meticulous attention to detail during meetings, diligently documenting and following up on action items from DSUs (daily standups)
+  * Cultivate strong client relationships by engaging in clear, consistent, and strategic communication with business partners and stakeholders.
+  * Protect the company by handling sensitive business information with appropriate confidentiality.
+﻿
+Thanks,
+
+Nivesh Yadav
+
+> Empower Professionals
+
+> 100 Franklin Square Drive ­­– Suite 104, Somerset, NJ 08873
+
+> Office: 732-356-8008 x 362| Cell: 201-204-3470
+
+> Nivesh@empowerprofessionals.com| www.empowerprofessionals.com
+
+> Certified NJ and NY Minority Business Enterprise (NMSDC)
+
+***
+
 ## Software Dev Engineer III - San Francisco, CA
 `Date posted on this page: June 26, 2025`
 
