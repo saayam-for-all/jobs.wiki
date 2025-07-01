@@ -4,6 +4,308 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Full-Stack Product Engineer - San Francisco, CA
+`Date posted on this page: June 30, 2025`
+
+* Job Title: Full-Stack Product Engineer
+* Job Location: San Francisco, CA
+* Type: Full-time
+
+* Must have skills:
+
+  * React
+  * TypeScript
+  * Python
+  * Docker
+  * AWS
+  * Postgres
+  * Design and build full-stack features from scratch
+  * Collaborate with users and founders on roadmap
+  * Own feature development end-to-end
+  * Balance speed and scalability in a high-sensitivity domain
+  * Shape product strategy and engineering practices
+
+Best Regards,
+
+Avantika Singh | 1Point System LLC
+
+> Technical Recruiter
+
+> Office: 17049800648
+
+> Email: avantika@1pointsys.com
+
+> Fax: 803-832-7973
+
+> www.1pointsys.com
+
+> 115 Stone Village Drive • Suite C • Fort Mill, SC • 29708
+
+> If you are unable to reach me directly, please feel free to contact my supervisor at ashish.trivedi@1pointsys.com. They will be able to assist you with any inquiries or provide the support you need.
+
+***
+
+## Machine Learning Engineer - Remote
+`Date posted on this page: June 30, 2025`
+
+Hello,
+
+Hope you are doing well! Please do let me know if you are interested for the below role we have with our client.
+
+* Job Title: Machine Learning Engineer
+* Location: 100%Remote (PST)
+* Duration: 6+ months contract to hire
+
+* Job Description:
+
+  * 1. Bachelor’s Degree computer science, artificial intelligence, informatics or closely related field 
+  * 2. 3 or more years relevant Machine Learning Engineer Experience
+  * 3. Healthcare Expertise: Understanding of healthcare regulations and standards, and familiarity with Electronic Health Records (EHR) systems, including integrating machine learning models with these systems.
+  * 4. Experience in managing end-to-end ML lifecycle.
+  * 5. Experience in managing automation with Terraform.
+  * 6. Containerization technologies (e.g., Docker) or container orchestration platforms (e.g., Kubernetes). 
+  * 7. CI/CD tools (e.g., Github Actions). 
+  * 8. Programming languages and frameworks (e.g., Python, R, SQL).
+  * 9. Deep understanding of coding, architecture, and deployment processes
+  * 10. Strong understanding of critical performance metrics.
+  * 11. Extensive experience in predictive modeling, LLMs, and NLP.
+  * 12. Exhibit the ability to effectively articulate the advantages and applications of the RAG framework with LLMs
+
+* PREFERRED:
+  * 1. Masters preferred    Proficiency in Containerization Technologies: Experience with Docker, Kubernetes, or similar tools. 
+  * 2. Certification(s) in Machine Learning a plus 
+
+* JOB DESCRIPTION:
+
+  * Production Deployment and Model Engineering: Proven experience in deploying and maintaining production-grade machine learning models, with real-time inference, scalability, and reliability.
+  * Scalable ML Infrastructures: Proficiency in developing end-to-end scalable ML infrastructures using on-premise cloud platforms such as Amazon Web Services (AWS), Google Cloud Platform (GCP), or Azure.
+  * Engineering Leadership: Ability to lead engineering efforts in creating and implementing methods and workflows for ML/GenAI model engineering, LLM advancements, and optimizing deployment frameworks while aligning with business strategic directions.
+  * AI Pipeline Development: Experience in developing AI pipelines for various data processing needs, including data ingestion, preprocessing, and search and retrieval, ensuring solutions meet all technical and business requirements.
+  * Collaboration: Demonstrated ability to collaborate with data scientists, data engineers, analytics teams, and DevOps teams to design and implement robust deployment pipelines for continuous improvement of machine learning models.
+  * Continuous Integration/Continuous Deployment (CI/CD) Pipelines: Expertise in implementing and optimizing CI/CD pipelines for machine learning models, automating testing and deployment processes.
+  * Monitoring and Logging: Competence in setting up monitoring and logging solutions to track model performance, system health, and anomalies, allowing for timely intervention and proactive maintenance.
+  * Version Control: Experience implementing version control systems for machine learning models and associated code to track changes and facilitate collaboration.
+  * Security and Compliance: Knowledge of ensuring machine learning systems meet security and compliance standards, including data protection and privacy regulations.
+  * Documentation: Skill in maintaining clear and comprehensive documentation of ML Ops processes and configurations.
+
+Thanks,
+
+Aditya Yadav | Delivery Executive
+
+* HIREX INC.
+
+* 1441 Broadway # 6100, 6th Floor | New York, NY 10018
+
+* aditya@hirexcorp.com | www.hirexcorp.com
+
+* HireX Inc: Overview | https://www.linkedin.com/in/adityaatHireX/
+
+* O: 7347744080 x 118
+
+***
+
+## Software Development Engineer IV - Sunnyvale, CA
+`Date posted on this page: June 30, 2025`
+
+Hello,
+
+My name is Brendan and I represent TalentBurst, an industry leading workforce management solution company. I wanted to connect with you to see if you are available in the market for new job opportunities? Our mission is to hire amazing people and place them in business cultures where they can grow, develop, innovate, and thrive; that’s why I am letting you know about this opportunity at our direct client in Sunnyvale CA. Based on your credentials you may align or know of someone that would be interested in this Backend Web Engineer - Sunnyvale, CA position.
+
+Full details of the job are included below, please take a moment to review the information. If you’re interested, please send an updated resume in an MS Word format along with your contact details and availability.
+
+* Backend Web Engineer - Sunnyvale, CA
+* Job title: Software Development Engineer IV-
+* Contract Type: 1-year contract to hire
+* Location: 5 days a week in Sunnyvale CA 94085
+* Employment type: W2 only
+* Work Authorization: USC and GCs
+* no corp-corp
+
+* What you will do:
+
+  * Design and implement REST APIs for mobile and web clients including our payment devices, web dashboard, and 3rd party apps
+  * Identify technical requirements in product meetings and assist the business team with realistic project planning and feature development; translate product requirements into functional, maintainable, extensible software that is in-line with company objectives
+  * Own your merchant-facing services /features from development through deployment and production monitoring
+  * Participate in design/code reviews.
+  * Mentor junior engineers
+  * Partner with the Infrastructure Team to design data models to support large-scale highly available services
+  * Work with QA to develop test plans/strategies
+  * Participate in a regular on call rotation
+
+* What you will need:
+
+  * Degree in Computer Science or Engineering field
+  * 8+ years of industry experience
+  * Strong coding skills; Java is our language of choice
+  * Experience with Docker and Kubernetes, Apache Kafka and Google Pub/Sub
+  * Experience with microservices, preferably Spring Boot
+  * Strong knowledge of relational databases, MySQL
+  * Experience with Cloud Technologies
+  * Experience with API design
+  * Superior problem-solving skills and debugging capabilities
+
+* What would be great to have:
+
+  * Payments domain experience
+  * Ability to clearly articulate API design and technical requirements with thoughtful documentation gathering requirements, exploring alternative solutions, and implementing code along the way.
+  * Experience with scalability and high availability; monitoring with Grafana, Datadog etc
+  * Security concepts
+  * Dependency Injection Frameworks.
+  * Experience with a cloud platform, preferably Google Cloud
+  * Degree in Computer Science or equivalent Engineering fieldier
+
+* You can apply to this role directly here https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=y5jdnwgsfix0t1d7osw75h145zxdtm008fvae292vxos9unusglbuzpszehgbfa0&id=30346464
+* You can call me directly at (508) 628-7534 or email me at Brendan.ryan@talentburst.com. If you do respond by email, please include a daytime phone number so I can reach you.
+* Again, if you don’t believe this role is an ideal fit for your career goals at this time, however, know someone who might be interested, we invite you to check out our brand-new referral program, TalentRefer+. Earning money and helping others find their dream job has never been this easy! Sign up now! Our goal here at TalentBurst is to match the best talent to the best businesses quickly. 
+
+Thank you,
+
+Brendan Ryan
+
+> TalentBurst, Inc.
+
+> Senior Recruiter
+
+> (508) 628-7534
+
+> Brendan.ryan@talentburst.com
+
+> Natick MA 01760
+
+***
+
+## Oracle DBA- Charlotte, NC
+`Date posted on this page: June 30, 2025`
+
+Hi,
+
+Please share your interest and resume at satyaprakash@centraprise.com
+
+Job Title: Oracle DBA
+Job Type: Full-time (Permanent)   
+Location: Charlotte, NC
+
+
+* Skill: Oracle DBA
+
+* Must Have Technical/Functional Skills:
+* Primary Skill: Oracle PL/SQL.
+* Secondary: Oracle GoldenGate, Cassandra.
+
+* Roles & Responsibilities:
+
+  * 7+ years of experience in relational database.
+  * Strong SQL background.
+  * Able to troubleshoot and tune SQL performance issues.
+  * Experience with Cassandra/CQL/DataStax tools.
+  * Firm understanding of the core concepts of Cassandra and able to assist with troubleshooting problems.
+  * Experience with Oracle GoldenGate replication technology.
+  * Experience with IBM's DataStage a plus.
+  * Experience with the development models such as Agile and SDLC.
+  * Experience in data management best practices.
+  * Must be able to handle multiple tasks and adapt to a constantly changing environment.
+  * Must be comfortable working on a distributed, multi-time zone team.
+  * Database Development and Optimization.
+  * Design, develop, and maintain complex PL/SQL packages, procedures, functions, triggers and views for mission critical applications.
+  * Analyze execution plans, apply indexing strategies and PL/SQL for performance (bulk operations, indexing, pipelined functions).
+  * Ensure normalization, integrity constraints, partitioning, and effective indexing.
+  * Collaborate with DBAs for capacity planning and system tunning.
+
+* Job Position Summary:
+
+  * Database engineer responsible for the Oracle and Cassandra databases.
+  * Candidate will work closely with Database Administration and development teams to define, develop and maintain those databases, with a keen focus on data quality and optimal database performance.
+  * Must have experience working with large, replicated databases.
+  * Strong demonstration of effective written and verbal communication skills.
+  * Demonstrated analytical, problem solving, planning, time management, and organization skills.
+  * Proven team player with the ability to foster a team environment.
+  * Demonstrated knowledge and comprehension of core business functions, processes and operations.
+  * Experience working with the global delivery model.
+  * Ability to lead a discussion and drive to a solution.
+  * Ability to troubleshoot complex problems. Self-starter, capable of helping to develop a roadmap for handling DB upgrades.
+
+Thanks & Regards,
+
+Satya Prakash P | Technical Recruiter
+
+> Centraprise Corp | 3 Ethel Rd, # 304 Edison, New Jersey – 08817
+
+> Desk: +1 (469)-491-1912, Ext : 419
+
+> Email: satyaprakash@centraprise.com
+
+> www.centraprise.com (E-Verify)
+
+***
+
+## Kafka Engineer - SFO,CA
+`Date posted on this page: June 30, 2025`
+
+Dear,
+
+Greetings of the day ! It was a pleasure talking to you, as discussed please find the detailed Job Description with additional details for the role. Kindly have a look and let me know if interested. Thank you!
+
+* NEED SOMEONE WHO IS READY TO RELOCATE AND CAN JOIN ONSITE ON DAY 1
+
+* Position : Kafka Engineer
+* Location : SFO,CA - (Hybrid –Onsite 1-2 days a week)
+* Duration : Fill-Time  OR W2 with Intelliswift
+
+* Must Have:
+
+  * Confluent Kafka expert with strong infrastructure expertise and the ability to provide guidance on best practices for developing Kafka consumer applications.
+  * Must have in-depth experience with Kafka Connectors, Kafka Streams, and KSQLs, along with an experience of managing high-volume traffic.
+  * Good to have knowledge on Kafka integration with Cloud and On premise apps like Azure, AWS, Microservices, web Methods etc.
+
+* Key Responsibilities:
+
+  * Manage and maintain Confluent Kafka clusters.
+  * Troubleshoot and resolve platform-level issues.
+  * Provide guidance and best practices to the development team.
+  * Monitor and optimize Kafka performance.
+  * Collaborate with cross-functional teams to ensure seamless integration.
+
+* Qualifications:
+  * Proven experience with Confluent Kafka.
+  * Strong understanding of Kafka architecture and internals.
+  * Excellent problem-solving skills.
+  * Ability to work onsite and collaborate effectively with team members.
+  * Strong communication skills.
+  * Experience with other messaging systems.
+  * Familiarity with cloud platforms and containerization.
+
+* If you are interested to pursue the engagement, please send us your updated resume along with the following details:
+  * Full Name:
+  * Present Location:
+  * Ready to relocate (Y/N):
+  * Work Authorization:
+  * LinkedIn:
+  * Preferred mode of contact / Phone #:
+  * Expected W2 rate (all-inclusive)/BASE Salary:
+  * Availability to start (date):
+  * Planned Vacation :
+  * Why looking for a change :
+  * Current project end date :
+  * Anything In Pipeline :
+
+Thanks,
+
+Anumita C. Zadoo | Team Lead- Technical Recruitment
+
+> 510 370 4598
+
+> Intelliswift Software Inc
+
+> 39600 Balentine Dr, Ste 200Newark CA 94560
+
+> www.intelliswift.com
+
+> anumita.zadoo@intelliswift.com
+
+> https://www.linkedin.com/in/anumita-c-zadoo-8550a624/
+
+***
+
 ## AWS Cloud Business Analyst/AWS Engineer - Remote
 `Date posted on this page: June 27, 2025`
 
