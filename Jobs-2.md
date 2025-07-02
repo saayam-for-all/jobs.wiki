@@ -1,6 +1,163 @@
 The jobs posted in this page are from external sources that we came across. You can contact directly the person whose details are provided in the posting. If there is NO contact information send an email to info@saayamforall.org to get more details on this job. If you are getting benefited from these posts, please contribute to our [Saayam For All](https://www.saayamforall.org) - either by coding or by donating money.
 
 ### **`Note: After December 15, 2024, new job postings will be available on this page.`**
+***
+***
+
+## Java Developer+ App Security - Mclean, VA
+`Date posted on this page: July 1, 2025`
+
+Hi,
+Please share your interest and resume at satyaprakash@centraprise.com
+
+* Job Title: Java Developer+ App Security
+* Job Type: Full-time (Permanent)
+* Location: Mclean, VA
+
+* Must have:
+  * Java, Spring, Spring boot, SQL, Kafka, NoSQL, ReactJS, MongoDB, Oracle
+
+* Skill: Developer – JAVA + App Security
+* Technical expertise in JAVA.
+* Perform regular vulnerability scans and assessments of IT infrastructure and applications.
+* Analyze vulnerability scan results, prioritize risks and coordinate remediation efforts with relevant teams.
+* Collaborate with incident response team to identify root causes and implement preventive measure.
+* Develop and maintain a comprehensive vulnerability management program.
+* Assist in the development and implementation of security policies and procedures related to vulnerability management.
+* Assist in investigation and response security incidents related to vulnerabilities.
+* Track and report on the status of vulnerabilities and remediation efforts.
+* Provide expert advice on vulnerability management best practices to internal teams.
+* Participate in internal and external security audits and assessments.
+* Develop and deliver security training programs for developers, IT staff.
+
+Thanks & Regards,
+
+Satya Prakash P | Technical Recruiter
+
+* Centraprise Corp | 3 Ethel Rd, # 304 Edison, New Jersey – 08817
+
+* Desk: +1 (469)-491-1912, Ext : 419
+
+* Email: satyaprakash@centraprise.com
+
+* www.centraprise.com (E-Verify)
+
+***
+
+## Java Developer - Woodland Hills, CA
+`Date posted on this page: July 1, 2025`
+
+Hi,
+
+Hope you’re doing well. My name is Shiksha, and I am a Technical Recruiter from Empower Professionals Inc. We are sourcing for a “Java Developer” role located at “Woodland Hills, CA” and it is a long-term contract for at least 12 months and can be extended further as well. If you’re skills match the job description, please share your updated resume along with your location and expected rate so that I can get in touch with you for further process.
+
+* Role: Java Developer (19272-1)
+* Location: Woodland Hills, CA (Hybrid, locals or nearby states)
+* Duration: 12+ Months
+
+* Must have:
+
+* 13+ years of experience in IT
+* Java-based microservices spring Boot, Spring Cloud, and Hibernate (Java Software Developer)
+* Natural Language Systems (NLS), integrating with NLP APIs, LLMs, and AI models
+* Relational database (PostgreSQL, MySQL) and NoSQL databases (MongoDB, Elasticsearch)
+* Message brokers (Kafka, RabbitMQ)
+* Performance testing using JUnit, Mockito, and TestContainers.
+
+* Requirements:
+
+  * We are seeking an experienced Java Software Developer with a strong background in Spring Boot and Natural Language Systems (NLS) to join our dynamic team.
+  * The ideal candidate will design, develop, and optimize scalable Java applications while integrating advanced NLP, AI, and machine learning models into our platform.
+  * Understanding of DevOps practices, including CI/CD, monitoring, and cloud deployments (AWS, GCP, or Azure)
+  * 5+ years of hands-on experience in Java development with Spring Boot framework.
+  * Proficiency in Natural Language Systems (NLS), including NLP processing and AI model integration.
+  * Experience in building scalable, distributed systems and microservices architecture.
+  * Strong knowledge of RESTful APIs, GraphQL, WebSockets, and API security protocols (OAuth, JWT, SAML).
+  * Familiarity with AI/ML frameworks like TensorFlow, PyTorch, or OpenAI APIs is a plus.
+  * Experience working with containerized applications (Docker, Kubernetes, Helm charts).
+  * Understanding of DevOps practices, including CI/CD, monitoring, and cloud deployments (AWS, GCP, or Azure).
+  * Knowledge of text analytics, entity recognition, speech processing, and chatbot development is a strong advantage.
+  * Strong problem-solving skills and ability to work in Agile/Scrum teams
+
+* Key Responsibilities:
+
+  * Develop and maintain Java-based microservices using Spring Boot, Spring Cloud, and Hibernate.
+  * Implement and optimize Natural Language Systems (NLS), integrating with NLP APIs, LLMs, and AI models.
+  * Design RESTful APIs and ensure seamless system communication using GraphQL, gRPC, or WebSockets.
+  * Collaborate with AI/ML engineers to enhance text processing, speech-to-text, and chatbot applications.
+  * Work with relational (PostgreSQL, MySQL) and NoSQL databases (MongoDB, Elasticsearch) for efficient data storage and retrieval.
+  * Utilize message brokers (Kafka, RabbitMQ) for event-driven architectures.
+  * Optimize code for high performance, scalability, and security following best practices.
+  * Conduct unit, integration, and performance testing using JUnit, Mockito, and TestContainers.
+  * Troubleshoot, debug, and enhance system reliability in a CI/CD pipeline (Jenkins, GitHub Actions, Docker, Kubernetes).
+
+Thanks
+
+Shiksha Sharma
+
+> Technical Recruiter  | Empower Professionals
+
+> Shiksha@empowerprofessionals.com|  Phone: 732-356-8008 x 382 | Fax: 732-356-8009
+
+> 100 Franklin Square Drive – Suite 104 | Somerset, NJ 08873
+
+> www.empowerprofessionals.com
+
+***
+
+## Technical Java/Golang Lead Architect / Engineer - Remote
+`Date posted on this page: July 1, 2025`
+
+Hi,
+
+Let me know if you are interested.
+
+* Role: Technical Java/Golang Lead Architect / Engineer
+* Location: 100% Remote but Local to - Portland ME, Bay Area CA, Dallas TX, Washington DC, Chicago IL
+* Duration: Fulltime role
+* W2 Only
+
+* Must Haves:
+
+  * Architecture background – leading decisions on software architecture, decision making for tools/tech
+  * Golang development
+  * If no, golang– will need to learn GoLang and should have examples of when they have had to learn new technologies in the past
+  * Cloud experience – preference for AWS
+  * NoSQL DB – preference for MongoDB
+
+* Position: Technical Lead/ArchitectTeam/Project:
+
+  * TAG – responsible for virtual card management
+  * Handle card authorizations for purchase
+  * Currently, a monolithic app that is old, slow and complicated to make improvements
+  * Millions of transactions happening concurrently
+  * Cannot get to all authorization real time (with current tech)
+  * Working on the blueprint to move to a modernized, microservices based application next year – this architect will be leading the new 
+
+* design and decisions:
+
+  * Important to understand DB concurrency – have millions of transaction happening at once, need to handle customer balances real time,
+  * Lead will be over 4 teams (2 in Brazil, 1 Australia, 1 US) to guide from a technical/architectural standpoint (no people management)
+
+* Lead/Architect:
+  * Act as technical lead on TAG projects for 4 teams
+  * Will jump from team to team (project/project) to review business problems, where are the bottlenecks, and provide an architectural/design solution
+  * Mentor engineers on team
+  * Looking for architects that can
+  * Lead blueprint and planning and then partner with teams to implement solutions
+  * General understanding and working knowledge with testing, devops, releases
+
+Thanks, 
+
+Nivesh Yadav
+
+> Empower Professionals
+
+> 100 Franklin Square Drive ­­– Suite 104, Somerset, NJ 08873
+
+> Office: 732-356-8008 x 362| Cell: 201-204-3470
+
+> Nivesh@empowerprofessionals.com| www.empowerprofessionals.com
 
 ***
 
