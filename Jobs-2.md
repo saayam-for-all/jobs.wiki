@@ -11,10 +11,10 @@ Hello,
 
 My name is Mohammad Afzal and I am a Staffing Specialist at Nityo Infotech. I am reaching out to you on an exciting job opportunity with one of our clients.
 
-Job title: Java Developer
-Location: Austin, TX or Sunnyvale, CA-Onsite
-Job type: Full-time
-Interview: Video
+* Job title: Java Developer
+* Location: Austin, TX or Sunnyvale, CA-Onsite
+* Job type: Full-time
+* Interview: Video
 
 The key skill set required is given below:
 
