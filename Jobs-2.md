@@ -4,6 +4,46 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Java Developer - Austin, TX or Sunnyvale, CA
+`Date posted on this page: July 7, 2025`
+
+Hello,
+
+My name is Mohammad Afzal and I am a Staffing Specialist at Nityo Infotech. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+Job title: Java Developer
+Location: Austin, TX or Sunnyvale, CA-Onsite
+Job type: Full-time
+Interview: Video
+
+The key skill set required is given below:
+
+  * functional and reactive programming — ideally with hands-on work in Spring WebFlux, Reactor, or similar technologies, Spring Boot (Webflux) - MongoDB / CouchBase/Cassandra - Microservices / REST API based services - design & implementation.
+  * Advanced Java
+  * Aluminium Framework
+  * Apache Kafka
+  * Cassandra
+  * Charles Proxy
+  * Communication Skill
+  * CouchBase
+  * Java/J2EE
+
+Thanks and Regards,
+
+Mohammad Afzal
+
+> Nityo Infotech
+
+> Direct no.: 6092449435/EXT.: 2254
+
+> Email:- [m.afzal@nityo.com](mailto:m.afzal@nityo.com)
+
+> [666 Plainsboro Road,](https://maps.google.com/?q=666+Plainsboro+Road,%C2%A0Suite+1285+Plainsboro,+NJ+08536&entry=gmail&source=g) [Suite 1285 Plainsboro, NJ 08536](https://maps.google.com/?q=666+Plainsboro+Road,%C2%A0Suite+1285+Plainsboro,+NJ+08536&entry=gmail&source=g)
+
+> https://www.nityo.com/
+
+***
+
 ## Senior Software Engineer - Atlanta, GA / San Francisco, CA / Los Angeles, CA
 `Date posted on this page: July 1, 2025`
 
