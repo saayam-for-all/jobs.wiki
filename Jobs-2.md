@@ -4,8 +4,54 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Azure DevOps Lead - Minneapolis OR cincinatti, OH
+Date posted on this page: July 9, 2025
+
+Hello,
+
+My name is Bushra Jameel and I am a Staffing Specialist. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job Title: Azure DevOps Lead
+* Location: Minneapolis OR cincinatti, OH (Onsite)
+* Mode: Full-time
+
+> Note: Only Independent Visa
+
+* Must have Experience Between 8-12 years
+* Hands on development experience in .net/Java programming language
+* Good understanding and hands on experience on how to build Java and node applications
+* Hands on knowledge on Maven build and Artifactory
+* Hands on knowledge on Kubernetes, Ansible and deployment experience of Microservices onto Kubernetes
+* Database – how to connect and check connectivity issues
+* Proficiency with GitHub or Gitlab
+* Proficiency with any CI|CD tool example Jenkins, GitHub runners
+* Proficiency with developing pipelines
+* Good knowledge on writing yaml & Terraform
+* Good knowledge on AZURE services & implementation
+* Good understanding of Docker & Containerized applications
+* Nice to have knowledge on Code analysis tools and SCA tool (Sonar, Blackduck)
+* Nice to have knowledge on scripting technologies (Bash, Python, Groovy)
+* Nice to have experience on Splunk, Log Analytics, App Insights, App Dynamics
+* Knowledge on Agile (Scrum, Kanban)
+* Application developer background would be nice to have
+* Onsite Offshore coordination and coordination with application owners and teams
+* Organizing kick-offs for migrations of applications from On-Prem to Cloud (AZURE)
+* Ability to follow standardized steps for migration factory
+* Ability to work under pressure
+* Ability to work well effectively with team-members with effective interpersonal, verbal and written communication skills
+
+Thanks & Regards
+
+Bushra Jameel
+
+> Sbase Technologies INC.
+
+> Email: bushra@sbasetech.net
+
+***
+
 ## Senior Data Scientist - Mason, OH
-Date posted on this page: July 8, 2025.
+Date posted on this page: July 8, 2025
 
 Hi,
 
