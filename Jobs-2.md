@@ -4,6 +4,145 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Java developer with Go/C/C++ - California
+`Date posted on this page: July 10, 2025`
+
+Hi,
+
+This is Karthick from Lorven Technologies Inc.
+Our client is looking for a Java developer with Go/C/C++ It’s a Long term contract project in California below is the detailed requirements.
+
+
+* Job Title: Java developer with Go/C/C++
+* Location: California (Hybrid – 3 days onsite 2 days remote per week
+* Duration: Long Term Contract
+
+> Note:
+  * Overall 12+ years of experience required
+  * Should have 4+ years project work experience in financial service/Investment bank industry. Margin Lending/Trading knowledge is preferred.
+  * PST Based Candidates Only
+
+* Required:
+
+  * Should have 8+ years’ of experience with strong Proficiency with either Go or Java/J2EE
+  * Knowledge on Spring, Spring Boot, JPA/Hibernate and C/C++, batch scripts – perl or ksh.
+  * Good understanding of Web Services protocols such as REST, SOAP, gRPC and API design for extensibility and portability
+  * Should have 4+ years project work experience in financial service/Investment bank industry. Margin Lending/Trading knowledge is preferred.
+  * Experience writing SQL queries for Sybase or another Relational Database(Microsoft SQL Server, UDB ) is required.
+  * Well versed with OOD and SOA principles.
+  * Experience of working in UNIX environment. Knowledge of UNIX based shell scripts is required
+  * Working knowledge of cloud, service mesh and containers
+  * Team player possessing strong analytical, problem solving and communication skills
+  * Experience with SCRUM, Agile and iterative approaches a plus
+  * Creative thinker, self-starter, able to work on multiple projects simultaneously
+
+Looking forward for your reply.
+
+With Regards
+
+Karthick,
+
+> Lorven Technologies, Inc.
+
+> 101 Morgan Lane | Suite 209 | Plainsboro | NJ 08536
+
+> Email: karthick.m@lorventech.com| Web:  www.lorventech.com
+
+***
+
+## Full Stack Developer - Menlo Park, CA
+`Date posted on this page: July 10, 2025`
+
+Hello,
+
+Hope you are doing good.
+We came across your resume on the portal, and we feel you would be a fit for the below.
+If you are interested, kindly review and reply with your recent resume along with your hourly pay rate expectation
+
+* Role: Full Stack Developer
+* Location: Menlo Park, CA (3 days onsite per week)
+* Duration: 6 Months
+
+* Required Skills & Qualifications:
+  * 1. Technical Skills:
+    * Strong Golang development experience (3–5 years preferred).
+    * Proficiency in TypeScript/JavaScript for frontend development.
+    * Hands-on knowledge of modern test methodologies, tools, and frameworks (e.g., Playwright experience preferred).
+    * Expertise in backend and API automation.
+    * Familiarity with both functional and non-functional testing approaches.
+  * 2. Experience:
+    * 2–3 years of development experience with a master's degree in Computer Science or 3–5 years of SWE experience.
+    * Agile development experience.
+  * 3. Attributes:
+    * Self-starter, proactive, and independent problem solver.
+    * Strong communication and collaboration skills, with the ability to document and troubleshoot effectively.
+    * A mindset geared towards identifying and addressing gaps in testing.
+
+Thanks,
+
+Narayanan Ganesan | Technical Recruiter
+
+> P: (470) 666-7173
+
+> E: narayanan.g@vdartinc.com
+
+***
+
+## AI/ML Architect - Reston, VA
+`Date posted on this page: July 10, 2025`
+
+Hello,
+
+* Position: AI/ML Architect
+* Location: Reston, VA (5 days onsite in a week)
+* Duration: Full Time
+
+* Job Description:
+
+  * As an Applied AI/ML Architect, you will be responsible for leading architectural decisions for the Cloud, and Data Enterprise Portfolios. You must have a deep understanding of technical architecture and have implemented AI/ML solutions in a cloud environment. Knowledge of industry best practices around enterprise AI/ML adoption, security, architectures, and patterns. Experience with micro-services architectures and cloud migration for data is a plus. Technical experience with multi cloud environments (AWS, Azure, GCP) is a plus. Strong interpersonal communications skill is required.
+  * Position yourself as a trusted advisor to business teams and partner with them to understand their requirements for cloud implementations
+  * Provide recommendations to clients with respect to AI/ML implementations and prepare technical implementation roadmaps for adoption
+  * Create application architecture, data architecture, deployment architectures, functional design specifications and assist with other project deliverables as needed.
+  * Design state-of-the-art AI/ML solutions that address customers’ requirements for function, scalability, reliability, security, and performance
+  * Collaborate with other project teams and other laterals such as Information Security, Compliance, Controls etc. on architectural solutions
+
+* Qualifications:
+
+  * Should have a bachelor’s degree in Computer Science or related field. Master’s degree is preferred or equivalent Desired Experiences
+  * 10+ years of progressive hands-on experience in application development with 5-6 years of solution architecture, systems architecture and engineering, analysis and applications
+  * programming in AI related discipline. Technical team leadership role is preferred
+  * A minimum of 5 years’ experience in working with a cloud provider (AWS or Azure)
+  * Experience with Architecture principles and TOGAF framework is a plus
+  * AI/ML relevant AWS Professional Certification is preferred
+
+* Required Skills:
+
+  * Proven track record of implementing machine learning solutions, AI services and statistical analysis related projects in production
+  * Technical leadership with analytical, problem solving and communication skills
+  * Familiarity with cloud AI/ML platform offerings, features
+  * Understanding of AI services for speech, vision and text.
+  * Machine learning background with algorithms
+  * Expertise in MLOps and dataops lifecycles and engineering implementation in enterprise
+  * Ability to code in Python, Spark or R as a programming language
+
+* Soft skills:
+
+  * Strong ability in communicating in writing or verbally, copywriting, planning and distributing communication, etc.
+  * Skilled in creating visual concepts, creating content, and editing content by hand or with the help with computer software to communicate ideas.
+  * Working with people with different functional expertise respectfully and cooperatively to work towards a common goal.
+  * Influencing including negotiating, persuading others, facilitating meetings, and resolving conflict.
+  * Skilled in presenting information and/or ideas to an audience in a way that is engaging and easy to understand.
+  * Experience identifying and selecting strategic options, and identifying resources to meet the defined objectives Tools
+  * Relationship Management including managing and engaging stakeholders, customers, and vendors, building relationships.
+
+Thanks
+
+Sandeep
+
+> sandeep.j@vitsus.com
+
+***
+
 ## Azure DevOps Lead - Minneapolis OR cincinatti, OH
 Date posted on this page: July 9, 2025
 
