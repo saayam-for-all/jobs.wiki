@@ -4,6 +4,235 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Python Developer (with AWS) - Reston, Virginia
+`Date posted on this page: July 11, 2025`
+
+Hi,
+
+Greetings from CompSciPrep!!!
+
+We have an immediate opening for a position with one of our prestigious clients that may interest you.
+
+Below is the job description for your reference. If you feel that you are a good match for the position, please send us your resume.
+
+* Job Title: Python Developer (with AWS)
+* Location: Reston, Virginia (3 Days Hybrid Role)
+* Duration-12 months
+
+> Note- 2nd Round  will be in person Interview 
+
+* Requirements:
+
+  * Excellent Python skills
+  * Extensive application coding experience of Python based products in AWS
+  * Experienced in designing and developing integrated solutions using the AWS services.
+  * Experience with revision control source code repositories
+  * Experience with Boto/Boto 3 is must
+  * Excellent verbal and written communications skills
+  * Willing to contribute and build, automate and innovate as a team member
+
+Thanks and Regards
+
+Bhargavi B (Talent Acquisition)
+
+> CompSciPrep LLC
+
+> Email: bhargavi@compsciprep.com
+
+> www.compsciprep.com
+
+***
+
+## React JS Developer - Memphis, TN
+`Date posted on this page: July 11, 2025`
+
+Hello,
+
+Greetings from Vijay - Talent Acquisition Team – Lorven Technologies Inc.
+
+We are looking out for the professionals for the below position. If you are interested in below role to apply, please give a quick response here. In case this job does not match your profile and you know somebody who can fit into this role, kindly forward this mail to them.
+Kindly ignore if this email has already been received.
+
+* Position: React JS Developer
+* Location: Memphis, TN - Hybrid
+* Duration: Contract
+
+* Mandatory Skill: React JS- 70% and React Native 30%, Frontend/Mobile Development, JavaScript/TypeScript
+
+* Role Overview:
+
+  * We are looking for a hands-on Technical Lead with deep expertise in React.js and/or React Native, who can lead frontend/mobile development across platforms. You will be responsible for designing architecture, enforcing best practices, mentoring developers, and ensuring high-performance delivery for customer-facing applications.
+
+* Key Responsibilities:
+
+  * Lead the design and development of scalable frontend/mobile architectures using React.js or React Native.
+  * Select and integrate suitable UI component libraries (e.g., MUI, Chakra UI, React Native Paper, Or custom third party libraries).
+  * Collaborate with product managers, designers, and backend engineers to deliver robust user interfaces and mobile apps.
+  * Implement performance optimizations, handle memory profiling, and debug UI bottlenecks in web/mobile environments.
+  * Guide the team on modern frontend best practices: lazy loading, code splitting, accessibility (a11y), and security (XSS/CSRF protection).
+  * Enforce testing strategy using Jest, React Testing Library, and detox/Appium (for React Native).
+  * Perform code reviews and drive adoption of clean code principles, SOLID, and DRY practices.
+  * Build and maintain CI/CD pipelines for web and mobile deployment via GitHub Actions, CircleCI, or Bitrise.
+  * Own documentation and on boarding practices for frontend/mobile codebases.
+  * Interface with backend teams to define API contracts and optimize network calls.
+
+* Must-Have Skills:
+
+  * 6+ years in frontend/mobile development, with at least 2 years in a Tech Lead role.
+  * Deep expertise in React.js and/or React Native (please clarify platform in resume).
+  * Strong understanding of JavaScript/TypeScript (ES6+), async patterns, and build tools (Webpack, Metro).
+  * Proficient in REST APIs, state management libraries (Redux, Zustand, Recoil), and query libs like React Query.
+  * Excellent problem-solving skills with experience in profiling and debugging performance issues in mobile/web UIs.
+  * Solid grasp of Git workflows, PR review process, and agile development practices.
+
+* Nice-to-Have Skills:
+
+  * Experience integrating mobile apps with native modules (Android/iOS SDKs).
+  * Exposure to backend technologies (Node.js, Java) to facilitate full-stack integration.
+  * Familiarity with GraphQL, Storybook, and Monorepos (e.g., Nx, Turborepo).
+  * Hands-on with App Store/Play Store deployments and OTA updates (CodePush, EAS).
+
+* Soft Skills & Leadership:
+
+  * Passion for mentorship and coaching junior developers.
+  * Experience conducting technical interviews and assessing frontend skills.
+  * Strong communication and stakeholder management skills.
+
+With Regards
+
+Vijay,
+
+> Lorven Technologies, Inc.
+
+> 101 Morgan Lane | Suite 209 | Plainsboro | NJ 08536
+
+> Tel: -(609)-799 -4202 * 239 |Fax:609-918-4204
+
+> Email:  vijay.j@lorventech.com | Web: www.lorventech.com
+
+***
+
+## Lead Java developer - Remote
+`Date posted on this page: July 11, 2025`
+
+Hi,
+
+Please find the below Job Description If you are interested, please share your updated resume
+
+* Job Title: Lead Java developer
+* Location: PA/ CA (Remote)
+* Duration: 12 + Months
+* Rate: 5/hr C2C (All Inclusive)
+
+> Note: Must have strong retail background. Must be very strong in programing
+
+* Responsibilities:
+
+  * Design, develop, and maintain microservices using Java and Spring Boot.
+  * Implement and manage cloud-based solutions on Google Cloud Platform (GCP).
+  * Write clean, efficient, and well-documented code.
+  * Collaborate with cross-functional teams to define, design, and ship new features.
+  * Ensure the performance, quality, and responsiveness of applications.
+  * Conduct code reviews and provide constructive feedback.
+  * Implement automated testing using Cucumber and JUnit to ensure high test coverage.
+  * Troubleshoot and debug applications to optimize performance.
+  * Lead, Design, Guide in right direction while at onsite, handoff work to offshore.
+  * Support Production Triage, guide towards mitigation, solution, quick response
+
+* Requirements:
+
+  * Bachelor’s degree in Computer Science, Engineering, or a related field.
+  * Proven experience as a Fullstack Developer or similar role.
+  * Strong proficiency in Java, with a good understanding of its ecosystems.
+  * Experience with Spring Boot and microservices architecture.
+  * Familiarity with Google Cloud Platform (GCP) services.
+  * Proficient in front-end development using Ember.js.
+  * Solid understanding of algorithms and data structures.
+  * Experience with QE automation tools like Cucumber and JUnit.
+  * Strong problem-solving skills and attention to detail.
+  * Excellent communication and teamwork skills.
+
+* Additional Technical Skills:
+
+  * Experience with RESTful API design and development.
+  * Knowledge of SQL and NoSQL databases (e.g., PostgreSQL, MongoDB).
+  * Familiarity with version control systems, particularly Git.
+  * Understanding of containerization technologies like Docker and Kubernetes.
+  * Experience with CI/CD pipelines and DevOps practices.
+  * Knowledge of security best practices in software development.
+  * Familiarity with message brokers (e.g., RabbitMQ, PubSub,Kafka).
+  * Experience with monitoring and logging tools (e.g., Prometheus, ELK stack).
+
+* Preferred Qualifications:
+
+  * Experience with other front-end frameworks (e.g., React, Angular).
+  * Knowledge of GraphQL.
+  * Familiarity with serverless architecture
+
+Thanks,
+
+Kamlesh Kumar
+
+> InfiCare Staffing | 22375 Broderick Drive #225 Dulles, VA 20166
+
+> kamlesh@inficaretech.com
+
+> www.InfiCareHealth.com | www.InfiCareTech.com | https://www.linkedin.com/in/kamlesh-kumar-yadav-884813bb/
+
+***
+
+## Diagnostics Development Engineer - San Francisco, CA
+`Date posted on this page: July 11, 2025`
+
+Hello,
+ 
+My name is Siddhartha Singh and I am a Staffing Specialist at Talent Junction. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+I am looking candidate for the position of Diagnostics Development Engineer in San Francisco, CA.
+Kindly find the detailed job description and revert me back if you are interested.
+
+* Role: Diagnostics Development Engineer
+* Location: San Francisco, CA
+
+* Job Description:
+
+  * Diagnostics Development Engineer  You will be part of a global hardware Diagnostics development team, a very dynamic group usually working in a fast paced environment. You will closely interact with Diagnostics team members and hardware engineers. As a Diagnostics Engineer you will be exposed to state-of-the-Art technologies used in Core, optical and Edge routing Cisco products. Your main focus will be to ensure high quality of our Products, by developing component and system level embedded software. The diagnostics Software is target to verify ASIC, FPGA, Board and system designs in Engineering as well as Manufacturing. We are looking for motivated individuals, outgoing who enjoy challenging tasks. Excellent Software background and strong understanding of Hardware is required. Solid problem solving skills and ability to troubleshoot software and hardware issues are highly desirable.
+
+* Responsibilities:
+
+  * Design and develop component and system-level diagnostic software/firmware for system, board, FPGA, and ASIC design verification and validation in both engineering and manufacturing environments.
+  * Collaborate closely with hardware design, software development, and manufacturing teams to promote seamless team integration and communication.
+  * Develop and execute detailed test plans, and automate software tools to validate diagnostic software. This requires hands-on experience in test automation and programming.
+
+* Essential Skills (MUST):
+
+  * MSEE/CS or MSCE with 2+ years of relevant experience OR
+  * BSEE/CS or BSCE with 4+ years of relevant experience
+  * Proficiency in C programming
+  * Strong background in hardware and low-level programming
+  * Experience with driver-level or embedded software development
+  * Familiarity with UNIX development environments
+  * Excellent problem-solving and debugging skills
+  * Ability to translate engineering and manufacturing customer requirements into clear design objectives
+  * Self-motivated and capable of working effectively in a team environment
+  * Strong English communication skills (both written and oral)
+  * Ability to design, plan, and manage complex diagnostic projects
+
+* Desirable Skills:
+
+  * Experience with high-speed SerDes hardware or software
+  * Relevant industry experience with routers and switches
+
+Best Regards,
+
+Siddhartha Singh
+
+> P: 14083296214
+
+> siddhartha@talent-junction.com
+
+***
+
 ## Java developer with Go/C/C++ - California
 `Date posted on this page: July 10, 2025`
 
