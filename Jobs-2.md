@@ -4,6 +4,262 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Senior Back End Java Developer - Remote
+`Date posted on this page: July 15, 2025`
+
+Hello,
+
+I hope you are doing well.
+
+This is Charan from Saxon Global Inc,. We have a job opening for a Senior Back End Java Developer. Please take a look at the role below and let me know if you are interested. Please share your updated resume at charan.a@saxonglobal.com.
+
+* Role: Senior Back End Java Developer
+* Location: Remote
+* 1 year + contract
+
+* Project:
+
+  * EOS Messaging Services. Upgrade SDK, move services on product. Working on their service, feature building up for internal services like sending emails, pushing messages to clans, communication service, SMS, mobile, emails, etc.
+  * Jason said what they are doing is like moving to microservices.
+  * Heads down coding, basic tasks, maintaining and infrastructure. Might do some with building out new requests. Pure dev focus.
+  * Team: 5 developers, 1 QA.
+
+* Top 3 tools:
+
+  * Java
+  * MongoDB
+  * Spring Boot
+  * Strong backend services experience working complex logic, skin, and bone.
+
+* Tech Skills:
+
+  * Currently using Java 18, thinking of upgrading to Java 21
+  * Working with Spring boot.
+  * No relational databases, it will be all MongoDB and noSQL
+  * Cloud: AWS - EC3, S3
+  * CI/CD: Everything is already set up but they use TeamCity.
+    * DevOps handled by another team.
+  * Basic testing, debugging code, manual testing before deployment.
+  * REST API experience, experience consuming APIs, would be nice if they can create as well.
+  * Messaging: They only use Amazon SQS heavily
+  * All backend services.
+
+* What you will do
+
+  * Design, implement and iterate on scalable, secure, highly-available, complex,backend services
+  * Leading team projects and drawing from best practices with minimal oversight
+  * Maintain code quality internally and from outsourced partners
+  * Communicate technical risks within and across the group. Drive project requirements alignment with adjacent teams
+  * Handle various real-time issues on online services and platform
+  * Collect and analyze metrics from online services in order to improve reliability and service performance over time
+  * Provide input into the product road map, including milestone schedules and deliverables
+  * Follow industry trends and maintain a strong interest in cutting edge technology
+
+* ﻿What we're looking for
+
+  * Passionate about building and maintaining consumer-facing online applications that are secure, scalable, reliable and highly available
+  * 5+ years of experience in building online service or web systems
+  * Deep knowledge of Java, design and design patterns
+  * Deep knowledge of database systems and strategies to utilize them effectively at scale
+  * Experience of utilizing cache, messaging, async processing, etc. in online services
+  * Experience with deploying and running services on a large scale and mission-critical environment
+  * Experience with cloud technologies, preferably AWS cloud services
+  * Experience in a continuous integration / continuous delivery environment
+  * Nice to have deep knowledge of restful API design and implementation
+
+Best Regards,
+
+Charan Anjana | Technical Recruiter
+
+> Saxon Global
+
+> D: 972-430-5083
+
+> charan.a@saxonglobal.com
+
+> 1320 Greenway Drive, Suite #460, Irving, TX 75038
+
+> www.SaxonGlobal.com
+
+***
+
+## Gen AI Functional Consultant - Austin, TX
+`Date posted on this page: July 15, 2025`
+
+Hello,
+
+I hope you’re doing well!!
+
+My name is Anshul kumar and I'm a Talent Acquisition Lead, kindly go through the job description below and let me know your interest. I apologize if the job is not of your interest, however I will highly appreciate if you can refer somebody suitable for this position.   If you are interested, kindly share with me your resume, Visa status and salary expectation.
+
+* Role: Gen AI Functional Consultant
+* Location: Austin, TX (Onsite from Day 1)
+* Position: Fulltime
+* Visa- USC, GC, GC-EAD, H1B, OPT-EAD
+
+* Job Description:
+
+  * 1) The candidate should have minimum of 7+ years of experience 
+  * 2) The candidate should be proficient in UI, React js, Angular js and node js
+  * 3) He should be good in Python programming.
+  * 4) Design and develop algorithms for generative models using deep learning techniques
+  * 5) Strong understanding of neural network architectures and optimization techniques.
+  * 6) Expert knowledge of natural language processing for text generation tasks.
+  * 7) Experience in deploying AI models into production environments.
+
+Regards,
+
+Anshul kumar | Talent Acquisition Lead
+
+> Desk: +1 469-378-5785, Ext. 409
+
+> Email: anshul.k@centraprise.com
+
+***
+
+## AI Engineer - Remote
+`Date posted on this page: July 15, 2025`
+
+Hello,
+
+I am hiring for an active role.
+
+* Job Title: AI Engineer
+* Location: Remote
+
+* REQUIRED SKILLS:
+
+  * 5+ years AI/ML development with enterprise data integration
+  * 2 years Microsoft Fabric OR 3+ years with Azure Data Lake (but not ideal if they only worked with Azure Data Lake and not Fabric), or similar lakehouse platforms
+  * Designing agents and can analyze best business cases for the agents
+  * Advanced Python with AI/ML libraries (LangChain, LlamaIndex, Transformers)
+  * SQL/KQL proficiency for complex data querying and analysis
+  * Vector database expertise (FAISS, Pinecone, Weaviate, ChromaDB)
+  * RAG system architecture and implementation at enterprise scale
+
+Thanks & Regards,
+
+Jaya Dhami
+
+> Veridian Tech Solutions
+
+> Senior Technical Recruitment Executive
+
+> Email: jaya@veridiants.com
+
+***
+
+## Senior Fullstack Engineer (React, Node, AWS) - McLean, VA
+`Date posted on this page: July 15, 2025`
+
+Hi
+
+I hope you’re doing well.
+
+This is Samuel from American Unit Inc.
+
+Please review the job description below and let me know your interest by replying to this email with an updated resume and a convenient time/number to discuss
+
+You can reach me at 214-723-5469 (or) via email at Samuel@AmericanUnit.com.
+
+* Job Title: Senior Fullstack Engineer (React, Node, AWS)
+* Location: McLean, VA – Onsite (Hybrid Model)
+* Duration: 6+ Months Contract
+
+* Role Info:
+
+  * Looking for a Senior Java Developer with strong ReactJS, Go, Python, Node JS, and AWS
+
+* Description:
+
+  * Full-stack Software Engineer, React JS, Go, Python, Node JS, and AWS
+  * As a Client Software Engineer, you will be a part of our exciting reporting modernization journey, developing FullStack applications using cutting-edge open-source frameworks, to highly available micro-services all in the cloud using React JS, Go, Python, Node JS, and AWS.
+  * You'll bring solid experience in emerging and traditional technologies such as React JS, Go, Python, Node JS, and AWS
+  * Nothing is off limits as we explore exciting ways to take advantage of open-source libraries, design patterns, modern cloud-based architecture, and advanced monitoring tools.
+
+* Responsibilities:
+
+  * Work with product owners to understand desired application capabilities and testing scenarios
+  * Continuously improve software engineering practices
+  * Work within and across Agile teams to design, develop, test, implement, and support technical solutions across a full stack of development tools and technologies
+  * Lead the craftsmanship, availability, resilience, and scalability of your solutions
+  * Bring a passion to stay on top of tech trends, experiment with and learn new technologies, participate in internal & external technology communities, and mentor other members of the engineering community
+  * Encourage innovation, implementation of cutting-edge technologies, inclusion, outside-of-the-box thinking, teamwork, self-organization, and diversity
+
+Thanks & Regards
+
+Samuel | Team Lead
+
+> Desk: 214 723 5469
+
+> Email: Samuel@AmericanUnit.com
+
+> LinkedIn: linkedin.com/in/samuelprem
+
+> American Unit, Inc
+
+> 2901 Dallas Pkwy, Suite 333 Plano, TX 75093
+
+***
+
+## Java Developer/Architect - Remote
+`Date posted on this page: July 15, 2025`
+
+* Role: Java Developer/Architect
+* Location: Remote
+* Type: Contract
+* Low Rates: 47/hr. on W2 or 55/hr. on C2C/1099
+
+* Job Description:
+
+  * Java 11 or higher, Springboot, Kafka, Oracle DB, Azure Devops, SQL, familiarity with React
+  * Full-stack architect preferred
+  * We are looking for a Senior Java Developer / Technical Lead to join our high-performing engineering team. This role requires deep expertise in Java, Spring Boot, Oracle SQL/PLSQL, and Kafka, along with working knowledge of frontend frameworks (preferably React). You will be leading critical backend and full-stack initiatives on large-scale databases with scheduled batch processing systems, and be involved in cloud deployments using Kubernetes and CI/CD with Azure DevOps.
+
+* Key Responsibilities:
+
+  * Lead the design and development of enterprise-grade applications using Java and Spring Boot.
+  * Collaborate across team to deliver full-stack solutions using React and RESTful APIs.
+  * Write efficient and optimized Oracle SQL and PLSQL for high-volume datasets.
+  * Design, manage, and troubleshooting batch processing jobs and complex scheduling routines.
+  * Work with Apache Kafka for high-throughput messaging and event-driven architecture.
+  * Drive development using Agile/Scrum methodologies.
+  * Experience on using CI/CD pipelines using Azure DevOps or Jenkins.
+  * Coordinate cloud deployments in environments managed via Kubernetes/OpenShift.
+  * Guide junior team members and enforce best practices across the SDLC.
+
+* Required Qualifications:
+
+  * 8+ years of hands-on experience in Java (11 or higher) and Spring Boot.
+  * Strong experience with Oracle SQL / PLSQL, especially on large, complex databases.
+  * Experience working with Apache Kafka (including producers, consumers, and stream processing).
+  * Good knowledge of frontend frameworks like React or Angular (React preferred).
+  * Solid understanding of batch job scheduling using Spring Batch, Quartz, or equivalent.
+  * Hands-on experience with CI/CD pipelines in Azure DevOps.
+  * Experience deploying to cloud environments managed with Kubernetes.
+  * Understanding of Git, code branching strategies, and DevOps practices.
+  * Knowledge and experience working in Scrum/Agile teams.
+
+* Preferred Qualifications (Nice-to-Haves):
+
+  * Experience with Docker, Helm charts, or other Kubernetes tooling.
+  * Exposure to monitoring and logging tools like Prometheus, Grafana, or ELK stack.
+  * Experience with distributed systems, multithreading, and performance optimization.
+
+* Soft Skills:
+
+  * Strong communication and leadership skills.
+  * Proactive, organized, and detail oriented.
+  * Comfortable working in fast-paced, agile environments and collaborating across cross-functional teams.
+
+Thanks and Regards,
+
+Pravesh Kumar | Sr. Technical Recruiter
+
+> parvesh@kpg99.in
+
+***
+
 ## Python Developer (with AWS) - Reston, Virginia
 `Date posted on this page: July 11, 2025`
 
