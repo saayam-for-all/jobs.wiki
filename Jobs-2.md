@@ -4,6 +4,118 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Java Developer - Woodland Hills, CA
+`Date posted on this page: July 15, 2025`
+
+Hi,
+
+I hope this email finds you well.  My name is Anshika, and I am a Technical Recruiter from Empower Professionals Inc. 
+
+* Role: Java Developer
+* Location: Woodland Hills, CA (Hybrid)
+* Duration: 12+ Months
+
+* Must have:
+
+  * Java-based microservices Spring Boot, Spring Cloud, and Hibernate (Java Software Developer)
+  * Natural Language Systems (NLS), integrating with NLP APIs, LLMs, and AI models
+  * Relational database (PostgreSQL, MySQL) and NoSQL databases (MongoDB, Elasticsearch)
+  * Message brokers (Kafka, RabbitMQ)
+  * Performance testing using JUnit, Mockito, and TestContainers.
+
+* Key Responsibilities:
+
+  * Develop and maintain Java-based microservices using Spring Boot, Spring Cloud, and Hibernate.
+  * Implement and optimize Natural Language Systems (NLS), integrating with NLP APIs, LLMs, and AI models.
+  * Design RESTful APIs and ensure seamless system communication using GraphQL, gRPC, or WebSockets.
+  * Collaborate with AI/ML engineers to enhance text processing, speech-to-text, and chatbot applications.
+  * Work with relational (PostgreSQL, MySQL) and NoSQL databases (MongoDB, Elasticsearch) for efficient data storage and retrieval.
+  * Utilize message brokers (Kafka, RabbitMQ) for event-driven architectures.
+  * Optimize code for high performance, scalability, and security following best practices.
+  * Conduct unit, integration, and performance testing using JUnit, Mockito, and TestContainers.
+  * Troubleshoot, debug, and enhance system reliability in a CI/CD pipeline (Jenkins, GitHub Actions, Docker, Kubernetes).
+
+* Requirements:
+
+  * 5+ years of hands-on experience in Java development with Spring Boot framework.
+  * Proficiency in Natural Language Systems (NLS), including NLP processing and AI model integration.
+  * Experience in building scalable, distributed systems and microservices architecture.
+  * Strong knowledge of RESTful APIs, GraphQL, WebSockets, and API security protocols (OAuth, JWT, SAML).
+  * Familiarity with AI/ML frameworks like TensorFlow, PyTorch, or OpenAI APIs is a plus.
+  * Experience working with containerized applications (Docker, Kubernetes, Helm charts).
+  * Understanding of DevOps practices, including CI/CD, monitoring, and cloud deployments (AWS, GCP, or Azure).
+  * Knowledge of text analytics, entity recognition, speech processing, and chatbot development is a strong advantage.
+  * Strong problem-solving skills and ability to work in Agile/Scrum teams
+
+Thanks,
+
+Anshika Technical Recruiter | Empower Professionals
+
+> anshika@empowerprofessionals.com
+
+> Fax: 732-356-8009 |  100 Franklin Square Drive – Suite 104 | Somerset, NJ 08873
+
+***
+
+## Java/NodeJS Software Developer - Menlo Park, CA
+`Date posted on this page: July 17, 2025`
+
+Hello,
+
+Hope you are doing well today.
+
+This is Tej from ApTask - Leading global provider of workforce solutions and talent acquisition services. We are working with Top Notch Clients.
+
+* Position Name: Java/NodeJS Software Developer - Local Candidates only to California - NO Relocation
+* Client: Investment Banking domain
+* Location: Menlo Park, CA 94025 (Hybrid – 3 days onsite – 2 days remote)
+* Duration: 12+ Months (Possible Extension or Potential contract to hire)
+* Interview Mode: Telephonic/Video + In-Person is Must
+
+* Job Description:
+
+  * We’re seeking someone to join our team as a Software Developer in Wealth Management Technology to work on our mobile services platform.
+  * In the Technology division, we leverage innovation to build the connections and capabilities that power our Firm, enabling our clients and colleagues to redefine markets and shape the future of our communities.
+  * This is a Software Engineering III position at Director level, which is part of the job family responsible for developing and maintaining software solutions that support business needs.
+
+* What you'll do in the role:
+
+  * Effectively work with the PMO, Development, Product Management, Business and Technical Operations, Systems Engineering, Infrastructure, Networks and Architecture teams.
+  * Design and develop middle layer services in Java Script, Type Script, Node JS, Express.JS, Java.
+  * Draft and review architectural diagrams, specifications, business requirements, as various design documents.
+  * Work with our existing technology stack (Java, C++, Linux, Unix, Open-Source Platforms, and SOA) as well as new technologies for our next generation solutions.
+  * Acquire a robust understanding of financial products, services, processes, and organizational structure to find optimal solutions.
+  * Mentor other software developers.
+
+* What you'll bring to the role:
+
+  * 3-7+ years of software development experience.
+  * Proficient in software development domain and principles, including design patterns, code structure, programming languages, continuous integration, and deployments.
+  * Hands-on experience in Core Java, Spring Framework, Spring Boot, Spring Integration, Type Script, Node Js, Kafka and Active MQ.
+  * Experience in java server technologies like J2EE, servlets.
+  * Experience in Tomcat, Maven, etc. tools used for Java development.
+  * Hands-on experience in API/Web Services development using protocols such as REST, SOAP, JSON.
+  * Proficient with any one DB (Oracle, DB2, Sybase etc.)
+  * Experience with Service Oriented Architecture (SOA).
+  * Strong knowledge of object-oriented programming design patterns and methodologies.
+  * Good understanding of Web Services protocols such as REST, SOAP, JSON and API design for extensibility and portability.
+
+> Applicants may be required to attend interviews in person or by video conference. In addition, candidates may be required to present their current state or government issued ID during each interview.
+
+Best Regards,
+
+Tej Bhatt
+
+ApTask | Certified MBE
+
+> 120 Wood Ave South Suite # 300, Iselin, NJ 08830
+
+> EMail: tejb@aptask.com
+
+> Office: (551) 373-3725 Ext.5054
+
+***
+
 ## Senior Back End Java Developer - Remote
 `Date posted on this page: July 15, 2025`
 
