@@ -4,6 +4,195 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Backend Engineer - Sunnyvale, CA & Redmond, WA
+`Date posted on this page: July 22, 2025`
+
+Hi,
+
+Greetings from Intelliswift!
+
+Intelliswift is one of the fastest growing IT staffing & profession services company based out of Silicon Valley and having multiple other offices in USA & India. Recently, Intelliswift has been awarded as the “Best Place to Work” in the small business category. For one of our Hi-tech client requirements, we are looking to fill Backend Engineer :: Sunnyvale, CA & Redmond, WA :: 12+ Months-Contract
+
+* Role: Backend Engineer
+* Position: 12+ Months-Contract
+* Location: Sunnyvale, CA & Redmond, WA
+* Must Have Skill: * Java * AWS * IAM * Lambda
+
+* Job Description:
+
+  * Backend Engineer- * Manufacturing systems engineering under prod-ops is responsible for delivering software and frameworks that improve the speed and quality of testing of satellite components.
+  * We partner with engineering and production teams to bring reliability and repeatability to our systems, improve throughput and accelerate the transition.
+  * We are looking for a software engineer with experience in backend services in Rust or Java, or any object oriented programming language along with knowledge of AWS cloud services - IAM, LAMBDA, No-SQL /document DB, Fargate, SNS, SQS.
+  * Candidate will participate in all phases of software development from requirements through implementation and deployment to operations.
+  * Candidate will build software that runs on AWS cloud service and should have a hands on experience on cloud computing concepts.
+
+Thank You,
+
+Swatantra Verma | Technical Recruiter
+
+> Intelliswift Software Inc
+
+> 510-370-4516 39600
+
+> Address: Balentine Dr., Suite 200 Newark, CA 94560 
+
+***
+
+## Sr. Java Developer - Sunnyvale, CA
+`Date posted on this page: July 22, 2025`
+
+Hello,
+
+For one of our Direct client requirements, we are looking to fill a Java Developer role based out of Sunnyvale, CA for a long term contract.
+
+Here’s the Job Description & related details for the role.
+
+* Job Title: Sr. Java Developer
+* Duration: Long term contract
+* Location: Sunnyvale, CA
+* W2 only - Payrate - 70 - 72$/hr on W2
+* 12+ years of expereince - Hands on + lead/leading team exp.
+
+* Job details:
+
+  * Strong proficiency in Java development, including hands-on experience with Java frameworks and libraries.
+  * In-depth knowledge of Catalog/Catalogue systems and their integration within Java applications.
+  * Collaborate with cross-functional teams to plan and execute migration projects efficiently.
+  * Ensure data integrity and consistency throughout the migration process.
+  * expertise and hands-on experience in object-oriented programming
+  * prior industry experience in developing highly scalable and optimized RESTful APIs using Spring Boot in Java 8 or above.
+  * Experience with e-commerce or retail.
+
+* If you are interested in applying for this opportunity, please send us your updated resume.
+* Should you require any clarification about the position, please feel free to call/email us.  We look forward to working with you.
+
+Thanks
+
+Devraj
+
+> (669) 842-3326
+
+> devraj.jadhav@amiseq.com
+
+***
+
+## Java Technical Architect - Lettsville, TN
+`Date posted on this page: July 22, 2025`
+
+* Job Title: Java Technical Architect
+* Location: Lettsville, TN [ONSITE/HYBRID]
+* Duration: Contract
+
+* Rating (10 points) 1 = newbie 10 = expert
+* Hands on Exp. Yes/No
+  * Java Development
+  * Architectural Design
+  * Spring Boot
+  * Microservices
+  * Kafka Integration
+  * AWS           
+
+* Job description:
+
+* Responsibilities:
+  * Architectural Design:
+    * Design and develop architectural solutions for complex software systems, ensuring they meet business requirements and are scalable, maintainable, and secure.
+  * Java Development:
+    * Lead the development of Java-based applications, ensuring high-quality code and adherence to best practices.
+  * Spring Boot & Microservices:
+    * Design and implement microservices architecture using Spring Boot, ensuring seamless integration and communication between services.
+  * Kafka Integration:
+    * Implement and manage Kafka for real-time data streaming and processing.
+  * Cloud Solutions:
+    * Design and deploy applications on AWS or any other cloud platform, ensuring optimal performance, scalability, and cost-efficiency.
+  * Technical Leadership:
+    * Provide technical guidance and mentorship to development teams, ensuring best practices in coding, design, and architecture. 
+  * Collaboration:
+    * Work closely with stakeholders, including product managers, developers, and operations teams, to ensure successful project delivery. 
+  * Continuous Improvement:
+    * Stay updated with emerging technologies and industry trends, and incorporate them into the architectural design. * VTEX certification is highly recommended.
+
+* Required Skills:
+
+  * Java Coding:
+    * Extensive hands-on experience with Java programming and related frameworks. * Experience in commerce tools
+  * Spring Boot:
+    * Proficiency in developing applications using Spring Boot.
+  * Microservices:
+    * Strong understanding and experience in designing and implementing microservices architecture.
+  * Kafka:
+    * Experience with Kafka for data streaming and processing.
+  * Cloud Platforms:
+    * Proficiency in AWS or any other cloud platform, including services like EC2, S3, Lambda, and RDS.
+* Database Management:
+    * Experience with SQL and NoSQL databases.
+  * DevOps Practices:
+    * Understanding of CI/CD pipelines, automated testing, and infrastructure as code (IaC).
+  * Problem-Solving:
+    * Strong analytical and problem-solving skills.
+  * Communication:
+    * Excellent communication skills, both verbal and written.
+  * Leadership:
+    * Proven ability to lead and mentor technical teams.
+
+* Qualifications:
+  * Bachelor's or Master's degree in Computer Science, Engineering, or a related field.
+  * 10 + years of experience in software development and architecture.
+  * Proven experience in a technical leadership role.
+
+Regards,
+
+Vandana Tiwari | Senior Account Manager
+
+> Syntricate Technologies Inc.
+
+> Direct: 781-219-6582
+
+> Email: vandana@syntricatetechnologies.com| Web: www.syntricatetechnologies.com
+
+***
+
+## AI/ML Project Manager - Santa Clara, CA
+`Date posted on this page: July 22, 2025`
+
+Hello,
+
+I hope you are doing well. I am a recruiter for Harvey Nash USA and have a job opportunity for you to check out.
+
+* Job Title: AI/ML Project Manager
+* Location: Santa Clara, CA (Hybrid – 3 days onsite per week)
+* Job Type: 10 Months Contract
+* Client- Tech Giant
+
+* Job Summary:
+  * Responsible for the coordination and completion of project/program.
+  * Oversees all aspects of projects/program.
+  * Sets deadlines, assigns responsibilities, and monitors and summarizes progress of project/program.
+  * Prepares reports for upper management regarding status of project/program.
+  * May require a bachelor's degree and at least 7 years of experience in the field or in a related area.
+  * Familiar with a variety of the field's concepts, practices, and procedures.
+  * Relies on extensive experience and judgment to plan and accomplish goals.
+  * Performs a variety of tasks. Leads and directs the work of others.
+  * A wide degree of creativity and latitude is expected. Typically reports to a manager or head of a unit/department.
+
+* REQUIRED SKILLS:
+  * Years of Experience: 4+ for Project management experience
+
+* Top 3 must-have hard skills
+
+  * AI/ML
+  * Project Management
+
+Thanks
+
+Ajit Singh | Sr. IT Recruiter
+
+> Harvey Nash
+
+> ajit.singh@harveynash.com
+
+***
+
 ## Java Developer - Woodland Hills, CA
 `Date posted on this page: July 17, 2025`
 
