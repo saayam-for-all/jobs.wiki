@@ -4,6 +4,91 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Full Stack Lead - San Francisco, CA
+`Date posted on this page: July 24, 2025`
+
+Dear,
+
+I hope you're doing well. I wanted to share a new opportunity that aligns well with strong full-stack leadership experience.
+
+* Position: Full Stack Lead
+* Location: San Francisco, CA, 94102 (Onsite)
+* Employment Type: Contract (Open to Full-Time as well)
+* Work Authorization: Any (excluding OPT, CPT, H1B)
+* Client: Williams Sonoma / Photon (via Implementation Partner)
+* Experience Level: 10+ years
+* Core Skills: React, Angular, VueJS, Node.js (plus exposure to Python, Java, RESTful APIs, GraphQL, SQL/NoSQL, Cloud platforms, and DevOps tools)
+
+* Key Responsibilities:
+
+  * Lead architecture and design of scalable, secure full-stack applications
+  * Guide and mentor a team of developers
+  * Translate business requirements into technical deliverables
+  * Conduct code reviews, enforce best practices
+  * Drive CI/CD pipelines and testing strategies
+  * Optimize performance, troubleshoot, and ensure stability
+
+* What We’re Looking For:
+  * 10+ years in software development
+  * At least 2 years in a technical leadership role
+  * Expertise in both frontend and backend development
+  * Strong knowledge of JavaScript/TypeScript frameworks
+  * Backend experience with Node.js, Python, or Java
+  * Familiarity with cloud services (AWS, Azure, GCP), Docker/Kubernetes, and agile practices
+
+> If this sounds like you—or someone in your network—please reply with your updated resume and availability for a short call.
+Looking forward to speaking with you.
+
+Thanks and Regards
+
+Abhay Kumar Jain | Technical Recruiter
+
+> abhay@vsgbusinesssolutions.com
+
+> linkedin.com/in/abhay-kumar-jain-984856311
+
+> VSG Business Solutions Inc.
+3240 East State Street Ext, Suite 203, Hamilton, NJ 08619
+
+***
+
+## Jave Lead - Sunnyvale, CA
+`Date posted on this page: July 24, 2025`
+
+Hello,
+
+Greetings from VDart Inc.! I'm reaching out regarding an opportunity with one of our clients. Please take a moment to review the job description, and if you're interested, kindly share your updated resume via email or feel free to call me at 470-607-0006.
+
+* Role: Java Lead
+* Location: Sunnyvale, CA - Onsite
+* Contract: 06 – 08+ Months
+* Need to go for F2F interview at below location. And be ready for coding test.
+
+* Responsibilities:
+
+  * As an Application Developer, you will be responsible for designing, building, and configuring applications to meet business process and application requirements.
+  * You are expected to be a subject matter expert, collaborate and manage the team to perform effectively.
+  * You will be responsible for team decisions, engage with multiple teams, and contribute to key decisions.
+  * Additionally, you will provide solutions to problems for your immediate team and across multiple teams.
+  * Expert proficiency in Spring Boot is required. Intermediate proficiency in Java is required, while intermediate proficiency in React.js and intermediate proficiency in Java API for XML based RPC are recommended.
+  * Develop innovative application solutions that enhance user experience and meet business needs.
+  * Collaborate with cross-functional teams to gather requirements and translate them into technical specifications.
+  * Conduct code reviews and provide constructive feedback to ensure high-quality deliverables.
+  * Stay updated with the latest industry trends and technologies to continuously improve application performance.
+  * Mentor junior developers and foster a collaborative team environment.
+
+With Gratitude,
+
+> Jenifer ManiRaja
+
+> Direct: 470 607 0006
+
+> Senior – IT Recruitment
+
+> VDart Inc
+
+***
+
 ## Backend Engineer - Sunnyvale, CA & Redmond, WA
 `Date posted on this page: July 22, 2025`
 
