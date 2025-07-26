@@ -4,6 +4,511 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Golang Developer - San Jose, CA
+`Date posted on this page: July 25, 2025`
+
+Hi,
+
+My name is Deepak Verma, and I am a Technical US IT Recruiter at Empower Professionals Inc. We have Golang Developer role with our client located in San Jose, CA (Hybrid). Please share the interested candidate's profile.
+
+* Role: Golang Developer
+* Location: San Jose, CA (Hybrid) Only Local candidates
+* Duration: 12+ Months
+
+* Must Have:
+
+  * Strong proficiency in Golang (3–4 years of hands-on experience).
+  * In-depth knowledge and practical experience with Kubernetes (2+ years).
+  * Familiarity with CI/CD tools like Jenkins and GitOps workflows.
+  * Experience with Ansible, Terraform, ArgoCD, and Argo Workflows.
+
+* Description:
+
+  * We are looking for experienced Golang Developers with strong expertise in Kubernetes to join our team.
+  * The ideal candidates will have a solid background in developing applications and controllers using Golang in a Kubernetes environment.
+
+* Responsibilities:
+
+  * Develop and maintain applications and custom controllers/handlers in Kubernetes using Golang.
+  * Collaborate with DevOps and platform teams for CI/CD integration using Jenkins and GitOps practices.
+  * Participate in architecture and design discussions for scalable and resilient Kubernetes-based solutions.
+
+* Required Skills:
+
+  * Strong proficiency in Golang (3-4 years of hands-on experience).
+  * In-depth knowledge and practical experience with Kubernetes (2+ years).
+  * Familiarity with CI/CD tools like Jenkins and GitOps workflows. Good to Have: Experience with Ansible, Terraform, ArgoCD, and Argo Workflows.
+
+Best Regards
+
+Deepak Verma
+
+> Empower Professionals Inc
+
+> deepak.v@empowerprofessionals.com
+
+***
+
+## Backend Engineer - Sunnyvale, CA & Redmond, WA
+`Date posted on this page: July 25, 2025`
+
+Hi, Greetings from Intelliswift! Intelliswift is one of the fastest-growing IT staffing & profession services company based out of Silicon Valley and having multiple other offices in USA & India. Recently, Intelliswift has been awarded as the “Best Place to Work” in the small business category. For one of our Hi-tech client requirements, we are looking to fill Backend Engineer :: Sunnyvale, CA & Redmond, WA :: 12+ Months-Contract
+
+* Role: Backend Engineer
+* Position: 12+ Months-Contract
+* Location: Sunnyvale, CA & Redmond, WA
+
+* Must Have Skill: Java AWS IAM Lambda
+
+* Job Description:
+
+  * Backend Engineer
+  * Manufacturing systems engineering under prod-ops is responsible for delivering software and frameworks that improve speed and quality of testing of satellite components.
+  * We partner with engineering and production teams to bring reliability and repeatability to our systems, improve throughput, and accelerate the transition.
+  * We are looking for a software engineer with experience in backend services in Rust or Java, or any object-oriented programming language, along with knowledge of AWS cloud services - IAM, LAMBDA, No-SQL /document DB, Fargate, SNS, SQS.
+  * The candidate will participate in all phases of software development from requirements through implementation and deployment to operations.
+  * Candidate will build software that runs on AWS cloud service and should have a hands on experience on cloud computing concepts.
+
+Thank you,
+
+Swatantra Verma | Technical Recruiter
+
+> Intelliswift Software Inc 510-370-4516 39600 Balentine Dr., Suite 200 Newark, CA 94560
+
+***
+
+## Tech Lead – AWS Data Lake / ETL Migration - Cincinnati or Columbus, OH
+`Date posted on this page: July 25, 2025`
+
+Hello,
+
+My name is Sunita Rani and I am a Staffing Specialist at Scalable Systems. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Role: Tech Lead – AWS Data Lake / ETL Migration
+* Location: USA – Onsite in Cincinnati or Columbus, OH
+* Client: TCS Apply: sunita.rani@scalable-systems.com
+
+* Key Responsibilities:
+
+  * Architect & implement scalable metadata-driven ETL pipelines
+  * Design reusable ingestion and Data Quality frameworks
+  * Lead Data Lake/Data Warehouse buildouts on AWS Participate in technical discussions with clients
+
+* Must-Have Skills:
+
+  * AWS: Step Functions, Lambda, Glue, S3, PostgreSQL, SQS, Kinesis, EKS
+  * Hands-on: Python, PySpark, PostgreSQL
+  * Infra-as-Code: Terraform
+  * Deep understanding of metadata-driven ETL frameworks Strong communication and leadership in tech discussions
+
+* Good-to-Have:
+
+  * AWS DevOps, DMS, CloudTrail, CloudWatch, DynamoDB
+  * Azure or GCP cloud data stack
+  * Data Governance, Data Modeling
+  * AWS Certified Solutions Architect or Specialty certifications
+
+Best Regards,
+
+Sunita Rani
+
+> sunita.rani@scalable-systems.com
+
+***
+
+## AI Engineer - San Jose, CA
+`Date posted on this page: July 25, 2025`
+
+Hello,
+
+Saurabh this side, Senior Technical Recruiter with Triune Infomatics Inc. - 25 years in IT Consulting, Fremont, CA
+We have this AI Engineer role with our direct client at San Jose, CA - W2 Contract
+Please directly call my mobile 510 823 0043 if it looks interesting.
+
+* Role: AI Engineer
+* Location: San Jose, CA
+* Duration: 6 months + extensions
+* W2 Contract:
+
+* Job Summary:
+
+  * We are seeking a skilled AI Engineer with hands-on experience in Retrieval-Augmented Generation (RAG) using Large Language Models (LLMs). The ideal candidate will have strong backend and frontend development skills, along with solid database experience.
+
+* Key Responsibilities:
+
+  * Design and implement RAG pipelines using LLMs
+  * Develop backend APIs and services using Java
+  * Build responsive front-end interfaces with JavaScript and React
+  * Work with MongoDB and SQL/PL-SQL for data storage and access
+  * Integrate and optimize AI models within production systems
+
+* Skills & Qualifications:
+
+  * Experience: 6 to 10 years
+  * RAG implementation with Large Language Models
+  * Java (backend development)
+  * JavaScript & React (frontend development)
+  * MongoDB
+  * SQL / PL-SQL
+
+Thanks & Regards,
+
+SAURABH
+
+> SAURABH JOHARI| (Cell) 510-823-0043 | saurabh@triuneinfomatics.com
+
+> Triune Infomatics Inc | An E-Verify participant
+
+> LinkedIn: www.linkedin.com/in/recruitersaurabh
+
+> Open Jobs: https://triuneinfomatics.com/jobs
+
+***
+
+## Cybersecurity Engineer - Remote
+`Date posted on this page: July 25, 2025`
+
+Hello,
+
+* Pay rate: 51.72 - 72.41/hour
+* medical benefits available
+* client does not allow c2c or 1099
+* so you will be our W2 employee
+* 8 month contract with opportunity for extension
+* 100% REMOTE (CST time zone - client is based in Riverwoods, IL)
+* Cybersecurity Engineer
+
+* JOB DESCRIPTION:
+
+  * As a Cybersecurity Engineer on the network automation team, you’ll design, develop, implement, and maintain network security automation solutions and capabilities that reduce risk to our business, brand, and customers.
+  * On our best-in-class engineering team, you’ll help us build innovative strategies and capabilities that increase our security posture and enable faster delivery.
+  * You’ll thrive in a hybrid, multi-cloud environment, leverage new technology, and drive the adoption of automation capabilities— all on a team that sets the example for supporting each other, working hard together, and celebrating often.
+  * Actively manages and escalates risk and customer-impacting issues within the day-to-day role to management.
+
+* Responsibilities:
+
+  * Analyzes, designs and develops security solutions with Cybersecurity architects to ensure it is consistent with corporate technology goals and risk tolerance levels. Designs and engineers' solutions to align with the Cybersecurity Strategy
+  * Serves as the subject matter expert for supported security technologies, and acts as subject matter expert during escalations
+  * Validates current and future state architectural models to assess impact across assigned Cybersecurity technology systems. Oversees security requirements and technical specifications to guide project implementation towards successful solution delivery
+  * Provides direction to infrastructure, operations, data and application developments groups throughout transitioning phase, implementation in production and beyond
+  * Manages relationships with security partners and vendors. Builds and maintains effective relationships with management, peers, project managers and internal customers
+  * Maintains knowledge of engineering next-gen designs, security trends, threats and attack techniques
+  * Ensures compliance to audit, regulatory and legal requirements
+At a minimum, here’s what we need from you:
+  * Bachelors – Computer Science or related
+  * 5+ years – Information Security, Application Security, Security Engineering or related
+  * Internal applicants only: technical proficiency rating of competent on the Dreyfus engineering scale
+
+* Preferred Qualifications:
+
+  *  Extensive experience with the following technologies: Python, Ansible Playbook / YAML, Ansible Automation Platform / AWX, API, Firewalls, GitHub, AWS
+  * Working knowledge with automating secret management, firewalls, and web proxy
+Bonus Points If You Have:
+  * Working knowledge of Terraform, AWS / OCP, ServiceNow, Hashicorp, postman/curl, IDE tools, Tufin, MKDocs, and JSON
+  * Understanding of CI/CD pipelining with GitHub and/or Jenkins.
+  * Experience working in a DevOps model is a major plus.
+
+* TECHNICAL SKILLS
+
+* Must Have
+
+  * Ansible Automation Engineer
+  * Ansible Playbook
+  * API
+  * AWS
+  * GitHub
+  * OCP
+  * Palo Alto Firewalls
+  * Python
+
+* Nice To Have
+
+  * CURL
+  * HashiCorp Vault
+  * IDE tools
+  * JSON
+  * MKDocs
+  * Postman
+  * Service Now
+  * Terraform
+  * Tufin
+
+Please email resume and hourly W2 pay rate expectation for immediate consideration for these roles and other opportunities!
+
+Thanks,
+
+> Erika Marsek | Recruiter
+
+> Strategic Staffing Solutions
+
+> www.strategicstaff.com | emarsek@strategicstaff.com
+
+> https://www.linkedin.com/in/erikamarsek
+
+***
+
+## React Developer II - Remote
+`Date posted on this page: July 25, 2025`
+
+Hello,
+
+Please let me know if you are interested in the below position and share your updated resume and linked ID.
+
+* Job Title: React Developer II
+* Job Type: W2 contract II
+* Location: Remote
+* For Submission Candidate LinkedIn & Two Professional References is must.
+
+* Must haves:
+
+  * Participate in the development, implementation, deployment, and testing of responsive user interface components. Includes new functionality, enhancements, and defect resolution.
+  * Prepare detailed program specifications, identifying required inputs, coordinating the solution deployment with the user department, and ensuring satisfactory results.
+  * Investigate user problems and needs, identify their source, and determine possible solutions.
+  * Analyze user enhancement requests to include identifying potential problem areas and recommend optimum solution approaches.
+  * Handle multiple assignments simultaneously and collaborate with colleagues.
+  * Instruct, guide, check the work of other technical personnel and perform quality assurance review.
+
+* Required qualifications:
+
+  * Master’s degree or equivalent relevant work experience in Computer Science, Information Technology, Business, or related field  
+  * Demonstrated experience with JavaScript frameworks and libraries such as React  
+  * Demonstrated experience in full lifecycle user interface development including requirements gathering, business analysis, development, troubleshooting, testing, and implementation  
+  * Demonstrated proficiency with HTML, CSS, and JavaScript 
+  * Demonstrated understanding of responsive design principles  
+  * Strong interpersonal, organizational, critical thinking, attention to detail, and communication skills with the ability to work effectively across internal, external organizations, and virtual teams  
+
+* Preferred qualifications:
+
+  * Advanced degree in Business, Computer Science, Finance, Information Technology, or related field
+  * Exposure to Web Accessibility Content Guidelines (WCAG)
+  * Experience with Git and automated CI/CD pipelines
+  * Experience with business processes and applications supporting Higher Education
+
+Best Regards,
+
+Ayushi Sharma
+
+> Contact Details: 972 850 0539, 972-550-9346 Ext-459
+
+> Email: ayushi.s@saxonglobal.com
+
+> Address: 1320 Greenway Drive, Suite 460, Irving, TX 75038
+
+***
+
+## Software Engineer II - San Jose, CA
+`Date posted on this page: July 25, 2025`
+
+Hi,
+
+Please see the below job description and let me know if its work?
+
+* Role: Software Engineer II
+* Location: San Jose, CA (Hybrid)
+* Duration: 3-4 months, then plan is to convert to FTE (will be dependent on performance of worker).
+
+* Call Notes:
+
+* We need resumes with AI knowledge, ideally someone who has integrated AI features in an application and very strong system design exp, MUST.
+
+* Technical Preferences:
+
+  * Looking for candidates with AI and data backgrounds:
+  * Coursework, projects on LLMs, or any exposure to AI/data will strengthen profiles.
+  * Experience applying or working with AI/data is a plus.
+  * Strong system design pattern experience is required.
+  * Full stack experience is preferred over backend-only.
+
+* Full stack experience is preferred over backend-only.
+* need exp with - React, Next.js
+
+* Key Responsibilities:
+
+  * Develop and maintain a robust and scalable big data insights platform to drive AI-assisted process automation and deliver actionable insights.
+  * Develop solutions that combine state-of-the-art Generative AI techniques with rich data to deliver best-in-class automation and user experience.
+  * Design and implement batch and near real-time data pipelines using Spark, Flink, and BigQuery.
+  * Design and implement efficient data models in relational and NoSQL databases like MySQL, Druid, BigQuery, and HBase.
+  * Leverage cloud-native technologies to build world-class backend platforms.
+  * Work closely with cross-functional teams and other stakeholders to deliver features.
+  * Lead feature or component design reviews and is fully recognized as the go-to developer for that component.
+  * Participate in architecture discussions and propose and discuss solutions to platform and product changes.
+  * Stay current with emerging technologies and promote a culture of excellenc
+
+* Skills Needed:
+
+  * Proficiency in Java and Spring framework or equivalent
+  * Proficiency in designing, implementing, and integrating REST API services
+  * Experience with relational and NoSQL databases like MySQL, HBase, DynamoDB or equivalent
+  * Knowledge of OLAP databases like BigQuery, Druid, Starrocks or equivalent
+  * Knowledge of streaming data platforms like Kafka or equivalent
+  * Knowledge of distributed systems, streamprocessing, data model design, and cloud-native technologies
+  * Proven ability to design and write reliable, available, scalable, maintainable, secure, and performant code
+  * Strong communication and collaboration skills
+  * Familiarity with AI developer tools and Generative AI technologies is a plus
+  * Experience with Python for AI workflows is a plus
+  * Experience with cloud vendor platforms (GCP/AWS/Azure) is a plus
+  * Experience with frontend development is a plus
+
+* What You Bring:
+
+  * 3-5+ years of relevant backend software engineering experience
+  * Proficiency in Java and Spring framework or equivalent
+  * Proficiency in designing and implementing REST or GraphQL API services
+  * Experience with RDBMS and NoSQL databases including database schema design, distributed data processing, caching, and query optimization strategies
+  * Knowledge of distributed systems, asynchronous processing, cloud-native applications, and containerization
+  * Proven ability to design and write reliable, available, scalable, maintainable, secure, and performant code
+  * Strong communication skills
+
+* Good To Have:
+
+  * Experience with big data technologies
+  * Experience with cloud vendor platforms (GCP/AWS/Azure)
+  * Experience using agentic AI developer tools
+  * Experience with emerging AI design patterns
+  * Frontend full stack experience
+  * Knowledge of payment processing or regulatory compliance industry
+  * Solid knowledge in Java and experience in design and implementation of REST-APIs, Spring Boot.
+  * Experience in micro-service and high concurrency service design and optimization.
+  * Experience in large-scale service architecture design.
+  * Good understanding of database principles and SQL optimization beyond just data access.
+  * Good understanding and experience of message queue and asynchronous programming.
+  * Strong communication skills and written English.
+ * Experience in event-driven service development is a big plus.
+  * Experience in Big Data technology is a big plus.
+  * Experience in AI technology is a big plus.
+
+Thanks & regards
+
+Abhimanyu Singh
+
+> Sales Lead/BDM
+
+> Smart Source Technologies Inc
+
+> NJ, MA, PA Certified MWBE
+
+> 622 Georges Rd # 104, North Brunswick, NJ 08902 Desk: 732-944-0822
+
+> Email: abhimanyu.k@smartsourcetec.com
+
+***
+
+## JAVA Developer with GCP - Sunnyvale, CA
+`Date posted on this page: July 25, 2025`
+
+Greetings,
+
+I got a chance to review your resume and think that you might be a very good fit for some of the requirements I'm working on.
+One of our direct clients is looking for JAVA Developer with GCP at Sunnyvale, CA (Open for Remote for best fit candidates).
+Multiple Open roles.
+
+* Must have Skills:
+
+  * Java
+  * REST API development
+  * Spring Boot
+  * GCP
+  * OOP
+  * Agile methodology
+  * Kafka
+
+* Good to have:
+
+  * K8 
+  * Docker
+  * Spark and Spark Pipeline
+
+* Description:
+
+  * Designs, develops, and implements web-based Java applications to support business requirements.
+  * Follows approved life cycle methodologies, creates design documents, and performs program coding and testing.
+  * Resolves technical issues through debugging, research, and investigation.
+  * Requires a bachelor's degree in area of specialty and 1 - 3 years of experience in the field or in a related area.
+  * Familiar with standard concepts, practices, and procedures within a particular field.
+  * Relies on experience and judgment to plan and accomplish goals.
+  * Performs a variety of tasks. A degree of creativity and latitude is required.
+  * Typically reports to a supervisor or manager.
+
+Thank you
+
+Warm Regards,
+
+Madhu
+
+* Ab Ovo, Inc.
+
+* 2320 G Walsh Ave, Santa Clara, CA 95051
+
+* Tel: (408) 863-1978, Fax: 866.549.0782
+
+***
+
+## .Net Full Stack Developer - Ventura, CA
+`Date posted on this page: July 25, 2025`
+
+Hi,
+
+I hope this email finds you well. My name is Shivam kumar and I am a Technical Recruiter from Empower Professionals Inc. I wanted to reach out regarding a “.Net Full Stack Developer (19548-1)” role with one of our clients based in “Ventura, CA (Hybrid)-Local only”.
+
+* Role: .Net Full Stack Developer (19548-1)
+* Location: Ventura, CA (Hybrid)-Local only
+* Duration: 12+ Months
+* Visa independents only
+
+* Must have:
+
+  * Experience with .NET development (C#) 5 years
+  * 3+ years Angular development experience with ability to quickly adapt to Angular 18+
+  * Experience with recent Angular versions (Angular 17.2 +)
+
+* Required Qualifications:
+
+  * 3+ years Angular development experience with ability to quickly adapt to Angular 18+.
+  * Experience with recent Angular versions (Angular 17.2 +).
+  * Experience with .NET development (C#).
+  * Strong TypeScript and JavaScript skills.
+  * Proficiency with Angular CLI, RxJS, and component libraries.
+  * SQL Server database knowledge.
+  * RESTful API development skills.
+  * Proficiency with HTML5, CSS3, and modern web standards Preferred Experience.
+  * Experience with Angular state management (NgRx, Services).
+  * Legacy system migration experience.
+  * Government sector experience.
+  * UI component libraries knowledge.
+  * Desktop/hardware integration experience.
+
+* Education & Experience:
+
+  * Bachelor’s degree in computer science or related field.
+  * 3+ years software development experience with Angular focus
+
+* Responsibilities:
+
+  * Development Develop responsive web applications using Angular and .NET Framework.
+  * Build feature-rich frontends with Angular components and services • Design and implement responsive UI following modern web standards.
+  * Create RESTful APIs using .NET to support Angular frontends.
+  * Implement state management and reactive programming patterns
+  * Develop solutions for hardware and third-party integrations.
+  * Write clean, maintainable code following best practices.
+  * Create unit and integration tests for Angular applications Project Tasks.
+  * Support application migration efforts.
+  * Implement Microsoft Office application integration.
+  * Collaborate with migration specialists and database team • Work across multiple development environments • Participate in testing and deployment activities.
+
+Thanks,
+
+Shivam Kumar | Technical recruiter
+
+* Empower Professionals
+
+* ShivamK@empowerprofessionals.com |  Phone: 732-356-8008 x 336 | | Fax: 732-356-8009
+
+* 100 Franklin Square Drive – Suite 104 | Somerset, NJ 08873
+
+* www.empowerprofessionals.com
+
+***
+
 ## Full Stack Lead - San Francisco, CA
 `Date posted on this page: July 24, 2025`
 
