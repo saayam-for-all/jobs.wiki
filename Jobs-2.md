@@ -4,6 +4,127 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Software Architect – Java & GCP - San Jose, CA
+`Date posted on this page: July 28, 2025`
+
+* Job Title: Software Architect – Java & GCP
+* Location: San Jose, CA- 3 days onsite
+* Fulltime – Permanent role
+
+* Job description:
+
+  * We are looking for a highly experienced and hands-on Software Architect with around 15 years of industry experience to lead the design and development of scalable, robust, and cloud-native systems. The ideal candidate will be an expert in Java, well-versed in modern architectural patterns, and have extensive working knowledge of GCP cloud services.
+
+* Key Responsibilities:
+
+  * Lead the architecture, design, and development of large-scale, distributed systems.
+  * Work closely with product and engineering teams to define architecture blueprints and technology roadmaps.
+  * Develop high-level and low-level design documents.
+  * Be hands-on with coding in Java (latest versions) and guide teams on best practices.
+  * Drive adoption of modern architecture principles like Microservices, Event-Driven Architecture, CQRS, and SAGA patterns.
+  * Define and enforce coding standards, performance tuning, and best practices.
+  * Select appropriate GCP services and design cloud-native architectures with cost, scalability, and security in mind.
+  * Conduct design and code reviews to ensure quality and performance.
+  * Mentor and guide engineering teams on architectural decisions and technical challenges.
+  * Stay updated with new Java features, GCP services, and emerging architectural trends.
+
+* Required Skills & Qualifications:
+
+  * 15 years of software development experience with at least 5 years in a software architect role.
+  * Strong expertise in Java, including recent versions (Java 17/21+), with hands-on coding ability.
+  * In-depth experience in designing and implementing microservices-based systems.
+  * Strong understanding of architectural patterns like CQRS, Event Sourcing, SAGA, and Domain-Driven Design (DDD).
+  * Extensive experience with GCP cloud ecosystem 
+  * Familiarity with containerization and orchestration (Docker, Kubernetes, ECS/EKS).
+  * Strong system design and problem-solving skills.
+  * Proficiency in CI/CD tools and DevOps practices.
+  * Strong communication and stakeholder management skills.
+  * Experience in leading technical teams and mentoring developers.
+
+* Preferred Qualifications:
+
+  * GCP Certification (Solutions Architect – Associate/Professional) is a plus.
+  * Experience with Infrastructure as Code (IaC) using Terraform or GCP CDK.
+  * Exposure to data streaming platforms like Kafka is a bonus.
+  * Background in performance optimization, scalability, and security best practices.
+
+* Knowledge of AI and Emerging Technologies (Good to have):
+
+  * Understanding of how AI capabilities can be integrated into enterprise applications to enhance user experience, decision-making, and automation.
+  * Exposure to modern AI application patterns such as:
+    * Retrieval-Augmented Generation (RAG) for augmenting LLMs with domain-specific knowledge.
+    * Prompt engineering and fine-tuning for tailoring model behavior to business-specific contexts.
+    * Use of embedding stores and vector databases (e.g., Pinecone, Redis, Azure AI Search) to support semantic search and recommendation systems.
+    * Building intelligent features like AI-powered chatbots, assistants, and question-answering systems using LLMs and conversational agents.
+    * Awareness of agentic AI concepts — orchestrating multiple agents with specific tasks/goals in a collaborative, dynamic environment.
+* Familiarity with tools and frameworks that enable LLM-based integrations such as LangChain, Semantic Kernel, or Azure OpenAI.
+* Appreciation for ethical AI considerations including data privacy, security, and bias mitigation.
+* Eagerness to explore emerging technologies and collaborate with AI/ML teams to bring intelligence into real-world business workflows.
+
+Thanks,
+
+Shubham Singh
+
+> InfiCare Staffing | 22375 Broderick Drive #225 Dulles, VA 20166
+
+> Direct: (703) 652-5651 | Shubham.s@inficaretech.com
+
+> www.InfiCare-Health.com | www.InfiCareTech.com | https://www.linkedin.com/in/shubham-singh-8b2037199/
+
+> Staffing services since 2001 | NMSDC MBE Certified | The Joint Commission Certified
+
+> Manager Contact Info: Ajit Singh | ajit@inficaretech.com | (571) 406-4587
+
+***
+
+## Full Stack Developer - Remote
+`Date posted on this page: July 28, 2025`
+
+Hello,
+
+I hope you're doing well.
+I'm reaching out regarding an opportunity.
+
+* If you are currently exploring new opportunities or considering a career move, and find the job role below of interest, please share the requested details so we can proceed further.
+  * Work Authorization and Expiry (If any)	
+  * Latest copy of resume	
+  * Current Location	
+  * LinkedIn URL	
+
+* Job Role: Full Stack Developer
+* Location: Fully Remote
+* Duration: 6+ Months
+* Pay rate: 50-58/hr. on W2
+* Interview type: 2 Rounds
+
+* Must Have:
+
+  * 8+ years of development experience
+  * React – version 16 or higher preferred
+  * Node.js
+  * Google Cloud Platform (GCP)
+
+* Full Stack Development:
+
+  * Develop user interfaces using React 16+ (currently 18+) with Context API and React Query
+  * Work with MongoDB for data persistence
+  * Integrate with third-party advertising platforms including Google Ad Manager and Criteo
+  * Handle audience data integration with IPG and cookie management with One Trust
+
+Thanks and Regards
+
+Monu Singh Chauhan | Technical Recruiter
+
+> 1Point System LLC
+
+> monu.singh@1pointsys.com
+
+> LinkedIn: linkedin.com/in/monu-singh-chauhan-610857204
+
+> 115 Stone Village Drive • Suite C • Fort Mill, SC • 29708
+
+***
+
 ## Golang Developer - San Jose, CA
 `Date posted on this page: July 25, 2025`
 
