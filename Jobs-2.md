@@ -4,6 +4,263 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Big Data & Full-Stack - Phoenix, AZ
+`Date posted on this page: July 29, 2025`
+
+Hello,
+
+I hope you're doing well!  This is Sahil from Nasscomm.
+I’d love to share more details with you—here’s the job description for your review.
+
+* Position: Big Data & Full-Stack
+* Location: Hybrid (Phoenix, AZ – expected to be in-office Tuesday to Thursday)
+* Duration: 5 months Contract
+* Client: Deloitte
+* JOB ID: DLTJP00045302
+
+* JOB DESCRIPTION:
+
+ * Looking for a seasoned Software Engineer with big data and full-stack development expertise. This role will be pivotal in maintaining and modifying existing NIFI jobs, migrating existing big data, NIFI and java rest APIs to the Google Cloud Platform (GCP).
+
+* Minimum Qualifications:
+
+  * BS in computer science, computer engineering, or other technical discipline, or equivalent work experience.
+  * Hands-on software development experience with GCP, AWS or other Cloud/Big Data solutions.
+  * Experience working with Hadoop, MapR, Hive, Spark, shell scripting, GCP clusters and distributed (multi-tiered) systems.
+  * Proficiency in developing and optimizing data pipelines using NIFI or GCP Cloud Dataflow.
+  * Experience building event processing pipelines with Kafka or GCP Pub Sub.
+  * Hands-on experience with SQL and HSQL, and multiple storage technologies including RDBMS, document stores, and search indices.
+  * Hands-on experience with cloud services for application development and deployment such as Kubernetes, docker, etc.
+  * Experience in developing REST APIs using Springboot or Apache Camel.
+  * Hands-on experience setting up instrumentation, analyzing performance, distributed tracing, and debugging using tools like Dynatrace, Splunk, etc.
+  * Strong Object-Oriented Programming skills, SOLID principles, and design patterns; preferably Java.
+  * Good knowledge of CICD pipelines and source code management tools (XLR, Jenkins, GitHub).
+  * Familiarity with Agile & scrum ceremonies.
+
+* Preferred Qualifications:
+
+  * Certifications in cloud platform (GCP Professional Data Engineer) is a plus.
+  * Salesforce knowledge or prior experience integrating with the salesforce platform is a major plus.
+
+Thanks,
+
+Sahil
+
+> sahil.gautam@nasscomm.com
+
+***
+
+## Senior Full Stack Engineer / Mid-level Full Stack Engineer - Remote
+`Date posted on this page: July 29, 2025`
+
+Hello,
+
+My name is Sunny Sharma and I am a Staffing Specialist at Agama Solutions. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job Title: Senior Full Stack Engineer / Mid-level Full Stack Engineer
+* Duration: 6mo CTH (0/0)
+* Location: Remote
+* DHS Public Trust
+
+I have a mid-level and senior level Full Stack Engineer.
+
+* Responsibilities:
+
+  * Software development with Python, Java, React, and various scripting languages
+  * Design data models and web APIs and creation of software tasks from system requirements
+  * Perform requirements analysis, design, development, unit, and integration testing of software, troubleshooting and debugging of the system
+  * Immediate responsibilities will include enhancing and maintaining the existing system as well as design, development, and documentation of new features
+  * Create Git Releases, pull request and code reviews
+  * Query logs utilizing Splunk and will monitor dashboarding utilizing New Relic
+  * Usage of Atlassian Tools for day to day tasks within the Scrum process
+  * Implement web services, data persistence access features and external interfaces
+  * Partner closely with front-end and database engineers to ensure features are developed holistically
+  * Follow Agile software development methodology and team architecture standards.
+  * Will need to be able to read Architecture Diagrams
+  * Perform test service to improve code coverage, mocking services, test driven development and unit testing
+  * Will modify Helm Charts, Jenkinsfiles, and Dockerfiles
+
+* Qualifications:
+
+  * Bachelor’s degree required
+  * Must be able to obtain and maintain a Public Trust security clearance
+  * Must have experience in Python and Java Spring Framework (Boot, Batch, Data, Security)
+  * Must have experience with other software technologies such as Web Services (SOAP/REST), React/Angular, VS Code, SQL, Gradle, and/or Git
+  * Experience with design, development, enhancement, troubleshooting and debugging of web applications
+  * Must have experience in AWS cloud environment and with CI/CD tools (ie. Docker, Jenkins, Kubernetes) for deployment processes, monitoring production environments, and modifying docker/Jenkins files and helm charts
+  * Experience with scripting languages (Python, Bash, Powershell, Perl) is not required but nice to have
+  * Understanding of the concept of branching and utilizing technological tools such as Git, VS Code, and/or Rancher to perform
+  * Experience with creating Git releases, creating pull requests, and reviewing code
+  * Experience monitoring dashboards utilizing New Relic
+  * Experience with Splunk to query logs
+  * Experience with Junit testing preferred
+  * Experience creating release instructions utilizing JIRA
+  * Experience developing and integrating complex software systems through the full SDLC
+  * Experience with Agile Scrum
+  * Must have strong written and verbal communication skills
+
+Best Regards,
+
+Sunny Sharma
+
+> sunny.sharma@agamasolutions.com
+
+***
+
+## Backend Software Engineer – Distributed Systems - Go / C# / Scala - Remote
+`Date posted on this page: July 29, 2025`
+
+Hello,
+
+My name is Atul Dubey and I am a Staffing Specialist at Agama Solutions. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Position: Backend Software Engineer – Distributed Systems - Go / C# / Scala
+* Location: Remote (PST preferred)
+
+* About the Role:
+
+  * Axon is hiring backend contractors to support two teams working on high-priority, business-critical initiatives. These projects are already past kickoff and involve building internal platforms that enable scalable data movement and fast customer onboarding. This is a staff augmentation engagement with engineers expected to ramp quickly and contribute to production-level systems in a short time frame.
+
+* What You’ll Work On:
+
+  * Backend systems that support large-scale data movement and ingestion.
+  * Infrastructure supporting new AI-related initiatives.
+  * Systems built in Go, C#, or Scala (only one is required).
+  * Strong focus on performance, scalability, and distributed systems. 
+
+* Requirements:
+
+  * Proven backend experience in Go, C# or Scala (at least one of them is required).
+  * Strong experience with Microsoft Azure is a must.
+  * Experience with distributed systems and NoSQL databases like Cosmos DB or DynamoDB.
+  * Familiarity with durable execution platforms (e.g. Azure Durable Functions).
+  * Experience with streaming systems.
+  * Candidates with a strong Java background who can transition to Go are also acceptable. 
+
+* Nice to Have:
+
+  * Experience with Python (some projects may require it — still being confirmed).   * Possibility of frontend needs in the near future (React), though not part of this initial scope. 
+  * Location
+  *  PST time zone is preferred.
+  * Candidates based in Seattle are ideal (to allow occasional in-office presence if needed), but the team is flexible as long as the person can work PST hours.
+  * Interview Process -Short process: meeting with the engineering manager and one or two senior engineers, similar to previous engagements.
+
+Best Regards,
+
+Atul Dubey
+
+> Technical Recruiter| Agama Solutions Inc
+
+> Direct:  Ext: 0924
+
+> Email: atul.dubey@agamasolutions.com
+
+***
+
+## Java Developer - San Jose, CA
+`Date posted on this page: July 29, 2025`
+
+* Position: Java Developer
+* Location: San Jose, CA
+* Duration: 6+ Months Contract
+
+* Job Description:
+
+  * Ability to work in teams within a diverse/multi-stakeholder environment
+  * Ability to interact effectively across cross-functional teams
+  * Experience and desire to work in a Global delivery environment
+  * Strong analytical abilities
+  * Good communication skills
+
+At KAYGEN, we are always looking for dynamic, talented and experienced individuals. We invite you to join our team of talented IT professionals, consulting at client locations across the globe. Our culture is team-orientated; we strive to stand by our core values of respect, honesty and integrity. Our team of experienced staffing experts will work with you to find you the best opportunity. For more information, please visit us at www.kaygen.com
+
+* Benefits:
+
+  * Free Healthcare Insurance
+  * Vision and Dental Insurance
+  * 401(k) Retirement Plan
+  * Free Life Insurance
+  * Sick Time Off
+
+*  supported by Kaygen, which includes programs like:
+  * Certifications
+  * Mentorship Program
+  * Referrals
+  * Family and Wellness benefits
+  * Continuous Growth and Career Development
+
+* If you are interested or know of someone who is, please reply to this email with the most updated resume or call me at my contact below.
+
+  * Benefits with Us:
+  * Healthcare Insurance
+  * Healthcare Contribution
+  * Vision Insurance
+  * Dental Insurance
+  * Life Insurance
+  * 401(k) Retirement Fund with Ameritas
+  * Sick Time Off
+  * Referral Program (can get up to $500 bonus each time)
+  * Mentorship Program
+  * Discount Program to hundreds of retailers 
+  * Alumni Program
+
+Thank you,
+
+Sunil Gautam | Assistant Manager
+
+> Ext. 9492035100 x 123 | Direct: +1 (949) 419-6677| sunil.k@kaygen.com
+
+> Find us on LinkedIn | Twitter | Facebook
+
+> https://www.kaygen.com
+
+***
+
+## Solution Architect/ AI Solution Engineer - IRVINE, CA
+`Date posted on this page: July 29, 2025`
+
+Hi,
+
+Please go through the Job Description and kindly let me know if you feel comfortable with the position mentioned below. If you are interested, please revert this mail with updated resume.
+
+* Job Title:  Solution Architect/ AI Solution Engineer
+* Location: IRVINE, CA (Onsite from the day 1)
+* Duration: Long Term Contract
+
+* Job Description:
+
+  * Bachelor’s degree in computer science, Artificial Intelligence, Software Engineering, or a related technical field, or equivalent practical experience.
+  * 3+ years of experience in developing, deploying, and maintaining AI agents, chatbots, or intelligent automation solutions.
+  * Proven hands-on experience building AI agents in the ROVO platform (or similar proprietary/enterprise AI agent development platforms).
+  * 5+ years of demonstrable experience as an Atlassian Administrator, with in-depth knowledge of Jira Software, Confluence, and Bitbucket.
+  * Strong proficiency in scripting and programming languages such as Python, Java, or JavaScript.
+  * Experience with REST APIs and integrating different software systems.
+  * Solid understanding of database concepts (SQL/NoSQL) and data integration.
+  * Excellent problem-solving skills, with an ability to diagnose and resolve complex technical issues.
+  * Strong communication and interpersonal skills, capable of working effectively with diverse teams and stakeholders.
+
+* Preferred Qualifications:
+  * Master's degree in AI, ML, or a related field.
+  * Certifications in Atlassian products (e.g., Jira Administrator, Confluence Administrator).
+  * Experience with cloud platforms (AWS, Azure, GCP) and MLOps practices.
+  * Familiarity with containerization technologies (Docker, Kubernetes).
+  * Experience with other AI frameworks, libraries (e.g., TensorFlow, PyTorch), or agent development tools.
+  * Knowledge of agile methodologies and DevOps practices.
+
+Best Regards,
+
+Ravinder Kumar | Technical Recruiter
+
+> Canvendor Inc.
+
+> 2033, Gateway Place 5th Floor, San Jose, CA 95110
+
+> Contact:  (650) 741-9171
+
+> ravinderk@canvendor.com| www.canvendor.com| 
+
+***
+
 ## Software Architect – Java & GCP - San Jose, CA
 `Date posted on this page: July 28, 2025`
 
