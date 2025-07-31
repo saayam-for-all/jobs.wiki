@@ -4,6 +4,113 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Python Backend Engineer - Mountain View, CA / San Diego, CA
+`Date posted on this page: July 30, 2025`
+
+Hello,
+
+I am  Vaishali, a recruiter with Pyramid Consulting, Inc. a leading staffing organization. Please review the job description below. If you are interested in this position please forward your updated resume.
+
+* Title: Python Backend Engineer
+* Location: Mountain View, CA // San Diego. CA - Hybrid
+* Duration: 9-12 months
+* PR Range: 0 - 6 /hr
+* Employee benefits include, but are not limited to, health insurance (medical, dental, vision), 401(k) plan, and paid sick leave (depending on work location).
+
+We are seeking an experienced Python Backend Engineer to join our dynamic team. The ideal candidate must be an expert in Python programming, with strong skills in backend development and modern data streaming technologies. Candidates who also have Java experience should be open to answering theoretical questions on Java and demonstrating Python coding skills during the interview process.
+This role offers the opportunity to work on high-performance systems, streaming data pipelines, and modern cloud-native applications.
+
+* Must-Have Skills:
+
+  * Must be an expert in Python programming
+  * Experience in data streaming technologies, especially:
+      * Apache Kafka
+      * Palantir Foundry or Apache Spark
+  * Solid understanding of backend architectures and distributed systems
+  * Knowledge of building APIs and microservices
+  * Familiarity with AI/Machine Learning basics, particularly:
+      * Fundamentals of model training
+  * Strong problem-solving and debugging skills
+  * For candidates with Java experience: must be open to answering theoretical Java questions and demonstrating Python coding during interviews
+
+* Nice-to-Have / Plus Skills:
+
+  * Experience with:
+      * Java development
+      * Apache Flink
+  * Knowledge of Wavefront integration for metrics and observability
+  * Experience working with cloud platforms (AWS, GCP, or Azure)
+
+* Soft Skills:
+
+  * Excellent communication and collaboration skills
+  * Ability to thrive in fast-paced and dynamic environments
+  * Self-driven and proactive approach to problem-solving
+
+Thanks and Regards,
+
+Vaishali Joshi | Recruiter
+
+> Pyramid Consulting, Inc
+
+> 3060 Kimball Bridge Rd. Suite 200, Alpharetta, GA
+
+> Email: Vaishali.Joshi@Pyramidci.com; Desk: (678) 251-0078 Ext 1278
+
+> Web: www.pyramidci.com
+
+***
+
+## Sr. FSD with Angular + Spring Boot + AWS - McLean, VA
+`Date posted on this page: July 30, 2025`
+
+Trident Consulting is seeking a " Sr. FSD with Angular + Spring Boot + AWS " for one of our clients in " McLean, VA”
+
+* Role: Sr. FSD with Angular + Spring Boot + AWS
+* Location: Day One Onsite (McLean, VA)
+* Contract
+
+* Job Description:
+
+  * Sr. FSD with Angular + Spring Boot + AWS
+  * 10+ years of overall professional experience in Java/ JEE and RDBMS databases, and software development.
+  * 5+ years of hands-on experience in Springboot and Spring batch
+  * 5+ years of hands-on experience specifically with Apache Airflow, including complex DAG development, custom operators/hooks, and plugin creation.
+  * 3+ years of hands-on experience with Autosys, demonstrating a solid understanding of its features, job scheduling, and administration.
+  * Proven track record of successfully leading and executing migrations from legacy scheduling tools (specifically Autosys) to cloud-native orchestration platforms like AWS MWAA.
+  * Demonstrable expert-level experience with AWS Managed Workflows for Apache Airflow (MWAA), including environment setup, configuration, scaling, security, and troubleshooting.
+  * 5+ years of hands-on experience in Python programming for Airflow DAG development.
+  * Extensive experience with AWS cloud services, including but not limited to CloudWatch, and IAM.
+  * Proven experience designing and implementing highly scalable and fault-tolerant batch pipelines.
+  * Experience with relational and NoSQL databases (e.g., PostgreSQL, Oracle, DynamoDB, MongoDB).
+  * Familiarity with CI/CD practices and tools (e.g., Jenkins, GitLab CI, AWS CodePipeline).
+  * Strong problem-solving skills and the ability to diagnose and resolve complex technical issues, especially during migration.
+  * Excellent communication, interpersonal, and leadership skills, with the ability to effectively collaborate with cross-functional teams and mentor junior engineers.
+
+* Some of our recent awards include:
+
+  * Trailblazer Women Award 2025 by Consulate General of India in San Francisco
+  * Ranked as the #1 Women Owned Business Enterprise in the large category by ITServe.
+  * Received the TechServe Excellence award.
+  * Consistently ranked in the Inc. 5000 list of fastest-growing private companies in America
+  * Recognized in the SF Business Times as one of the Largest Bay Area BIPOC/Minority-Owned Businesses in 2022 .
+
+Sincerely yours,
+
+Bharath Prasath
+
+> Trident Consulting
+
+> 2410 Camino Ramon, Suite #183, San Ramon, CA 94583
+
+> Phone: (925) 809-6279
+
+> Email: bharath@tridentconsultinginc.com
+
+> https://www.tridentconsultinginc.com/Consultants/  
+
+***
+
 ## Big Data & Full-Stack - Phoenix, AZ
 `Date posted on this page: July 29, 2025`
 
