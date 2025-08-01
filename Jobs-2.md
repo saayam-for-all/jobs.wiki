@@ -4,6 +4,53 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Senior Solidity Engineer - Jersey City, NJ / Tampa, FL /Dallas, TX
+Date posted on this page: July 31, 2025.
+
+Hi,
+
+Hope you are doing well.
+
+We are looking for Senior Solidity Engineer – Jersey City, NJ/ Tampa, FL/Dallas, TX (Hybrid) – Contract with one of our clients.
+
+Please give me a call back at Phone: 609-333-9000 Ext: 79 or you can E-Mail me at rajesh@softcomsystems.com
+
+* Position: Senior Solidity Engineer
+* Location: Jersey City, NJ / Tampa, FL /Dallas, TX (Hybrid)
+* Duration: Contract
+
+* Job Description:
+
+  * The Senior Solidity Engineer is a cornerstone of any blockchain development team, responsible for architecting, implementing, and securing advanced smart contracts on the Ethereum network and compatible environments.
+  * Lead Smart Contract Development: Take the initiative in designing and implementing complex smart contract logic using Solidity or Vyper, ensuring code quality, scalability, and maintainability.
+  * Design Sophisticated Patterns: Develop and refine advanced contract patterns, leveraging deep understanding of on-chain workflows and composability to enable secure and efficient decentralized applications.
+  * Identify EVM Execution Issues: Proactively diagnose, resolve, and prevent issues related to Ethereum Virtual Machine (EVM) execution.
+  * Champion Best Practices: Guide the adoption of Agile methodologies, establish best practices for continuous integration and deployment, and foster a culture of code review, testing, and security awareness across the team.
+
+* Required Experience and Skills:
+
+  * Expertise in Solidity (or Vyper): Proven track record developing and deploying sophisticated smart contracts on Ethereum Mainnet or major testnets.
+  * Ethereum Security: Deep knowledge of Ethereum security principles, common vulnerabilities (such as reentrancy, overflow/underflow, and front-running), and industry-standard mitigation techniques.
+  * Smart Contract Auditing: Experience auditing smart contracts, interpreting audit reports, and implementing necessary code improvements.
+  * Agile Methodologies: Demonstrated ability to work within Agile teams, iterating rapidly and delivering production-grade features in a collaborative environment.
+  * Strong Problem-Solving: Excellent analytical skills, with a passion for tackling complex technical challenges and optimizing EVM-based systems.
+
+Thanks & Regards,
+
+Rajesh | Senior Technical Recruiter
+
+> Softcom Systems, Inc.
+
+> Desk: 609-333-9000 EX: 79
+
+> https://www.linkedin.com/in/rajesh-kumar-385a7b365/
+
+> Email: rajesh@softcomsystems.com
+
+> Website: www.softcomsystems.com
+
+***
+
 ## Python Backend Engineer - Mountain View, CA / San Diego, CA
 `Date posted on this page: July 30, 2025`
 
