@@ -5,7 +5,7 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 
 ## Senior Solidity Engineer - Jersey City, NJ / Tampa, FL /Dallas, TX
-'Date posted on this page: July 31, 2025'
+`Date posted on this page: July 31, 2025`
 
 Hi,
 
