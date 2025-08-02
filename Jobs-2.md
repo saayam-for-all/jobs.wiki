@@ -4,6 +4,64 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Network Engineer (Mid-Level) - San Diego, CA
+`Date posted on this page: August 1, 2025`
+
+Hi
+
+Hope you’re doing well.
+
+My name is Yashasvi Hasija , and I am a Technical Recruiter from Empower Professionals Inc. We are sourcing for a Network Engineer (Mid-Level) role with one of our clients based in San Diego, CA (Hybrid 4 days onsite, 1 remote). Please let me know if you are available in the job market and interested in this role.
+
+If you’re skills match the job description, please share your updated resume along with your location and expected rate so that I can get in touch with you for further process.
+
+* Client: Verve Cloud
+* Salary: 85-100K
+* Role: Network Engineer (Mid-Level)
+* Location: San Diego, CA (Hybrid 4 days onsite, 1 remote) (Local Only)
+
+* We’re on the lookout for a Network Engineer—a mid-level mastermind who knows their way around enterprise-grade networks like a pro gamer knows their keyboard. You’ll be working at the heart of our infrastructure, supporting everything from core datacenter routing to cloud gateway deployments, and guiding your fellow engineers.
+
+* What You’ll Be Doing (aka Your Quest Log):
+
+  * Be the go-to guru for Network Engineer ones when things get tricky
+  * Design, deploy, and maintain enterprise networks like an artist with a Cisco palette
+  * Optimize and monitor our Production Core network (fancy, right?)
+  * Tackle IP address auditing like a detective solving a digital mystery
+  * Get cozy with BGP, EIGRP, OSPF, and friends
+  * Manage cloud orchestrators and edge deployments like it’s second nature
+  * Document, diagram, and back up like a true IT Jedi
+  * Bring clarity to exec-level discussions when the higher-ups are away
+
+* Requirements:
+  * A strong grip on IPv4 (and a toe dipped into IPv6)
+  * 5–10 years years of real-world network wrangling experience
+  * OSI Layers 1-4? You’ve got them on speed dial
+  * You speak fluent protocol: BGP, OSPF, EIGRP, IPSEC, and more
+  * You troubleshoot like a wizard and write documentation like a novelist
+  * You’ve got mad skills in LAN, WLAN, Wi-Fi, and fiber/copper cabling
+  * You’re organized, proactive, and yes, actually care about customer service
+  * You’re not afraid to talk to execs, clients, or anyone in between—diplomatically, of course
+  * A bachelor’s degree in CompSci, Info Systems, or Engineering
+  * An advanced cert like CCNP, ENARSI, or equivalent badge of honor
+
+Thanks
+
+Yashasvi Hasija
+
+Technical Recruiter | Empower Professionals
+
+
+> Yashasvi@empowerprofessionals.com   | Phone: 732-356-8008 x 368 | Fax: 732-356-8009
+
+> LinkedIn: linkedin.com/in/yashasvi-hasija-6a745625b
+
+> 100 Franklin Square Drive – Suite 104 | Somerset, NJ 08873
+
+> www.empowerprofessionals.com
+
+***
+
 ## Senior Solidity Engineer - Jersey City, NJ / Tampa, FL /Dallas, TX
 `Date posted on this page: July 31, 2025`
 
