@@ -4,6 +4,64 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Java Backend Developer - Remote
+`Date posted on this page: August 4, 2025`
+
+Hello,
+
+Hope you are doing well!!
+
+We at Cerebra Consulting, Inc. have an exciting job opening with one of our clients. Please go through the job description below and if you are interested, share your update resume with contact details.
+
+* Job Title: Java Backend Developer
+* Location: Remote
+* Duration: Long-term Term Contract
+* Job Type: w2 requirement only
+* Visa: USC, GC, GC EAD
+
+* Key Responsibilities:
+
+  * Develop and maintain backend services using Java and Spring Boot.
+  * Write and integrate microservices with downstream systems.
+  * Ensure high code quality with good coverage, performance, and scalability.
+  * Collaborate with product teams and CIS for UAT and testing.
+  * Monitor and optimize API performance and resource consumption.
+  * Build dashboards to monitor APIs and handle HTTP errors.
+  * Work with Google Cloud and MongoDB for data persistence and cloud deployment.
+  * Understand and implement non-functional requirements such as end tracing and system monitoring.
+
+* Qualifications:
+
+  * 7-10 years of experience in backend development with Java.
+  * Strong expertise in microservices architecture and REST APIs.
+  * Experience with Spring Boot and building scalable microservices.
+  * Knowledge of Google Cloud and MongoDB.
+  * Ability to write high-quality, secure, and performant code.
+  * Understanding of non-functional requirements and system monitoring.
+  * Excellent problem-solving skills and attention to detail.
+
+* Additional Information:
+
+  * Candidates with experience in cloud environments and database management will be preferred.
+  * Strong emphasis on writing high-quality, maintainable code.
+  * Need 7 plus years of experience.
+  * Must be able to write java code.
+  * Strong in understanding java, architecture and design.
+  * Experience in google cloud is a nice to have skill, would be a plus
+  * Open to experience outside of healthcare
+
+Regards,
+
+Varalakshmi | Technical recruiter
+
+> Cerebra Consulting Inc, 270 lancaster Ave, Suite-D2, Malvern, PA 19355
+
+> Phone|(814) 756-7053 ext-158|Email: varalakshmi.miriyala@Cerebra-Consulting.com
+
+> Website| www.cerebra-consulting.com 
+
+***
+
 ## Network Engineer (Mid-Level) - San Diego, CA
 `Date posted on this page: August 1, 2025`
 
