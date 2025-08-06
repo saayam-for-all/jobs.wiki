@@ -4,6 +4,62 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Full Stack Developer - San Francisco, CA
+`Date posted on this page: August 5, 2025`
+
+Hi,
+
+My name is Alexzander Bagul and I'm a Recruiter at iTech Solutions, Inc., an Information Technology Consulting and Staffing company. I am contacting you because you are an experienced professional and we currently have an opportunity with one of our clients that you might be interested in., Please review the job description below and please let us know if you are interested and available for this position:
+
+* Title: Full Stack Developer
+* Location: San Francisco, CA
+* Expected Duration:   Contract (12+ Months)
+* Job Ref ID: 25-19768
+
+* Job Title: Full Stack Developer
+* Location(s): Pleasanton, CA
+
+* Job Description:
+
+  * Proficiency in Java, along with strong object-oriented programming (OOP) skills and exception handling.
+  * Experience with the Spring Boot framework, web technologies is required.
+  * Proficiency in using Git, GitHub, and GitHub Actions for version control and CI/CD is necessary.
+  * Knowledge of MariaDB, AzureSQL, PostgreSQL databases and experience with Apache Kafka are important.
+  * Developing and maintaining REST APIs is a key responsibility.
+  * This role involves leveraging these skills to build, optimize, and maintain robust and scalable backend systems.
+  * Proficiency in Java, Object-Oriented-Programing, Microservices, RESTful APIs, event-driven architecture.
+  * (Bonus) Proficiency in front-end technologies (e.g., HTML, CSS, JavaScript).
+  * Experience with SpringBoot 3.X, RabbitMQ, Apache Kafka.
+  * Experience with executing major refactors such as migrating from SpringBoot 2.x to 3.x.
+  * Comprehensive knowledge of various software languages and platforms such as Java Spring Boot, PostgreSQL, and public cloud (Azure / OCI).
+  * Experience with Docker, Kubernetes (AKS), GitHub, GitHub Actions.
+  * Experience with alerting mechanisms using New Relic & Google Cloud Logging.
+  * Expert in Software Delivery Lifecycle using Agile methodologies, industry best practices, and security compliance – such as PCI/PII/SOX.
+
+* Ampcus is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veterans or individuals with disabilities.
+
+* Be advised that if you are selected by our client you will need to pass a background and a drug test.
+
+* If you are qualified, available, interested, planning to make a change, or know of a friend who might have the required qualifications and interest, please send your resume detailing your relevant experience and call me ASAP at (203) 680-8811, even if we have spoken recently about a different position. If you do respond via e-mail please include a daytime phone number so I can reach you. In considering candidates, time is of the essence, so please respond ASAP. Thank you.
+
+* If this is not a perfect opportunity for you, but you are on the market, please let me know so I can keep you in mind for a more suitable opportunity.
+
+Thanks & Regards,
+
+Alexzander Bagul
+
+> iTech Solutions Inc.
+
+> A WBENC - Certified Women's Business Enterprise
+
+> 203-680-8811 Direct
+
+> 860-674-1636  Ext 216
+
+> alexzander.bagul@itechsolutions.com
+
+***
+
 ## Java Backend Developer - Remote
 `Date posted on this page: August 4, 2025`
 
