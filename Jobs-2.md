@@ -4,6 +4,55 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Azure DevOps Engineer - Reno, NV or Bay Area, CA
+`Date posted on this page: August 14, 2025`
+
+Hi
+
+Hope you are doing great.
+
+* Role: Azure DevOps Engineer
+* Location: Reno, NV or Bay Area, CA ( Onsite)
+* Experience level: 14+ Years
+
+* JD :
+
+  * 14+ years of experience in Cloud Engineering, DevOps, or related roles.
+  * Strong expertise in Terraform IAC for Infrastructure as Code (IaC).
+  * Hands-on experience with AWS, Azure, or Google Cloud Platform (GCP).
+  * Proficiency in CI/CD tools like Jenkins, GitHub Actions, or GitLab CI/CD.
+  * Knowledge of containerization technologies (Docker, Kubernetes).
+  * Experience with monitoring and logging tools (Prometheus, Grafana).
+  * Strong scripting skills in Python, Bash, or PowerShell.
+  * Excellent problem-solving and communication skill
+ 
+* If interested response this mail with your updated resume with below mentioned details:
+
+  * Full Name ( As per SSN):	
+  * LinkedIn url	
+  * Contact#:	
+  * Primary E-mail ID:	
+  * Alternate email id	
+  * Current location:	
+  * VISA Status:	
+  * How soon you can join:	
+  * Willing to Relocate [Y/N]:	
+  * Expected salary(annually)	
+
+Thanks and Regards
+
+Divyanshu Gautam | Technical Recruiter
+
+> Jconnect Infotech Inc.
+
+> Ph# (856) 576-5733)  |Email: [Divyanshu@jconnectinc.com](mailto:Divyanshu@jconnectinc.com)
+
+> 168 Barclay Center Ste. 347, Cherry Hill, NJ 08034
+
+> http://jconnectinc.com/
+
+***
+
 ## Java Developer - Phoenix, AZ
 `Date posted on this page: August 11, 2025`
 
