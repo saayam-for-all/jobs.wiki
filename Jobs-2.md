@@ -4,6 +4,60 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Software Engineer/Google Cloud Platform (GCP) architecting/engineering - Sunnyvale, CA
+`Date posted on this page: August 18, 2025`
+
+Hello,
+
+My name is Mohit Kumat and I am a Staffing Specialist at 1 Point System LLC. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Job Title: Software Engineer/Google Cloud Platform (GCP) architecting/engineering
+* Client:  Intuitive Surgical
+* Location: Sunnyvale, CA (hybrid schedule)
+* Duration: 12+ Months
+* In-Person Interview Required
+
+  * DevOps Google Cloud Platform (GCP) architecting/engineering (GCP is required and any other alternative cloud experience will not transfer), Kubernetes and Airflow
+  * Min 5 years of Engineering experience and min 3 years of GCP and 2 years of Kubernetes and familiarity with Airflow.
+  * Skills: GCP (GCP is required and any other alternative cloud experience will not transfer), Kubernetes and Airflow.
+  * Local candidates required, but if they are willing to relocate at their own expe, I can help with travel exp for a 1 day trip, if an onsite interview is requested.
+
+* Job Description
+
+  * Primary Function of Position:
+    * The ideal candidate will have proven experience in DevOps GCP architecting/engineering within a regulated environment, support for mid-sized development teams, and success in developing infrastructure as code for dynamic environments.
+
+  * Roles and Responsibilities:
+    * Focusing on infrastructure automation, cloud integration, and execution of infrastructure as code methodologies. This position will work closely with developers, DBAs, QA, and project managers throughout the software lifecycle in delivering best in class technical infrastructure to support external product delivery
+    * Automation (Infrastructure as code, patching, release management, etc.)
+    * Participate in the development, execution, and support of Infrastructure release management and operations
+    * Establish monitoring and infrastructure health reporting for advancement of self-healing infrastructure principles
+    * Enhance/extend a configuration/deployment/monitoring framework in partnership with Site Reliability Engineer(s)
+    * Support cloud environment on GCP
+    * Interact with internal customers and development team to gather and define requirements and document architecture
+    * Follows a formal design process using formal specifications, data flow diagrams, other accepted design techniques and also adheres to regulations, standards, and established guidelines for development and delivery within area of responsibility
+    * Deploy and manage a DevOps pipeline using tools such as; Ansible, Jenkins, CircleCI, Git
+    * Work with NoSQL Datastores (such as MongoDB) and RDMS like Microsoft SQL, MYSQL, PostGre
+    * Provides off-hours support for critical applications as required
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Mohit  Kumat
+
+> mohit.kumar@1pointsys.com
+
+***
+
 ## Azure DevOps Engineer - Reno, NV or Bay Area, CA
 `Date posted on this page: August 14, 2025`
 
