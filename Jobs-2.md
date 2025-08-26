@@ -4,6 +4,51 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Sr. Java Developer - Remote
+`Date posted on this page: August 25, 2025`
+
+
+* Role: Sr. Java Developer
+* Location: Remote
+* Duration: 6-month contract to hire
+* W2 only
+
+* Duties:
+
+  * Design and coding of new applications and enhancing existing applications.
+  * Design and code complex RESTful micro services for new applications and enhancing existing applications.
+  * Develop through modern Agile development methodologies intuitive, easy-to-use software in collaboration with the development team, project managers, business analysts, UX designers, quality assurance and users across the organization.
+  * The candidate will be responsible for integrating data from both internal and external data sources to build a data processing system
+  * Creates new pipelines and builds reusable components at scale to support reporting & analytics data products
+  * Writes complex queries to transform raw data sources into accessible models by coding
+  * Cleans, prepares, transforms, and optimizes data at scale for integration and consumption
+  * Pushes the envelope with innovative and creative thinking
+  * Provide leadership to projects to help deliver quality product
+  * Design solutions and determine optimal utilization of services on AWS or Azure
+  * Performs code and design reviews with peers.
+
+* Skills and Qualifications:
+
+  * 10+ years of experience with strong Core Java knowledge.
+  * Experience working on Spring framework and REST web services.
+  * Hands on experience working with cloud native technologies (Azure or other cloud platforms)
+  * Hands on experience leveraging Azure or AWS services
+  * Experience in working with various relational and NoSQL databases
+
+Thanks
+
+Aayushi Verma
+
+> Empower Professionals
+
+> 100 Franklin Square Drive ­­– Suite 104, Somerset, NJ 08873
+
+> Office: 732-356-8008 x327
+
+> aayushi@empowerprofessionals.com| www.empowerprofessionals.com
+
+***
+
 ## Developer Experience Engineer - San Francisco, CA
 `Date posted on this page: August 22, 2025`
 
