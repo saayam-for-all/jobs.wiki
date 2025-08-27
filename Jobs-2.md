@@ -4,6 +4,69 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Java AWS Developer - Remote
+`Date posted on this page: August 26, 2025`
+
+* Role: Java AWS Developer
+* Location: Remote
+* Duration: 12 Months CTH
+* W2 only
+* USC/GC/GC EAD/H4EAD
+* 12+ years candidates only
+
+> Please note: We need someone who is strong on Java, microservices, hands-on development.
+
+* senior-level candidate who can lead a team of developers. It is DTCC modernization project involving cloud infrastructure and API development, emphasizing the need for an experienced AWS engineer to work with a team of 10-12 developers in an agile structure.
+The team discussed a DTC modernization project involving cloud infrastructure and API development. they need an experienced AWS engineer to build new infrastructure on AWS EKS and set up services like AWS Batch and RabbitMQ, while also developing new APIs for message translation. The role will involve working with a team of 10-12 developers in an agile structure, with the new hire taking a leadership position to guide junior developers on the initiative.
+
+* Project Scope (dig into details here):
+
+  * change in skillset
+  * Fidelity needs to initiate sow change order
+  * Cloud eng who has worked with API design for java apps
+
+* Team Size & Breakdown:
+
+  * 10-12
+  * Will have a few jr engs working under them right away
+
+* High-Level Individual Duties:
+
+  * SR dev who can sit on a more JR team and take the lead
+  * They would be working on DTCC modernization effort, messaging and messaging formats
+  * Starting on infra piece, build out cloud Infra that will take to DTCC
+  * Then work with more generic devs to create APIS that will handle the formatting
+  * Building out brand new architecture, brand new APIS from scratch
+  * Translate from DTCC to fidelity
+  * Infra is all on AWS
+  * Java API microservices
+  * EKS, batch on AWS
+
+* Must-Haves (Concepts & Tools):
+
+  * AWS EKS
+  * AWS Batch
+  * Distributed MQ - very important
+  * Java – api building, not a java dev but a cloud eng who can design the apis
+  * Terraform
+  * Oracle DB
+
+Thanks,
+
+Aayushi Verma
+
+> Empower Professionals
+
+> 100 Franklin Square Drive ­­– Suite 104, Somerset, NJ 08873
+
+> Office: 732-356-8008 x327
+
+> aayushi@empowerprofessionals.com| www.empowerprofessionals.com
+
+> Certified NJ and NY Minority Business Enterprise (NMSDC)	
+
+***
+
 ## Sr. Java Developer - Remote
 `Date posted on this page: August 25, 2025`
 
