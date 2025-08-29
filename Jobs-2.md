@@ -4,6 +4,55 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Java Developer III - San Francisco, CA / Sunnyvale, CA
+`Date posted on this page: August 28, 2025`
+
+Hi,
+
+I am Vandana Gupta, a Sr.Technical Recruiter at Akraya, an award-winning staffing firm. We are currently working with one of our top clients to fill the position of  Java Developer III: 25-05399 in San Francisco-CA. 
+
+* Job Title: Java Developer III: 25-05399
+* Primary Skills: Java (Expert), AWS (Proficient), System Design (Proficient), RestAPI (Proficient) Data Structure & Algorithms (Expert)
+* Contract Type: W2 only
+* Duration: 6+ Months with possibility of extension
+* Location: San Francisco, CA/Sunnyvale, CA  (Onsite)
+* Pay Range: $70 - $75 per hour
+
+* Job Summary:
+
+  * We are seeking a Software Development Engineer III to join the team, working on innovative solutions impacting our customers directly.
+  * The role involves developing and monitoring solutions, troubleshooting, and debugging code (Perl, C/C++, Java), and improving our system metrics.
+  * This position will work closely with development on both Corporate and Divisional Software projects, focusing on enhancing current software and automating support processes.
+
+* Key Responsibilities:
+
+  * Develop and implement monitoring solutions for merchandising applications.
+  * Troubleshoot and debug internally developed code (Perl, C/C++, JAVA).
+  * Perform SQL queries to update, track, and resolve technical challenges.
+  * Work alongside development on Corporate and Divisional Software projects.
+  * Update/enhance current software, automate support processes, and document systems.
+
+* Must-Have Skills:
+
+  * 5+ years of experience in Java Programming
+  * Experienced with AWS Technologies
+  * Profficiency in System Design
+
+* Industry Experience:
+  * Previous experience in the Music Technology domain or similar is highly advantageous but not strictly required.
+
+Thank you,
+
+Vandana Gupta | Sr.Technical Recruiter
+
+> (408) 907-7687 Ext.7687
+
+> Vandana.Gupta@akraya.com
+
+> Akraya, Inc. | Trusted Talent
+
+***
+
 ## Java AWS Developer - Remote
 `Date posted on this page: August 26, 2025`
 
