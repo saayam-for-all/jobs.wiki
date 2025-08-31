@@ -4,6 +4,112 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Java Backend Developer - Charlotte, NC/ Dallas, TX/ Pennington, NJ/ Newark, DE/ Atlanta, GA
+`Date posted on this page: August 30, 2025`
+
+* Position: Java Backend Developer
+* Location: Charlotte, NC/ Dallas, TX/ Pennington, NJ/ Newark, DE/ Atlanta, GA (Onsite-3 days from Client office)
+* Duration: Full Time
+
+* Job Description:
+
+  * Application Developer to Design build and configure applications to meet business process and application requirements in App. The incumbent will be key player on our interdisciplinary team and play a role in managing shaping the Ecom functional applications for ecom Apps
+
+* Responsibilities:
+
+  * Design and build software systems that have well defined interfaces
+  * Communicate with the tech lead to understand the technology thoroughly
+  * Perform unit and system testing
+  * Work in an agile environment
+
+* Requirements:
+
+  * Experienced in Micro services architecture and java with good understanding of design patterns spring boot framework
+  * Expertise in RESTful web services Ajaxdriven client applications and includes Advanced JavaScript architectures
+  * Extensive knowledge of SQL
+  * Knowledge of MongoDB Apache Kafka and Kubernetes
+  * Knowledge of the concepts of ecommerce like articles price and inventory and had worked with external vendors to set up feeds and processes for these on projects
+
+Thanks,
+
+Sandeep
+
+> sandeep.j@vitsus.com
+
+***
+
+## Lead Java Engineers, Staff Engineer, Sr. Fullstack Engineers
+`Date posted on this page: August 30, 2025`
+
+Hello,
+
+I'm reaching out to you regarding multiple opportunities with the client Walmart.
+Need Lead Java Engineers, Staff Engineer, Sr. Fullstack Engineers. Just Background and references check.
+
+* Walmart experience is not mandatory. 
+
+  * Please provide the below in addition to resume when sending. They will be sent to various teams @ Walmart who are hiring as a vendor was removed from program and those CE's were also terminated (some elgible to come back).
+
+  * Full Name:
+  * Resume Attached:
+  * Email:
+  * Phone:
+  * Most Recent Engineering Manager @ Walmart (Name/Email):
+  * Line of Business:
+  * Current Location in USA:
+  * Willing to work onsite in Sunnyvale (yes/no):
+  * Willing to work onsite in Bentonville (yes/no): 
+  * Have Walmart Laptop currently (yes/no):
+  * UserID (if applicable):
+
+Regards,
+
+Amandeep
+
+> P: +1 (682) 285-2474
+
+> E:amandeep.singh@imcsgroup.net
+
+> 9901 East Valley Ranch Parkway
+
+> Suite 3020 Irving, Texas – 75063
+
+***
+
+## Scala with Spark - Mount Laurel, NJ
+`Date posted on this page: August 30, 2025`
+
+Hi,
+
+Please find the job descriptions below and let me know if you are interested. If so, please share your updated resume and suggest me the good time to connect over the phone for further discussion.
+
+* Position: Scala with Spark
+* Location: Mount Laurel, NJ (Day 1 Onsite)
+* Job Type: Contract position
+
+* Job Description:
+
+  * Scala + Spark
+  * 1.  Experience level – 6 to 9 years
+  * 2. Experience with Apache Spark / Scala, Spark SQL, and related Spark ecosystem tools and libraries.
+  * 3. Hands-on development building spark applications using Scala
+  * 4. Knowledge of Big data technologies such as Hadoop, HDFS, distributed computing frameworks for large-scale data processing.    
+  * 5.Excellent communication and collaboration skills, with the ability to work effectively in a cross-functional team environment.
+  * 6.Knowledge or experience in the use of GIT/BitBucket, Gradle,Jenkins, Jira, Confluence or a similar tool(s) for building Continuous Integration/Continuous Delivery (CI/CD) pipelines.
+  * 7.Technical working experience in an agile environment.
+
+Thanks & Regards,
+
+Bagish Mishra
+
+> Email: bagish.m@sbasetech.net
+
+> Phone: (972) 945-5451
+
+> LinkedIN:linkedin.com/in/bagish-mishra-369a12227
+
+***
+
 ## Java Developer III - San Francisco, CA / Sunnyvale, CA
 `Date posted on this page: August 28, 2025`
 
