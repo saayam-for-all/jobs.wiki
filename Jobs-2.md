@@ -4,6 +4,107 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Java architect - Dallas, TX / Scottsdale, AZ
+`Date posted on this page: September 8, 2025`
+
+* Job Title: Java architect
+* Location: Dallas, TX / Scottsdale, AZ - Hybrid
+* Duration: Contract * Rate: 5/hr on c2c * NO GC/EAD GC/OPT
+
+* Job Description:
+
+  * 10+ years of experience in Java-based backend development.
+  * Strong expertise in Java 11/17, Spring Boot, Spring Cloud, etc.
+  * Proven experience designing and implementing microservices architecture.
+  * Hands-on experience with GraphQL (e.g., Apollo Server, GraphQL Java).
+  * Working experience with Angular (v10+) and TypeScript for UI integration.
+  * Experience with RESTful APIs and API Gateway solutions.
+  * Strong understanding of OAuth2, JWT, and API security protocols.
+  * Familiarity with Docker, Kubernetes, and cloud platforms like AWS, Azure, or GCP.
+  * Experience using tools like Jenkins, Git, Maven/Gradle, and SonarQube.
+  * Exposure to SQL/NoSQL databases (e.g., PostgreSQL, MongoDB).
+
+Regards,
+
+Vandana Tiwari | Senior Account Manager
+
+> Syntricate Technologies Inc.
+
+> Direct: 781-219-6582
+
+> Email: vandana@syntricatetechnologies.com
+
+> Web: www.syntricatetechnologies.com
+
+***
+
+## Lead Engineer Java - Seattle, WA
+`Date posted on this page: September 8, 2025`
+
+Hi,
+
+Hope you’re doing well. My name is Shiksha, and I am a Technical Recruiter from Empower Professionals Inc. We are sourcing for a role of Lead Engineer Java (CGEMJP00312752) and the Location is Seattle WA (Fully Onsite)  and it’s a long-term contract with possible extensions.
+
+Please review the entire job description and let me know which position number you are interested in.
+
+* Role: Lead Engineer Java (CGEMJP00312752)
+* Duration: 12 Months
+* Location: Seattle, WA (Fully Onsite)
+
+* Job Description:
+
+  * Java, Java tooling, JavaCC, information technology, java lead, multi-paradigm programming, programming, software development, technology
+  * As a Lead Java Developer, you will be responsible for overseeing the development and maintenance of Java-based applications.
+  * You will lead a team of developers, ensuring the delivery of high-quality software solutions.
+  * Your role will involve designing, coding, testing, and deploying applications, as well as mentoring junior developers and collaborating with cross-functional teams.
+
+* Key Responsibilities:
+
+  * Lead the design, development, and deployment of Java-based applications.
+  * Oversee and mentor a team of Java developers, providing guidance and support.
+  * Collaborate with product managers, designers, and other stakeholders to define project requirements and specifications.
+  * Write clean, maintainable, and efficient code.
+  * Conduct code reviews and ensure adherence to best practices and coding standards.
+  * Troubleshoot and resolve complex technical issues.
+  * Implement and maintain CI/CD pipelines.
+  * Stay up-to-date with the latest industry trends and technologies.
+  * Ensure the scalability, performance, and security of applications.
+  * Participate in architectural discussions and contribute to technical decision-making.
+
+* Requirements:
+
+  * Proven experience as a Java Developer, with a strong background in software development.
+  * Extensive experience with Java and related frameworks (e.g., Spring, Hibernate).
+  * Strong understanding of object-oriented programming principles.
+  * Experience with RESTful APIs and web services.
+  * Proficiency in SQL and experience with relational databases (e.g., MySQL, PostgreSQL).
+  * Familiarity with version control systems (e.g., Git).
+  * Excellent problem-solving skills and attention to detail.
+  * Strong leadership and communication skills.
+  * Bachelor’s degree in Computer Science, Engineering, or a related field (or equivalent experience).
+
+* Preferred Qualifications:
+
+  * Experience with front-end technologies (e.g., HTML, CSS, JavaScript).
+  * Knowledge of microservices architecture.
+  * Familiarity with containerization technologies (e.g., Docker, Kubernetes).
+  * Experience with cloud platforms (e.g., AWS, Azure).
+  * Understanding of Agile methodologies.
+
+Thanks
+
+Shiksha Sharma
+
+> Technical Recruiter  | Empower Professionals
+
+> Shiksha@empowerprofessionals.com|  Phone: 732-356-8008 x 382 | Fax: 732-356-8009
+
+> 100 Franklin Square Drive – Suite 104 | Somerset, NJ 08873
+
+> www.empowerprofessionals.com
+
+***
+
 ## Java Backend Developer - Charlotte, NC/ Dallas, TX/ Pennington, NJ/ Newark, DE/ Atlanta, GA
 `Date posted on this page: August 30, 2025`
 
