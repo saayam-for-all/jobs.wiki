@@ -4,6 +4,189 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Java Developer - Columbia, SC
+`Date posted on this page: September 9, 2025`
+
+Hope you are doing well. We have an open position for a Java Developer at Columbia, South Carolina. Please go through the below description and let me know your interest. If you are interested, kindly share a copy of your resume along with the rate / salary and best time to reach you.
+
+* Client: South Carolina Enterprise Information Systems (SCEIS)
+* Location: Columbia, South Carolina (100% On-site) (Candidate must relocate to SC Prior to Starting role)
+* Job Id: 8098
+* Terms: We can submit only W2 candidates and at the time of submission need last 5 digits SSN
+
+* Company / Department Culture:
+
+  * Develop new and enhanced functionality using solid object-oriented design principles and standard design patterns (Java web development).
+  * Provide senior-level application development expertise and best practices to build a mature Agile team supporting South Carolina's statewide ERP system and ancillary web applications.
+  * Work in a modern Azure cloud environment including serverless and containerized applications, API management, event/messaging, and data lake services.
+
+* Scope of the Project:
+
+  * The Consultant will help implement cloud-native solutions to support:
+  * REST API and asynchronous event/message-based pub/sub integrations.
+  * Standardization of design and engineering patterns and solutions.
+  * Web applications supporting SCEIS business processes.
+  * Implementation of automated DevOps processes (unit testing, regression testing, security scans, deployments, etc.).
+  * Maturing the current SDLC and DevOps practices and automation.
+
+* Daily Duties / Responsibilities
+
+  * Participates in Agile Activities
+
+    * Daily standups
+    * Backlog refinement
+    * Sprint demos/reviews
+    * Sprint retrospectives
+
+  * Participates in Development Activities
+
+    * Solutioning
+    * Development
+    * Code reviews
+    * Testing
+
+  * Complete work item acceptance criteria and align with the team's Definition of Done.
+  * Work within the team’s DevOps model, assuming responsibility for end-to-end quality of work and support.
+  * Collaborate with the development team, architects, and stakeholders to design and enhance business and technical processes/solutions.
+
+* Required Skills (Ranked in Order of Importance):
+
+  * 5+ years of application development using solid object-oriented design principles and standards.
+  * 5+ years of Java web development experience including Spring Boot, Maven, JUnit.
+  * 5+ years of experience developing containerized applications.
+  * 5+ years of Docker experience.
+  * 5+ years of RESTful API design and development experience.
+  * 5+ years of Azure DevOps experience for CI/CD pipeline development, backlog management, etc.
+  * Strong understanding of and practice using SOLID object-oriented design principles.
+  * Understanding of event-driven architectures.
+  * Experience using Git and standard branching strategies (e.g., GitFlow).
+  * Understanding and practice of test-driven development (TDD).
+  * Experience operating within Agile teams (Scrum and/or Kanban).
+  * Strong communication and collaboration skills.
+
+* Preferred Skills (Ranked in Order of Importance):
+
+  * Cloud development experience (Azure preferred, AWS acceptable):
+  * Integration services (Azure API Management, AWS API Gateway, Azure EventGrid, etc.).
+  * Serverless services (AWS Lambda, Azure Functions, Azure Container Apps, AWS Fargate, etc.).
+  * Managed database services (AWS RDS, Azure SQL Managed Instance, etc.).
+  * Familiarity with industry-standard project management tools (Azure DevOps, GitLab, Jira).
+  * Understanding of or experience with ERP systems (SAP, SAP 4/HANA, Ivalua, etc.).
+
+* Required:
+
+  * Bachelor’s degree in Computer Science, Information Management, or related technical field and 2+ years’ experience in system development/maintenance/modification, OR
+  * 5+ years of computer application system development/modification, OR
+  * Equivalent combination of education, training, and experience.
+
+* Preferred:
+
+  * AWS and/or Azure certifications.
+  * Experience/certifications with SAP, SAP 4/HANA, or Ivalua ERP systems.
+
+Thanks,
+
+Sheldon Fernandez
+
+> sheldon@elegantsolutions.us
+
+> Elegant Enterprise-Wide Solutions, Inc
+
+> http://www.elegantsolutions.us
+
+***
+
+## Java Lead/Manager - Arlington, VA
+`Date posted on this page: September 9, 2025`
+
+Hello,
+
+My name is Satish B and I am a Staffing Specialist at Cays Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+* Title: Java Lead/Manager 
+* Location: Hybrid in Arlington, VA (2 days week onsite)
+* Duration: Long term contract
+* MOI: Virtual
+* Min. 15+ years of profile
+
+> Need to manage team and technical proficiency
+
+* Core skills: Spring boot, Git Hub, API, AWS, Backend, SQL-good to have ReactJS.
+  * Proficiency with the Java JDK 8, Tomcat, Spring Boot, Spring Security, Maven, Hibernate/JPA, REST and SQL Server or other object-oriented languages, front-end frameworks, and/or relational database technologies.
+  * Solid experience with RESTful APIs and JSON/SOAP based API.
+  * Experience with SQL, multi-threading, Message Queuing & Distributed Systems.
+  * Experience with Design patterns.
+  * Experience in Junit or other automated unit testing frameworks.
+  * Knowledge of splunk or other alerting and monitoring solutions.
+  * Fluent in the use of Git, Jenkins.
+  * Knowledge of cloud native development such as cloud foundry, AWS etc.
+  * Proficient with front-end development using React, Redux and Typescript a plus but not required
+
+* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+  * Full Name:
+  * Current Location:
+  * Hourly rate on C2C/W2:
+  * Work Authorization:
+  * Earliest Available date to start:
+  * Date and times available to interview:
+  * Two Professional References:(Preferably Supervisory references):
+
+Thanks and Regards
+
+Satish Bodapatla
+
+> Sr. Technical Recruiter
+
+> Email-ID: satish@cayscorp.com
+
+> Ph: 310-909-8487
+
+> LinkedIn: https://www.linkedin.com/in/satish-bodapatla-60a779166/
+
+***
+
+## Java Lead/Manager - Arlington, VA
+`Date posted on this page: September 9, 2025`
+
+Greetings,
+My name is Shashank, and I'm an IT recruiter at Damco Solutions.
+
+* Title: Java Lead/Manager
+* Location: Hybrid in Arlington, VA (2 days week onsite)
+* Role: Only Open on W2
+* Duration: Long-term contract
+* MOI: Virtual
+* Min. 15+ years of profile
+
+* Need to manage team and technical proficiency:
+
+* Core skills: Spring boot, Git Hub, API, AWS, Backend, SQL-good to have ReactJS.
+
+  * Proficiency with the Java JDK 8, Tomcat, Spring Boot, Spring Security, Maven, Hibernate/JPA, REST and SQL Server or other object-oriented languages, front-end frameworks, and/or relational database technologies.
+  * Solid experience with RESTful APIs and JSON/SOAP based API.
+  * Experience with SQL, multi-threading, Message Queuing & Distributed Systems.
+  * Experience with Design patterns.
+  * Experience in Junit or other automated unit testing frameworks.
+  * Knowledge of splunk or other alerting and monitoring solutions.
+  * Fluent in the use of Git, Jenkins.
+  * Knowledge of cloud native development such as cloud foundry, AWS etc.
+  * Proficient with front-end development using React, Redux and Typescript a plus but not required
+
+Warm regards
+
+Shashank Kumar – Technical Recruiter
+
+>  2 Research Way, Princeton, NJ 08540
+
+>  Desk#: + 609-454-2619
+
+>  Email: shashankk1@damcogroup.com
+
+>  Website: www.damcogroup.com
+
+***
+
 ## Java architect - Dallas, TX / Scottsdale, AZ
 `Date posted on this page: September 8, 2025`
 
