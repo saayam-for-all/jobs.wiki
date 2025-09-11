@@ -4,6 +4,112 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Java Developer - Cincinnati, OH
+`Date posted on this page: September 10, 2025`
+
+
+Hello,
+
+I'm reaching out on behalf of Nasscomm, and my name is Shawn. We're currently seeking qualified candidates for an exciting Role ,If you're interested or know someone who might be a great fit. please don't hesitate to reach out to us at +1 470-682-2721. We look forward to connecting with you to discuss this opportunity further
+
+* Implementer: Deloitte
+
+* Role: Java Developer
+* Location: 100% onsite in Cincinnati, OH (possibly travel 10% within the US. T&E will be covered)
+* Duration: 05 months
+* W2 Contract
+
+* Role Description (Job ID: DLTJP00045939):
+  * As a Java Spring Boot Technical Lead, you will be responsible for providing technical leadership and guidance in the development of Java-based applications, primarily using the Spring Boot framework. This role involves a combination of technical expertise, team leadership, project management skills, and collaboration, along with excellent communication skills.
+
+* Must Have Skillset:
+  * Expertise in Java based service development with hands-on experience
+  * Spring Boot and Spring framework, Security
+  * RESTful API design and development
+  * Experience with Event driven architecture, messaging infrastructure, asynchronous patterns
+  * Excellent design skills with architecture patterns
+  * Excellent problem-solving and analytical skills
+  * Strong communication and interpersonal skills
+  * Agile development
+  * Experience with databases (e.g., MySQL, PostgreSQL, Oracle)
+  * Experience with cloud platforms (e.g., AWS, Azure, GCP)
+
+* Key Responsibilities:
+
+* Technical Leadership:
+  * Design and implement technical architecture for Java Spring Boot applications
+  * Provide technical guidance and mentorship to the development team
+  * Ensure adherence to coding standards and best practices
+  * Lead code reviews and ensuring code quality
+  * Evaluate and recommend new technologies and tools
+
+* Development:
+  * Develop and maintain Spring Boot applications
+  * Write clean, efficient, and well-documented code
+  * Troubleshoot and debug issues
+  * Write and execute unit and integration tests
+
+* Collaboration:
+  * Work closely with other teams, such as product management, QA, and operations
+  * Participate in cross-functional meetings
+  * Ensure alignment with overall business goals
+
+* Team Leadership:
+  * Lead and motivate the development team
+  * Delegate tasks and responsibilities
+  * Monitor team performance and provide feedback
+  * Facilitate communication and collaboration within the team
+
+* Project Management:
+  * Participate in project planning and estimation
+  * Manage project timelines and deliverable
+  * Identify and mitigate risks
+  * Communicate project status to stakeholders
+
+* Must Have Skillset (Job ID: DLTJP00045938):
+
+  * Hands-on Java development
+  * Spring Boot framework
+  * RESTful API design and development.
+  * Excellent problem-solving and analytical skills
+  * Strong communication and interpersonal skills
+  * Agile development
+  * Experience with databases (e.g., MySQL, PostgreSQL, Oracle)
+  * Experience with cloud platforms (e.g., AWS, Azure, GCP)
+
+* Key Responsibilities:
+
+* Technical Leadership:
+  * Design and implement technical architecture for Java Spring Boot applications
+  * Provide technical guidance and mentorship to the development team
+  * Ensure adherence to coding standards and best practices
+  * Lead code reviews and ensuring code quality
+  * Evaluate and recommend new technologies and tools
+
+* Development:
+
+  * Develop and maintain Spring Boot applications
+  * Write clean, efficient, and well-documented code
+  * Troubleshoot and debug issues
+  * Write and execute unit and integration tests
+
+* Collaboration:
+
+  * Work closely with other teams, such as product management, QA, and operations
+  * Participate in cross-functional meetings
+
+Thanks
+
+Shawn Smith
+
+> shawn.smith@nasscomm.com
+
+> Nasscomm
+
+> 470 682 2721
+
+***
+
 ## Java Developer - Columbia, SC
 `Date posted on this page: September 9, 2025`
 
@@ -11251,17 +11357,4 @@ Please go through the below job requirements. If interested, please let me know.
   * Must have experience developing like Eclipse, JDeveloper based tools.
   * Must have experience with Tomcat application server.
   * Must possess excellent Verbal and Written communication skills. Must be able to effectively communicate & work with fellow team members and other functional team members to coordinate & meet deliverables.
-  * Must be able to collaborate & work in a fast-paced team environment with minimal supervision and could escalate issues in a timely manner.
-  * Must have a strong passion for technology, attitude for learning and a commitment for excellence.
-
-Regards,
-
-Sai Mallikarjun | Lead Technical Recruiter
-
-> Phone: (408) 503 6896| Text: 510 230 4313
-
-> Email: sai.mallikarjun@amiseq.com
-
-> AMISEQ Inc. , 1551 McCarthy Blvd Suite #207 Milpitas CA 95035
-
-> https://amiseq.com/
+  * Must be able to collaborate &
