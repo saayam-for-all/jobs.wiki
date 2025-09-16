@@ -4,6 +4,132 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Full Stack Engineer - Santa Clara, CA
+`Date posted on this page: September 15, 2025`
+
+* Position: Full Stack Engineer
+* Location: Santa Clara, CA - on-site
+* Type: Full Time/ Contract
+* Client: Nvidia
+
+* Job Description:
+
+  * We need to look for individuals with experience in Python, ReactJS, and a solid understanding of machine learning.
+
+* Qualifications:
+
+  * Proven experience as FullStack engineer and experience developing applications, design and developing APIS
+  * Strong knowledge of front end and back end technologies, including HTML/CSS, JavaScript, TypeScript, XML, jQuery
+  * Experience in one or more backend languages like Java, Python, Go, C#
+  * JavaScript frameworks like React, Node.js
+  * Familiarity with databases like MySQL, MongoDB, Postgres
+  * Excellent Communication skills
+  * Ability to independently develop UI and UX from wireframes.
+  * Experience with one or more cloud platforms (AWS, Azure)
+  * Effectively use tools like Git, Jenkins, Maven, SonarQube etc.
+
+Thanks & Regards
+
+Bhanu Prasad | Senior Technical Recruiter
+
+> ELINT PRO SOLUTIONS LLC
+
+> Elint Pro Solutions - www.elintpros.com
+
+> bhanu@elintpros.com | Ph: 301-223-0444
+
+> 136 Waxhaw Parkway, Waxhaw, NC - 28173
+
+***
+
+## Sr. Lead Architect - Torrance, CA
+`Date posted on this page: September 15, 2025`
+
+* Client: Honda
+* Title: Sr. Lead Architect
+* Duration: 12+ Months Contract
+* Location: Torrance, CA
+* Rate Range- $60-$68/hr on W2
+* Only W2 Contract. No C2C
+
+* Required Qualifications:
+
+* Senior Lead Architect:
+
+  * Visionary Lead Architect to spearhead a dynamic team of over 20 architects across diverse domains and cutting-edge technologies.
+  * The ideal candidate will be driving innovation across diverse domains from legacy to the cutting-edge technologies.
+   * The ideal candidate will be a catalyst for architectural excellence and a strategic thinker, adept at seamlessly aligning technology strategies with business goals.
+
+* Daily Tasks Performed:
+
+  * Manage Architectural Services Objectives. Define, track, and achieve architectural services objectives to ensure alignment with business goals and project requirements.
+  * Lead and mentor a team of 20+ architects.
+  * Build and maintain strong relationships with key stakeholders, including clients, vendors, and internal teams.
+  * Define and enforce architectural standards and best practices.
+  * Collaborate with senior leadership on technology strategies.
+  * Oversee design and implementation of scalable, secure solutions across multiple platforms and technologies.
+  * Drive innovation by exploring and adopting new technologies.
+  * Ensure effective communication and collaboration with stakeholders.
+  * Conduct regular reviews of architectural designs.
+  * Manage resource allocation and performance evaluations.
+  * Provide technical leadership on complex projects.
+  * Foster continuous improvement and professional development.
+  * Track and resolve architectural issues and prioritize tasks.
+  * Manage architect assignments and demand.
+  * Track risks and challenges, developing mitigation strategies.
+  * Act as a visionary and strategist for long-term architectural goals.
+  * Oversee the architectural budget, ensuring cost-effective solutions and resource allocation.
+  * Manage relationships with vendor partners to ensure alignment with architectural standards and business goals.
+  * Establish and maintain governance frameworks for team and vendor partners to ensure the effectiveness of architecture services.
+  * Prepare and present weekly and monthly reports on architectural progress, challenges, and achievements.
+
+* What will this person be working on:
+
+  * Projects, Portfolios, Enhancements of AHFC, HCFI, AHM, etc.
+  * Apps Position Success Criteria (Desired) - 'WANTS' Technologies and Platforms:
+  * Cloud computing ( AWS , Azure )
+  * Enterprise architecture
+  * Software development
+  * Infrastructure
+  * Databases
+  * DevOps practices
+  * Microservices and containerization
+  * Security and compliance
+  * Data analytics and AI / ML
+  * Mobile and web applications
+  * Salesforce
+  * Automotive
+  * Captive finance
+
+* Qualifications:
+
+  * Bachelor's or Master's degree in Computer Science, Engineering, or related field.
+  * 15+ years of experience in architecture and technology leadership .
+  * Extensive experience across multiple domains and technologies.
+  * Strong understanding of architectural principles and best practices.
+  * Experience in Salesforce , automotive , captive finance , and data analytics sectors is preferred
+  * Excellent leadership, communication, and interpersonal skills.
+  * Proven ability to drive innovation and adopt new technologies.
+  * Strong analytical and problem-solving skills.
+  * Experience with agile methodologies and DevOps practices is a plus.
+  * Relevant certifications are highly desirable.
+
+Thanks
+
+Gaurav Sen
+
+> Technical Recruiter
+
+> 510-370-4484
+
+> gaurav.sen@intelliswift.com
+
+> 39600 Balentine Dr., Suite 200 Newark, CA 94560
+
+> www.intelliswift.com
+
+***
+
 ## Java Developer - Cincinnati, OH
 `Date posted on this page: September 10, 2025`
 
@@ -11262,99 +11388,4 @@ exciting job opportunity with one of our clients.
 
 * Qualifications and Skills:
 
-  * Total 15+ years and relevant 7+ years of experience in a DevOps or similar role, with a strong focus on Kubernetes and container orchestration.
-  * Ability to migrate as-is , containerize and modernize infra for medium-large scale transformations
-  * Deep understanding of DevOps , CI/CD , SRE concepts, including deployments, services, administration , DevOps assessment
-  * Proficiency in scripting and programming languages such as Terraform / ARM / JSON/ Python/ Bash, or Go.
-  * Experience with cloud platforms such as AWS, Azure, or Google Cloud Platform, including managing Kubernetes clusters on these platforms.
-  * Strong knowledge of CI/CD concepts and tools (e.g., Jenkins, Argo CD) and their integration with Kubernetes.
-  * Familiarity with infrastructure-as-code tools like Terraform for managing Kubernetes infrastructure.
-  * Experience with containerization technologies like Docker.
-  * Excellent troubleshooting and problem-solving skills, with a focus on automating repetitive tasks.
-  * Strong leadership and communication skills, with the ability to collaborate effectively with cross-functional teams
-
-* Certification advantages:
-
-  * Certified Kubernetes Administrator
-  * AWS/Azure/GCP Cloud architect certification
-  * AWS/Azure DevOps engineer/admin/professional certified
-  * Github actions, GitHub Admin certified
-
-* Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
-
-  * Full Name:
-  * Current Location:
-  * Hourly rate on C2C/W2:
-  * Work Authorization:
-  * Earliest Available date to start:
-  * Date and times available to interview:
-  * Two Professional References:(Preferably Supervisory references):
-
-Best Regards,
-
-Ritika  Pandey
-
-> 2485562411
-
-> ritika@tekshapers.com
-
-***
-
-## Solution Architect - Remote
-`Date posted on this page: December 16, 2024`
-
-Hello,
-
-Hope You’re Doing Well!!
-
-My name is Danish Iqbal and I am a Staffing Specialist at SIRI INFO. I am reaching out to you on an exciting job opportunity with one of our clients.
-
-* Job Title: Solution Architect
-* Job Location: Remote
-* Job Duration: Fulltime
-
-* Job Description:
-
-  * We are looking Java Solution Architecture with strong experience in Spring boot, Kafka, AWS, No SQL.
-
-> Website: www.siriinfo.com
-
-> Address: 3 Ethel Rd, Suite # 302 Edison NJ 08817
-
-> Danish Iqbal | Technical Recruiter
-
-> Contact :- (848) 8000 450  Ext : 3944
-
-> Email ID :- danish.iqbal@siriinfo.com
-
-> LinkedIn ID: linkedin.com/in/danish-iqbal-132950231
-
-***
-
-## Full Stack Developer - Redwood City, CA
-`Date posted on this page: December 16, 2024`
-
-Hello,
-
-This is Sai from Amiseq!
-
-Please go through the below job requirements. If interested, please let me know.
-
-* Role: Full Stack Developer
-* Location: Redwood City, CA (2 days WFO)
-* Duration: 12+ months contract Extendable
-* Only W2
-
-* Job Description:
-
-  * Must have at least 4+ years of strong hands-on development experience with Java (8.0/11.0), J2EE and Spring.
-  * Must have hands on development experience with UI technologies such as HTML, CSS, jQuery, java scripting, ReactJS
-  * Must have strong hands-on development experience with frameworks and tools including Spring, Spring Boot, Spring Cloud, JPA, Eclipse, Junit & Apache* etc.
-  * Must have SQL knowledge
-  * Must have extensive hands-on experience with Web Services (SOAP/REST) and WS-* stack on micro services architecture(DevOps model).
-  * Must have strong understanding of design patterns and best practices in Java/J2EE platform including UI and application development.
-  * Must have strong Experience/Knowledge on Data modelling (RDBMS & XSD), Database/XML interaction, Stored Procedure such as PLSQL
-  * Must have experience developing like Eclipse, JDeveloper based tools.
-  * Must have experience with Tomcat application server.
-  * Must possess excellent Verbal and Written communication skills. Must be able to effectively communicate & work with fellow team members and other functional team members to coordinate & meet deliverables.
-  * Must be able to collaborate &
+  * Total 15+ years and relevant 7+ years of experience in a DevOps or similar role, with a strong focus on
