@@ -4,6 +4,33 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Sr. Fullstack Developer - Remote
+`Date posted on this page: September 22, 2025`
+
+* Job Titile: Sr. Fullstack Developer
+* Location: Remote
+
+* UMMS is experiencing organic growth and like everyone else has been incorporating AI into their offerings as well as enhancing their capabilities. They will be opening up 5 perm roles and the first on the list is a Sr. Fullstack Developer with the following mandatory requirements:
+
+  * 7 + years of development (preferably 10)
+  * Python
+  * React
+  * Postgres
+  * SQL
+  * Healthcare experience within the last 3 years
+
+Thanks & Regards
+
+Surya Maurya | Sr Technical Recruiter
+
+> Phone: 469-598-1395
+
+> Email: - surya.maurya@convextech.com
+
+> Website: www.convextech.com linkedin.com/in/surya-prakash-maurya-b5575b185
+
+***
+
 ## Full Stack Engineer - Santa Clara, CA
 `Date posted on this page: September 15, 2025`
 
@@ -11284,108 +11311,4 @@ Neetu Jha
 
 Hello,
 
-For one of our Direct client requirements, we are looking to fill a Product Software Arch and Eng Staff role based out of Redwood City, CA for a long-term contract.
-
-Here’s the Job Description & related details for the role.
-
-* Job Title: Java Full Stack developer
-* Duration: Long term contract
-* Location: Redwood City, CA
-
-* Job Description:
-
-  * Must have at least 4+ years of strong hands-on development experience with Java (8.0/11.0), J2EE and Spring.
-  * Must have hands on development experience with UI technologies such as HTML, CSS, jQuery, java scripting, ReactJS
-  * Must have strong hands-on development experience with frameworks and tools including Spring, Spring Boot, Spring Cloud, JPA, Eclipse, Junit & Apache* etc.
-  * Must have SQL knowledge
-  * Must have extensive hands-on experience with Web Services (SOAP/REST) and WS-* stack on micro services architecture(DevOps model).
-  * Must have strong understanding of design patterns and best practices in Java/J2EE platform including UI and application development.
-  * Must have strong Experience/Knowledge on Data modelling (RDBMS & XSD), Database/XML interaction, Stored Procedure such as PLSQL
-  * Must have experience developing like Eclipse, JDeveloper based tools.
-  * Must have experience with Tomcat application server.
-  * Must possess excellent Verbal and Written communication skills. Must be able to effectively communicate & work with fellow team members and other functional team members to coordinate & meet deliverables.
-  * Must be able to collaborate & work in a fast-paced team environment with minimal supervision and have the ability to escalate issues in a timely manner.
-  * Must have a strong passion for technology, attitude for learning and a commitment for excellence.
-
-If you are interested in applying for this opportunity, please send us your updated resume.
-Should you require any clarification about the position, please feel free to call/email us. We look forward to working with you.
-
-Thanks again.
-
-Arpit
-
-> (669) 842-3900
-
-> arpit.dandotia@amiseq.com
-
-***
-
-## Full Stack Dot Net Developer - Parsippany, NJ
-`Date posted on this page: December 16, 2024`
-
-Hi Greetings,
-
-Hope you are doing well.
-
-We are looking for Full Stack Dot Net Developer for a Contract with Parsippany, NJ (Onsite)- Opening. Can you please review the below requirement and let me know if you are interested?
-
-* Job Title: Full Stack Dot Net Developer
-* Hire Type: Contract
-* Location: Parsippany, NJ (Onsite)
-
-* Job Description: 
-  * Need a Well-rounded .net stack developer with restful API, SQL and PowerShell batch experience to support the Global Scanning Application
-
-* Skill/Experience/Education:
-
-  * Mandatory Skills Well rounded .net stack developer with restful API, SQL and PowerShell batch experience.
-
-Warm Regards,
-
-Shikha Mishra
-
-> Neural Strategic Solutions, Inc.
-
-> 5900 Fort Drive Suite 302 Centreville, VA 20121
-
-> Contact: (703)-952-9690
-
-> Email: Shikha@neuralssinc.com
-
-> Linkedin: https://www.linkedin.com/in/shikha-mishra-42a7a81ba/
-
-***
-
-## Cloud Solution Architect - Remote
-`Date posted on this page: December 16, 2024`
-
-Hello,
-
-My name is Ritika Pandey and I am a Staffing Specialist at Tekshapers Inc. I am reaching out to you on an
-exciting job opportunity with one of our clients.
-
-* Job Position: Cloud Solution Architect
-* Location- Remote
-* Duration- Contract
-
-* Key Responsibilities:
-
-  * Ability to drive CxO level conversations, present to senior leadership on Cloud and DevSecOps offering.
-  * Covert business requirements into technology solutions and forefront customers in technology and business requirements
-  * Present CXO level deliverables, presentation, and solutions at the leadership level
-  * In depth Understanding and ability to perform of Cloud Strategy assessment, Application portfolio Rationalization cloud landing zone build and cloud migrations.
-  * Understanding and ability to perform DevOps maturity assessment.
-  * Drive the adoption of infrastructure-as-code practices, utilizing tools like Terraform or CloudFormation to deploy and manage cloud services.
-  * Design, implement, and maintain scalable and reliable cloud infrastructure leveraging Kubernetes for container orchestration.
-  * CI/CD tool administration, installation, and maintenance
-  * Understanding of Containerization management platforms like Hashicorp , Palette , Rancher etc.
-  * Implement and maintain monitoring and alerting systems for Kubernetes clusters and applications, ensuring high availability and performance.
-  * Stay up to date with emerging technologies and industry trends related to Kubernetes and containerization, evaluating their potential impact on cloud infrastructure.
-  * Understanding of SRE practices and everything as-a-code
-  * Strong Knowledge of Cloud AWS/Azure/GCP CLI/PowerShell/SDK/Bash
-  * Strong understanding of Cloud native container technology AKS/EKS/GKE & PaaS Services ECS Fargate etc.
-  * Abilit to manage small team of 2-5 people
-
-* Qualifications and Skills:
-
-  * Total 15+ years and relevant 7+ years of experience in a DevOps or similar role, with a strong focus on
+For one of our Direct client requirements, we are looking to fill a Product Software Arch
