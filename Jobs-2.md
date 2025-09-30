@@ -22,14 +22,14 @@ I have an urgent requirement as below,let me know your interest ASAP!
 
 * Skills:
 
-  * 1. 8+ years of Software Engineering experience, or equivalent demonstrated through work/consulting experience, training, military experience, or education.
-  * 2. Strong proficiency in Java 17, Spring Boot, and Spring MVC. 
-  * 3. Microservices exp with Apache Flink
-  * 4. Experience with MongoDB.
-  * 5. Experience with Tomcat
-  * 6. Experience developing and consuming REST APIs.
-  * 7. Experience with OpenShift.
-  * 8. Experience with Jenkins or other build and deployment tools.
+  *  8+ years of Software Engineering experience, or equivalent demonstrated through work/consulting experience, training, military experience, or education.
+  *  Strong proficiency in Java 17, Spring Boot, and Spring MVC. 
+  *  Microservices exp with Apache Flink
+  *  Experience with MongoDB.
+  *  Experience with Tomcat
+  *  Experience developing and consuming REST APIs.
+  *  Experience with OpenShift.
+  *  Experience with Jenkins or other build and deployment tools.
 
 Thanks,
 
@@ -11313,14 +11313,4 @@ Rayees Alam
 
 * Job Responsibilities:
 
-  * Use engineering skill sets in a business organization to drive meaningful business impact by looking through problems through and operational lens.
-  * Understand the business problem, the product offering and technical solution (<- add this one) Work directly with external clients and develop to solve their challenging in adopting our product and API (<- add this one) Partner in cross-functional product and analytics teams to lead or contribute to large scale strategic projects as well as solve ongoing operational problems at scale.
-  * Self-identify gaps, problems, needs, and come up with robust solutions with relative independence.
-
-* Skills:
-
-  * Knowledge in software engineering programs such as PHP, Hack, Python, Java, or similar  Proven background in at least one the following technical areas:
-  * Web services and API (SOAP and REST)
-  * JSON, XML and XSLT based data transformation SQL (scripting and data modelling) Ability to write self-documented code.
-  * Ability to translate and communicate technical concepts to non-technical audiences.
-  * Excellent communicatio
+  * U
