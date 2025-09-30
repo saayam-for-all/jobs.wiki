@@ -4,6 +4,47 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Java Developer - Concord, CA
+`Date posted on this page: September 29, 2025`
+
+Hello,
+
+This is Aman from Agama.
+
+Hope you are doing great!
+I have an urgent requirement as below,let me know your interest ASAP!
+
+* Role: Java Developer
+* Duration: 12 months Contract
+* Loaction: Concord, CA -Hybrid-3x/week
+* Pay Rate: 70 W2/hr
+* Interview times-Wednesday and Thursday-Onsite in Concord, CA
+
+* Skills:
+
+  * 1. 8+ years of Software Engineering experience, or equivalent demonstrated through work/consulting experience, training, military experience, or education.
+  * 2. Strong proficiency in Java 17, Spring Boot, and Spring MVC. 
+  * 3. Microservices exp with Apache Flink
+  * 4. Experience with MongoDB.
+  * 5. Experience with Tomcat
+  * 6. Experience developing and consuming REST APIs.
+  * 7. Experience with OpenShift.
+  * 8. Experience with Jenkins or other build and deployment tools.
+
+Thanks,
+
+Aman Sharma
+
+> Talent Acquisition | Agama Solutions Inc
+
+> aman@agamasolutions.com  | www.agamasolutions.com| www.agilocity.ca
+
+> Desk: +1(510) 556 0905
+
+> Fax: +1 (510) 796-9303
+
+***
+
 ## Sr. Fullstack Developer - Remote
 `Date posted on this page: September 22, 2025`
 
@@ -11282,33 +11323,4 @@ Rayees Alam
   * Web services and API (SOAP and REST)
   * JSON, XML and XSLT based data transformation SQL (scripting and data modelling) Ability to write self-documented code.
   * Ability to translate and communicate technical concepts to non-technical audiences.
-  * Excellent communication skills both verbal and written.
-
-* Education/Experience:
-
-  * Bachelor’s degree in computer science.
-  * Ideally 2+ years of experience working on system and data integration projects preferably covering the following areas:
-  * Functional analysis and technical project documentation Application installation and technical configuration Advanced technical support - Technical consultancy 
-
-Regards
-
-Neetu Jha
-
-> neetu@westcoastllc.com
-
-> West Coast Consulting, LLC
-
-> Call/Text : 949 208 1355
-
-> Work – 949 751 6268 Ext - 233
-
-> linkedin.com/in/neetu-jha-677a9644
-
-***
-
-## Java Full Stack developer - Redwood City, CA
-`Date posted on this page: December 16, 2024`
-
-Hello,
-
-For one of our Direct client requirements, we are looking to fill a Product Software Arch
+  * Excellent communicatio
