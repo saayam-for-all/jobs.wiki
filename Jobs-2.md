@@ -4,6 +4,40 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Java Backend Developer - Charlotte, NC/ Dallas, TX/ Pennington, NJ/ Newark, DE/ Atlanta, GA
+`Date posted on this page: October 7, 2025`
+
+* Position: Java Backend Developer
+* Location: Charlotte, NC/ Dallas, TX/ Pennington, NJ/ Newark, DE/ Atlanta, GA (Onsite-3 days from Client office)
+* Duration: Full Time
+ 
+* Job Description:
+  * Application Developer to Design build and configure applications to meet business process and application requirements in App.
+  * The incumbent will be key player on our interdisciplinary team and play a role in managing shaping the Ecom functional applications for ecom Apps
+
+* Responsibilities:
+
+  * Design and build software systems that have well defined interfaces
+  * Communicate with the tech lead to understand the technology thoroughly
+  * Perform unit and system testing
+  * Work in an agile environment
+
+* Requirements:
+
+  * Experienced in Micro services architecture and java with good understanding of design patterns spring boot framework
+  * Expertise in RESTful web services Ajaxdriven client applications and includes Advanced JavaScript architectures
+  * Extensive knowledge of SQL
+  * Knowledge of MongoDB Apache Kafka and Kubernetes
+  * Knowledge of the concepts of ecommerce like articles price and inventory and had worked with external vendors to set up feeds and processes for these on projects
+
+Thanks,
+
+Sandeep
+
+> sandeep.j@vitsus.com
+
+***
+
 ## Java Developer - Concord, CA
 `Date posted on this page: September 29, 2025`
 
