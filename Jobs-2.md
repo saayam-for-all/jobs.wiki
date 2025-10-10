@@ -4,6 +4,64 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Software Development Engineer II - Sunnyvale,CA
+`Date posted on this page: October 8, 2025`
+
+Hello,
+
+I am Vandana Gupta, a Sr.Technical Recruiter at Akraya, an award-winning staffing firm. We are currently working with one of our top clients to fill the position of  Software Development Engineer II: 25-05948 in Sunnyvale-CA. 
+
+* Job Title: Software Development Engineer II: 25-05948
+* Requirement #: 25-05948
+* Location: Sunnyvale,CA
+
+* Job Description:
+  * Primary Skills: Python (Expert), Java (Intermediate), AWS (Intermediate), Data Structure and Algorithms (Expert), System Design (Proficient)
+  * Contract Type:  W2
+  * Duration:  6+ Months with possible extension
+  * Location: Sunnyvale, CA (#LI-Onsite)
+  * Pay Range: 5.00 - 7.00 Per Hour
+  * Interview Format: Two video interviews focused on live coding, data structures, and algorithm-based problem solving.
+
+> Note: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum.
+
+* Job Summary:
+
+  * The Software Development Engineer will be responsible for enhancing test infrastructure, developing operational dashboards, feature development, and constructing CI/CD pipelines. Candidates should be driven to contribute to high-quality software engineering projects and prepared to work in a fast-paced, collaborative environment. This role requires proficiency in high-level programming languages and experience with AWS services.
+
+* Key Responsibilities:
+
+  * Enhance the KPOP test infrastructure and test coverage.
+  * Develop and maintain operational dashboards.
+  * Contribute to feature development and bug fixes.
+  * Build and optimize CI/CD pipelines.
+  * Collaborate with the team to meet project deadlines and deliverables.
+
+* Must-Have Skills:
+
+  * Proficiency in Python for backend application developement.
+  * Familiraity with AWS and CI/CD pipelines.
+  * Proficiency in Data Structure and Algorithms.
+
+* Industry Experience:
+
+  * Background in software development with a focus on automating processes and enhancing operational efficiency.
+Exposure to Linux environments and AWS CDK is desirable.
+
+Thank you,
+
+Vandana Gupta | Sr.Technical Recruiter
+
+> (408) 907-7687 Ext.7687
+
+> Vandana.Gupta@akraya.com
+
+> Akraya, Inc. | Trusted Talent | Home of Women Back to Work
+
+> Find More Opportunities on Our Job Portal
+
+***
+
 ## Java Backend Developer - Charlotte, NC/ Dallas, TX/ Pennington, NJ/ Newark, DE/ Atlanta, GA
 `Date posted on this page: October 7, 2025`
 
@@ -11297,54 +11355,4 @@ Sanjay Kumar
 
 > 848-999-0318
 
-> [sanjay.kumar@siriinfo.com](mailto:sanjay.kumar@siriinfo.com)
-
-***
-
-## Technical Manager - Mountain View, CA
-`Date posted on this page: December 17, 2024`
-
-Hello,
-
-My name is Rayees Alam and I am a Staffing Specialist at Nityo Infotech. I am reaching out to you on an exciting job opportunity with one of our clients.
-
-* Job Position: Technical Manager
-* Location: Mountain View, CA (Hybrid)
-* Job type: Contract
-
-* Job requirements:
-
-  * Java, Scala, Distributed Systems, Backend, Fullstack
-
-* If you qualify in the above opportunity,  please send me a copy of your resume along with the following details ASAP.
-
-  * Full Name:
-  * Current Location:
-  * Hourly rate on C2C/W2: Work Authorization:
-  * Earliest Available date to start:
-  * Date and times available to interview:
-  * Two Professional References:(Preferably Supervisory references):
-
-Best Regards,
-
-Rayees Alam
-
-> rayees.a@nityo.com
-
-***
-
-## Internal Solutions Engineer II - Menlo Park, CA
-`Date posted on this page: December 16, 2024`
-
-* Start/End Dates: 1/20/2025 - 1/19/2026
-* Tax Work Location: US - CA - Menlo Park (105201)
-* Job Title: Internal Solutions Engineer II
-* Rate: 55/hr on w2
- 
-* Job Description: 
-
-  * The main function of an internal solutions engineer is to enable the sales and marketing teams to help customers grow their business through tools, automation and API integration.
-
-* Job Responsibilities:
-
-  * U
+> [sanjay.kumar@s
