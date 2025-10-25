@@ -4,6 +4,48 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Java Full Stack Developer - Chiago, IL
+`Date posted on this page: October 24, 2025`
+
+Hi,
+
+Please share your interest and resume at satyaprakash@centraprise.com
+
+* Job Title: Java Full Stack Developer - Asset/Wealth Management
+* Duration: 12+ Months Contract
+* Location: Chiago, IL (Hybrid)
+
+* Job Description:
+
+  * Experienced JAVA FSD With Asset/Wealth management exp. is Mandatory.
+  * Design and develop scalable, secure, and high-performance web applications.
+  * Work across the full software development lifecycle from concept and design to testing and deployment.
+  * Develop RESTful APIs using Java and Spring Boot.
+  * Implement user interfaces using modern JavaScript frameworks (React.js,).
+  * Collaborate with Business Users UI/UX designers, backend developers, and QA engineers.
+  * Write clean, maintainable, and testable code.
+  * Participate in code reviews and technical discussions.
+  * Troubleshoot and debug applications.
+  * Stay up to date with emerging technologies and best practices in software development.
+  * Experience with Azure platforms.
+  * Knowledge of containerization and orchestration tools (Docker, Kubernetes).
+  * Familiarity with microservices architecture.
+  * Agile/Scrum development experience.
+
+Thanks & Regards,
+
+Satya Prakash P | Technical Recruiter
+
+> Centraprise Corp | 3 Ethel Rd, # 304 Edison, New Jersey – 08817
+
+> Desk: +1 (469)-491-1912, Ext : 419
+
+> Email: satyaprakash@centraprise.com
+
+> www.centraprise.com (E-Verify)
+
+***
+
 ## Software Development Engineer II - Sunnyvale,CA
 `Date posted on this page: October 8, 2025`
 
@@ -11308,51 +11350,4 @@ Hi,
 
 * Good experience in partitioning database:
 
-  * Experience with message queuing, full-text indexing, and other high-performance data concepts
-  * Experience in AWS environment management and knowledge of different tools for the same
-  * Experience in Postgres SQL migration approach, estimating it, and technically managing it
-  * Advanced understanding of Linux OS, use SSH to connect to remote systems with password &
-  * public/private keys
-  * Ability to efficiently write database code without compromising data quality, privacy, or security.
-  * Hands-on Experience in Jira, GitHub, Ansible & Terraform.
-  * Good understanding of CI/CD using GitLab
-  * Good understanding of the Batch process and Job scheduling automation
-  * Knowledge of database design principles, query optimization, index management, integrity checks,
-  * statistics, and isolation levels
-  * Good troubleshooting skills, Ability to evaluate alternative solutions and/or workarounds 1 Strong
-  * analytical, and interpersonal communication skills
-  * Must possess good communication skills, both in verbal and in written form, and be Proficient in
-  * identifying, analyzing, and solving problems for Client facing experience
-  * Proficient in identifying, analyzing, and solving problems and Client facing experience
-
-* Position Requirements:
-
-  * AWS RDS hands-on experience
-  * Capacity planning, performance assessment of AWS RDSs
-  * Strong Postgres/SQL Server DB administration experience in production environments
-  * Configuration and support of complex RDS Databases in AWS environment, Configuring and managing
-  * high availability, resiliency solutions leveraging Aurora Read replicas & Global Database
-  * Experience in managing multiple RDS, database versions on large systems
-  * Practical experience in monitoring
-  * Knowledge of reporting and query tools and practices
-  * Experience in using Performance Insights, RDS KPI design and management.
-  * Working knowledge of Lambda, Python
-  * Strong technical and functional experience in PostgreSQL Admini stration and associated tools like
-  * PgBouncer, PgPool and other related binaries.
-
-* Physical Requirements:
-
-  * Sitting for extended periods of time
-  * Dexterity of hands and fingers to operate a computer keyboard and mouse
-  * Physically able to participate and lead training sessions, presentations and/or meetings.
-  * Reasoning and analyzing complex information
-  * Regularly required to talk and hear
-  * Overtime may be required to meet deadlines
-
-Best Regards,
-
-Sanjay Kumar
-
-> 848-999-0318
-
-> [sanjay.kumar@s
+  * Experience with message queuing,
