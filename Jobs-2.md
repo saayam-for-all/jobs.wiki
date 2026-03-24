@@ -5,7 +5,6 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 
 ***
-
 ## Sr Data Engineer - Seattle, WA / Glendale, CA / San Francisco, CA / Santa Monica, CA
 `Date posted on this page: March 23, 2026`
 
@@ -21,8 +20,8 @@ This is Janardhan from I5 Tech Inc. I hope you are doing well. Enclosed is the j
   * 1200 Grand Central Ave Glendale CA 91201
   * 525 Market St San Francisco CA 94105
   * 2500 Broadway Street Santa Monica CA 90404
-* Work Mode: ONSITE HYBRID, WEEK 1
-* *Zero exceptions will be made regardless of any personal circumstances*
+> Work Mode: ONSITE HYBRID, WEEK 1
+> *Zero exceptions will be made regardless of any personal circumstances*
 * Education: STEM BA Degree + 5 years relevant experience
 
 * WHAT YOU'LL DO
@@ -70,9 +69,9 @@ This is Janardhan from I5 Tech Inc. I hope you are doing well. Enclosed is the j
 
 Best Regards,
 
-Janardhan | Sr Recruiter
+> Janardhan | Sr Recruiter
 
-Email: janardhan@i5techinc.com | Desk: 848-209-8351, Ext: 3404
+> Email: janardhan@i5techinc.com | Desk: 848-209-8351, Ext: 3404
 
 ***
 
@@ -11275,100 +11274,4 @@ If you are interested in the opportunity listed below, please forward your updat
 
   * Design, develop, and maintain scalable, secure, and high-performance full-stack applications using modern web technologies.
   * Collaborate with cross-functional teams to define, design, and deliver new features.
-  * Develop and deploy cloud-native applications on Google Cloud Platform (GCP) using services like App Engine, Compute Engine, Kubernetes Engine, BigQuery, and Pub/Sub.
-  * Build APIs and integrate them with front-end applications to enable seamless user experiences.
-  * Optimize application performance and scalability across the stack.
-  * Implement best practices for cloud security, monitoring, and compliance.
-  * Maintain and update existing applications, ensuring compatibility with the latest technologies and tools.
-  * Contribute to the overall system architecture and technical direction of the project.
-
-* Required Skills and Experience:
-
-  * Proven experience in front-end development using technologies like React, Angular, or Vue.js.
-  * Proficiency in back-end technologies such as Node.js, Python, Java, or similar languages.
-  * Strong experience with relational and non-relational databases (e.g., PostgreSQL, MySQL, MongoDB, Firestore).
-  * Hands-on experience with Google Cloud Platform (GCP), including deploying and managing applications in GCP environments.
-  * Proficiency in API design and development (RESTful or GraphQL).
-  * Familiarity with CI/CD pipelines and DevOps practices.
-  * Experience with version control systems (e.g., Git) and agile development practices.
-
-* Preferred Qualifications:
-
-  * Experience in the automotive industry or with connected vehicle platforms.
-  * Familiarity with automotive standards and protocols (e.g., CAN, LIN, or AUTOSAR).
-  * Knowledge of AI/ML tools and their integration within cloud platforms.
-  * Certification in Google Cloud Platform (e.g., Professional Cloud Developer).
-
-* Soft Skills:
-
-  * Strong problem-solving and analytical abilities.
-  * Excellent communication and teamwork skills.
-  * Ability to work in a fast-paced, dynamic environment.
-
-* Education:
-
-  * Bachelor’s degree in Computer Science, Engineering, or a related field (or equivalent experience).
-
-Regards,
-
-Nitish Kumar | Techical Recruiter
-
-> Email: nitish.kumar@zenotis.com
-
-> Phone: +1-904.577.8177
-
-> ZenOtis Group ([Web](https://www.zenotis.com/) | [LinkedIn](https://www.linkedin.com/company/zenotis-group/))
-
-***
-
-## Senior Developer – Big Data & Java - Johnston, Rhode Island
-`Date posted on this page: December 18, 2024`
-
-Greetings!
-
-Hope you are doing well.
-I am open to the below role, kindly go through the Job description and let me know if interested.
-
-* Role: Senior Developer – Big Data & Java
-* Location: Johnston, Rhode Island
-* Employment type: Full Time
-
-* Job Description:
-
-  * Hadoop
-  * Spark
-  * SparkSQL
-
-* Technical Competencies:
-
-  * Hands on experience on Java and J2EEE MUST
-  * Hands on Java Spark
-  * Hands on experience on Springboot
-  * Hands on experience on REST API MUST
-  * Hands on experience on SQL MUST
-  * Analytical skills to analyze the SQL logic and expression
-  * Able to write technical documents
-  * Interpersonal Competencies
-  * Good in oral and written communication
-  * Able to manage and work with various technical stakeholders
-  * Need flexibility to work on larger program
-  * Need to work and coordinate with offshore team
-
-Thanks & Regards
-
-Akash Chaudhary
-
-> Talent Acquisition Lead – North America
-
-> Email:akash.chaudhary@tekishub.com
-
-> Phone: 3024016548 Ext -507
-
-> www.tekishub.com
-
-> linkedin.com/in/akash-chaudhary-26496915a
-
-***
-
-## Java Full Stack developer - Mclean, VA
-`Date posted on this page: December 17, 2024`
+  * Develop and deploy cloud-native applications o
