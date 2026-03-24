@@ -41,8 +41,8 @@ We are seeking a skilled Java Full Stack Developer with experience in modern fro
 * Exposure to Generative AI (OpenAI, LLM APIs, or similar)
 
 Best Regards,
-Riya Arora | Technical Recruiter, VITS LLC
-Email: riya@vitsus.com
+> Riya Arora | Technical Recruiter, VITS LLC
+> Email: riya@vitsus.com
 
 ***
 
@@ -55,13 +55,14 @@ This is Janardhan from I5 Tech Inc. I hope you are doing well. Enclosed is the j
 
 * Title: Sr Data Engineer
 * Duration: Long term
-* Note: This position is for W2
+> * Note: This position is for W2
 * Location:
   * 925 4th Ave Seattle WA 98104
   * 1200 Grand Central Ave Glendale CA 91201
   * 525 Market St San Francisco CA 94105
   * 2500 Broadway Street Santa Monica CA 90404
-* Work Mode: ONSITE HYBRID, WEEK 1 Zero exceptions will be made regardless of any personal circumstances
+* Work Mode: ONSITE HYBRID, 
+> WEEK 1 Zero exceptions will be made regardless of any personal circumstances
 * Education: STEM BA Degree + 5 years relevant experience
 
 **WHAT YOU'LL DO**
@@ -99,8 +100,8 @@ This is Janardhan from I5 Tech Inc. I hope you are doing well. Enclosed is the j
 * Ideally looking to have the ideal candidate start before Feb 20th
 
 Best Regards,
-Janardhan | Sr Recruiter
-Email: janardhan@i5techinc.com | Desk: 848-209-8351, Ext: 3404
+> Janardhan | Sr Recruiter
+> Email: janardhan@i5techinc.com | Desk: 848-209-8351, Ext: 3404
 
 ***
 
@@ -109,7 +110,7 @@ Email: janardhan@i5techinc.com | Desk: 848-209-8351, Ext: 3404
 
 We have an urgent need for a Java Developer for one of our clients in Remote. Please go through the below requirement if you are open for projects and interested in the below requirement. Please respond back with latest resume along with the details ASAP.
 
-**Work Authorization:** US Citizens
+> **Work Authorization:** US Citizens
 
 **Position:** Java Developer
 **Location:** Remote
@@ -168,7 +169,6 @@ Our Software Developers design, develop, and configure software systems to meet 
 * Familiarity with Drools, PostMan and DynamoDB is preferred.
 
 **Contact:**
-Manish Tyagi
-Talent Acquisition - North America
-Direct: +1 512-400-2309
-manish.tyagi@steneral.com
+> Manish Tyagi | Talent Acquisition - North America
+> Direct: +1 512-400-2309
+> manish.tyagi@steneral.com
