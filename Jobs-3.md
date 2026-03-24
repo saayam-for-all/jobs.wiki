@@ -169,7 +169,7 @@ Our Software Developers design, develop, and configure software systems to meet 
 * Familiarity with Drools, PostMan and DynamoDB is preferred.
 
 **Contact:**
-> Manish Tyagi | Talent Acquisition - North America
+> Manish Tyagi | Talent Acquisition - North America |
 > Direct: +1 512-400-2309
 > manish.tyagi@steneral.com
 
