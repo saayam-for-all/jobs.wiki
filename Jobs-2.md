@@ -4,6 +4,78 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+***
+
+## Sr Data Engineer - Seattle, WA / Glendale, CA / San Francisco, CA / Santa Monica, CA
+`Date posted on this page: March 23, 2026`
+
+Hello,
+
+This is Janardhan from I5 Tech Inc. I hope you are doing well. Enclosed is the job description for your perusal. If you are interested, please send your updated resume and you can reach me at My Desk 848-209-8351.
+
+* Title: Sr Data Engineer
+* Duration: Long term
+* Note: This position is for W2
+* Location:
+  * 925 4th Ave Seattle WA 98104
+  * 1200 Grand Central Ave Glendale CA 91201
+  * 525 Market St San Francisco CA 94105
+  * 2500 Broadway Street Santa Monica CA 90404
+* Work Mode: ONSITE HYBRID, WEEK 1
+* *Zero exceptions will be made regardless of any personal circumstances*
+* Education: STEM BA Degree + 5 years relevant experience
+
+* WHAT YOU'LL DO
+
+  * Build components of large-scale data platform for real-time and batch processing, and own features of big data applications to fit evolving business needs
+  * Build next-gen cloud based big data infrastructure for batch and streaming data applications, and continuously improve performance, scalability and availability
+  * Contribute to the best engineering practices, including the use of design patterns, CI/CD, code review and automated test
+  * Chip in ground-breaking innovation and apply the state-of-the-art technologies
+  * As a key member of the team, contribute to all aspects of the software lifecycle: design, experimentation, implementation and testing
+  * Collaborate with program managers, product managers, SDET, and researchers in an open and innovative environment
+
+* WHAT TO BRING
+
+  * Bachelor or above in computer science or EE
+  * 4+ years of professional programming in Java, Scala, Python, etc.
+  * 3+ years of big data development experience with technical stacks like Spark, Hive, Singlestore, Kafka, and AWS big data technologies
+  * Knowledge of system, application design and architecture
+  * Experience of build industry level high available and scalable service
+  * Passion about technologies, and openness to interdisciplinary work
+
+* BASIC QUALIFICATIONS
+
+  * 4+ years of professional programming in Java, Scala, Python, etc.
+  * 3+ years of big data development experience with technical stacks like Spark, Hive, Singlestore, Kafka, and AWS big data technologies
+  * Knowledge of system, application design and architecture
+  * Experience of build industry level high available and scalable service
+  * Passion about technologies, and openness to interdisciplinary work
+
+* PREFERRED QUALIFICATIONS
+
+  * Experience with processing large amount of data at petabyte level
+  * Demonstrated ability with cloud infrastructure technologies, including Terraform, K8S, Spinnaker, IAM, etc.
+  * Experience in widely used Sprint framework and Web framework (React.js, Vue.js, Angular, etc.) and good knowledge of Web stack HTML, CSS, Webpack
+
+* REQUIRED EDUCATION
+
+  * STEM BA Degree + 5 years relevant experience
+
+* ADDITIONAL INFORMATION
+
+  * Focus for this role will be more backend engineering, so those with Data Eng experience are needed
+  * Tech stack: Java, Scala, Python, Spark, Hive, SpringBoot
+  * Interview: There will be 3 rounds: 1 = Coding, 2 = Design, 3 = Behavioral
+  * Ideally looking to have the ideal candidate start before Feb 20th
+
+Best Regards,
+
+Janardhan | Sr Recruiter
+
+Email: janardhan@i5techinc.com | Desk: 848-209-8351, Ext: 3404
+
+***
+
 ## Java Full Stack Developer - Chiago, IL
 `Date posted on this page: October 24, 2025`
 
@@ -11300,54 +11372,3 @@ Akash Chaudhary
 
 ## Java Full Stack developer - Mclean, VA
 `Date posted on this page: December 17, 2024`
-
-Hi,
-
-I have Full time opening
-
-* Job Position: Java Full Stack developer
-* Location: Mclean, VA- Onsite
-* Job Type: Fulltime
-
-* Job requirement:
-
-  * Should be very good in AWS services - EC2, S3, EMR, Lambda, Cloud watch and more.
-  * Java with Microservice
-  * Mongo DB experience.
-
-Thanks,
-
-Sanjay Kumar
-
-> 848-999-0318
-
-> [sanjay.kumar@siriinfo.com](mailto:sanjay.kumar@siriinfo.com)
-
-***
-
-## System Administrator with PostgreSQL - Las Vegas, NV
-`Date posted on this page: December 17, 2024`
-
-Hi,
-
-* Job Title: System Administrator with PostgreSQL
-* Location: Las Vegas, NV -Onsite from Day 1’st
-* Duration: Fulltime
-
-> 8 - 10 years of experience
-
-* Summary Of Essential Job Functions:
-
-  * 10-12 years of experience in managing Postgres databases. 5 years of experience should be on
-  * the cloud version preferably AWS experience in managing databases as RDS services in AWS,
-  * security policy, user authentication, IAM, and database administration in AWS.
-  * Install, configure, patch, Migrate, Maintain, and upgrade Open-source Database platforms
-  * Databases like PostgreSQL, and AWS RDS
-  * Working Knowledge of EDB, Oracle, SQL Server and AWS Day to Day operation on S3 EC2 etc
-  * Should be able to implement effective and maintainable database coding practices that form an
-  * architectural foundation
-  * Experience in Postgres SQL performance improvement, indexing/other approaches
-
-* Good experience in partitioning database:
-
-  * Experience with message queuing,
