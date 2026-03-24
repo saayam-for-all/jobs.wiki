@@ -11300,10 +11300,10 @@ You are requested to submit a competitive Time and Materials proposal to provide
 | Amazon Web Services (AWS) | P1 - Beginner |
 | JavaScript | P3 - Advanced |
 
-* P1 – Beginner (0-2 yrs experience)
-* P2 – Intermediate (3-5 yrs experience)
-* P3 – Advanced (7-10 yrs experience)
-* P4 – Expert (10+ yrs experience)
+* P1 - Beginner (0-2 yrs experience)
+* P2 - Intermediate (3-5 yrs experience)
+* P3 - Advanced (7-10 yrs experience)
+* P4 - Expert (10+ yrs experience)
 
 **Role Description:**
 
