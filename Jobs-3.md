@@ -41,7 +41,7 @@ We are seeking a skilled Java Full Stack Developer with experience in modern fro
 * Exposure to Generative AI (OpenAI, LLM APIs, or similar)
 
 Best Regards,
-> Riya Arora | Technical Recruiter, VITS LLC
+> Riya Arora | Technical Recruiter, VITS LLC |
 > Email: riya@vitsus.com
 
 ***
@@ -100,7 +100,7 @@ This is Janardhan from I5 Tech Inc. I hope you are doing well. Enclosed is the j
 * Ideally looking to have the ideal candidate start before Feb 20th
 
 Best Regards,
-> Janardhan | Sr Recruiter
+> Janardhan | Sr Recruiter |
 > Email: janardhan@i5techinc.com | Desk: 848-209-8351, Ext: 3404
 
 ***
