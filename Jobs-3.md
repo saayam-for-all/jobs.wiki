@@ -55,7 +55,7 @@ This is Janardhan from I5 Tech Inc. I hope you are doing well. Enclosed is the j
 
 * Title: Sr Data Engineer
 * Duration: Long term
-> * Note: This position is for W2
+>  Note: This position is for W2
 * Location:
   * 925 4th Ave Seattle WA 98104
   * 1200 Grand Central Ave Glendale CA 91201
