@@ -11,7 +11,7 @@ The jobs posted in this page are from external sources that we came across. You 
 
 This is Riya Arora, working as a Technical Recruiter at VITS LLC. I came across your profile on one of the job portals and was impressed by your background. We currently have an exciting opportunity that I believe aligns well with your background.
 
-* Position: Java Full Stack Developer
+* Position: Java Full Stack Developer 
 * Location: Irving TX / New York NY – 3 days onsite
 * Employment Type: Fulltime
 
@@ -44,9 +44,9 @@ This is Riya Arora, working as a Technical Recruiter at VITS LLC. I came across 
 
 Best Regards,
 
-Riya Arora | Technical Recruiter, VITS LLC
+> Riya Arora | Technical Recruiter, VITS LLC
 
-Email: riya@vitsus.com
+> Email: riya@vitsus.com
 
 ***
 ## Sr Data Engineer - Seattle, WA / Glendale, CA / San Francisco, CA / Santa Monica, CA
@@ -11269,53 +11269,4 @@ Infotech Spectrum Is looking to hire for one of its clients- Director Finance Sy
   * Certified Public Accountant (CPA)
   * Experience in the Manufacturing industry
   * Strong understanding of Product Costing and Controlling Profitability Analysis (CO-PA)
-  * Experience at a high-growth technology start-up that has gone IPO
-  * Excellent Communication and Presentation skills
-
-* Additional Information:
-
-  * For California,- Need to be Local to Bay Are, CA / Sacramento, CA.
-  * The compensation range for this role is $156,950 to $274,730 + Dont let the Salary Stop you.
-  * All this can be negotiated with the cleint direct.
-  * Actual compensation is influenced by a variety of factors including but not limited to skills, experience, qualifications, and geographic location.
-
-> Please send your resumes to hr@infotechspectrum.com or DM me on WhatsApp.
-
-Thanks,
-
-Rajiv Pendyala
-
-> Infotech Spectrum Inc.
-
-> hr@infotechspectrum.com
-
-> +1(408)3752964
-
-***
-
-## Full Stack Developer + GCP - Dearborn, MI
-`Date posted on this page: December 19, 2024`
-
-Hi,
-
-Hope you are doing good.
-
-This is Nitish from ZenOtis INC is a global staff augmentation firm providing a wide-range of talent on-demand and total workforce solutions. We are constantly on the lookout for professionals to fulfil staffing needs of our clients, and we currently have a job opening that may interest you. Below is a summary of the position.
-
-If you are interested in the opportunity listed below, please forward your updated resume along with current contact information, or perhaps you can recommend someone who would be interested in this position.
- 
-* Job Position: Full Stack Developer + GCP
-* Location: Dearborn, MI
-* Job type: Long Term Contract
-
-* Position Overview:
-
-  * We are seeking a skilled Full Stack Developer with strong experience in Google Cloud Platform (GCP) to join our dynamic team.
-  * The ideal candidate will have a proven track record in developing scalable web applications and cloud-based solutions.
-  * Experience in the automotive domain is a plus but not mandatory.
-
-* Key Responsibilities:
-
-  * Design, develop, and maintain scalable, secure, and high-performance full-stack applications using modern web technologies.
-  * Collaborate with cross-functional teams to define, design, and deliver new features.
-  * Develop and deploy cloud-native application
+  * Experience at a high-grow
