@@ -5,6 +5,50 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 
 ***
+
+## Java Full Stack Developer - Irving, TX / New York, NY
+`Date posted on this page: March 23, 2026`
+
+This is Riya Arora, working as a Technical Recruiter at VITS LLC. I came across your profile on one of the job portals and was impressed by your background. We currently have an exciting opportunity that I believe aligns well with your background.
+
+* Position: Java Full Stack Developer
+* Location: Irving TX / New York NY – 3 days onsite
+* Employment Type: Fulltime
+
+* Job Summary:
+
+  * We are seeking a skilled Java Full Stack Developer with experience in modern frontend technologies, cloud-native development, and exposure to Generative AI. The ideal candidate will build scalable applications, work on microservices architecture, and contribute to AI-driven solutions.
+
+* Skills: Java Full Stack with React + Gen AI, Docker/Kubernetes, Terraform/CloudFormation, Kafka/MQ, DataDog/AppDynamics/Dynatrace
+
+* Key Responsibilities:
+
+  * Develop and maintain full-stack applications using Java (Spring Boot) and React.js
+  * Design and implement RESTful APIs and microservices architecture
+  * Integrate Generative AI capabilities into applications (LLMs, APIs, automation)
+  * Work with containerization and orchestration tools (Docker, Kubernetes)
+  * Build and manage infrastructure using Terraform/CloudFormation
+  * Implement event-driven architecture using Kafka/MQ
+  * Monitor and optimize application performance using DataDog/AppDynamics/Dynatrace
+  * Collaborate with cross-functional teams in Agile/Scrum environments
+
+* Required Skills:
+
+  * Strong experience in Core Java, Spring Boot, and microservices
+  * Proficiency in React.js and modern frontend frameworks
+  * Hands-on experience with Docker and Kubernetes
+  * Experience with Infrastructure as Code (Terraform or CloudFormation)
+  * Knowledge of Kafka or messaging queues (MQ)
+  * Familiarity with monitoring tools like DataDog, AppDynamics, or Dynatrace
+  * Exposure to Generative AI (OpenAI, LLM APIs, or similar)
+
+Best Regards,
+
+Riya Arora | Technical Recruiter, VITS LLC
+
+Email: riya@vitsus.com
+
+***
 ## Sr Data Engineer - Seattle, WA / Glendale, CA / San Francisco, CA / Santa Monica, CA
 `Date posted on this page: March 23, 2026`
 
@@ -11274,4 +11318,4 @@ If you are interested in the opportunity listed below, please forward your updat
 
   * Design, develop, and maintain scalable, secure, and high-performance full-stack applications using modern web technologies.
   * Collaborate with cross-functional teams to define, design, and deliver new features.
-  * Develop and deploy cloud-native applications o
+  * Develop and deploy cloud-native application
