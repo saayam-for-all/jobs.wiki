@@ -4,6 +4,62 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+## Senior Full Stack Engineer - Merrimack, NH / Jersey City, NJ
+`Date posted on this page: March 24, 2026`
+
+**Contact:** Himanshu Sharma | Himanshu.S@empowerprofessionals.com | [LinkedIn](https://www.linkedin.com/in/himanshu-sharma-53863a157/)
+
+**Title:** Senior Full Stack Engineer
+**Location:** Merrimack, NH / Jersey City, NJ (Hybrid)
+**Rate:** $70/Hr. On Client's W2
+
+**Project Overview:**
+
+Client is seeking to procure specialized technical services for its Brokerage Technology Corporate Actions & Tax Team. The sourcing event aims to engage two experienced Principal Full Stack Engineers and one Principal Systems Analysts to lead the design, development, and modernization of scalable, high-availability brokerage systems. The professionals will support legacy system modernization, cloud application development, and integration of complex data platforms to improve operational efficiency and customer experience. One Engineer will need to be located in Merrimack NH and the other Engineer and the Systems Analyst should be located in Jersey City New Jersey.
+
+**Technical Requirements:**
+
+Principal Full Stack Engineers should be proficient in Java, Spring Framework, and Kafka. They should also be experienced with CI/CD practices using Jenkins, designing microservices, and container orchestration technologies like Kubernetes. Familiarity with cloud services, particularly AWS, is also important.
+
+**Job Description:**
+
+The Brokerage Technology Trades Processing & Settlements Team in Client Wealth Technology, is looking for a Principal Full Stack Engineer to collaborate and deliver the top quality scalable systems solutions.
+
+You will serve as a Technical Lead working closely with the Tech Lead, Product Owners, and Architects to define and implement technical strategies and design solutions.
+
+You will be responsible for designing and building high-quality solutions that align with the technology blueprint and standard development processes.
+
+**The Skills You Bring:**
+
+* Bachelor's degree in computer science or related field required
+* 10+ years strong proficiency in Java, Spring Framework, Kafka development environment; Use (CI/CD) Jenkins pipeline
+* Experience leading a team
+* Proficient in designing micro services by applying software design patterns, twelve-factor app methodology, and SOLID principles
+* Experience with container orchestration technologies such as Kubernetes
+* Experience with asynchronous workers and resilient messaging services such as Kafka, SNS and SQS
+* Experience with Brokerage systems, especially Trade processing and Settlements
+* Proficient in databases and SQL
+* Unit and integration test automation using Jest, Cucumber, Junit and Mockito
+* Ability to build reliable software that can withstand unreliable environments
+* Possess critical thinking skills to build end-to-end solutions
+* Strong analytical and communication skills and the ability to handle multiple tasks at any given time
+
+**The Value You Deliver:**
+
+* Designing, building and supporting critical applications to provide the best customer experience
+* Exploring new technology trends to simplify our data ecosystem
+* Driving innovation and leading the team to implement solutions with future thinking
+* Collaborating with internal and external teams to deliver technology solutions for the business needs
+* Guiding teams to improve development agility, code quality and automation
+* Resolving technical roadblocks and mitigating potential risks
+* Delivering system automation by setting up continuous integration/continuous delivery pipelines
+* Acting as a technical mentor to bring team members up to speed on the latest data technologies
+
+> Himanshu Sharma | Empower Professionals |
+> 100 Franklin Square Drive – Suite 104, Somerset, NJ 08873 |
+> Himanshu.S@empowerprofessionals.com | www.empowerprofessionals.com |
+> Certified NJ and NY Minority Business Enterprise (NMSDC)
+
 ## Frontend Developer - Fremont, CA
 `Date posted on this page: March 24, 2026`
 
