@@ -8,10 +8,10 @@ The jobs posted in this page are from external sources that we came across. You 
 ## Senior Full Stack Engineer - Merrimack, NH / Jersey City, NJ
 `Date posted on this page: March 24, 2026`
 
-**Contact:** Himanshu Sharma | Himanshu.S@empowerprofessionals.com | [LinkedIn](https://www.linkedin.com/in/himanshu-sharma-53863a157/)
-
 **Title:** Senior Full Stack Engineer
+
 **Location:** Merrimack, NH / Jersey City, NJ (Hybrid)
+
 **Rate:** $70/Hr. On Client's W2
 
 **Project Overview:**
@@ -57,8 +57,13 @@ You will be responsible for designing and building high-quality solutions that a
 * Acting as a technical mentor to bring team members up to speed on the latest data technologies
 
 > Himanshu Sharma | Empower Professionals |
+
 > 100 Franklin Square Drive – Suite 104, Somerset, NJ 08873 |
-> Himanshu.S@empowerprofessionals.com | www.empowerprofessionals.com |
+
+> **Contact:** Himanshu Sharma | Himanshu.S@empowerprofessionals.com 
+
+> | [LinkedIn](https://www.linkedin.com/in/himanshu-sharma-53863a157/)| www.empowerprofessionals.com |
+
 > Certified NJ and NY Minority Business Enterprise (NMSDC)
 
 ***
