@@ -60,9 +60,9 @@ You will be responsible for designing and building high-quality solutions that a
 
 > 100 Franklin Square Drive – Suite 104, Somerset, NJ 08873 |
 
-> **Contact:** Himanshu Sharma | Himanshu.S@empowerprofessionals.com 
+> **Contact:** Himanshu Sharma | Himanshu.S@empowerprofessionals.com | [LinkedIn](https://www.linkedin.com/in/himanshu-sharma-53863a157/)
 
-> | [LinkedIn](https://www.linkedin.com/in/himanshu-sharma-53863a157/)| www.empowerprofessionals.com |
+> www.empowerprofessionals.com |
 
 > Certified NJ and NY Minority Business Enterprise (NMSDC)
 
