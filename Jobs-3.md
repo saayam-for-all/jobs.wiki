@@ -4,6 +4,7 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 ***
 
+***
 ## Senior Full Stack Engineer - Merrimack, NH / Jersey City, NJ
 `Date posted on this page: March 24, 2026`
 
@@ -59,6 +60,8 @@ You will be responsible for designing and building high-quality solutions that a
 > 100 Franklin Square Drive – Suite 104, Somerset, NJ 08873 |
 > Himanshu.S@empowerprofessionals.com | www.empowerprofessionals.com |
 > Certified NJ and NY Minority Business Enterprise (NMSDC)
+
+***
 
 ## Frontend Developer - Fremont, CA
 `Date posted on this page: March 24, 2026`
@@ -120,6 +123,8 @@ We are seeking a highly skilled Frontend Developer to design and develop mission
 * Excellent communication and collaboration abilities.
 * Ability to thrive in a dynamic, fast-paced environment.
 * Alignment with the organization's mission of accelerating the world's transition to sustainable energy.
+
+***
 
 ## Java Full Stack Developer - Irving, TX / New York, NY
 `Date posted on this page: March 23, 2026`
@@ -292,3 +297,5 @@ Our Software Developers design, develop, and configure software systems to meet 
 
 * In my absence please reach out to 
 > Mr. Rajeev Singh at Email : rajeev@steneral.com
+
+***
