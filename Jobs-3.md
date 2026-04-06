@@ -5,6 +5,56 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 
 ***
+## Software Development Engineer - Irvine, CA
+`Date posted on this page: April 6, 2026`
+
+**Title:** Software Development Engineer
+
+**Location:** Irvine, CA (Hybrid)
+
+**Rate:** $70/hr. W2
+
+**Note:** Need former Amazon consultants only
+
+**Visa:** USC/GC
+
+**Job Description:**
+
+We are seeking highly skilled Software Development Engineers (SDEs) with prior experience at Amazon to join our team. The ideal candidate will have a strong background in designing and building scalable, high-performance systems and a deep understanding of distributed architectures.
+
+Candidates must have hands-on experience working within Amazon's fast-paced environment and be familiar with Amazon's Leadership Principles, engineering best practices, and large-scale system design.
+
+**Key Responsibilities:**
+
+- Design, develop, and maintain scalable and reliable software systems.
+- Build and optimize distributed systems and microservices architecture.
+- Write clean, efficient, and well-tested code following best practices.
+- Collaborate with cross-functional teams including product managers and other engineers.
+- Participate in code reviews, design discussions, and architectural decisions.
+- Troubleshoot and resolve complex technical issues in production environments.
+- Ensure high performance, quality, and responsiveness of applications.
+
+**Required Qualifications:**
+
+- 6+ years of professional software development experience.
+- Strong proficiency in one or more programming languages such as Java, Python, or C++.
+- Experience with AWS services (EC2, S3, Lambda, DynamoDB, etc.).
+- Solid understanding of data structures, algorithms, and system design.
+- Experience building scalable and distributed systems.
+- Familiarity with RESTful APIs, microservices architecture, and cloud-native applications.
+- Strong problem-solving and debugging skills.
+
+**Preferred Qualifications:**
+
+- Experience working on high-scale, customer-facing applications.
+- Knowledge of CI/CD pipelines and DevOps practices.
+- Exposure to containerization tools like Docker and Kubernetes.
+- Strong understanding of Amazon Leadership Principles.
+- Excellent communication and collaboration skills.
+
+**Contact:** Shiva Pathak | Staffing Specialist, 1 Point System LLC | shiva@1pointsys.com
+
+***
 ## Full Stack Developer (AI Engineer) - Remote
 `Date posted on this page: April 6, 2026`
 
