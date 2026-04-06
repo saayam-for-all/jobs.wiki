@@ -12,9 +12,9 @@ The jobs posted in this page are from external sources that we came across. You 
 
 **Location:** Irvine, CA (Hybrid)
 
-**Rate:** $70/hr. W2
+**Rate:** $70/hr. >W2
 
-**Note:** Need former Amazon consultants only
+>Note: Need former Amazon consultants only
 
 **Visa:** USC/GC
 
@@ -52,7 +52,7 @@ Candidates must have hands-on experience working within Amazon's fast-paced envi
 - Strong understanding of Amazon Leadership Principles.
 - Excellent communication and collaboration skills.
 
-**Contact:** Shiva Pathak | Staffing Specialist, 1 Point System LLC | shiva@1pointsys.com
+>Contact: Shiva Pathak | Staffing Specialist, 1 Point System LLC | shiva@1pointsys.com
 
 ***
 ## Full Stack Developer (AI Engineer) - Remote
@@ -100,7 +100,7 @@ You'll work closely with product, frontend, and cloud teams to deliver secure, s
 - Familiarity with Terraform or other infrastructure-as-code tools.
 - Experience in regulated or highly secure environments.
 
-**Contact:** Vidya | vidya@kpg99.in
+>Contact: Vidya | vidya@kpg99.in
 
 ***
 ## Senior Full Stack Engineer - Merrimack, NH / Jersey City, NJ
