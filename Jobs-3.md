@@ -29,7 +29,7 @@ The jobs posted in this page are from external sources that we came across. You 
 - Strong preference will be given to candidates with experience in AI/ML and GenAI.
 - Excellent interpersonal and organizational skills, with the ability to handle diverse situations, complex projects, and changing priorities, behaving with passion, empathy, and care.
 
->Contact: Hema Digari | Sr. Talent Specialist, XCELTECH INC. | hema@xceltech.com | www.xceltech.com
+>Contact: Hema Digari | Sr. Talent Specialist, XCELTECH INC. | hema@xceltech.com | www.xceltech.com | [LinkedIn](https://www.linkedin.com/in/hema-digari-473b23169/) | 2136 Gallows Road, Suite F, Dunn Loring, VA 22027
 
 ***
 ## Java FSD - McLean, VA
