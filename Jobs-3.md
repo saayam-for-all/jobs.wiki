@@ -9,10 +9,9 @@ The jobs posted in this page are from external sources that we came across. You 
 `Date posted on this page: April 6, 2026`
 
 **Title:** Full-Stack Software Engineer
+**Location:** 100% Remote
 
 **Client:** Deloitte
-
-**Location:** 100% Remote
 
 **Visa:** USC/GC Genuine with active LinkedIn ID
 
@@ -30,7 +29,7 @@ The jobs posted in this page are from external sources that we came across. You 
 - Strong preference will be given to candidates with experience in AI/ML and GenAI.
 - Excellent interpersonal and organizational skills, with the ability to handle diverse situations, complex projects, and changing priorities, behaving with passion, empathy, and care.
 
-**Contact:** Hema Digari | Sr. Talent Specialist, XCELTECH INC. | hema@xceltech.com | www.xceltech.com
+>Contact: Hema Digari | Sr. Talent Specialist, XCELTECH INC. | hema@xceltech.com | www.xceltech.com
 
 ***
 ## Java FSD - McLean, VA
