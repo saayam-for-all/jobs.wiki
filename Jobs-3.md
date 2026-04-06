@@ -9,9 +9,7 @@ The jobs posted in this page are from external sources that we came across. You 
 `Date posted on this page: April 6, 2026`
 
 **Position:** Java FSD
-
 **Location:** McLean, VA (Onsite)
-
 **Duration:** Full Time
 
 **Skills:** Java Basic, Microservices/Spring Boot, AWS, Angular, Security/oAuth
