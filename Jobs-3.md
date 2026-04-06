@@ -5,6 +5,34 @@ The jobs posted in this page are from external sources that we came across. You 
 ***
 
 ***
+## .Net Full-Stack with React - Remote
+`Date posted on this page: April 6, 2026`
+
+**Title:** Full-Stack Software Engineer
+
+**Client:** Deloitte
+
+**Location:** 100% Remote
+
+**Visa:** USC/GC Genuine with active LinkedIn ID
+
+**Mode of Interview:** Video
+
+**Primary Skill:** .NET with React
+
+**Key Qualifications:**
+
+- A bachelor's degree in Computer Science, Software Engineering, or a related discipline. An advanced degree (e.g., MS) is preferred but not required. Experience is the most relevant factor.
+- Strong software engineering foundation with understanding of OOPs, data structures, algorithms, code instrumentations, and beautiful coding practices.
+- 5+ years of proven experience with most of the following: Angular, React, Python, C#, .NET Core, SQL/NoSQL.
+- 5+ years of experience with cloud-native engineering, using FaaS/PaaS/micro-services on cloud Azure.
+- Strong understanding of methodologies & tools like XP, Lean, SAFe, DevSecOps, SRE, ADO, GitHub, SonarQube, etc. to deliver high quality products rapidly.
+- Strong preference will be given to candidates with experience in AI/ML and GenAI.
+- Excellent interpersonal and organizational skills, with the ability to handle diverse situations, complex projects, and changing priorities, behaving with passion, empathy, and care.
+
+**Contact:** Hema Digari | Sr. Talent Specialist, XCELTECH INC. | hema@xceltech.com | www.xceltech.com
+
+***
 ## Java FSD - McLean, VA
 `Date posted on this page: April 6, 2026`
 
