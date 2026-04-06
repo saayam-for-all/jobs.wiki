@@ -12,7 +12,8 @@ The jobs posted in this page are from external sources that we came across. You 
 
 **Location:** Irvine, CA (Hybrid)
 
-**Rate:** $70/hr. >W2
+**Rate:** $70/hr. 
+>W2
 
 >Note: Need former Amazon consultants only
 
