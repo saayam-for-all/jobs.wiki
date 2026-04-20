@@ -471,3 +471,24 @@ Our Software Developers design, develop, and configure software systems to meet 
 > Mr. Rajeev Singh at Email : rajeev@steneral.com
 
 ***
+
+## Frontend Software Developer - ReactJS - Sunnyvale, CA
+`Date posted on this page: April 20, 2026`
+
+**Title:** Frontend Software Developer - ReactJS
+**Location:** Sunnyvale, CA (Hybrid)
+**Duration:** 6+ Months Contract
+**Mode of Interview:** Video & F2F/Onsite
+**Visa:** USC, GC
+
+**Note:** Ex-Apple or big enterprise company exp. | 5-10 years of experience | Coding screening and interview
+
+**Must Haves:**
+* HTML
+* CSS
+* JavaScript
+* ReactJS
+
+**Contact:** Ayushi Sharma | Sr. Technical Recruiter, JS Consulting Solution | +1 (732) 279-2373 | ayushi.s@jscsolution.com | www.jscsolution.com | 101 Hudson St, 21st Floor, Jersey City, NJ
+
+***
