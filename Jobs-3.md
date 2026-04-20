@@ -6,6 +6,114 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## AI/ML Software Development SME - San Jose, CA
+`Date posted on this page: April 20, 2026`
+
+**Title:** AI/ML Software Development SME
+**Location:** San Jose, CA (Onsite)
+**Job Type:** W2 Contract
+**Skills:** AI/ML, MLOps, Java, Python
+
+**Job Description:**
+We are looking for a skilled MLOps Engineer to build, deploy, and maintain robust and scalable machine learning systems, responsible for the full lifecycle of ML pipelines from data ingestion to model serving.
+
+**Responsibilities:**
+* Design, build, and manage automated data ingestion, transformation, and validation pipelines using Kubeflow Pipelines and Vertex AI Pipelines
+* Implement and containerize feature engineering logic for diverse datasets
+* Integrate data validation processes using AI Agents and Generative Language API to detect and remediate data quality issues
+* Set up and maintain automated continuous training (CT) pipelines using Vertex AI Pipelines and Cloud Scheduler
+* Implement experiment tracking to log and compare model parameters, metrics, and artifacts
+* Configure and execute Hyperparameter Tuning jobs using Vertex AI Training
+* Establish a robust Model Versioning system using Cloud Storage
+* Containerize ML models using Docker and manage images with Artifact Registry
+* Build and maintain CI/CD workflows for ML models
+* Configure and manage production serving environments using Vertex AI Endpoints
+
+**Qualifications:**
+* Strong experience with GCP services in the MLOps/ML domain (Vertex AI, Kubeflow, Cloud Storage, Artifact Registry)
+* Proven ability to design end-to-end ML pipelines for data management, model training, and deployment
+* Hands-on experience with Docker and CI/CD practices
+* Knowledge of ML frameworks like TensorFlow; experience with experiment tracking and hyperparameter tuning
+* Experience with Generative Language API (Gemini) or AI Agent integrations is a plus
+
+**Contact:** Navneet Kumar | MSR Technologies | Navneet.k@msrtechnologies.com
+
+***
+
+## Senior Java Microservices Engineer (Azure) - Oakland, CA
+`Date posted on this page: April 20, 2026`
+
+**Title:** Senior Java Microservices Engineer (Azure)
+**Location:** Oakland / Bay Area, CA (Hybrid – 2 days/week)
+**Duration:** 12 Months Contract
+**Experience Level:** L3
+
+**Must Haves:**
+* Java (Java 8+), Spring / Spring Boot
+* Microservices architecture and RESTful API design
+* Microsoft Azure (App Services, AKS, Azure Storage, Azure SQL / Cosmos DB)
+* Docker, Kubernetes (AKS), cloud-native development
+* CI/CD pipelines using Azure DevOps
+* Distributed systems, scalability, resilience, and security best practices
+
+**Additional Expectations:**
+* Actively uses AI tools (GitHub Copilot, Claude, ChatGPT, etc.) to improve productivity, code quality, and accelerate debugging
+* Strong communication, collaboration, and ownership mindset
+* Experience building enterprise-scale, cloud-native solutions is a plus
+
+**Contact:** Ashish Singh | Tekshapers Inc. | +1 (248) 306-8435 | ashish@tekshapers.com | 850 Stephenson Hwy, Suite 205, Troy, MI 48083
+
+***
+
+## Lead Platform / Infrastructure Engineer - San Jose, CA
+`Date posted on this page: April 20, 2026`
+
+**Title:** Lead Platform Engineer (GCP / Cloud Infrastructure)
+**Location:** San Jose, CA (Hybrid Onsite)
+**Visa:** USC or GC
+
+**Key Responsibilities:**
+* Design and implement cloud-native infrastructure on GCP
+* Lead performance optimization and scalability initiatives
+* Architect and build serverless solutions using Cloud Run and Cloud Functions
+* Implement Infrastructure as Code (IaC) using Terraform
+* Develop and maintain monitoring and observability solutions
+* Mentor engineers on cloud-native development practices
+
+**Required Qualifications:**
+* 8+ years of experience in platform or infrastructure engineering
+* Bachelor's degree in Computer Science or equivalent
+* Strong experience with GCP, containerization, and orchestration
+* Hands-on with IaC tools, CI/CD, and system design
+
+**Technical Skills:** Java 21+ / Spring Boot, GCP, Terraform, Kubernetes/GKE, CI/CD, Monitoring & Observability, Performance Optimization
+
+**Preferred:** GCP Professional Cloud Architect certification; experience with high-volume transaction systems or financial services domain
+
+**Contact:** Priya Chauhan | KPG99 | priya.c@kpg99.in
+
+***
+
+## Java Fullstack Developer - Austin, TX / Sunnyvale, CA
+`Date posted on this page: April 20, 2026`
+
+**Title:** Java Fullstack Developer
+**Location:** Austin, TX / Sunnyvale, CA (Onsite from Day 1)
+**Job Type:** W2 Contract
+
+**Must Haves:**
+* Java Tech Stack (Spring Boot + Angular/VueJS)
+* Elastic Search
+* Oracle DB
+* Ability to use latest AI tools for code generation
+* Legal domain experience is an advantage
+* Strong analytical and communication skills
+* Experience working with client SMEs, stakeholders, and mentoring offshore teams
+
+**Contact:** Ashwin Anand | Sr. Associate – Talent Acquisition, KAnand Corporation | Phone: 512-697-9762 Ext 429 | Direct: 512-859-7011 | ashwin.a@kanandcorp.com | www.kanandcorp.com
+
+***
+
 ## Frontend Software Developer - ReactJS - Sunnyvale, CA
 `Date posted on this page: April 20, 2026`
 
