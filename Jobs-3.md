@@ -6,6 +6,86 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Sr. Site Reliability Engineer - Mountain View, CA
+`Date posted on this page: April 22, 2026`
+
+**Title:** Sr. Site Reliability Engineer
+**Location:** Mountain View, CA (Hybrid)
+**Duration:** 6+ Months with possible extensions
+**Key Skills:** GCP, Terraform, DevOps
+
+**Role Overview:**
+We are seeking a dynamic Site Reliability Engineer (SRE) / Software Engineer (SWE) to join our innovative team. In this hybrid role, you will be responsible for maintaining and enhancing our production applications, monitoring system alerts and logs, troubleshooting and resolving code issues, and ensuring the reliability and scalability of our infrastructure. This position offers a startup-like culture where collaboration, learning new technologies, and effective communication are highly valued.
+
+**Overall Responsibilities:**
+The responsibility for this role is to deploy cloud infrastructure, build a robust, secure, and maintainable service through Terraform, and build an efficient developer experience.
+
+**Top 3 Daily Responsibilities:**
+- Deploy and maintain infrastructure on Google Cloud Platform using Terraform.
+- Implement security best practices.
+- Build developer tooling and automation.
+
+**Required Qualifications:**
+- BS in a STEM major
+- 3+ years of Terraform on Google Cloud Platform.
+- Deep, hands-on experience across GCP including compute, network, storage, alerting, monitoring, and security.
+- Strong experience using GitHub for collaboration and automation.
+- Strong technical communication and prioritization skills.
+
+**Experience:**
+- Previous experience in a DevOps or Site Reliability Engineering role with a focus on cloud environments.
+- Demonstrated ability to troubleshoot complex systems and code issues.
+
+**Soft Skills:**
+- Excellent communication and collaboration abilities.
+- Adaptability and willingness to learn new technologies.
+- Ability to thrive in a fast-paced, startup-like environment.
+
+**Preferred Qualifications:**
+- Experience with deploying single and multi-tenant applications.
+- Experience with multi-cloud or hybrid environments.
+- Experience with setting up containerized development.
+- Productionized personal web projects with users.
+
+**Contact:** Raghavendra Galande | Pyramid Inc | raghavender.galande@pyramidinc.com
+
+***
+
+## Solution Architect - San Francisco, CA / Sacramento, CA / Plano, TX
+`Date posted on this page: April 22, 2026`
+
+**Title:** Solution Architect
+**Location:** San Francisco, CA / Sacramento, CA / Plano, TX
+**Duration:** 6+ Months, CTH
+
+**Position Overview:**
+Looking for a seasoned Azure .NET Architect to lead the design and implementation of scalable, secure, and AI-integrated solutions on the Microsoft Azure platform. This role demands a deep understanding of cloud-native architectures, AI/ML technologies, and enterprise-grade .NET development.
+
+**Key Responsibilities:**
+- **Architecture Design:** Lead the design of hybrid and multi-cloud environments, integrating AI workloads with Azure services.
+- **AI Integration:** Architect and implement AI solutions using Azure Machine Learning, Azure OpenAI Service, and Azure Cognitive Services.
+- **Cloud Infrastructure:** Oversee cloud infrastructure modernization, leveraging Azure Kubernetes Service (AKS), Azure Functions, and microservices.
+- **Security & Compliance:** Implement and enforce Azure security best practices, identity management, and role-based access controls (RBAC).
+- **DevOps & CI/CD:** Architect and manage CI/CD pipelines for AI and enterprise applications using Azure DevOps and GitHub Actions.
+- **Collaboration:** Work closely with AI engineering, data science, and security teams to optimize Azure cloud solutions.
+
+**Required Qualifications:**
+- 12–15 years in designing, developing, and supporting enterprise-grade SaaS products using the Microsoft stack on Azure.
+- Proficiency in C#, ASP.NET, JavaScript, MVC, and client-side scripting (JavaScript, JQuery, Kendo).
+- Hands-on experience with Azure services including AKS, Azure Functions, Logic Apps, and Azure Machine Learning.
+- Familiarity with AI/ML frameworks and tools such as Infer.NET and ML.NET.
+- Microsoft Certified: Azure Solutions Architect Expert (AZ-303/AZ-304) or equivalent.
+- Strong communication skills to present ideas and solutions, with analytical abilities to troubleshoot issues.
+
+**Preferred Qualifications:**
+- Exposure to Generative AI technologies and experience in customizing LLM models.
+- Experience with modern JavaScript frameworks like React.
+- Additional Certifications: AI-102 (Azure AI Engineer Associate), DP-100 (Azure Data Scientist Associate), or Databricks ML Data Scientist Certifications.
+
+**Contact:** Vikas Ojha | 1Point System LLC | Technical Recruiter | vikas.ojha@1pointsys.com
+
+***
+
 ## AI/ML Software Development SME - San Jose, CA
 `Date posted on this page: April 20, 2026`
 
