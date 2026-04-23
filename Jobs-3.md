@@ -6,6 +6,123 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Agentic AI Software Engineer - Remote
+`Date posted on this page: April 22, 2026`
+
+**Title:** Agentic AI Software Engineer
+**Location:** Remote (10% travel potential)
+**Duration:** Long-Term Contract
+**Job Type:** W2 Only
+
+**What You Must Have:**
+- 8–10+ years of software engineering experience
+- Strong experience with cloud-native systems (APIs, microservices, containers, serverless)
+- Experience building and deploying AI/LLM-based systems in production (agents, RAG, orchestration)
+- Proficiency in Python, Java, or similar backend languages
+- Experience with CI/CD pipelines, Infrastructure as Code, and monitoring/observability tools
+- Hands-on experience with AI platforms (OpenAI, Claude, Vertex AI, or similar)
+
+**What We'd Like You to Have:**
+- Experience with agent frameworks (e.g., LangGraph, AutoGen, CrewAI)
+- Experience designing multi-agent or distributed AI systems
+- Familiarity with enterprise-scale system integration
+- Experience optimizing AI workloads for cost and performance
+
+**Responsibilities:**
+- Design and implement AI agents including Retrieval (RAG), orchestration workflows, tool/function invocation, and policy-based routing
+- Build evaluation frameworks for accuracy, latency, and reliability
+- Implement observability and monitoring for agent lifecycle
+- Integrate with AI providers (e.g., OpenAI, Anthropic, Google Vertex, open-source models)
+- Build abstraction layers to support multi-model and multi-provider architectures
+- Optimize model usage for performance, cost, and latency
+- Develop scalable services using microservices architecture, containers (Docker, Kubernetes), and serverless/event-driven patterns
+- Implement CI/CD pipelines and infrastructure as code (e.g., Terraform, Helm)
+- Ensure production readiness, logging, monitoring, and fault tolerance
+- Build and deploy AI-powered applications aligned to business workflows
+- Integrate AI systems into existing enterprise platforms and APIs
+- Define and execute test strategies for AI systems; measure system performance (latency, throughput, accuracy, cost)
+
+**Contact:** Prasanna | Sr. Technical Recruiter, Saxon Global | Phone: 972-525-1442 x 227 | prasanna.s@saxonglobal.com | 1320 Greenway Drive, Suite #660, Irving, TX 75038
+
+***
+
+## Java Full Stack Developer (React & Spring Boot Microservices) - San Leandro, CA
+`Date posted on this page: April 22, 2026`
+
+**Title:** Java Full Stack Developer (React & Spring Boot Microservices)
+**Location:** San Leandro, CA (Onsite)
+**Interview:** In-person Interview Must
+
+**Job Overview:**
+We are seeking a highly skilled Full Stack Java Developer with a strong frontend focus on React and deep expertise in Spring Boot–based microservices. The ideal candidate will design, develop, and maintain scalable, high-performance web applications and RESTful services for enterprise-grade platforms, particularly within regulated or high-availability environments.
+
+**Key Responsibilities:**
+
+*Frontend (React – Strong Focus)*
+- Design and develop modern, responsive Single Page Applications (SPAs) using React (Hooks, Context API, Redux)
+- Build reusable, modular UI components using JavaScript/TypeScript, HTML5, CSS3
+- Integrate frontend applications with backend APIs using REST/JSON
+- Optimize UI performance using lazy loading, code splitting, and efficient state management
+- Collaborate with UX/UI designers to translate wireframes into high-quality user experiences
+
+*Backend (Java & Spring Boot Microservices)*
+- Design and develop Spring Boot microservices following RESTful and microservices architecture principles
+- Implement business logic using Java (8/11/17+), Spring MVC, Spring Data JPA/Hibernate
+- Build secure APIs with OAuth2, JWT, and role-based access controls
+- Ensure high availability, scalability, and fault tolerance using resilient design patterns
+- Integrate with relational and NoSQL databases (PostgreSQL, Oracle, MySQL, MongoDB)
+
+*DevOps & Engineering Practices*
+- Write unit and integration tests using JUnit, Mockito, Jest, Enzyme
+- Participate in CI/CD pipelines using Maven, Jenkins, GitHub/GitLab, Azure DevOps
+- Containerize and deploy services using Docker and Kubernetes (preferred)
+- Work in Agile/Scrum teams, contributing to design reviews, code reviews, and sprint ceremonies
+
+**Required Skills:**
+- Strong proficiency in React (v16+ / v18 preferred)
+- Solid backend development experience with Java and Spring Boot microservices
+- REST API design and integration expertise
+- Experience with SQL and ORM frameworks (JPA/Hibernate)
+- Hands-on experience with Git, build tools, and CI/CD pipelines
+- Strong problem-solving and communication skills
+
+**Nice to Have:**
+- Experience with Kafka or event-driven architectures
+- Cloud experience on AWS, Azure, or GCP
+- Exposure to Micro-frontend architecture
+- Banking, Financial Services, or other regulated domain experience
+
+**Contact:** Raja Rajan | Lorven Technologies, Inc. | 101 Morgan Lane, Suite 209, Plainsboro, NJ 08536 | Tel: 609-374-9627 x 207 | raja.r@lorventech.com | www.lorventech.com
+
+***
+
+## AI Engineer - Jersey City, NJ
+`Date posted on this page: April 22, 2026`
+
+**Title:** AI Engineer
+**Location:** Jersey City, NJ (Complete Onsite)
+**Job Type:** Fulltime (Permanent)
+
+**Must Have:**
+- Hands-on Claude Code experience: navigate unfamiliar codebases, perform multi-file refactors, run tests, and manage git workflows through agentic execution
+- Proven reverse engineering skills: produce reverse-engineered requirement documents/PRDs with code-to-function traceability and convert outputs into user stories (e.g., Jira)
+- Strong Java + Spring Boot microservices engineering: REST APIs, scalable service design, persistence (RDBMS/NoSQL), and enterprise delivery
+- CI/CD + Kubernetes + Git-based delivery with automated testing and quality gates
+- Modernization mindset combining reverse engineering → forward engineering (rewrite/replace/refactor patterns)
+- Working knowledge of policy administration modernization context: product rules (UW/form/rating), core policy engine concepts, and coexistence/integration considerations
+
+**Responsibilities:**
+- Use Claude Code to analyze and navigate large, unfamiliar codebases, performing agentic multi-file refactoring, test execution, and Git-based source control operations
+- Lead AI-driven reverse engineering to extract business logic and functional behavior from legacy systems, producing reverse-engineered PRDs and functional requirement documents with clear code-to-function traceability, and translating them into user stories (e.g., Jira)
+- Design and develop Java and Spring Boot–based microservices, implementing scalable REST APIs, business services, and data persistence using RDBMS and/or NoSQL technologies
+- Build and integrate services into CI/CD pipelines, ensuring Kubernetes-based deployment, automated testing, and enforcement of quality gates
+- Apply a modernization engineering approach, combining reverse engineering and forward engineering techniques to support rewrite, refactor, and replace patterns aligned to the target architecture
+- Ensure functional alignment with policy administration modernization objectives, including product rules (underwriting, forms, rating), core policy engine behavior, and coexistence/integration with legacy systems
+
+**Contact:** Satya Prakash P | Technical Recruiter, Centraprise Corp | 3 Ethel Rd, #304, Edison, NJ 08817 | Desk: +1 (469)-491-1912 Ext: 419 | satyaprakash@centraprise.com | www.centraprise.com
+
+***
+
 ## Java Angular Full Stack Engineer - Remote
 `Date posted on this page: April 22, 2026`
 
