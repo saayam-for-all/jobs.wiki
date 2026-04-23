@@ -6,6 +6,27 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Java Angular Full Stack Engineer - Remote
+`Date posted on this page: April 22, 2026`
+
+**Title:** Java Angular Full Stack Engineer with Amazon Q
+**Location:** Remote
+**Duration:** 6+ Months, Contract to Hire
+**Work Authorization:** US Citizen, GC
+**Interview:** Video
+
+**Notes:**
+- Must have worked in a scaled agile SAFe environment (must know the difference between SAFe and Traditional Agile)
+- Full stack Java with Angular front end (can be heavier backend with some Angular if necessary)
+- Amazon Q (nice to have)
+- GitLab experience required
+- Senior or Lead experience – must have experience leading Jr. developers
+- Must have experience with AWS, Kafka, and Postgres
+
+**Contact:** Sunil Kumar Patel | Talent Acquisition Specialist, Steneral | Desk: 302-684-6109 | sunil.kumar@steneral.com
+
+***
+
 ## Sr. Site Reliability Engineer - Mountain View, CA
 `Date posted on this page: April 22, 2026`
 
