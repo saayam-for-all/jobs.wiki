@@ -6,6 +6,51 @@ The jobs posted in this page are from external sources that we came across. You 
 
 ***
 
+## Sr. Cloud Full Stack Engineer - Chicago, IL
+`Date posted on this page: April 22, 2026`
+
+**Title:** Sr. Cloud Full Stack Engineer
+**Location:** Riverside Plaza, Chicago, IL (Local and Hybrid)
+**Duration:** 6 Months Contract
+
+**Purpose:**
+This role supports the design, development, and operation of a Marketing Technology Ecosystem; collaborating with engineering, IT, Digital, Data and Marketing teams to align on architecture and integration strategies that activate personalized experiences. The Senior Cloud Full Stack Engineer designs, builds, operates and iterates on cloud-native solutions that enable end-to-end personalized experiences using AI-assisted decisioning and recommendations in an AWS cloud-first environment.
+
+**Responsibilities:**
+- Design, develop, and operate full-stack cloud solutions and services in an AWS cloud environment using a serverless-first and managed-service-first approach
+- Write clean, maintainable, and efficient code following industry best practices and coding standards
+- Develop and manage databases and other data storage systems to support the services being built
+- Define application infrastructure using an Infrastructure-as-Code (IaC) approach, primarily with Terraform
+- Provide hands-on technical leadership throughout the development lifecycle with a strong focus on delivering high-quality solutions
+- Lead technical discussions to share knowledge and build consensus among engineers
+- Maintain DevOps processes and deployment pipelines to support implementation and release of applications and new features
+- Support system migrations to the cloud by refactoring legacy systems and modernizing applications using cloud-native architectures
+- Collaborate closely with product managers and UX designers to align engineering efforts with business goals
+- Take ownership of end-to-end feature development – from ideation and prototyping to deployment and continuous improvement
+- Mentor engineering team members in technical decision-making, code reviews, and adherence to engineering practices
+
+**Experience:**
+- 5+ years of experience architecting and developing full-stack solutions with hands-on use of software build and deployment tools (Jenkins, Git, GitLab, CI/CD pipelines)
+- 5+ years of experience in application and backend API development using object-oriented programming (Java, Go, TypeScript/JavaScript)
+- 5+ years of web application development experience (HTML, CSS, React, Node.js, TypeScript/JavaScript)
+- Strong understanding of AWS serverless solutions (S3, CloudFront, API Gateway, Lambda, SQS, EventBridge)
+- Experience working with cloud database services (RDS, DynamoDB, DocumentDB)
+- Experience with containerization (Docker, Kubernetes, AWS EKS/ECS/Fargate)
+- Experience with cloud build and deployment tools (Serverless, AWS SAM, GitLab)
+- Experience with IaC tools including Serverless Framework, AWS CloudFormation, AWS CDK, and Terraform
+- Knowledge of event-driven and service-oriented architectures
+- Experience working in Agile development environments (JIRA, CI/CD pipelines)
+
+**Education:** Bachelor's degree in Computer Science, Engineering, MIS, or equivalent experience
+
+**Certifications:**
+- AWS Certification (AWS Solution Architect Associate, AWS Developer, or AWS DevOps) required
+- Other cloud certifications (GCP, Azure) are nice to have
+
+**Contact:** Suraj Kumar | Staffing Specialist, Apetan Consulting LLC | suraj@prideveterans.com
+
+***
+
 ## Agentic AI Software Engineer - Remote
 `Date posted on this page: April 22, 2026`
 
