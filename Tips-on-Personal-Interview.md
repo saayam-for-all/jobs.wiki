@@ -1,3 +1,9 @@
 Feel free to share your in person or video interview experience here. All others can use these tips/tricks of the trade to succeed in the interviews. Of course, there are many professional YouTube videos you can also watch. All the best!
 
 Please add a table that shows the following columns: Person first & last name, date, name of the company, experience details, comments. Latest entry should be on the top of the table.
+
+* Before starting your conversation either in person or on a zoom call, first take a few seconds/minutes to observe the ambience of the interviewer. You need to guess the personality of the interviewer from his looks, dress and his/her surroundings. 
+* Take advantage of the above observation and start your conversation intelligently so that the conversation goes on a positive side. You need to touch on the right topic that pleases the interviewer. For e.g. if the interviewer has a picture of his/her cat, you can understand this person is a cat lover and start some topic on petting cats. If this interviwer has a picture of his/her family members, this person is a family oriented person. 
+* While going for an interview either in person or on a video call, we need to dress appropriately. No culture specific items/dresses/decorations. In many organizations, there are a few biased people who may reject you based on your cultural preferences. Many organizations are looking for team players who can gel well with all the other cultures that they already have. 
+* It's always about we/team etc. but it's NOT about you/I. Many organizations are looking for team players unless they are looking for a specific talent that you only have. So, giving a feeling that you are a team player will help you a lot in getting hired.
+* Never give away your weak points. Always try to show your strongly points prominently. Try to steer the conversations to your advantage always..from your weak points/areas to your strong points/areas.
